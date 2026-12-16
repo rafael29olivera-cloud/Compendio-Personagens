@@ -156,6 +156,7 @@ function featureCard(feature) {
     ["Cura", feature.healing],
     ["Pontos de vida temporários", feature.temporaryHP],
     ["Bônus na jogada", feature.attackBonus],
+    ["Bônus aplicado", feature.bonus],
     ["Usos", feature.uses],
     ["Recuperação", feature.recovery],
     ["Duração", feature.duration],
@@ -170,6 +171,7 @@ function featureCard(feature) {
       (fields.length ? '<div class="mechanics">' + fields.map((entry) =>
         '<div class="mechanic"><b>' + esc(entry[0]) + '</b><span>' + esc(entry[1]) + '</span></div>'
       ).join("") + '</div>' : '') +
+      (feature.thresholds ? '<div class="threshold-table"><b>Limites por nível</b><table><thead><tr><th>Nível de Clérigo</th><th>ND máximo</th></tr></thead><tbody>' + feature.thresholds.map((row) => '<tr><td>' + esc(row.clericLevel) + '</td><td>' + esc(row.challengeRating) + '</td></tr>').join("") + '</tbody></table></div>' : '') +
       (feature.notes ? '<p class="feature-note"><b>Detalhe importante:</b> ' + esc(feature.notes) + '</p>' : '') +
     '</article>'
   );
