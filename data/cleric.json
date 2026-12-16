@@ -759,12 +759,11 @@
           "id": "light-17",
           "level": 17,
           "name": "Coroa de Luz",
-          "description": "Como ação, você passa a emitir luz brilhante em um raio de 18 m e penumbra por mais 9 m. A aura dura 1 minuto. Enquanto estiverem na luz brilhante criada por você, inimigos têm desvantagem nos testes de resistência contra suas magias que causem dano de fogo ou radiante.",
+          "description": "Como ação, você ativa uma aura de luz solar por 1 minuto, ou até encerrá-la com outra ação. Você emite luz plena em um raio de 18 m e penumbra por mais 9 m. Inimigos que estejam na luz plena têm desvantagem nos testes de resistência contra suas magias que causem dano de fogo ou radiante.",
           "activation": "Ação",
-          "uses": "1 ativação",
-          "duration": "1 minuto",
-          "range": "18 m de luz brilhante + 9 m de penumbra",
-          "notes": "A desvantagem vale apenas contra suas magias de fogo ou radiante e para inimigos na luz brilhante."
+          "duration": "1 minuto, ou até você encerrar a aura com outra ação",
+          "range": "Luz plena: 18 m de raio; penumbra: mais 9 m",
+          "notes": "A desvantagem nos testes de resistência vale para inimigos dentro da luz plena e somente contra suas magias de fogo ou radiante. A característica não tem limite de usos por descanso."
         }
       ]
     },
@@ -868,9 +867,9 @@
           "id": "nature-17",
           "level": 17,
           "name": "Mestre da Natureza",
-          "description": "Enquanto uma criatura estiver enfeitiçada por Enfeitiçar Animais e Plantas, você pode usar uma ação bônus no seu turno para dar a ela um comando mental. A criatura obedece se puder entender o comando e executá-lo.",
+          "description": "Enquanto uma besta ou planta estiver enfeitiçada por sua característica Canalizar Divindade: Enfeitiçar Animais e Plantas, você pode usar uma ação bônus para dar verbalmente a ela um comando sobre o que deverá fazer no próximo turno. Você pode comandar as criaturas que estiverem sob esse efeito.",
           "activation": "Ação bônus",
-          "notes": "Só funciona com criaturas atualmente enfeitiçadas pela sua Canalização de Divindade."
+          "notes": "O comando é verbal e determina o comportamento no próximo turno da criatura. A característica só afeta bestas e plantas que ainda estejam enfeitiçadas por sua Canalização de Divindade."
         }
       ]
     },
@@ -1076,10 +1075,11 @@
           "id": "trickery-17",
           "level": 17,
           "name": "Invocar Duplicidade Aprimorada",
-          "description": "Ao criar sua duplicidade, você pode criar até quatro cópias ilusórias em vez de uma. Como ação bônus, pode mover qualquer número delas até o limite de deslocamento da característica. As regras de conjuração a partir do espaço de uma duplicata e de vantagem nos ataques continuam valendo.",
+          "description": "Quando usa Invocar Duplicidade, você pode criar até quatro cópias ilusórias em vez de uma. Como ação bônus, pode mover qualquer número dessas cópias até 9 m para espaços desocupados que consiga ver; cada cópia precisa permanecer a até 36 m de você. As demais regras de Invocar Duplicidade continuam valendo: duração de até 1 minuto com concentração, conjuração a partir do espaço de uma cópia e vantagem nos ataques quando você e uma cópia estiverem próximos do mesmo inimigo que possa vê-la.",
           "activation": "Aprimora Invocar Duplicidade",
-          "duration": "Até 1 minuto (concentração)",
-          "notes": "As duplicatas compartilham a duração e a concentração da característica."
+          "duration": "Até 1 minuto, exigindo concentração",
+          "notes": "Permite até quatro duplicatas ao mesmo tempo. Não concede ataques próprios às duplicatas.",
+          "range": "Cada cópia pode ser movida até 9 m com ação bônus e deve permanecer a até 36 m de você"
         }
       ]
     },
@@ -1250,12 +1250,12 @@
           "id": "forge-1b",
           "level": 1,
           "name": "Bênção da Forja",
-          "description": "Ao terminar um descanso longo, toque um objeto não mágico que seja uma arma ou armadura. Até o fim do próximo descanso longo, ou até você morrer, ele se torna mágico e recebe +1 nas jogadas de ataque e dano (se for arma) ou +1 na CA (se for armadura). Você só pode manter um item abençoado por vez.",
+          "description": "Ao terminar um descanso longo, toque um objeto não mágico que seja uma armadura ou uma arma simples ou marcial. Até o fim do próximo descanso longo ou até você morrer, o objeto se torna mágico: uma armadura recebe +1 na CA; uma arma recebe +1 nas jogadas de ataque e dano. Você só pode manter uma bênção desse tipo ativa por vez.",
           "activation": "Ao concluir descanso longo",
-          "uses": "1 item por vez",
-          "recovery": "Descanso longo",
+          "uses": "1 objeto ao terminar um descanso longo",
+          "recovery": "Pode escolher outro objeto ao terminar o próximo descanso longo",
           "duration": "Até o próximo descanso longo ou sua morte",
-          "notes": "O item precisa ser não mágico; bônus não se acumula com propriedades mágicas equivalentes."
+          "notes": "O objeto não pode ser mágico antes de receber a bênção. O bônus é mágico e não se acumula com outro bônus equivalente na mesma arma ou armadura."
         },
         {
           "id": "forge-2",
@@ -1364,7 +1364,8 @@
           "uses": "Modificador de Sabedoria (mínimo 1)",
           "recovery": "Descanso longo",
           "duration": "Até o fim do próximo turno",
-          "range": "18 m"
+          "range": "18 m",
+          "notes": "A detecção informa a localização dos mortos-vivos que atendem às condições; não revela identidade, capacidades ou outras informações sobre eles."
         },
         {
           "id": "grave-2",
@@ -1595,7 +1596,7 @@
           "activation": "Ação",
           "uses": "1 uso de Canalizar Divindade",
           "recovery": "Descanso curto ou longo",
-          "healing": "2d6 + modificador de Sabedoria por criatura",
+          "healing": "2d6 + modificador de Sabedoria (mínimo de 1 PV) por criatura",
           "range": "Movimento até seu deslocamento; alcance de proximidade de 1,5 m",
           "notes": "Pode curar várias criaturas durante o trajeto, mas cada uma só uma vez por uso. A característica não traz uma exclusão específica para mortos-vivos ou constructos."
         },
@@ -1713,7 +1714,7 @@
           "recovery": "Descanso curto ou longo",
           "duration": "1 minuto",
           "range": "Esfera de 9 m de raio",
-          "notes": "Escolha entre conceder PV temporários ou encerrar amedrontado/enfeitiçado quando o alvo termina o turno na esfera. PV temporários não são cura e não se acumulam com outros PV temporários.",
+          "notes": "A escolha é feita quando a criatura termina o turno na esfera. PV temporários não são cura e não se acumulam: a criatura mantém os atuais ou substitui-os pelos novos se preferir.",
           "temporaryHP": "1d6 + nível de Clérigo"
         },
         {
@@ -1741,9 +1742,9 @@
           "id": "twilight-17",
           "level": 17,
           "name": "Mortalha do Crepúsculo",
-          "description": "Enquanto estiver dentro da esfera do Santuário do Crepúsculo, você e seus aliados escolhidos recebem meia cobertura.",
+          "description": "Enquanto você e seus aliados estiverem dentro da esfera do Santuário do Crepúsculo, vocês recebem meia cobertura.",
           "activation": "Passiva enquanto estiver na esfera",
-          "notes": "A proteção depende de permanecer dentro da área do Santuário."
+          "notes": "Meia cobertura normalmente concede +2 à CA e +2 aos testes de resistência de Destreza contra efeitos dos quais a cobertura proteja. O benefício só existe dentro da esfera."
         }
       ]
     },
@@ -1800,7 +1801,8 @@
           "level": 1,
           "name": "Iniciado Arcano",
           "description": "Você ganha proficiência em Arcanismo e aprende dois truques à sua escolha da lista de Mago. Eles contam como truques de Clérigo para você e usam Sabedoria como atributo de conjuração.",
-          "activation": "Passiva"
+          "activation": "Passiva",
+          "notes": "Os dois truques escolhidos vêm da lista de Mago, passam a contar como truques de Clérigo para você e usam Sabedoria como atributo de conjuração."
         },
         {
           "id": "arcana-2",
