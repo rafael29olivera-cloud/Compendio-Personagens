@@ -408,7 +408,29 @@
       "name": "Destruir Mortos-Vivos",
       "description": "Quando um morto-vivo falhar no teste contra sua Expulsar Mortos-Vivos, ele é destruído instantaneamente se seu ND estiver no limite da tabela: ND 1/2 no nível 5; ND 1 no nível 8; ND 2 no nível 11; ND 3 no nível 14; ND 4 no nível 17.",
       "activation": "Automática após falha contra Expulsar Mortos-Vivos",
-      "notes": "Não causa dano: destrói o morto-vivo que falhar e estiver dentro do limite de ND."
+      "notes": "Não causa dano: destrói o morto-vivo que falhar e estiver dentro do limite de ND.",
+      "thresholds": [
+        {
+          "clericLevel": 5,
+          "challengeRating": "1/2 ou menor"
+        },
+        {
+          "clericLevel": 8,
+          "challengeRating": "1 ou menor"
+        },
+        {
+          "clericLevel": 11,
+          "challengeRating": "2 ou menor"
+        },
+        {
+          "clericLevel": 14,
+          "challengeRating": "3 ou menor"
+        },
+        {
+          "clericLevel": 17,
+          "challengeRating": "4 ou menor"
+        }
+      ]
     },
     {
       "id": "cleric-10",
@@ -418,7 +440,6 @@
       "activation": "Ação",
       "uses": "1 tentativa; falha recupera após descanso longo",
       "recovery": "Falha: após descanso longo. Sucesso: após 7 dias.",
-      "damage": "Sem dano fixo; efeito definido pelo Mestre",
       "notes": "A rolagem é percentual (d100), e não um teste de atributo. O resultado precisa ser igual ou menor que o nível de Clérigo. O Mestre decide o efeito concreto."
     },
     {
@@ -1036,7 +1057,7 @@
           "name": "Manto das Sombras",
           "description": "Como ação, torne-se invisível até o fim do seu próximo turno. A invisibilidade termina antes se você atacar ou conjurar uma magia. Depois de usar, precisa concluir um descanso curto ou longo para usar novamente.",
           "activation": "Ação",
-          "uses": "1 uso",
+          "uses": "1 uso de Canalizar Divindade",
           "recovery": "Descanso curto ou longo",
           "duration": "Até o fim do próximo turno",
           "notes": "Atacar ou conjurar uma magia encerra a invisibilidade imediatamente."
@@ -1563,8 +1584,8 @@
           "recovery": "Descanso longo",
           "duration": "10 minutos",
           "range": "9 m ao criar e para receber o benefício",
-          "damage": "+1d4 em ataque, teste ou resistência",
-          "notes": "O dado pode ser somado após a rolagem, mas antes de o resultado ser anunciado."
+          "notes": "O dado pode ser somado após a rolagem, mas antes de o resultado ser anunciado.",
+          "bonus": "1d4 adicionado a uma jogada de ataque, teste de habilidade ou teste de resistência"
         },
         {
           "id": "peace-2",
@@ -1785,14 +1806,15 @@
           "id": "arcana-2",
           "level": 2,
           "name": "Canalizar Divindade: Abjuração Arcana",
-          "description": "Como ação, apresente seu símbolo sagrado e escolha um celestial, elemental, fada ou corruptor que possa ver a até 9 m. O alvo faz um teste de resistência de Sabedoria. Se falhar, fica expulso por 1 minuto ou até sofrer dano, seguindo as limitações de movimento de Expulsar Mortos-Vivos. A partir do 5º nível de Clérigo, se o ND da criatura for 1/2 ou menor, ela é banida para seu plano de origem (ou para um semiplano inofensivo se já estiver nele) em vez de ser expulsa.",
+          "description": "Como ação, apresente seu símbolo sagrado e escolha um celestial, elemental, fada ou corruptor a até 9 m. O alvo precisa conseguir ver ou ouvir você e faz um teste de resistência de Sabedoria contra a CD das suas magias de Clérigo. Se falhar, fica expulso por 1 minuto ou até sofrer dano: deve se afastar de você, não pode encerrar voluntariamente o movimento a menos de 9 m, não pode usar reações e, como ação, só pode Correr ou tentar escapar de algo que o impeça de se mover; se não houver para onde ir, pode usar Esquiva. A partir do 5º nível de Clérigo, um alvo que falhe e não esteja em seu plano de origem também é banido por 1 minuto, sem exigir concentração, se seu ND estiver dentro do limite da tabela de Banimento Arcano.",
           "activation": "Ação",
           "uses": "1 uso de Canalizar Divindade",
           "recovery": "Descanso curto ou longo",
           "range": "9 m",
           "save": "Sabedoria",
           "duration": "1 minuto ou até sofrer dano",
-          "notes": "Afeta apenas os tipos de criatura indicados; o banimento aprimorado começa no nível 5."
+          "notes": "O alvo precisa ser celestial, elemental, fada ou corruptor e conseguir ver ou ouvir você. O banimento aprimorado só funciona em criaturas que não estejam em seu plano de origem e respeita o limite de ND correspondente ao seu nível de Clérigo.",
+          "scaling": "Banimento Arcano: nível 5 — ND 1/2 ou menor; nível 8 — ND 1 ou menor; nível 11 — ND 2 ou menor; nível 14 — ND 3 ou menor; nível 17 — ND 4 ou menor."
         },
         {
           "id": "arcana-6",
@@ -1946,7 +1968,8 @@
     "notes": [
       "As explicações são paráfrases próprias das regras de 2014, com foco em uso à mesa.",
       "O Domínio da Morte permanece marcado como opção sujeita à aprovação do Mestre.",
-      "O texto integral das magias ficará na biblioteca Grimório; aqui são mostrados os nomes das magias de domínio sempre preparadas."
+      "O texto integral das magias ficará na biblioteca Grimório; aqui são mostrados os nomes das magias de domínio sempre preparadas.",
+      "A progressão de espaços e bônus de proficiência foi verificada nível a nível; cada Domínio possui características nos níveis 1, 2, 6, 8 e 17, e magias de domínio nos níveis 1, 3, 5, 7 e 9."
     ]
   }
 }
