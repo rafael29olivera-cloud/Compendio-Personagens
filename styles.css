@@ -16,3 +16,10 @@ details ul{margin:8px 0;padding-left:23px;color:var(--muted)}
 .restricted-label{display:block;color:#f0c67a;font-size:.75rem;margin-top:8px}
 .wide-stat{grid-column:span 2}
 @media(max-width:560px){.wide-stat{grid-column:span 1}.mechanics{grid-template-columns:1fr}}
+
+.threshold-table{margin:12px 0;padding:12px;background:#141a26;border:1px solid var(--line);border-radius:10px}
+.threshold-table>b{display:block;color:var(--gold);margin-bottom:7px}
+.threshold-table table{width:100%;border-collapse:collapse;text-align:left}
+.threshold-table th,.threshold-table td{padding:7px 9px;border-bottom:1px solid var(--line)}
+.threshold-table th{font-size:.82rem;color:var(--muted)}
+.threshold-table tr:last-child td{border-bottom:0}
