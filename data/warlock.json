@@ -932,15 +932,15 @@
           "level": 3,
           "circle": 2,
           "spells": [
-            "Marca Estonteante",
-            "Lampejo"
+            "Desfoque",
+            "Golpe Ardente"
           ]
         },
         {
           "level": 5,
           "circle": 3,
           "spells": [
-            "Lampejo",
+            "Piscar",
             "Arma Elemental"
           ]
         },
@@ -988,13 +988,14 @@
           "id": "hexblade-6",
           "level": 6,
           "name": "Espectro Amaldiçoado",
-          "description": "Quando derrota um humanoide, pode fazer seu espírito se erguer como espectro sob seu comando. O espectro usa o bloco de estatísticas de Espectro, com PV temporários iguais à metade do seu nível de Bruxo. Ele age na sua iniciativa, imediatamente depois de você, e obedece a comandos verbais. Permanece até o fim do seu próximo descanso longo; depois disso, desaparece. Se o espectro for destruído, não pode invocar outro até terminar descanso longo.",
+          "description": "Quando você derrota um humanoide, pode fazer o espírito dele se erguer como espectro sob seu comando. O espectro usa o bloco de estatísticas de Espectro (CA 12, 22 PV, deslocamento de voo 15 m e deslocamento terrestre 0 m) e recebe PV temporários iguais à metade do seu nível de Bruxo. Ele age na sua iniciativa, imediatamente depois de você, e obedece a comandos verbais. Seu ataque Drenar Vida tem +4 para acertar e causa 3d6 de dano necrótico; o alvo também faz resistência de Constituição CD 10 ou tem seu máximo de PV reduzido pela quantidade de dano necrótico sofrido até terminar um descanso longo. O espectro permanece até o fim do seu próximo descanso longo; depois desaparece. Se for destruído, não pode invocar outro até terminar descanso longo.",
           "activation": "Quando derrota um humanoide",
           "uses": "1 espectro",
           "recovery": "Descanso longo",
           "duration": "Até o fim do próximo descanso longo",
           "temporaryHP": "Metade do nível de Bruxo",
-          "notes": "O espectro é adicional ao morto-vivo normal e não é uma criatura invocada por magia."
+          "notes": "O bloco de estatísticas de Espectro inclui CA 12 e 22 PV antes dos PV temporários. O espectro age logo após seu turno e usa ataque +4 para acertar; se o ataque acertar, a vítima faz resistência de Constituição CD 10 contra a redução de PV máximos.",
+          "damage": "Drenar Vida: 3d6 necrótico"
         },
         {
           "id": "hexblade-10",
@@ -1472,7 +1473,7 @@
       "source": "Tasha's Cauldron of Everything (2020)",
       "selectionLevel": 3,
       "optional": true,
-      "description": "Seu patrono lhe dá um amuleto que pode ajudar seu portador. Quando o portador falha em um teste de habilidade, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. O benefício tem número de usos igual ao seu bônus de proficiência e todos os usos são recuperados ao terminar um descanso longo. Se perder o talismã, pode realizar um ritual de 1 hora para receber um substituto do patrono; o ritual pode ocorrer durante descanso curto ou longo e destrói o talismã anterior.",
+      "description": "Seu patrono lhe dá um amuleto (talismã). Quando o portador falha em um teste de habilidade, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. O benefício pode ser usado um número de vezes igual ao seu bônus de proficiência e todos os usos são recuperados ao terminar um descanso longo. Se perder o talismã, pode realizar um ritual de 1 hora durante descanso curto ou longo para receber um substituto; o talismã anterior é destruído. O talismã vira cinzas quando você morre.",
       "activation": "Sem ação adicional, quando o portador falha em teste de habilidade",
       "bonus": "+1d4 em teste de habilidade",
       "uses": "Bônus de proficiência",
