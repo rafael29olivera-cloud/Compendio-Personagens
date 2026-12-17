@@ -32,7 +32,7 @@
   },
   "startingEquipment": [
     "Uma espada curta ou qualquer arma simples.",
-    "Um pacote de explorador ou um pacote de aventureiro.",
+    "Um pacote de explorador ou um pacote de masmorra.",
     "10 dardos."
   ],
   "startingWealth": "5d4 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
@@ -62,8 +62,8 @@
     {
       "level": 1,
       "profBonus": 2,
-      "kiPoints": 1,
-      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "kiPoints": "—",
+      "kiSaveDc": "—",
       "martialArtsDie": "d4",
       "unarmoredMovement": "—",
       "extraAttacks": 1,
@@ -358,13 +358,13 @@
       "id": "monk-level-5",
       "level": 5,
       "name": "Ataque Extra e Golpe Atordoante",
-      "description": "Ataque Extra: quando usa a ação Atacar, pode realizar dois ataques em vez de um. Golpe Atordoante: quando acerta outra criatura com ataque corpo a corpo com arma, pode gastar 1 Ki para tentar atordoá-la. O alvo faz salvaguarda de Constituição contra sua CD de Ki; em falha, fica atordoado até o fim do seu próximo turno.",
+      "description": "Ataque Extra: quando usa a ação Atacar, pode realizar dois ataques em vez de um. Golpe Atordoante: quando acerta outra criatura com um ataque corpo a corpo com arma (incluindo ataque desarmado, que é um ataque corpo a corpo com arma nas regras de 2014), pode gastar 1 Ki para tentar atordoá-la. O alvo faz salvaguarda de Constituição contra sua CD de Ki; em falha, fica atordoado até o fim do seu próximo turno.",
       "source": "Player's Handbook (2014)",
       "activation": "Golpe Atordoante: ao acertar ataque corpo a corpo com arma",
       "uses": "1 Ki por tentativa",
       "save": "Constituição contra CD de Ki",
       "condition": "Atordoado até o fim do seu próximo turno",
-      "notes": "Pode tentar aplicar novamente em outro acerto, gastando Ki novamente. Ataques desarmados são ataques corpo a corpo, mas a redação original diz ataque corpo a corpo com arma; a característica foi interpretada como ataque corpo a corpo usando arma de monge, de acordo com a regra publicada."
+      "notes": "Ataques desarmados contam como ataques corpo a corpo com arma para esta característica nas regras de 2014."
     },
     {
       "id": "monk-level-6",
@@ -547,7 +547,7 @@
           "duration": "Dias iguais ao nível de Monge",
           "save": "Constituição contra CD de Ki",
           "damage": "Em sucesso: 10d10 necrótico; em falha: PV caem a 0",
-          "notes": "Só pode manter uma criatura sob as vibrações por vez."
+          "notes": "Você só pode manter uma criatura sob as vibrações por vez. Pode encerrar o efeito enquanto estiver no mesmo plano de existência que o alvo; as vibrações também terminam se você morrer."
         }
       ]
     },
@@ -677,72 +677,86 @@
         {
           "name": "Sintonização Elemental",
           "cost": "Gratuito",
-          "description": "Pode usar sua ação para controlar por instantes os elementos próximos: criar efeitos sensoriais inofensivos, acender ou apagar pequena chama, limpar ou sujar objeto, resfriar ou aquecer material inerte, mover terra ou água em pequena quantidade ou moldar pedra/terra/água em forma simples. Não causa dano e não cria materiais valiosos."
+          "description": "Pode usar sua ação para controlar por instantes os elementos próximos: criar efeitos sensoriais inofensivos, acender ou apagar pequena chama, limpar ou sujar objeto, resfriar ou aquecer material inerte, mover terra ou água em pequena quantidade ou moldar pedra/terra/água em forma simples. Não causa dano e não cria materiais valiosos.",
+          "minimumLevel": 3
         },
         {
           "name": "Presas da Serpente de Fogo",
           "cost": "1 Ki; Ki adicional aumenta dano",
-          "description": "Quando usa a ação Atacar, pode gastar 1 Ki para estender o alcance dos seus ataques desarmados em 3 m até o fim do turno e converter o dano desses ataques em fogo. Ao acertar, pode gastar Ki adicional para causar 1d10 de dano de fogo adicional por ponto gasto."
+          "description": "Ao usar a ação Atacar, gasta 1 Ki para estender o alcance de seus ataques desarmados em 3 m até o fim do turno e converter o dano desses ataques em fogo. Quando acerta, pode gastar Ki adicional para causar 1d10 de dano de fogo adicional por ponto gasto.",
+          "minimumLevel": 3
         },
         {
           "name": "Punho dos Quatro Trovões",
           "cost": "2 Ki",
-          "description": "Conjura Onda Trovejante (Thunderwave) como magia de 1º círculo."
+          "description": "Conjura Onda Trovejante (Thunderwave) como magia de 1º círculo.",
+          "minimumLevel": 3
         },
         {
           "name": "Punho do Ar Inquebrável",
           "cost": "2 Ki; Ki adicional aumenta dano",
-          "description": "Como ação, escolha criatura a até 9 m. Ela faz salvaguarda de Força; em falha, sofre 3d10 de dano contundente e é empurrada até 6 m para longe de você. Em sucesso, sofre metade e não é empurrada. Pode gastar Ki adicional para aumentar dano em 1d10 por ponto."
+          "description": "Como ação, escolha uma criatura que veja a até 9 m. Ela faz salvaguarda de Força; em falha, sofre 3d10 de dano contundente e é empurrada até 6 m para longe de você. Em sucesso, sofre metade do dano e não é empurrada. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
+          "minimumLevel": 3
         },
         {
           "name": "Chamas da Fênix",
           "cost": "3 Ki",
-          "description": "Conjura Bola de Fogo como magia de 3º círculo."
+          "description": "Conjura Bola de Fogo como magia de 3º círculo.",
+          "minimumLevel": 11
         },
         {
           "name": "Gongo do Cume",
           "cost": "3 Ki",
-          "description": "Conjura Estilhaçar como magia de 2º círculo."
+          "description": "Conjura Estilhaçar como magia de 2º círculo.",
+          "minimumLevel": 6
         },
         {
           "name": "Postura da Névoa",
           "cost": "4 Ki",
-          "description": "Conjura Forma Gasosa sobre si mesmo."
+          "description": "Conjura Forma Gasosa sobre si mesmo.",
+          "minimumLevel": 11
         },
         {
           "name": "Rio de Chamas Famintas",
           "cost": "5 Ki",
-          "description": "Conjura Muralha de Fogo como magia de 4º círculo."
+          "description": "Conjura Muralha de Fogo como magia de 4º círculo.",
+          "minimumLevel": 17
         },
         {
           "name": "Cavalgando o Vento",
           "cost": "2 Ki",
-          "description": "Conjura Voo sobre si mesmo."
+          "description": "Conjura Voo sobre si mesmo.",
+          "minimumLevel": 11
         },
         {
           "name": "Ímpeto dos Espíritos da Ventania",
           "cost": "2 Ki",
-          "description": "Conjura Lufada de Vento."
+          "description": "Conjura Lufada de Vento.",
+          "minimumLevel": 3
         },
         {
           "name": "Modelando o Rio Fluido",
           "cost": "1 Ki",
-          "description": "Como ação, escolhe uma área de água ou gelo de até 9 m quadrados a até 36 m. Pode mover a água, mudar seu fluxo, congelá-la ou descongelá-la, desde que não haja criaturas nela. Não pode criar água nem causar dano diretamente."
+          "description": "Como ação, gasta 1 Ki para escolher uma área de água ou gelo de até 9 m de lado a até 36 m. Pode transformar água em gelo e vice-versa e remodelar o gelo: elevar ou baixar sua superfície, abrir ou preencher uma vala, erguer ou achatar uma parede ou formar um pilar. A extensão de cada alteração não pode exceder metade da maior dimensão da área. Não pode moldar o gelo para prender ou ferir uma criatura na área.",
+          "minimumLevel": 3
         },
         {
           "name": "Golpe Abrasador",
           "cost": "2 Ki",
-          "description": "Conjura Mãos Flamejantes como magia de 1º círculo."
+          "description": "Conjura Mãos Flamejantes como magia de 1º círculo.",
+          "minimumLevel": 3
         },
         {
           "name": "Chicote de Água",
           "cost": "2 Ki; Ki adicional aumenta dano",
-          "description": "Como ação, escolha criatura a até 9 m. Ela faz salvaguarda de Destreza; em falha, sofre 3d10 de dano contundente e você pode derrubá-la ou puxá-la até 7,5 m em sua direção. Em sucesso, sofre metade e não é movida. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto."
+          "description": "Como ação, gasta 2 Ki e escolhe uma criatura que veja a até 9 m. Ela faz salvaguarda de Destreza; em falha, sofre 3d10 de dano contundente e você pode derrubá-la ou puxá-la até 7,5 m em sua direção. Em sucesso, sofre metade e não é movida. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
+          "minimumLevel": 3
         },
         {
           "name": "Onda de Terra Rolante",
           "cost": "6 Ki",
-          "description": "Conjura Muralha de Pedra como magia de 5º círculo."
+          "description": "Conjura Muralha de Pedra como magia de 5º círculo.",
+          "minimumLevel": 17
         }
       ]
     },
@@ -771,7 +785,7 @@
           "activation": "Levantar-se: passiva; redirecionar ataque: reação",
           "uses": "1 Ki para redirecionar um ataque",
           "recovery": "Ki recuperado em descanso curto ou longo",
-          "notes": "O ataque redirecionado mantém a jogada original; você escolhe outro alvo válido."
+          "notes": "Você pode redirecionar o ataque para qualquer criatura diferente do atacante que esteja a até 1,5 m de você e dentro do alcance do ataque."
         },
         {
           "id": "drunken-master-supp-03",
@@ -1016,7 +1030,7 @@
           "id": "astral-self-supp-01",
           "level": 3,
           "name": "Braços do Eu Astral",
-          "description": "Como ação bônus, gasta 1 ponto de Ki para invocar braços espectrais por 10 minutos. Enquanto estiverem manifestos: pode usar Sabedoria em vez de Força para testes e salvaguardas de Força; pode usar alcance de 3 m com os braços; os ataques desarmados feitos com eles podem usar Sabedoria em vez de Força ou Destreza para ataque e dano e causam dano de força. Quando usa a ação Atacar com os braços, pode fazer o ataque desarmado adicional de Artes Marciais como ação bônus.",
+          "description": "Como ação bônus, gasta 1 ponto de Ki para invocar os braços astrais por 10 minutos. Quando os invoca, criaturas à sua escolha que possa ver a até 3 m fazem salvaguarda de Destreza; em falha, sofrem dano de força igual a duas rolagens do seu dado de Artes Marciais. Enquanto manifestos: pode usar Sabedoria em vez de Força em testes e salvaguardas de Força; pode fazer ataques desarmados com os braços; o alcance desses ataques aumenta em 1,5 m; e pode usar Sabedoria em vez de Força ou Destreza para jogadas de ataque e dano, causando dano de força.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação bônus",
           "uses": "1 Ki",
@@ -1028,7 +1042,7 @@
           "id": "astral-self-supp-02",
           "level": 6,
           "name": "Visagem do Eu Astral",
-          "description": "Enquanto seus braços astrais estiverem manifestos, pode gastar 1 ponto de Ki como ação bônus para invocar a visagem por 10 minutos. Você enxerga normalmente na escuridão, mágica ou não, até 36 m; tem vantagem em testes de Sabedoria (Intuição) e Carisma (Intimidação); e pode falar telepaticamente com criaturas que possa ver a até 18 m, que também podem responder telepaticamente. Não é necessário compartilhar idioma.",
+          "description": "Quando alcança o 6º nível, pode invocar a Visagem do Eu Astral como ação bônus, ou como parte da ação bônus usada para invocar os braços, gastando 1 ponto de Ki. A visagem dura 10 minutos. Enquanto manifesta, você enxerga normalmente na escuridão, mágica ou não, até 36 m; tem vantagem em testes de Sabedoria (Intuição) e Carisma (Intimidação); e pode direcionar sua voz para uma criatura que veja a até 18 m, de modo que somente ela o ouça, ou amplificar a voz para que todas as criaturas a até 180 m o ouçam.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação bônus",
           "uses": "1 Ki",
@@ -1040,7 +1054,7 @@
           "id": "astral-self-supp-03",
           "level": 11,
           "name": "Corpo do Eu Astral",
-          "description": "Quando seus braços e visagem astrais estão manifestos, pode fazer o torso espiritual aparecer. Enquanto o torso estiver presente, quando uma criatura que você possa ver começa seu turno a até 1,5 m de você, pode usar reação para causar dano de força igual ao seu dado de Artes Marciais. Além disso, os braços astrais podem causar dano de força uma vez adicional por turno quando você usa a ação Atacar, se acertarem.",
+          "description": "A partir do nível 11, quando seus braços e visagem astrais estiverem manifestos, pode fazer o Corpo do Eu Astral aparecer sem ação. Enquanto o corpo estiver presente, quando sofrer dano ácido, frio, fogo, força, elétrico ou trovejante, pode usar reação para reduzir o dano em 1d10 + modificador de Sabedoria (mínimo 1). Além disso, uma vez em cada um dos seus turnos, quando acertar um alvo com os Braços do Eu Astral, causa dano adicional igual ao seu dado de Artes Marciais.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Manifestação junto aos braços e à visagem; reação contra criatura próxima",
           "range": "1,5 m",
@@ -1050,7 +1064,7 @@
           "id": "astral-self-supp-04",
           "level": 17,
           "name": "Eu Astral Desperto",
-          "description": "Quando manifesta braços, visagem e torso, pode gastar 5 pontos de Ki para fortalecer sua forma astral por 10 minutos. Durante esse tempo, recebe +2 à CA e pode realizar três ataques com os braços astrais quando usa a ação Atacar, em vez de dois.",
+          "description": "A partir do nível 17, como ação bônus, pode gastar 5 pontos de Ki para invocar os braços, a visagem e o corpo astrais e despertar seu Eu Astral por 10 minutos. A forma termina antecipadamente se ficar incapacitado ou morrer. Enquanto desperto, recebe +2 à CA. Além disso, quando usa Ataque Extra, pode fazer três ataques em vez de dois, desde que todos sejam feitos com os braços astrais.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ao manifestar a forma completa",
           "uses": "5 Ki adicionais",
