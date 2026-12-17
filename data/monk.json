@@ -540,7 +540,7 @@
           "id": "open-hand-level-17",
           "level": 17,
           "name": "Palma Vibrante",
-          "description": "Quando acerta uma criatura com ataque desarmado, pode gastar 3 pontos de Ki para iniciar vibrações letais imperceptíveis no corpo do alvo. Você pode ter apenas uma criatura sob esse efeito por vez. As vibrações duram por um número de dias igual ao seu nível de Monge. Como ação, pode encerrar as vibrações; o alvo faz salvaguarda de Constituição. Em falha, seus pontos de vida caem a 0. Em sucesso, sofre 10d10 de dano necrótico. O efeito também termina se você morrer ou se estiver em outro plano de existência que o alvo.",
+          "description": "Quando acerta uma criatura com ataque desarmado, pode gastar 3 pontos de Ki para iniciar vibrações letais imperceptíveis no corpo do alvo. Você pode ter apenas uma criatura sob esse efeito por vez. As vibrações duram por um número de dias igual ao seu nível de Monge. Enquanto estiver no mesmo plano de existência que o alvo, pode usar sua ação para encerrar as vibrações. O alvo faz salvaguarda de Constituição: em falha, seus PV caem a 0; em sucesso, sofre 10d10 de dano necrótico. O efeito termina se você morrer ou se estiver em outro plano de existência que o alvo.",
           "source": "Player's Handbook (2014)",
           "activation": "Ao acertar ataque desarmado; depois, ação para encerrar",
           "uses": "3 pontos de Ki",
@@ -677,13 +677,13 @@
         {
           "name": "Sintonização Elemental",
           "cost": "Gratuito",
-          "description": "Pode usar sua ação para controlar por instantes os elementos próximos: criar efeitos sensoriais inofensivos, acender ou apagar pequena chama, limpar ou sujar objeto, resfriar ou aquecer material inerte, mover terra ou água em pequena quantidade ou moldar pedra/terra/água em forma simples. Não causa dano e não cria materiais valiosos.",
+          "description": "Como ação, controla brevemente forças elementais a até 9 m para criar um efeito sensorial inofensivo relacionado a ar, terra, fogo ou água; acender ou apagar vela, tocha ou pequena fogueira; aquecer ou resfriar até 450 g de material não vivo por até 1 hora; ou moldar terra, fogo, água ou névoa que caiba em um cubo de 30 cm em uma forma simples por 1 minuto.",
           "minimumLevel": 3
         },
         {
           "name": "Presas da Serpente de Fogo",
-          "cost": "1 Ki; Ki adicional aumenta dano",
-          "description": "Ao usar a ação Atacar, gasta 1 Ki para estender o alcance de seus ataques desarmados em 3 m até o fim do turno e converter o dano desses ataques em fogo. Quando acerta, pode gastar Ki adicional para causar 1d10 de dano de fogo adicional por ponto gasto.",
+          "cost": "1 Ki; 1 Ki adicional por +1d10 em um ataque que acertar",
+          "description": "Quando usa a ação Atacar, pode gastar 1 Ki para estender o alcance dos ataques desarmados em 3 m até o fim do turno e converter o dano desses ataques em fogo. Quando acerta um desses ataques, pode gastar 1 Ki adicional para causar 1d10 de dano de fogo adicional nesse acerto. O custo adicional é por ataque acertado, não por dado.",
           "minimumLevel": 3
         },
         {
@@ -695,12 +695,12 @@
         {
           "name": "Punho do Ar Inquebrável",
           "cost": "2 Ki; Ki adicional aumenta dano",
-          "description": "Como ação, escolha uma criatura que veja a até 9 m. Ela faz salvaguarda de Força; em falha, sofre 3d10 de dano contundente e é empurrada até 6 m para longe de você. Em sucesso, sofre metade do dano e não é empurrada. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
+          "description": "Como ação, gasta 2 Ki e escolhe uma criatura que veja a até 9 m. Ela faz salvaguarda de Força. Em falha, sofre 3d10 de dano contundente, é empurrada até 6 m para longe de você e fica caída. Em sucesso, sofre metade e não é empurrada nem derrubada. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
           "minimumLevel": 3
         },
         {
           "name": "Chamas da Fênix",
-          "cost": "3 Ki",
+          "cost": "4 Ki · requisito: Monge 11",
           "description": "Conjura Bola de Fogo como magia de 3º círculo.",
           "minimumLevel": 11
         },
@@ -712,19 +712,19 @@
         },
         {
           "name": "Postura da Névoa",
-          "cost": "4 Ki",
+          "cost": "4 Ki · requisito: Monge 11",
           "description": "Conjura Forma Gasosa sobre si mesmo.",
           "minimumLevel": 11
         },
         {
           "name": "Rio de Chamas Famintas",
-          "cost": "5 Ki",
+          "cost": "5 Ki · requisito: Monge 17",
           "description": "Conjura Muralha de Fogo como magia de 4º círculo.",
           "minimumLevel": 17
         },
         {
           "name": "Cavalgando o Vento",
-          "cost": "2 Ki",
+          "cost": "4 Ki · requisito: Monge 11",
           "description": "Conjura Voo sobre si mesmo.",
           "minimumLevel": 11
         },
@@ -749,7 +749,7 @@
         {
           "name": "Chicote de Água",
           "cost": "2 Ki; Ki adicional aumenta dano",
-          "description": "Como ação, gasta 2 Ki e escolhe uma criatura que veja a até 9 m. Ela faz salvaguarda de Destreza; em falha, sofre 3d10 de dano contundente e você pode derrubá-la ou puxá-la até 7,5 m em sua direção. Em sucesso, sofre metade e não é movida. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
+          "description": "Como ação, gasta 2 Ki e escolhe uma criatura que veja a até 9 m. Ela faz salvaguarda de Destreza. Em falha, sofre 3d10 de dano contundente, e você pode derrubá-la ou puxá-la até 7,5 m em sua direção. Em sucesso, sofre metade e não é movida nem derrubada. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto.",
           "minimumLevel": 3
         },
         {
@@ -757,6 +757,24 @@
           "cost": "6 Ki",
           "description": "Conjura Muralha de Pedra como magia de 5º círculo.",
           "minimumLevel": 17
+        },
+        {
+          "name": "Clench do Vento do Norte",
+          "cost": "3 Ki · requisito: Monge 6",
+          "minimumLevel": 6,
+          "description": "Gasta 3 Ki para conjurar Imobilizar Pessoa (Hold Person). A magia exige concentração e segue as regras normais de alcance, alvo e salvaguarda."
+        },
+        {
+          "name": "Sopro do Inverno",
+          "cost": "6 Ki · requisito: Monge 17",
+          "minimumLevel": 17,
+          "description": "Gasta 6 Ki para conjurar Cone de Frio (Cone of Cold), seguindo as regras normais da magia."
+        },
+        {
+          "name": "Defesa da Montanha Eterna",
+          "cost": "5 Ki · requisito: Monge 17",
+          "minimumLevel": 17,
+          "description": "Gasta 5 Ki para conjurar Pele de Pedra (Stoneskin) sobre si mesmo, seguindo as regras normais da magia e exigindo concentração."
         }
       ]
     },
@@ -1093,7 +1111,7 @@
           "id": "long-death-audit-02",
           "level": 6,
           "name": "Hora da Ceifa",
-          "description": "Como ação, cada criatura à sua escolha a até 9 m que possa ver você deve fazer salvaguarda de Sabedoria. Em falha, fica amedrontada até o fim do seu próximo turno.",
+          "description": "Como ação, cada criatura que você escolher a até 9 m e que possa ver você deve fazer uma salvaguarda de Sabedoria. Em falha, fica amedrontada até o fim do seu próximo turno.",
           "source": "Sword Coast Adventurer's Guide (2015)",
           "activation": "Ação",
           "range": "9 m",
