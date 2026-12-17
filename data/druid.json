@@ -507,7 +507,7 @@
       "id": "druid-level-2",
       "level": 2,
       "name": "Forma Selvagem e Círculo Druídico",
-      "description": "Forma Selvagem: como ação, transforma-se magicamente em uma besta que já tenha visto. Pode usar duas vezes e recupera os usos ao terminar um descanso curto ou longo. A forma dura um número de horas igual à metade do nível de Druida (mínimo 1 hora); pode voltar à forma normal como ação bônus, e reverte se ficar inconsciente, chegar a 0 PV ou morrer. Usa os PV e atributos físicos da besta, mas mantém Inteligência, Sabedoria, Carisma, personalidade e proficiências próprias; não pode conjurar magias nessa forma. Círculo Druídico: escolhe um círculo, que concede características nos níveis 2, 6, 10 e 14.",
+      "description": "Forma Selvagem: como ação, transforma-se magicamente em uma besta que já tenha visto. Pode usar duas vezes e recupera os usos ao terminar um descanso curto ou longo. A forma dura um número de horas igual à metade do nível de Druida (mínimo 1 hora); pode voltar à forma normal como ação bônus, e reverte se ficar inconsciente, chegar a 0 PV ou morrer. Usa os PV e atributos físicos da besta, mas mantém Inteligência, Sabedoria, Carisma, personalidade, alinhamento, proficiências e benefícios das características de classe/raça que a nova forma puder usar fisicamente. Não pode conjurar magias nessa forma. Círculo Druídico: escolhe um círculo, que concede características nos níveis 2, 6, 10 e 14.",
       "source": "Player's Handbook (2014)",
       "activation": "Forma Selvagem: ação; reverter: ação bônus",
       "uses": "2 usos",
@@ -675,9 +675,9 @@
           "id": "land-level-10",
           "level": 10,
           "name": "Proteção da Natureza",
-          "description": "Você não pode ser enfeitiçado nem amedrontado por elementais ou fadas. Também é imune à condição envenenado e a doenças.",
+          "description": "Você não pode ser enfeitiçado nem amedrontado por elementais ou fadas. Também é imune a veneno e doenças, incluindo os efeitos da condição envenenado.",
           "source": "Player's Handbook 2014",
-          "resistance": "Imune à condição envenenado e a doenças; não pode ser enfeitiçado ou amedrontado por elementais ou fadas"
+          "resistance": "Imunidade a veneno e doenças; não pode ser enfeitiçado ou amedrontado por elementais ou fadas"
         },
         {
           "id": "land-level-14",
