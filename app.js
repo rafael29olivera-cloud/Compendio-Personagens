@@ -2,9 +2,10 @@ const $ = (selector) => document.querySelector(selector);
 const CLASS_FILES = {
   cleric: "./data/cleric.json",
   wizard: "./data/wizard.json",
-  warlock: "./data/warlock.json"
+  warlock: "./data/warlock.json",
+  rogue: "./data/rogue.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -18,7 +19,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -118,12 +119,14 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
           ? "O Bruxo escolhe seu Patrono Sobrenatural no 1º nível. O patrono concede características nos níveis 1, 6, 10 e 14."
-          : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+          : data.archetypes
+            ? "O Ladino escolhe seu Arquétipo no 3º nível. O arquétipo concede características nos níveis 3, 9, 13 e 17."
+            : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -251,17 +254,28 @@ function drawDetails() {
   const slots=formatSlots(progression.slots||progression.pactSlots);
   const isWarlock=data.id==="warlock";
   const isWizard=data.id==="wizard";
+  const isRogue=data.id==="rogue";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
 
   $("#levelnum").textContent=level;
-  let stats=
-    '<div class="stat"><b>Bônus de proficiência</b><span>+'+progression.profBonus+'</span></div>'+
-    '<div class="stat"><b>Truques conhecidos</b><span>'+progression.cantrips+'</span></div>'+
-    '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>'+
+  let stats='<div class="stat"><b>Bônus de proficiência</b><span>+'+progression.profBonus+'</span></div>'+
     '<div class="stat"><b>Fonte da subclasse</b><span>'+esc(specialization.source)+'</span></div>';
+  if(isRogue){
+    stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
+      '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
+  }else{
+    stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
+      '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
+  }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
+  if(specialization.spellcasting){
+    const casting=specialization.spellcasting;
+    stats+='<div class="stat"><b>Truques do arquétipo</b><span>'+esc(casting.cantripsByLevel?.[level]||0)+'</span></div>'+
+      '<div class="stat"><b>Magias conhecidas</b><span>'+esc(casting.spellsKnownByLevel?.[level]||0)+'</span></div>'+
+      '<div class="stat wide-stat"><b>Espaços de magia do arquétipo</b><span>'+esc(formatSlots(casting.slotsByCharacterLevel?.[level]||{}))+'</span></div>';
+  }
   if(isWarlock){
     stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
       '<div class="stat"><b>Invocações conhecidas</b><span>'+esc(progression.invocationsKnown)+'</span></div>'+
@@ -281,6 +295,18 @@ function drawDetails() {
     '<section class="panel"><h3>Características de '+esc(specialization.name)+'</h3>'+
     (specializationFeatures.length?specializationFeatures.map(featureCard).join(""):'<p class="muted">Nenhuma característica nova desta subclasse é adquirida exatamente neste nível.</p>')+
     '</section>';
+
+  if(specialization.spellcasting){
+    const casting=specialization.spellcasting;
+    content+='<section class="panel"><h3>Conjuração do Trapaceiro Arcano</h3>'+
+      '<p>'+esc(casting.description)+'</p>'+
+      '<p><b>Atributo de conjuração:</b> '+esc(casting.abilityLabel)+' · <b>CD:</b> '+esc(casting.saveDc)+' · <b>Ataque mágico:</b> '+esc(casting.attackBonus)+'.</p>'+
+      '<p><b>Truques conhecidos:</b> '+esc(casting.cantripsByLevel[level])+' · <b>Magias conhecidas:</b> '+esc(casting.spellsKnownByLevel[level])+'</p>'+
+      '<p><b>Espaços disponíveis:</b> '+esc(formatSlots(casting.slotsByCharacterLevel[level]||{}))+'</p>'+
+      '<p>'+esc(casting.rules)+'</p>'+
+      '<p class="muted">Os espaços são recuperados após um descanso longo. Mão Mágica é um dos truques iniciais obrigatórios.</p>'+
+      '</section>';
+  }
 
   if(isWarlock && pactBoons.length){
     content+='<section class="panel"><h3>Dádivas do Pacto — escolha no nível 3</h3>'+
