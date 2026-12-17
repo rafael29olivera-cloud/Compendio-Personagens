@@ -853,6 +853,12 @@
           "source": "Tasha's Cauldron of Everything (2020)"
         },
         {
+          "id": "maneuver-brace",
+          "name": "Aparar / Brace",
+          "description": "Quando uma criatura que você possa ver entra no alcance da arma corpo a corpo que está empunhando, pode usar sua reação e gastar um dado de superioridade para fazer um ataque contra ela com essa arma. Se acertar, soma o dado de superioridade ao dano.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
           "id": "maneuver-19",
           "name": "Presença de Comando",
           "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste.",
@@ -1776,5 +1782,13 @@
       "Included ten archetypes from the original class catalog.",
       "Subclass selection at levels 3, 7, 10, 15 and 18, according to catalog."
     ]
-  }
+  },
+  "optionalFeatures": [
+    {
+      "level": 4,
+      "name": "Versatilidade Marcial (opcional)",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "description": "Sempre que alcançar um nível de Guerreiro que conceda Aumento de Atributo, pode substituir um Estilo de Luta conhecido por outro Estilo de Luta disponível para Guerreiro. Se conhecer manobras, também pode substituir uma manobra conhecida por outra. Esta regra é opcional e depende da aprovação do Mestre."
+    }
+  ]
 }
