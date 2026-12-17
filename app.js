@@ -4,9 +4,10 @@ const CLASS_FILES = {
   wizard: "./data/wizard.json",
   warlock: "./data/warlock.json",
   rogue: "./data/rogue.json",
-  druid: "./data/druid.json"
+  druid: "./data/druid.json",
+  bard: "./data/bard.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -20,7 +21,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -120,7 +121,7 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
@@ -129,7 +130,9 @@ function classView() {
             ? "O Ladino escolhe seu Arquétipo no 3º nível. O arquétipo concede características nos níveis 3, 9, 13 e 17."
             : data.circles
               ? "O Druida escolhe seu Círculo Druídico no 2º nível. O círculo concede características nos níveis 2, 6, 10 e 14."
-              : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+              : data.colleges
+                ? "O Bardo escolhe seu Colégio no 3º nível. Cada colégio concede características próprias nos níveis 3, 6 e 14."
+                : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -259,6 +262,7 @@ function drawDetails() {
   const isWizard=data.id==="wizard";
   const isRogue=data.id==="rogue";
   const isDruid=data.id==="druid";
+  const isBard=data.id==="bard";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -274,6 +278,15 @@ function drawDetails() {
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
+  if(isBard){
+    stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
+      '<div class="stat"><b>Dado de Inspiração</b><span>'+esc(progression.inspirationDie)+'</span></div>'+
+      '<div class="stat"><b>Usos de Inspiração</b><span>'+esc(progression.inspirationUses)+'</span></div>'+
+      '<div class="stat"><b>Recuperação da Inspiração</b><span>'+esc(progression.inspirationRecovery)+'</span></div>'+
+      '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias</span></div>'+
+      '<div class="stat"><b>Canção de Descanso</b><span>'+(progression.songOfRest==="—"?"Ainda não disponível":esc(progression.songOfRest))+'</span></div>'+
+      '<div class="stat"><b>Segredos Mágicos da classe</b><span>'+esc(progression.magicalSecretsTotal)+' magias</span></div>';
+  }
   if(isDruid){
     const moon=specialization.id==="moon";
     stats+='<div class="stat"><b>Magias preparadas</b><span>'+esc(progression.preparedSpells)+'</span></div>'+
@@ -317,6 +330,12 @@ function drawDetails() {
       '<p><b>Espaços disponíveis:</b> '+esc(formatSlots(casting.slotsByCharacterLevel[level]||{}))+'</p>'+
       '<p>'+esc(casting.rules)+'</p>'+
       '<p class="muted">Os espaços são recuperados após um descanso longo. Mão Mágica é um dos truques iniciais obrigatórios.</p>'+
+      '</section>';
+  }
+
+  if(specialization.talesTable?.length){
+    content+='<section class="panel"><h3>Contos Espirituais — tabela completa</h3><p>O dado de Inspiração indica o resultado. A partir do nível 5, o d8 permite resultados 1–8; no nível 10, o d10 permite 1–10; e no nível 15, o d12 permite 1–12.</p>'+
+      specialization.talesTable.map(tale=>'<article class="feature"><div class="meta">Resultado '+esc(tale.roll)+'</div><h4>'+esc(tale.name)+'</h4><p>'+esc(tale.description)+'</p></article>').join('')+
       '</section>';
   }
 
