@@ -5,9 +5,10 @@ const CLASS_FILES = {
   warlock: "./data/warlock.json",
   rogue: "./data/rogue.json",
   druid: "./data/druid.json",
-  bard: "./data/bard.json"
+  bard: "./data/bard.json",
+  barbarian: "./data/barbarian.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro" };
 
 let classRecords = {};
 let currentClassId = "warlock";
