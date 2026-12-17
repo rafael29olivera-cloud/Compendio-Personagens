@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "wizard",
+  "name": "Mago",
+  "source": "Player's Handbook (2014)",
+  "summary": "Estudioso da magia arcana que registra fórmulas em um grimório, prepara magias e escolhe uma Tradição Arcana para especializar seu domínio sobre a magia.",
+  "hitDie": "d6",
+  "hitPoints": "1º nível: 6 + modificador de Constituição. Níveis seguintes: 1d6 (ou 4) + modificador de Constituição por nível de Mago após o 1º.",
+  "armorProficiencies": [],
+  "weaponProficiencies": [
+    "Adagas",
+    "Dardos",
+    "Fundas",
+    "Bordões",
+    "Bestas leves"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Inteligência",
+    "Sabedoria"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcanismo",
+      "História",
+      "Intuição",
+      "Investigação",
+      "Medicina",
+      "Religião"
+    ]
+  },
+  "startingEquipment": [
+    "Um bordão ou uma adaga.",
+    "Uma bolsa de componentes ou um foco arcano.",
+    "Um pacote de estudioso ou um pacote de explorador.",
+    "Um grimório."
+  ],
+  "spellcasting": {
+    "ability": "Inteligência",
+    "saveDc": "8 + bônus de proficiência + modificador de Inteligência",
+    "attackBonus": "bônus de proficiência + modificador de Inteligência",
+    "prepared": "Nível de Mago + modificador de Inteligência (mínimo 1). As magias precisam estar no grimório e ser de círculos para os quais o Mago tenha espaços.",
+    "spellbook": "6 magias de 1º círculo no 1º nível; acrescenta 2 magias de Mago a cada novo nível de Mago. Pode copiar outras magias encontradas.",
+    "cantrips": "3 truques no 1º nível; 4 a partir do 4º; 5 a partir do 10º.",
+    "recovery": "Espaços de magia são recuperados ao terminar descanso longo; Recuperação Arcana recupera parte deles uma vez por dia após descanso curto.",
+    "ritual": "Pode conjurar como ritual uma magia de Mago com etiqueta Ritual que esteja no grimório, mesmo que não esteja preparada.",
+    "focus": "Pode usar uma bolsa de componentes ou um foco arcano para componentes materiais não consumidos e sem custo especificado.",
+    "notes": "Conjurar uma magia preparada não a remove da lista. Ao terminar descanso longo, pode trocar as magias preparadas. Ao copiar uma magia para o grimório, o custo normal é 2 horas e 50 PO por círculo da magia; uma tradição com Erudito da escola correspondente reduz esse tempo e custo à metade."
+  },
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 3,
+      "slots": {
+        "1": 2
+      },
+      "features": [
+        "Conjuração",
+        "Recuperação Arcana"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 3,
+      "slots": {
+        "1": 3
+      },
+      "features": [
+        "Tradição Arcana"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "features": [
+        "Espaços de magia de 2º círculo"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "features": [
+        "Espaços de magia de 3º círculo"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "features": [
+        "Característica da Tradição Arcana"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "features": [
+        "Espaços de magia de 4º círculo"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "features": [
+        "Espaços de magia de 5º círculo"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "features": [
+        "Característica da Tradição Arcana"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "features": [
+        "Espaços de magia de 6º círculo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "features": [
+        "Espaços de magia de 7º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "features": [
+        "Característica da Tradição Arcana"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "features": [
+        "Espaços de magia de 8º círculo"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "features": [
+        "Espaços de magia de 9º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "features": [
+        "Maestria em Magia"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "features": [
+        "Magias Características"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "wizard-spellcasting",
+      "level": 1,
+      "name": "Conjuração e Grimório",
+      "description": "Você usa Inteligência como atributo de conjuração. Começa com um grimório contendo seis magias de 1º círculo à sua escolha. A cada nível de Mago após o 1º, adiciona duas magias de Mago de círculos para os quais tenha espaços. Ao terminar um descanso longo, prepara uma lista de magias do grimório em número igual ao seu nível de Mago + modificador de Inteligência (mínimo 1). Só pode preparar magias de círculos para os quais possua espaços. Pode trocar a lista ao terminar outro descanso longo. Uma magia preparada pode ser conjurada repetidamente enquanto houver espaços.",
+      "activation": "Preparar após descanso longo; conjurar conforme tempo da magia",
+      "uses": "Magias preparadas = nível de Mago + modificador de Inteligência (mínimo 1)",
+      "recovery": "Espaços de magia em descanso longo; a lista pode ser trocada ao terminar descanso longo",
+      "notes": "O grimório começa com 6 magias de 1º círculo e recebe 2 magias adicionais a cada nível de Mago. Também pode copiar magias encontradas em pergaminhos ou outros grimórios, pagando 2 horas e 50 PO por círculo da magia (metade do tempo e custo para magias da escola da sua tradição, quando tiver a característica Erudito daquela escola)."
+    },
+    {
+      "id": "wizard-ritual-casting",
+      "level": 1,
+      "name": "Conjuração Ritual",
+      "description": "Você pode conjurar como ritual uma magia de Mago que tenha a etiqueta Ritual se ela estiver no seu grimório, mesmo que não esteja preparada. O ritual leva 10 minutos a mais que o tempo normal e não consome espaço de magia.",
+      "activation": "Tempo normal da magia + 10 minutos",
+      "uses": "Qualquer magia de Mago com etiqueta Ritual no grimório",
+      "recovery": "Não gasta espaço de magia",
+      "notes": "Diferentemente de algumas outras classes, o Mago não precisa ter a magia ritual preparada, mas precisa tê-la registrada no grimório."
+    },
+    {
+      "id": "wizard-arcane-recovery",
+      "level": 1,
+      "name": "Recuperação Arcana",
+      "description": "Uma vez por dia, ao terminar um descanso curto, escolha espaços de magia gastos para recuperar. A soma dos círculos desses espaços não pode superar metade do seu nível de Mago, arredondada para cima, e nenhum espaço recuperado pode ser de 6º círculo ou superior.",
+      "activation": "Ao terminar descanso curto",
+      "uses": "1 vez por dia",
+      "recovery": "Descanso longo para usar novamente",
+      "notes": "Exemplo: Mago de nível 4 recupera 2 círculos no total: um espaço de 2º círculo ou dois espaços de 1º círculo. Não recupera espaços de 6º a 9º círculo."
+    },
+    {
+      "id": "wizard-arcane-tradition",
+      "level": 2,
+      "name": "Tradição Arcana",
+      "description": "Escolha uma Tradição Arcana para representar sua especialização. A tradição concede características nos níveis 2, 6, 10 e 14. Esta biblioteca reúne as treze tradições que constam no catálogo atual da ficha.",
+      "activation": "Escolha no 2º nível",
+      "notes": "A subclasse do Mago é escolhida no nível 2."
+    },
+    {
+      "id": "wizard-asi",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Nos níveis 4, 8, 12, 16 e 19, aumente um atributo em 2 ou dois atributos em 1. O valor máximo normal é 20; alternativamente, pode escolher um talento se a campanha usar essa regra.",
+      "activation": "Escolha ao alcançar nível 4, 8, 12, 16 ou 19",
+      "uses": "Níveis 4, 8, 12, 16 e 19",
+      "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
+    },
+    {
+      "id": "wizard-spell-mastery",
+      "level": 18,
+      "name": "Maestria em Magia",
+      "description": "Escolha uma magia de Mago de 1º círculo e outra de 2º círculo que estejam no seu grimório. Enquanto estiverem preparadas, você pode conjurá-las à vontade no menor círculo sem gastar espaços. Para conjurá-las em círculos superiores, ainda precisa gastar o espaço apropriado. Após 8 horas de estudo, pode trocar uma ou ambas as escolhas por outras magias do mesmo círculo no grimório.",
+      "activation": "Escolha permanente; conjuração normal das magias escolhidas",
+      "uses": "Duas magias escolhidas: uma de 1º e uma de 2º círculo",
+      "recovery": "Troca após 8 horas de estudo",
+      "notes": "As magias precisam estar preparadas para serem conjuradas à vontade. A regra não permite conjurá-las em círculos superiores sem gastar espaço."
+    },
+    {
+      "id": "wizard-signature-spells",
+      "level": 20,
+      "name": "Magias Características",
+      "description": "Escolha duas magias de Mago de 3º círculo que estejam no seu grimório. Elas ficam sempre preparadas e não contam no limite de magias preparadas. Cada uma pode ser conjurada uma vez no 3º círculo sem gastar espaço de magia; depois disso, precisa terminar um descanso curto ou longo para conjurá-la gratuitamente novamente. Se quiser conjurá-las em círculo superior, gaste um espaço normalmente.",
+      "activation": "Escolha duas magias de 3º círculo do grimório",
+      "uses": "Cada magia pode ser conjurada gratuitamente uma vez por descanso curto ou longo",
+      "recovery": "Descanso curto ou longo",
+      "notes": "São duas magias escolhidas separadamente; cada uma possui sua própria conjuração gratuita por descanso."
+    }
+  ],
+  "traditions": [
+    {
+      "id": "abjuration",
+      "name": "Escola de Abjuração",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Proteção, barreiras mágicas e neutralização de feitiços",
+      "features": [
+        {
+          "id": "abjuration-savant",
+          "level": 2,
+          "name": "Erudito da Abjuração",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Abjuração para seu grimório são reduzidos à metade. O benefício vale para cada magia dessa escola que você copiar.",
+          "activation": "Passiva",
+          "notes": "A redução se aplica ao processo de cópia no grimório; não reduz o custo de conjurar a magia."
+        },
+        {
+          "id": "arcane-ward",
+          "level": 2,
+          "name": "Proteção Arcana",
+          "description": "Quando conjura uma magia de Abjuração de 1º círculo ou superior, você pode criar uma barreira mágica ao seu redor. A barreira tem pontos de vida máximos iguais a 2 × seu nível de Mago + seu modificador de Inteligência. Ela dura até você terminar um descanso longo. Quando você sofre dano, a barreira recebe o dano primeiro; se chegar a 0 PV, você recebe o excedente. Enquanto estiver em 0 PV, não absorve dano, mas permanece ativa. Sempre que conjura outra magia de Abjuração de 1º círculo ou superior, a barreira recupera PV iguais a 2 × o círculo da magia, sem ultrapassar seu máximo.",
+          "activation": "Ao conjurar magia de Abjuração de 1º círculo ou superior",
+          "uses": "Uma barreira ativa por vez",
+          "recovery": "A barreira é restaurada parcialmente ao conjurar outra magia de Abjuração; termina no descanso longo",
+          "healing": "PV máximos = 2 × nível de Mago + modificador de Inteligência",
+          "notes": "A barreira não é uma reserva de PV temporários e recebe o dano antes de você. A magia que a cria pode ser a mesma que inicia sua proteção."
+        },
+        {
+          "id": "projected-ward",
+          "level": 6,
+          "name": "Proteção Projetada",
+          "description": "Quando uma criatura que você possa ver a até 9 m sofrer dano, você pode usar sua reação para fazer sua Proteção Arcana absorver esse dano no lugar dela. Se a barreira chegar a 0 PV, a criatura protegida recebe o dano excedente.",
+          "activation": "Reação, quando criatura visível sofre dano",
+          "range": "9 m",
+          "uses": "Enquanto sua Proteção Arcana estiver disponível",
+          "notes": "Você pode projetar a barreira mesmo que ela esteja com poucos PV; qualquer excedente vai para a criatura protegida."
+        },
+        {
+          "id": "improved-abjuration",
+          "level": 10,
+          "name": "Abjuração Aprimorada",
+          "description": "Quando conjura uma magia de Abjuração que exige que você faça um teste de habilidade como parte da conjuração, como Contramágica ou Dissipar Magia, adicione seu bônus de proficiência a esse teste.",
+          "activation": "Passiva, aplicada ao teste exigido pela magia",
+          "bonus": "Bônus de proficiência no teste de habilidade para conjurar/opor-se à magia",
+          "notes": "Não concede bônus a todos os testes de Arcanismo; aplica-se aos testes exigidos pela conjuração de uma magia de Abjuração."
+        },
+        {
+          "id": "spell-resistance",
+          "level": 14,
+          "name": "Resistência à Magia",
+          "description": "Você tem vantagem em testes de resistência contra magias e resistência ao dano causado por magias.",
+          "activation": "Passiva",
+          "resistance": "Vantagem em testes de resistência contra magias; resistência ao dano causado por magias",
+          "notes": "A resistência a dano vale quando a fonte do dano é uma magia, não simplesmente quando a criatura atacante é conjuradora."
+        }
+      ]
+    },
+    {
+      "id": "conjuration",
+      "name": "Escola de Conjuração",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Criação, invocação, transporte e teleporte",
+      "features": [
+        {
+          "id": "conjuration-savant",
+          "level": 2,
+          "name": "Erudito da Conjuração",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Conjuração para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "minor-conjuration",
+          "level": 2,
+          "name": "Conjuração Menor",
+          "description": "Como ação, crie na mão ou em um espaço desocupado que possa ver a até 3 m um objeto inanimado não mágico que já tenha visto. O objeto não pode ultrapassar 90 cm em qualquer dimensão nem pesar mais de 4,5 kg. Ele emite penumbra em um raio de 1,5 m e dura até 1 hora, até você usar a característica novamente ou até sofrer ou causar dano.",
+          "activation": "Ação",
+          "range": "3 m",
+          "duration": "Até 1 hora",
+          "target": "Um objeto inanimado não mágico já visto; até 90 cm por dimensão e 4,5 kg",
+          "notes": "O objeto é visivelmente mágico. Não cria criaturas, substâncias consumíveis mágicas ou um objeto maior/pesado que os limites."
+        },
+        {
+          "id": "benign-transposition",
+          "level": 6,
+          "name": "Transposição Benigna",
+          "description": "Como ação, teleporte-se até 9 m para um espaço desocupado que possa ver. Alternativamente, escolha uma criatura voluntária Pequena ou Média que possa ver a até 9 m; você e ela trocam de lugar. Depois de usar, só pode usar novamente após um descanso longo ou depois de conjurar uma magia de Conjuração de 1º círculo ou superior.",
+          "activation": "Ação",
+          "range": "9 m",
+          "uses": "1 uso; recupera ao conjurar magia de Conjuração de 1º círculo ou superior ou após descanso longo",
+          "recovery": "Descanso longo ou conjuração de magia de Conjuração de 1º círculo ou superior",
+          "notes": "A criatura que troca de lugar com você precisa ser voluntária e de tamanho Pequeno ou Médio."
+        },
+        {
+          "id": "focused-conjuration",
+          "level": 10,
+          "name": "Conjuração Concentrada",
+          "description": "Enquanto estiver concentrado em uma magia de Conjuração, sofrer dano não pode quebrar sua concentração.",
+          "activation": "Passiva enquanto mantém concentração",
+          "resistance": "Sua concentração em magias de Conjuração não é quebrada por dano",
+          "notes": "Outras situações que encerram concentração continuam funcionando normalmente."
+        },
+        {
+          "id": "durable-summons",
+          "level": 14,
+          "name": "Invocação Duradoura",
+          "description": "Toda criatura que você invocar ou criar com uma magia de Conjuração recebe 30 pontos de vida temporários.",
+          "activation": "Passiva, quando uma criatura é invocada ou criada",
+          "temporaryHP": "30 PV temporários por criatura",
+          "notes": "Pontos de vida temporários não se acumulam com outros PV temporários; a criatura usa o valor mais vantajoso disponível."
+        }
+      ]
+    },
+    {
+      "id": "divination",
+      "name": "Escola de Adivinhação",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Presságios, conhecimento oculto e previsão do futuro",
+      "features": [
+        {
+          "id": "divination-savant",
+          "level": 2,
+          "name": "Erudito da Adivinhação",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Adivinhação para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "portent",
+          "level": 2,
+          "name": "Presságio",
+          "description": "Ao terminar um descanso longo, role dois d20 e anote os resultados. Antes de você ou uma criatura que possa ver fazer uma jogada de ataque, teste de habilidade ou teste de resistência, você pode substituir a jogada pelo valor anotado. Cada resultado só pode ser usado uma vez e os resultados não utilizados desaparecem quando você termina seu próximo descanso longo.",
+          "activation": "Passiva; substituição antes da jogada",
+          "uses": "2 resultados de d20 por descanso longo",
+          "recovery": "Rola novos resultados ao terminar descanso longo",
+          "notes": "Você precisa decidir antes da rolagem do alvo. O dado anotado substitui o d20, mas os modificadores normais ainda são aplicados."
+        },
+        {
+          "id": "expert-divination",
+          "level": 6,
+          "name": "Adivinhação Especializada",
+          "description": "Quando conjura uma magia de Adivinhação de 2º círculo ou superior usando um espaço de magia, você recupera um espaço de magia gasto. O espaço recuperado deve ser de círculo inferior ao da magia conjurada e não pode ser superior ao 5º círculo.",
+          "activation": "Ao conjurar magia de Adivinhação de 2º círculo ou superior",
+          "uses": "Uma recuperação por magia que atenda aos requisitos",
+          "recovery": "Recupera um espaço gasto de círculo inferior, até 5º",
+          "notes": "Não recupera espaço do mesmo círculo ou superior ao da magia usada."
+        },
+        {
+          "id": "third-eye",
+          "level": 10,
+          "name": "Terceiro Olho",
+          "description": "Como ação, escolha um sentido especial: visão no escuro de 18 m; enxergar no Plano Etéreo a até 18 m; compreender a escrita de qualquer idioma; ou ver criaturas e objetos invisíveis a até 3 m que estejam na sua linha de visão. O benefício escolhido dura até você ficar incapacitado ou terminar um descanso curto ou longo.",
+          "activation": "Ação",
+          "uses": "1 ativação; recupera após descanso curto ou longo",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Até ficar incapacitado ou concluir descanso curto/longo",
+          "range": "Visão no escuro e visão etérea: 18 m; ver invisibilidade: 3 m",
+          "notes": "Escolhe apenas um dos quatro benefícios por ativação."
+        },
+        {
+          "id": "greater-portent",
+          "level": 14,
+          "name": "Presságio Maior",
+          "description": "Sua característica Presságio passa a fornecer três resultados de d20 ao terminar um descanso longo, em vez de dois.",
+          "activation": "Passiva",
+          "uses": "3 resultados de d20 por descanso longo",
+          "recovery": "Rola novos resultados ao terminar descanso longo",
+          "notes": "As regras de substituição e descarte dos resultados continuam iguais às de Presságio."
+        }
+      ]
+    },
+    {
+      "id": "enchantment",
+      "name": "Escola de Encantamento",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Influência mental, fascínio e controle",
+      "features": [
+        {
+          "id": "enchantment-savant",
+          "level": 2,
+          "name": "Erudito do Encantamento",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Encantamento para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "hypnotic-gaze",
+          "level": 2,
+          "name": "Olhar Hipnótico",
+          "description": "Como ação, escolha uma criatura que possa ver a até 1,5 m. Se ela puder ver ou ouvir você, deve fazer um teste de resistência de Sabedoria contra sua CD de magia. Se falhar, fica enfeitiçada por você até o fim do seu próximo turno; enquanto isso, seu deslocamento é 0, fica incapacitada e parece atordoada. Nos turnos seguintes, você pode usar sua ação para manter o efeito, estendendo-o até o fim do próximo turno. O efeito termina se você se afastar mais de 1,5 m, se a criatura não puder mais ver nem ouvir você, ou se sofrer dano.",
+          "activation": "Ação; ação nos turnos seguintes para manter",
+          "range": "1,5 m",
+          "save": "Sabedoria contra sua CD de magia",
+          "duration": "Até o fim do próximo turno; pode ser mantido com ação",
+          "notes": "Se o alvo passar no teste ou o efeito terminar, ele fica imune a esta característica até você terminar um descanso longo. Criaturas imunes à condição enfeitiçado não são afetadas."
+        },
+        {
+          "id": "instinctive-charm",
+          "level": 6,
+          "name": "Encanto Instintivo",
+          "description": "Quando uma criatura que você possa ver a até 9 m fizer uma jogada de ataque contra você e não houver outra criatura entre vocês, use sua reação para tentar redirecionar o ataque. O atacante faz um teste de resistência de Sabedoria contra sua CD de magia. Se falhar, deve escolher como alvo outra criatura que esteja ao alcance do ataque. Se passar, fica imune a esta característica até seu próximo descanso longo.",
+          "activation": "Reação, quando criatura visível ataca você",
+          "range": "9 m",
+          "save": "Sabedoria contra sua CD de magia",
+          "uses": "1 uso; após resistência bem-sucedida do alvo, ele fica imune até descanso longo",
+          "recovery": "A imunidade do alvo termina em descanso longo",
+          "notes": "O ataque precisa ter você como alvo e outra criatura precisa ser uma opção válida para o ataque redirecionado."
+        },
+        {
+          "id": "split-enchantment",
+          "level": 10,
+          "name": "Encantamento Dividido",
+          "description": "Quando conjura uma magia de Encantamento de 1º círculo ou superior que normalmente tenha como alvo apenas uma criatura, você pode fazer com que ela também tenha como alvo uma segunda criatura dentro do alcance.",
+          "activation": "Ao conjurar magia de Encantamento de 1º círculo ou superior",
+          "target": "Uma segunda criatura dentro do alcance da magia",
+          "notes": "A magia precisa ter originalmente um único alvo. Os dois alvos fazem testes e são afetados separadamente conforme a descrição da magia."
+        },
+        {
+          "id": "alter-memories",
+          "level": 14,
+          "name": "Alterar Memórias",
+          "description": "Quando conjura uma magia de Encantamento para enfeitiçar uma ou mais criaturas, você pode fazer uma delas permanecer inconsciente de que foi enfeitiçada. Além disso, uma vez antes de a magia terminar, pode usar sua ação para tentar fazer essa criatura esquecer parte do tempo em que esteve enfeitiçada. Ela faz um teste de resistência de Inteligência contra sua CD de magia; em falha, perde as memórias de um número de horas igual a 1 + seu modificador de Carisma (mínimo 1 hora), limitado à duração do encantamento.",
+          "activation": "Ao conjurar magia de Encantamento; ação para apagar memória",
+          "save": "Inteligência contra sua CD de magia",
+          "duration": "Memórias apagadas até 1 + modificador de Carisma em horas, limitado à duração do encantamento",
+          "notes": "O atributo usado para determinar as horas esquecidas é Carisma, não Inteligência. O teste de resistência é de Inteligência."
+        }
+      ]
+    },
+    {
+      "id": "evocation",
+      "name": "Escola de Evocação",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Energia elemental, explosões e dano mágico",
+      "features": [
+        {
+          "id": "evocation-savant",
+          "level": 2,
+          "name": "Erudito da Evocação",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Evocação para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "sculpt-spells",
+          "level": 2,
+          "name": "Esculpir Magias",
+          "description": "Quando conjura uma magia de Evocação que afeta outras criaturas que você possa ver, escolha até 1 + o círculo da magia criaturas. As criaturas escolhidas têm sucesso automático nos testes de resistência contra a magia e não sofrem dano se normalmente sofreriam metade do dano em um sucesso. Elas ainda podem sofrer efeitos não relacionados ao dano que a magia produza, conforme a regra específica.",
+          "activation": "Ao conjurar magia de Evocação",
+          "target": "Até 1 + círculo da magia criaturas que você possa ver",
+          "notes": "Protege aliados e outras criaturas escolhidas. Uma magia de círculo 0 não é usada para aumentar esse limite; escolha conforme o nível da magia."
+        },
+        {
+          "id": "potent-cantrip",
+          "level": 6,
+          "name": "Truque Potente",
+          "description": "Quando uma criatura obtém sucesso em um teste de resistência contra um de seus truques que causa dano, ela ainda sofre metade do dano do truque, se houver, mas não sofre outros efeitos adicionais que o truque aplicaria em caso de falha.",
+          "activation": "Passiva, quando uma criatura passa em resistência contra seu truque",
+          "damage": "Metade do dano do truque em um sucesso, se houver",
+          "notes": "Não se aplica a magias que não sejam truques."
+        },
+        {
+          "id": "empowered-evocation",
+          "level": 10,
+          "name": "Evocação Potencializada",
+          "description": "Adicione seu modificador de Inteligência a uma rolagem de dano de qualquer magia de Evocação de Mago que conjurar.",
+          "activation": "Ao causar dano com magia de Evocação de Mago",
+          "damage": "Modificador de Inteligência adicional em uma rolagem de dano",
+          "notes": "O bônus entra em uma rolagem de dano da magia, não em todas as rolagens separadas que ela possa gerar."
+        },
+        {
+          "id": "overchannel",
+          "level": 14,
+          "name": "Sobrecarga",
+          "description": "Quando conjura uma magia de Mago de 1º a 5º círculo que causa dano, você pode maximizar os dados de dano da magia em vez de rolá-los. A primeira vez que usa essa característica depois de um descanso longo não causa dano de retorno. Cada uso adicional antes do próximo descanso longo causa a você dano necrótico de 2d12 por círculo da magia; cada novo uso posterior aumenta esse dano em mais 1d12 por círculo. Esse dano não pode ser reduzido nem prevenido.",
+          "activation": "Ao conjurar magia de Mago de 1º a 5º círculo que causa dano",
+          "damage": "Dados de dano da magia no valor máximo; dano de retorno: 2d12 por círculo no segundo uso, +1d12 por círculo a cada uso seguinte",
+          "uses": "Primeiro uso após descanso longo sem dano de retorno; usos seguintes causam dano crescente",
+          "recovery": "Reinicia a contagem após descanso longo",
+          "notes": "Exemplo: segundo uso de magia de 3º círculo causa 6d12 necrótico a você; terceiro uso de magia de 3º círculo causa 9d12."
+        }
+      ]
+    },
+    {
+      "id": "illusion",
+      "name": "Escola de Ilusão",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Engano sensorial, imagens e distorção da realidade",
+      "features": [
+        {
+          "id": "illusion-savant",
+          "level": 2,
+          "name": "Erudito da Ilusão",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Ilusão para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "improved-minor-illusion",
+          "level": 2,
+          "name": "Ilusão Menor Aprimorada",
+          "description": "Você aprende o truque Ilusão Menor. Ele não conta no limite de truques conhecidos. Ao conjurá-lo, pode criar som e imagem com a mesma conjuração, em vez de escolher apenas um dos dois.",
+          "activation": "Passiva; aplicada ao conjurar Ilusão Menor",
+          "notes": "Se já conhece o truque, ainda pode escolher outro truque de Mago para aprender, conforme as regras de aprendizado da característica."
+        },
+        {
+          "id": "malleable-illusions",
+          "level": 6,
+          "name": "Ilusões Maleáveis",
+          "description": "Quando conjura uma magia de Ilusão que tenha duração de 1 minuto ou mais, você pode usar sua ação para alterar a natureza da ilusão, desde que consiga vê-la. A alteração precisa respeitar os parâmetros normais da magia.",
+          "activation": "Ação, enquanto puder ver a ilusão",
+          "duration": "A ilusão mantém a duração original da magia",
+          "notes": "Não permite alterar uma ilusão além do que a própria magia consegue produzir."
+        },
+        {
+          "id": "illusory-self",
+          "level": 10,
+          "name": "Eu Ilusório",
+          "description": "Quando uma criatura faz uma jogada de ataque contra você, use sua reação para criar uma duplicata ilusória entre vocês. O ataque passa a ter desvantagem. Depois de usar, precisa terminar um descanso curto ou longo para reutilizar.",
+          "activation": "Reação, quando criatura faz ataque contra você",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "notes": "A característica altera a jogada de ataque contra você; não reduz o dano depois que o ataque acerta."
+        },
+        {
+          "id": "illusory-reality",
+          "level": 14,
+          "name": "Realidade Ilusória",
+          "description": "Quando conjura uma magia de Ilusão de 1º círculo ou superior, você pode escolher um objeto inanimado e não mágico que faça parte da ilusão e torná-lo real. O objeto permanece real por 1 minuto. Ele não pode causar dano nem ferir alguém de forma direta.",
+          "activation": "Ao conjurar magia de Ilusão de 1º círculo ou superior",
+          "duration": "1 minuto",
+          "target": "Um objeto inanimado e não mágico que faça parte da ilusão",
+          "notes": "A realidade temporária não torna uma criatura real e não pode ser usada diretamente como arma para causar dano."
+        }
+      ]
+    },
+    {
+      "id": "necromancy",
+      "name": "Escola de Necromancia",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Energia vital, morte e controle de mortos-vivos",
+      "features": [
+        {
+          "id": "necromancy-savant",
+          "level": 2,
+          "name": "Erudito da Necromancia",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Necromancia para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "grim-harvest",
+          "level": 2,
+          "name": "Colheita Sombria",
+          "description": "Uma vez por turno, quando mata uma ou mais criaturas com uma magia de 1º círculo ou superior, recupera pontos de vida iguais a 2 × o círculo da magia; se a magia for de Necromancia, recupera 3 × o círculo. Não recebe esse benefício ao matar constructos ou mortos-vivos.",
+          "activation": "Automática, quando magia de 1º círculo ou superior mata criatura",
+          "healing": "2 × círculo da magia; 3 × círculo se for Necromancia",
+          "uses": "Uma vez por turno",
+          "notes": "Não funciona ao matar constructos ou mortos-vivos. Se matar vários alvos com a mesma magia, a cura não é multiplicada por alvo."
+        },
+        {
+          "id": "undead-thralls",
+          "level": 6,
+          "name": "Servos Mortos-Vivos",
+          "description": "Adicione Animar Mortos ao grimório, se ainda não estiver nele. Quando conjura Animar Mortos, pode escolher um corpo ou monte de ossos adicional, criando um morto-vivo adicional. Além disso, mortos-vivos que você cria com magias de Necromancia recebem PV máximos adicionais iguais ao seu nível de Mago e somam seu bônus de proficiência às rolagens de dano de suas armas.",
+          "activation": "Passiva; aplicada ao conjurar Animar Mortos e criar mortos-vivos",
+          "healing": "PV máximos adicionais iguais ao nível de Mago",
+          "damage": "Bônus de proficiência adicional nas rolagens de dano com armas",
+          "notes": "Os benefícios de PV e dano se aplicam a mortos-vivos criados por suas magias de Necromancia. Animar Mortos cria um alvo adicional."
+        },
+        {
+          "id": "inured-to-undeath",
+          "level": 10,
+          "name": "Resistência à Não Morte",
+          "description": "Você ganha resistência a dano necrótico e seu máximo de pontos de vida não pode ser reduzido.",
+          "activation": "Passiva",
+          "resistance": "Resistência a dano necrótico; imunidade a redução do máximo de PV"
+        },
+        {
+          "id": "command-undead",
+          "level": 14,
+          "name": "Comandar Mortos-Vivos",
+          "description": "Como ação, escolha um morto-vivo que possa ver a até 18 m. Ele faz um teste de resistência de Carisma contra sua CD de magia. Em falha, torna-se amigável a você e obedece aos seus comandos até você usar a característica novamente. Se o alvo tiver Inteligência 8 ou maior, tem vantagem no teste; se tiver Inteligência 12 ou maior e falhar, pode repetir o teste ao fim de cada hora, encerrando o controle se tiver sucesso.",
+          "activation": "Ação",
+          "range": "18 m",
+          "save": "Carisma contra sua CD de magia",
+          "duration": "Até você usar a característica novamente, ou até o alvo inteligente passar em teste repetido",
+          "notes": "Se o morto-vivo passar no teste inicial, você não pode usar novamente a característica nele. Mortos-vivos com Inteligência 8+ têm vantagem; com Inteligência 12+ podem repetir a resistência a cada hora."
+        }
+      ]
+    },
+    {
+      "id": "transmutation",
+      "name": "Escola de Transmutação",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Alteração de matéria, forma e propriedades físicas",
+      "features": [
+        {
+          "id": "transmutation-savant",
+          "level": 2,
+          "name": "Erudito da Transmutação",
+          "description": "O tempo e o custo em ouro para copiar uma magia de Transmutação para seu grimório são reduzidos à metade.",
+          "activation": "Passiva"
+        },
+        {
+          "id": "minor-alchemy",
+          "level": 2,
+          "name": "Alquimia Menor",
+          "description": "Como ação, realize um procedimento alquímico em um objeto não mágico composto inteiramente de madeira, pedra (exceto pedras preciosas), ferro, cobre ou prata, transformando-o temporariamente em outro desses materiais. A cada 10 minutos de trabalho, pode transformar até 0,028 m³ (1 pé cúbico) de material. A transformação dura 1 hora ou até você perder a concentração, como se estivesse concentrado em uma magia.",
+          "activation": "Ação para iniciar o procedimento; 10 minutos por pé cúbico",
+          "duration": "1 hora ou até perder a concentração",
+          "target": "Objeto não mágico de madeira, pedra comum, ferro, cobre ou prata",
+          "notes": "O material retorna à substância original ao fim da duração. Não transforma pedras preciosas nem mistura materiais diferentes no mesmo objeto."
+        },
+        {
+          "id": "transmuters-stone",
+          "level": 6,
+          "name": "Pedra do Transmutador",
+          "description": "Você pode passar 8 horas criando uma pedra que armazena magia de Transmutação. Enquanto estiver com a pedra, você ou outra criatura que a possua recebe um benefício escolhido na criação: visão no escuro de 18 m; deslocamento de caminhada +3 m; proficiência em testes de resistência de Constituição; ou resistência a ácido, frio, fogo, elétrico ou trovejante (você escolhe o tipo). Sempre que conjura uma magia de Transmutação de 1º círculo ou superior, pode alterar o benefício da pedra se ela estiver com você. Criar uma nova pedra faz a anterior deixar de funcionar.",
+          "activation": "8 horas para criar; passiva enquanto a pedra estiver em posse",
+          "uses": "Uma pedra ativa por vez",
+          "recovery": "Criar nova pedra exige 8 horas",
+          "notes": "A criatura que possui a pedra recebe somente um benefício escolhido. O benefício de resistência é escolhido entre os cinco tipos indicados."
+        },
+        {
+          "id": "shapechanger",
+          "level": 10,
+          "name": "Metamorfo",
+          "description": "Adicione Metamorfose ao seu grimório, se ainda não estiver nele. Você pode conjurar essa magia uma vez sem gastar espaço de magia, mas só pode escolher a si mesmo como alvo e se transformar em uma besta de ND 1 ou menor. Depois de usar essa conjuração gratuita, precisa terminar um descanso curto ou longo para reutilizá-la; ainda pode conjurar a magia normalmente gastando espaço.",
+          "activation": "Conjuração da magia Metamorfose",
+          "uses": "1 conjuração gratuita",
+          "recovery": "Descanso curto ou longo",
+          "target": "Somente você; forma de besta de ND 1 ou menor",
+          "notes": "A magia é adicionada ao grimório. Conjurações normais com espaço de magia continuam disponíveis."
+        },
+        {
+          "id": "master-transmuter",
+          "level": 14,
+          "name": "Mestre Transmutador",
+          "description": "Como ação, consuma a energia armazenada na sua Pedra do Transmutador e escolha um efeito. A pedra é destruída e não pode ser recriada até você terminar um descanso longo. Os efeitos possíveis são: Transformação Maior (transformar por 10 minutos um objeto não mágico de até um cubo de 1,5 m em outro objeto não mágico de tamanho e massa semelhantes e valor igual ou menor); Panaceia (remover maldições, doenças e venenos de uma criatura tocada pela pedra e restaurar todos os PV dela); Restaurar Vida (conjurar Ressurreição sobre uma criatura tocada sem gastar espaço nem precisar ter a magia no grimório); ou Restaurar Juventude (reduzir a idade aparente de uma criatura voluntária em 3d10 anos, mínimo de 13, sem aumentar sua expectativa de vida).",
+          "activation": "Ação",
+          "uses": "1 efeito; consome a Pedra do Transmutador",
+          "recovery": "A pedra só pode ser recriada após descanso longo",
+          "healing": "Panaceia restaura todos os PV",
+          "damage": "Restaurar Vida usa a magia Ressurreição sem espaço de magia",
+          "duration": "Transformação Maior exige 10 minutos de contato; idade aparente muda permanentemente",
+          "notes": "A pedra é consumida qualquer que seja o efeito escolhido. Transformação Maior não cria item mágico e o valor do novo objeto não pode ser maior."
+        }
+      ]
+    },
+    {
+      "id": "war-magic",
+      "name": "Magia Bélica",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 2,
+      "style": "Defesa reativa, iniciativa e energia de combate",
+      "features": [
+        {
+          "id": "war-magic-2a",
+          "level": 2,
+          "name": "Deflexão Arcana",
+          "description": "Quando é atingido por um ataque ou falha em um teste de resistência, pode usar sua reação para receber +2 na CA contra aquele ataque ou +4 no teste de resistência que falhou. Depois de usar, você não pode conjurar magias que não sejam truques até o fim do seu próximo turno.",
+          "activation": "Reação, quando atingido ou falha em resistência",
+          "uses": "Sem limite próprio; exige reação",
+          "recovery": "A reação retorna no início do seu turno",
+          "bonus": "+2 CA contra o ataque ou +4 no teste de resistência",
+          "notes": "A restrição de conjuração dura até o fim do seu próximo turno; truques ainda podem ser conjurados."
+        },
+        {
+          "id": "war-magic-2b",
+          "level": 2,
+          "name": "Astúcia Tática",
+          "description": "Adicione seu modificador de Inteligência às suas jogadas de iniciativa.",
+          "activation": "Passiva",
+          "bonus": "Modificador de Inteligência na iniciativa"
+        },
+        {
+          "id": "war-magic-6",
+          "level": 6,
+          "name": "Surto de Poder",
+          "description": "Você armazena surtos de energia mágica: pode manter um número máximo igual ao seu modificador de Inteligência (mínimo 1). Depois de um descanso longo, sua reserva volta a 1 surto. Sempre que encerra com sucesso uma magia usando Contramágica ou Dissipar Magia, recebe 1 surto; se terminar um descanso curto sem nenhum surto, também recebe 1. Uma vez por turno, quando causa dano a uma criatura ou objeto com uma magia de Mago, pode gastar 1 surto para causar dano de força adicional igual à metade do seu nível de Mago, arredondada para baixo.",
+          "activation": "Ao causar dano com magia de Mago",
+          "uses": "Reserva máxima = modificador de Inteligência (mínimo 1); ganha 1 ao encerrar Contramágica/Dissipar Magia com sucesso ou terminar descanso curto sem surtos",
+          "recovery": "Após descanso longo, a reserva volta a 1; descanso curto sem surtos recupera 1",
+          "damage": "Dano de força adicional = metade do nível de Mago, arredondada para baixo",
+          "notes": "Pode gastar no máximo um surto por turno. A reserva não é automaticamente preenchida até o máximo após descanso longo."
+        },
+        {
+          "id": "war-magic-10",
+          "level": 10,
+          "name": "Magia Durável",
+          "description": "Enquanto mantiver concentração em uma magia, recebe +2 na CA e em todos os testes de resistência.",
+          "activation": "Passiva enquanto concentrado em magia",
+          "bonus": "+2 CA e +2 em todos os testes de resistência",
+          "notes": "O benefício termina imediatamente quando sua concentração termina."
+        },
+        {
+          "id": "war-magic-14",
+          "level": 14,
+          "name": "Deflexão Destruidora",
+          "description": "Quando usa Deflexão Arcana, pode fazer energia mágica atingir até três criaturas à sua escolha que consiga ver a até 18 m. Cada alvo sofre dano de força igual à metade do seu nível de Mago, arredondada para baixo.",
+          "activation": "Ao usar Deflexão Arcana",
+          "range": "18 m",
+          "target": "Até 3 criaturas que você possa ver",
+          "damage": "Dano de força = metade do nível de Mago, arredondada para baixo",
+          "notes": "O dano adicional acontece junto da reação de Deflexão Arcana."
+        }
+      ]
+    },
+    {
+      "id": "bladesinging",
+      "name": "Tradição do Canto das Lâminas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 2,
+      "style": "Combate ágil com armas e magia em conjunto",
+      "features": [
+        {
+          "id": "bladesinging-2a",
+          "level": 2,
+          "name": "Treinamento em Guerra e Canção",
+          "description": "Você ganha proficiência com armaduras leves, com um tipo de arma corpo a corpo de uma mão à sua escolha e com Atuação. Se já possuir uma dessas proficiências, escolha outra proficiência permitida para substituir a duplicada, conforme as regras de treinamento.",
+          "activation": "Passiva",
+          "notes": "Não concede proficiência com armaduras médias, pesadas ou escudos."
+        },
+        {
+          "id": "bladesinging-2b",
+          "level": 2,
+          "name": "Canto das Lâminas",
+          "description": "Como ação bônus, inicie uma canção mágica que dura 1 minuto. Ela termina antes se você ficar incapacitado, vestir armadura média ou pesada, usar um escudo ou fizer um ataque com arma usando as duas mãos. Enquanto ativa, recebe bônus na CA igual ao modificador de Inteligência (mínimo +1), deslocamento de caminhada +3 m, vantagem em testes de Destreza (Acrobacia) e adiciona seu modificador de Inteligência aos testes de resistência de Constituição feitos para manter concentração. Pode usar um número de vezes igual ao bônus de proficiência e recupera todos os usos ao terminar um descanso longo.",
+          "activation": "Ação bônus",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "bonus": "CA + modificador de Inteligência (mínimo +1); deslocamento +3 m; vantagem em Acrobacia; bônus de Inteligência para manter concentração",
+          "notes": "Não pode estar incapacitado, usar armadura média/pesada ou escudo, nem fazer ataque de arma com duas mãos enquanto o Canto estiver ativo."
+        },
+        {
+          "id": "bladesinging-6",
+          "level": 6,
+          "name": "Ataque Extra",
+          "description": "Quando realiza a ação Atacar no seu turno, pode atacar duas vezes em vez de uma. Além disso, pode substituir um desses ataques por um truque de Mago cujo tempo de conjuração seja 1 ação.",
+          "activation": "Ação Atacar",
+          "uses": "Passiva, sempre que realizar a ação Atacar",
+          "notes": "O truque substitui um dos ataques; você não recebe uma ação adicional para conjurá-lo."
+        },
+        {
+          "id": "bladesinging-10",
+          "level": 10,
+          "name": "Canção da Defesa",
+          "description": "Enquanto seu Canto das Lâminas estiver ativo, quando sofrer dano, pode usar sua reação e gastar um espaço de magia para reduzir esse dano em 5 × o círculo do espaço gasto.",
+          "activation": "Reação, quando sofre dano",
+          "uses": "1 espaço de magia",
+          "recovery": "Recupera espaços em descanso longo",
+          "damage": "Redução de dano = 5 × círculo do espaço de magia",
+          "notes": "Exemplo: gastar um espaço de 3º círculo reduz o dano em 15. O Canto das Lâminas precisa estar ativo."
+        },
+        {
+          "id": "bladesinging-14",
+          "level": 14,
+          "name": "Canção da Vitória",
+          "description": "Enquanto seu Canto das Lâminas estiver ativo, adicione seu modificador de Inteligência ao dano de seus ataques corpo a corpo com armas.",
+          "activation": "Passiva enquanto Canto das Lâminas está ativo",
+          "damage": "Modificador de Inteligência adicional ao dano de ataques corpo a corpo com armas",
+          "notes": "Aplica-se a ataques corpo a corpo com armas, não a magias ou ataques à distância."
+        }
+      ]
+    },
+    {
+      "id": "scribes",
+      "name": "Ordem dos Escribas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 2,
+      "style": "Grimório desperto, manipulação de fórmulas e consciência mágica",
+      "features": [
+        {
+          "id": "scribes-2a",
+          "level": 2,
+          "name": "Pena Mágica",
+          "description": "Como ação bônus, crie uma pena minúscula mágica em sua mão. Ela não precisa de tinta e escreve com a cor que você escolher em qualquer superfície. O tempo necessário para copiar uma magia para seu grimório é reduzido para 2 minutos por círculo da magia. Enquanto segura a pena, pode apag ar como ação bônus um texto não mágico em uma superfície a até 1,5 m. A pena desaparece se você criar outra ou morrer.",
+          "activation": "Ação bônus para criar; ação bônus para apagar texto",
+          "range": "1,5 m para apagar texto",
+          "notes": "A pena não precisa de tinta. A redução de tempo de cópia não elimina o custo em ouro dos materiais, a menos que outra regra o faça."
+        },
+        {
+          "id": "scribes-2b",
+          "level": 2,
+          "name": "Grimório Desperto",
+          "description": "Seu grimório torna-se um foco de conjuração para suas magias de Mago. Quando conjura uma magia de Mago usando um espaço, pode substituir o tipo de dano por um tipo que apareça em outra magia do mesmo círculo registrada no grimório. Além disso, quando conjura como ritual uma magia de Mago que esteja no grimório, usa o tempo normal de conjuração em vez de acrescentar 10 minutos. Se precisar substituir o grimório, pode realizar um ritual de 1 hora durante um descanso curto para transferir sua consciência e suas magias para um livro vazio ou grimório mágico ao qual esteja sintonizado.",
+          "activation": "Passiva; escolha do tipo de dano ao conjurar magia com espaço",
+          "focus": "Seu grimório pode ser usado como foco de conjuração",
+          "damage": "Pode trocar o tipo de dano por um tipo encontrado em outra magia do mesmo círculo no grimório",
+          "notes": "A magia de referência precisa estar no grimório e ser do mesmo círculo do espaço gasto. A magia ritual continua precisando ter a etiqueta Ritual e estar no grimório."
+        },
+        {
+          "id": "scribes-6",
+          "level": 6,
+          "name": "Manifestar Mente",
+          "description": "Como ação bônus, enquanto estiver com seu Grimório Desperto, manifeste sua consciência como um pequeno objeto espectral em um espaço desocupado que possa ver a até 18 m. A mente espectral é intangível, não ocupa espaço e emite penumbra em um raio de 3 m. Ela vê e ouve, possui visão no escuro de 18 m e compartilha telepaticamente o que percebe com você. Como ação bônus, pode movê-la até 9 m para um espaço desocupado que você ou ela possa ver. Uma vez no seu turno, quando conjura uma magia de Mago, pode tratá-la como ponto de origem da magia, usando seus sentidos. Esse uso especial pode ocorrer um número de vezes igual ao bônus de proficiência por descanso longo. A mente desaparece se ficar a mais de 90 m de você, se for dissipada, se o grimório for destruído, se você morrer ou se a dispensar.",
+          "activation": "Ação bônus para manifestar e mover; conjuração usa a mente como origem",
+          "uses": "Manifestar uma vez por descanso longo; pode manifestar novamente gastando espaço de magia de qualquer círculo. Usar como origem: bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo; também pode gastar espaço de magia para manifestar novamente",
+          "range": "Manifestação a 18 m; deve permanecer a até 90 m de você; movimento até 9 m por ação bônus",
+          "duration": "Até ser dispensada, destruída, dissipada, afastar-se além de 90 m ou você morrer",
+          "notes": "O limite de uso como ponto de origem é separado da possibilidade de manifestar a mente. A mente é intangível e não ocupa espaço."
+        },
+        {
+          "id": "scribes-10",
+          "level": 10,
+          "name": "Mestre Escrivão",
+          "description": "Ao terminar um descanso longo, pode criar um pergaminho mágico tocando sua Pena Mágica em papel ou pergaminho em branco, copiando uma magia de 1º ou 2º círculo do Grimório Desperto que tenha tempo de conjuração de 1 ação. O pergaminho trata a magia como se fosse de um círculo acima do normal. Você pode conjurá-la lendo o pergaminho como ação; ele é ilegível para outras pessoas e a magia desaparece depois de conjurada ou ao terminar seu próximo descanso longo. Além disso, o tempo e o custo em ouro para criar outros pergaminhos de magia são reduzidos à metade quando usa a Pena Mágica.",
+          "activation": "Ao terminar descanso longo para criar pergaminho; ação para conjurá-lo",
+          "uses": "1 pergaminho especial por descanso longo",
+          "recovery": "Descanso longo",
+          "duration": "O pergaminho desaparece após conjuração ou no próximo descanso longo",
+          "notes": "A magia escolhida precisa estar no grimório, ser de 1º ou 2º círculo e ter tempo de conjuração de 1 ação. O círculo efetivo do pergaminho é um acima do original."
+        },
+        {
+          "id": "scribes-14",
+          "level": 14,
+          "name": "Um com a Palavra",
+          "description": "Enquanto segura seu Grimório Desperto e sua Mente Manifestada estiver ativa, pode usar uma ação para trocar de posição com a mente espectral, teleportando-se para o espaço dela. Pode fazer isso um número de vezes igual ao bônus de proficiência por descanso longo. Além disso, se morrer enquanto ainda houver ao menos uma magia no grimório, sua consciência pode restaurar seu corpo: 1 minuto depois, você retorna com 1 PV em um espaço desocupado a até 1,5 m do livro. Ao retornar, role 3d6; o grimório perde magias cujos círculos somados sejam iguais ou superiores ao resultado. Você não pode conjurar as magias perdidas novamente, mesmo que as encontre em outro lugar.",
+          "activation": "Ação para trocar de lugar com a Mente Manifestada; retorno automático após morte sob condição",
+          "uses": "Bônus de proficiência por descanso longo para teleporte",
+          "recovery": "Descanso longo",
+          "range": "Teleporte para o espaço da Mente Manifestada",
+          "healing": "Retorna à vida com 1 PV",
+          "notes": "A ressurreição exige que ao menos uma magia continue registrada no grimório e que a Mente Manifestada esteja ativa na hora da morte. Após o retorno, perde magias do grimório com círculo total igual ou maior ao resultado de 3d6."
+        }
+      ]
+    },
+    {
+      "id": "chronurgy-magic",
+      "name": "Magia da Cronurgia",
+      "source": "Explorer's Guide to Wildemount (2020)",
+      "selectionLevel": 2,
+      "style": "Manipulação temporal, rerrolagens e suspensão de eventos",
+      "features": [
+        {
+          "id": "chronurgy-2a",
+          "level": 2,
+          "name": "Deslocamento Cronal",
+          "description": "Como reação, depois que você ou uma criatura que possa ver a até 9 m fizer uma jogada de ataque, teste de habilidade ou teste de resistência, pode obrigá-la a rolar novamente. A decisão pode ser tomada depois de conhecer o resultado, mas a criatura deve usar a nova rolagem. Pode usar duas vezes e recupera os usos após descanso longo.",
+          "activation": "Reação, depois de uma jogada de ataque, teste de habilidade ou resistência",
+          "uses": "2 usos",
+          "recovery": "Descanso longo",
+          "range": "9 m",
+          "notes": "O segundo resultado deve ser usado, mesmo que seja melhor para a criatura."
+        },
+        {
+          "id": "chronurgy-2b",
+          "level": 2,
+          "name": "Percepção Temporal",
+          "description": "Adicione seu modificador de Inteligência às jogadas de iniciativa.",
+          "activation": "Passiva",
+          "bonus": "Modificador de Inteligência na iniciativa"
+        },
+        {
+          "id": "chronurgy-6",
+          "level": 6,
+          "name": "Estase Momentânea",
+          "description": "Como ação, escolha uma criatura Grande ou menor que possa ver a até 18 m. Ela faz um teste de resistência de Constituição contra sua CD de magia. Em falha, fica presa em um campo temporal até o fim do seu próximo turno ou até sofrer qualquer dano; enquanto estiver presa, fica incapacitada e seu deslocamento é 0. Pode usar um número de vezes igual ao modificador de Inteligência (mínimo 1) por descanso longo.",
+          "activation": "Ação",
+          "range": "18 m",
+          "target": "Uma criatura Grande ou menor que você possa ver",
+          "save": "Constituição contra sua CD de magia",
+          "duration": "Até o fim do seu próximo turno ou até o alvo sofrer dano",
+          "uses": "Modificador de Inteligência (mínimo 1)",
+          "recovery": "Descanso longo",
+          "notes": "Qualquer dano encerra a estase. A criatura fica incapacitada e com deslocamento 0 enquanto o efeito durar."
+        },
+        {
+          "id": "chronurgy-10",
+          "level": 10,
+          "name": "Suspensão Arcana",
+          "description": "Quando conjura uma magia usando um espaço de 4º círculo ou inferior, pode condensar sua magia em uma pequena pérola cinzenta que a mantém suspensa por 1 hora. A pérola tem CA 15, 1 PV e imunidade a dano venenoso e psíquico. Se for destruída ou a duração acabar, desaparece e a magia é perdida. Uma criatura que segure a pérola pode usar sua ação para liberar a magia; a pérola desaparece. A magia usa seu bônus de ataque mágico e sua CD, mas a criatura que a libera é considerada conjuradora para os demais efeitos. Só pode criar outra pérola depois de um descanso curto ou longo.",
+          "activation": "Ao conjurar magia com espaço de 4º círculo ou inferior; ação para liberar",
+          "uses": "1 pérola",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "target": "Pérola: CA 15, 1 PV, imune a veneno e psíquico",
+          "notes": "A magia fica congelada no momento da conjuração. A criatura que libera a pérola precisa estar segurando-a."
+        },
+        {
+          "id": "chronurgy-14",
+          "level": 14,
+          "name": "Futuro Convergente",
+          "description": "Quando você ou uma criatura que possa ver a até 18 m fizer uma jogada de ataque, teste de habilidade ou teste de resistência, pode usar sua reação para ignorar o resultado do d20 e decidir se o resultado será o mínimo necessário para obter sucesso ou um valor imediatamente inferior, conforme escolha. Ao usar a característica, você recebe um nível de exaustão. A exaustão adquirida dessa forma só pode ser removida ao terminar um descanso longo.",
+          "activation": "Reação, quando você ou criatura visível faz jogada de ataque, teste de habilidade ou resistência",
+          "range": "18 m",
+          "uses": "Não possui limite fixo de usos; cada utilização gera 1 nível de exaustão",
+          "recovery": "A exaustão gerada só é removida ao terminar descanso longo",
+          "notes": "Você determina sucesso ou falha, mas paga o custo de um nível de exaustão por uso."
+        }
+      ]
+    },
+    {
+      "id": "graviturgy-magic",
+      "name": "Magia da Gravituria",
+      "source": "Explorer's Guide to Wildemount (2020)",
+      "selectionLevel": 2,
+      "style": "Manipulação de peso, atração e campos gravitacionais",
+      "features": [
+        {
+          "id": "graviturgy-2",
+          "level": 2,
+          "name": "Ajustar Densidade",
+          "description": "Como ação, escolha uma criatura ou objeto Grande ou menor que possa ver a até 9 m. Por até 1 minuto, com concentração, você dobra ou reduz à metade o peso do alvo. Se o peso for reduzido à metade, a criatura ganha +3 m de deslocamento, salta o dobro da distância e tem desvantagem em testes e resistências de Força. Se o peso for dobrado, seu deslocamento é reduzido em 3 m e ela tem vantagem em testes e resistências de Força. A partir do 10º nível, pode afetar também alvos Enormes.",
+          "activation": "Ação",
+          "range": "9 m",
+          "target": "Uma criatura ou objeto Grande ou menor; Enorme a partir do nível 10",
+          "duration": "Até 1 minuto, concentração",
+          "notes": "O efeito altera o peso, não o tamanho. A concentração segue as regras de concentração de magia."
+        },
+        {
+          "id": "graviturgy-6",
+          "level": 6,
+          "name": "Poço Gravitacional",
+          "description": "Quando conjura uma magia sobre uma criatura, pode movê-la até 1,5 m para um espaço desocupado à sua escolha, desde que o alvo seja voluntário, a magia acerte com um ataque ou a criatura falhe no teste de resistência contra a magia.",
+          "activation": "Ao conjurar magia que tenha uma criatura como alvo",
+          "range": "Movimento de até 1,5 m para espaço desocupado que você escolher",
+          "notes": "O deslocamento não exige ação adicional. O alvo precisa atender a pelo menos uma condição: voluntário, atingido por ataque mágico ou falha em resistência contra a magia."
+        },
+        {
+          "id": "graviturgy-10",
+          "level": 10,
+          "name": "Atração Violenta",
+          "description": "Como reação, quando outra criatura que você possa ver a até 18 m acerta com um ataque de arma, pode aumentar a velocidade do golpe para acrescentar 1d10 de dano do mesmo tipo da arma. Alternativamente, quando uma criatura que você possa ver a até 18 m sofre dano de queda, pode acrescentar 2d10 ao dano da queda. Pode usar um número de vezes igual ao modificador de Inteligência (mínimo 1) e recupera os usos em descanso longo.",
+          "activation": "Reação, quando criatura visível acerta ataque de arma ou sofre dano de queda",
+          "range": "18 m",
+          "uses": "Modificador de Inteligência (mínimo 1)",
+          "recovery": "Descanso longo",
+          "damage": "1d10 do tipo da arma ou +2d10 ao dano de queda",
+          "notes": "Escolhe apenas um dos efeitos para cada reação. O dano adicional do ataque usa o mesmo tipo de dano da arma."
+        },
+        {
+          "id": "graviturgy-14",
+          "level": 14,
+          "name": "Horizonte de Eventos",
+          "description": "Como ação, cria um campo gravitacional de 9 m de raio ao seu redor por até 1 minuto, exigindo concentração. Quando uma criatura hostil começa seu turno na área, deve fazer um teste de resistência de Força contra sua CD de magia. Em falha, sofre 2d10 de dano de força e seu deslocamento fica 0 até o início do próximo turno dela. Em sucesso, sofre metade do dano e cada metro de movimento custa 2 m de deslocamento durante aquele turno. Depois de usar, só pode ativar novamente após um descanso longo ou gastando um espaço de magia de 3º círculo ou superior.",
+          "activation": "Ação",
+          "range": "Campo de 9 m de raio ao seu redor",
+          "duration": "Até 1 minuto, concentração",
+          "save": "Força contra sua CD de magia",
+          "damage": "2d10 de força; metade no sucesso",
+          "uses": "1 uso",
+          "recovery": "Descanso longo ou gasto de espaço de magia de 3º círculo ou superior",
+          "notes": "A criatura faz o teste no início de cada turno em que começar dentro da área enquanto o campo durar."
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "status": "cadastro inicial revisado",
+    "ruleset": "D&D 5e 2014",
+    "traditionsCount": 13,
+    "progressionLevelsChecked": 20,
+    "notes": [
+      "Inclui somente as 13 tradições que constam no catálogo atual da ficha Ficha-rpg.",
+      "Descrições em linguagem própria para consulta rápida; não reproduzem o texto integral das publicações.",
+      "Tradições da Cronurgia e Gravituria pertencem a Explorer's Guide to Wildemount; confirme a permissão do Mestre para usá-las na campanha.",
+      "A Ordem dos Escribas, o Canto das Lâminas e a Magia Bélica mantêm as versões de 2014 publicadas em Tasha's e Xanathar's, sem misturar regras de 2024."
+    ]
+  }
+}
