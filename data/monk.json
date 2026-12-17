@@ -896,43 +896,6 @@
           "uses": "1 repetição por turno"
         }
       ],
-      "weaponChoices": [
-        {
-          "level": 3,
-          "name": "Arma Kensei corpo a corpo — escolha 1",
-          "options": [
-            "Qualquer arma corpo a corpo simples ou marcial elegível, sem as propriedades Pesada ou Especial."
-          ]
-        },
-        {
-          "level": 3,
-          "name": "Arma Kensei à distância — escolha 1",
-          "options": [
-            "Qualquer arma à distância simples ou marcial elegível, sem as propriedades Pesada ou Especial. O arco longo é uma exceção permitida."
-          ]
-        },
-        {
-          "level": 6,
-          "name": "Nova arma Kensei — escolha 1",
-          "options": [
-            "Ao alcançar o nível 6, escolha um tipo de arma corpo a corpo ou à distância elegível."
-          ]
-        },
-        {
-          "level": 11,
-          "name": "Nova arma Kensei — escolha 1",
-          "options": [
-            "Ao alcançar o nível 11, escolha mais um tipo de arma corpo a corpo ou à distância elegível."
-          ]
-        },
-        {
-          "level": 17,
-          "name": "Nova arma Kensei — escolha 1",
-          "options": [
-            "Ao alcançar o nível 17, escolha mais um tipo de arma corpo a corpo ou à distância elegível."
-          ]
-        }
-      ],
       "choiceGroups": [
         {
           "level": 3,
