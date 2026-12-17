@@ -1492,7 +1492,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
+        "Bruxo nível 2 ou superior",
         "Conhecer: Rajada Mística"
       ],
       "pactRequirement": null,
@@ -1514,7 +1514,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Defesa e resistência",
@@ -1533,7 +1533,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 9 ou superior"
+        "Bruxo nível 9 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1552,7 +1552,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1571,7 +1571,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1590,7 +1590,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1609,8 +1609,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto do Tomo"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto do Tomo",
       "category": "Pacto do Tomo",
@@ -1629,8 +1628,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 15 ou superior",
-        "Pacto da Corrente"
+        "Bruxo nível 15 ou superior"
       ],
       "pactRequirement": "Pacto da Corrente",
       "category": "Pacto da Corrente",
@@ -1649,7 +1647,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -1668,7 +1666,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1687,7 +1685,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -1706,7 +1704,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
+        "Bruxo nível 2 ou superior",
         "Conhecer: Rajada Mística"
       ],
       "pactRequirement": null,
@@ -1728,7 +1726,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -1747,7 +1745,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Defesa e resistência",
@@ -1766,7 +1764,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -1785,8 +1783,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 12 ou superior",
-        "Pacto da Lâmina"
+        "Bruxo nível 12 ou superior"
       ],
       "pactRequirement": "Pacto da Lâmina",
       "category": "Pacto da Lâmina",
@@ -1805,7 +1802,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1824,7 +1821,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 15 ou superior"
+        "Bruxo nível 15 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1843,7 +1840,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 9 ou superior"
+        "Bruxo nível 9 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1862,7 +1859,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1881,7 +1878,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -1900,7 +1897,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Furtividade e disfarce",
@@ -1919,7 +1916,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 9 ou superior"
+        "Bruxo nível 9 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1938,7 +1935,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
+        "Bruxo nível 2 ou superior",
         "Conhecer: Rajada Mística"
       ],
       "pactRequirement": null,
@@ -1960,7 +1957,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1979,7 +1976,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -1998,7 +1995,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2017,8 +2014,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior",
-        "Pacto da Lâmina"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": "Pacto da Lâmina",
       "category": "Pacto da Lâmina",
@@ -2037,7 +2033,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 15 ou superior"
+        "Bruxo nível 15 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2056,8 +2052,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto da Corrente"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto da Corrente",
       "category": "Pacto da Corrente",
@@ -2076,7 +2071,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 9 ou superior"
+        "Bruxo nível 9 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2095,7 +2090,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 15 ou superior"
+        "Bruxo nível 15 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -2114,8 +2109,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto do Tomo"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto do Tomo",
       "category": "Pacto do Tomo",
@@ -2134,7 +2128,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Combate",
@@ -2153,8 +2147,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior",
-        "Pacto da Lâmina"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": "Pacto da Lâmina",
       "category": "Pacto da Lâmina",
@@ -2173,7 +2166,7 @@
       "uses": "1 uso(s)",
       "recovery": "short-or-long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": null,
       "category": "Visão e percepção",
@@ -2192,7 +2185,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2211,8 +2204,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto da Corrente"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto da Corrente",
       "category": "Pacto da Corrente",
@@ -2231,7 +2223,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
+        "Bruxo nível 2 ou superior",
         "Conhecer: Rajada Mística"
       ],
       "pactRequirement": null,
@@ -2253,8 +2245,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto da Lâmina"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto da Lâmina",
       "category": "Pacto da Lâmina",
@@ -2273,7 +2264,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
+        "Bruxo nível 2 ou superior",
         "Conhecer: Rajada Mística"
       ],
       "pactRequirement": null,
@@ -2339,7 +2330,7 @@
       "uses": "1 uso(s)",
       "recovery": "short-or-long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Defesa e resistência",
@@ -2358,7 +2349,7 @@
       "uses": "1 uso(s)",
       "recovery": "Descanso longo",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2377,8 +2368,7 @@
       "uses": "Usos iguais ao bônus de proficiência",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 12 ou superior",
-        "Pacto do Talismã"
+        "Bruxo nível 12 ou superior"
       ],
       "pactRequirement": "Pacto do Talismã",
       "category": "Pacto do Talismã",
@@ -2397,7 +2387,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": null,
       "category": "Defesa e resistência",
@@ -2416,8 +2406,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior",
-        "Pacto do Tomo"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": "Pacto do Tomo",
       "category": "Pacto do Tomo",
@@ -2436,8 +2425,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 9 ou superior",
-        "Pacto do Tomo"
+        "Bruxo nível 9 ou superior"
       ],
       "pactRequirement": "Pacto do Tomo",
       "category": "Pacto do Tomo",
@@ -2456,8 +2444,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto da Corrente"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto da Corrente",
       "category": "Pacto da Corrente",
@@ -2476,8 +2463,7 @@
       "uses": "Bônus de proficiência",
       "recovery": "Descanso longo",
       "prerequisites": [
-        "Bruxo nível 7 ou superior",
-        "Pacto do Talismã"
+        "Bruxo nível 7 ou superior"
       ],
       "pactRequirement": "Pacto do Talismã",
       "category": "Pacto do Talismã",
@@ -2497,8 +2483,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 2 ou superior",
-        "Pacto do Talismã"
+        "Bruxo nível 2 ou superior"
       ],
       "pactRequirement": "Pacto do Talismã",
       "category": "Pacto do Talismã",
@@ -2517,7 +2502,7 @@
       "uses": "1 uso(s)",
       "recovery": "long-rest",
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior"
+        "Bruxo nível 5 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
@@ -2536,7 +2521,7 @@
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 15 ou superior"
+        "Bruxo nível 15 ou superior"
       ],
       "pactRequirement": null,
       "category": "Utilidade e exploração",
