@@ -299,7 +299,7 @@
       "id": "rogue-level-1",
       "level": 1,
       "name": "Especialização, Ataque Furtivo e Gíria dos Ladrões",
-      "description": "Especialização: escolha duas perícias nas quais seja proficiente ou uma perícia e uma ferramenta; seu bônus de proficiência é dobrado nos testes que as utilizem. Ataque Furtivo: uma vez por turno, quando acertar uma criatura com um ataque usando arma de acuidade ou à distância, causa dano adicional de 1d6 se tiver vantagem na jogada de ataque, ou se um inimigo do alvo estiver a até 1,5 m dele, estiver consciente e você não tiver desvantagem no ataque. Gíria dos Ladrões: aprende uma mistura secreta de dialeto, código e sinais usada por criminosos; transmitir uma mensagem codificada leva quatro vezes mais tempo que falar normalmente.",
+      "description": "Especialização: escolha duas perícias nas quais seja proficiente, ou uma perícia e sua proficiência com ferramentas de ladrão; seu bônus de proficiência é dobrado nos testes que as utilizem. Ataque Furtivo: uma vez por turno, ao acertar uma criatura com arma de acuidade ou à distância, causa dano adicional de 1d6 se tiver vantagem na jogada de ataque, ou se um inimigo do alvo estiver a até 1,5 m dele e não estiver incapacitado; você não pode ter desvantagem no ataque. Gíria dos Ladrões: aprende uma mistura secreta de dialeto, código e sinais usada por criminosos; transmitir uma mensagem codificada leva quatro vezes mais tempo que falar normalmente.",
       "source": "Player's Handbook (2014)"
     },
     {
@@ -337,7 +337,7 @@
       "id": "rogue-level-6",
       "level": 6,
       "name": "Especialização adicional",
-      "description": "Escolha outras duas perícias nas quais seja proficiente ou uma perícia e uma ferramenta com proficiência. Seu bônus de proficiência é dobrado nos testes que utilizem essas escolhas. Você passa a ter quatro escolhas de Especialização no total.",
+      "description": "Escolha outras duas perícias nas quais seja proficiente, ou uma perícia e sua proficiência com ferramentas de ladrão. Seu bônus de proficiência é dobrado nos testes que utilizem essas escolhas. Você passa a ter quatro escolhas de Especialização no total.",
       "source": "Player's Handbook (2014)"
     },
     {
@@ -570,12 +570,13 @@
           "id": "arcane-trickster-level-17",
           "level": 17,
           "name": "Ladrão de Magia",
-          "description": "Imediatamente depois que uma criatura conjurar uma magia que tenha você como alvo ou inclua você na área, use sua reação para forçá-la a fazer um teste de resistência de Inteligência contra a CD das suas magias. Se falhar, a magia não tem efeito contra você e você aprende a magia se ela for de 1º a 4º círculo e puder conjurá-la. Até terminar seu próximo descanso longo, você pode conjurá-la usando seus espaços de magia e o conjurador original não pode conjurá-la. Se o alvo passar no teste, você não pode usar esta característica contra ele novamente até terminar um descanso longo.",
+          "description": "Imediatamente depois que uma criatura conjurar uma magia que tenha você como alvo ou inclua você na área, use sua reação para forçá-la a fazer um teste de resistência usando seu atributo de conjuração contra a CD das suas magias. Se falhar, a magia não tem efeito contra você e você aprende a magia se ela for de 1º círculo ou superior e de um círculo para o qual possua espaços. Você pode conjurá-la usando seus espaços durante as próximas 8 horas, e o conjurador original não pode conjurá-la durante esse período. A magia não precisa pertencer à lista de Mago. Depois de usar esta característica, precisa terminar um descanso longo para usá-la novamente.",
           "source": "PHB 2014",
           "activation": "Reação, imediatamente após uma magia afetar você",
-          "save": "Inteligência contra a CD das suas magias",
-          "uses": "1 uso por descanso longo contra cada criatura (se ela passar, não pode tentar novamente contra ela até o descanso longo)",
-          "duration": "Até o próximo descanso longo"
+          "save": "Teste de resistência usando o atributo de conjuração do conjurador; CD igual à sua CD de magia",
+          "uses": "1 uso",
+          "duration": "8 horas",
+          "recovery": "Descanso longo"
         }
       ],
       "spellcasting": {
@@ -754,12 +755,12 @@
           "id": "inquisitive-supp-05",
           "level": 13,
           "name": "Olho Infalível",
-          "description": "Como ação, percebe a presença de ilusões, metamorfos que não estejam em sua forma original e outras magias destinadas a enganar os sentidos em até 9 m, desde que não esteja cego nem surdo. Você descobre que algo está presente, mas não necessariamente sua localização ou a natureza exata do efeito.",
+          "description": "Como ação, percebe a presença de ilusões, metamorfos que não estejam em sua forma original e outras magias destinadas a enganar os sentidos em até 9 m, desde que não esteja cego nem surdo. Você descobre que algo está presente, mas não necessariamente sua localização ou a natureza exata do efeito. Pode usar esta característica um número de vezes igual ao seu modificador de Sabedoria (mínimo de 1), recuperando todos os usos ao terminar um descanso longo.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação",
           "range": "9 m",
-          "uses": "1 uso",
-          "recovery": "Descanso curto ou longo"
+          "uses": "Modificador de Sabedoria (mínimo 1)",
+          "recovery": "Descanso longo"
         },
         {
           "id": "inquisitive-supp-06",
@@ -964,12 +965,13 @@
           "id": "phantom-supp-03",
           "level": 9,
           "name": "Fichas dos Falecidos",
-          "description": "Quando uma criatura que você possa ver morre a até 9 m de você, use sua reação para capturar uma parte de sua alma em uma ficha espiritual. Pode manter um número de fichas igual ao seu bônus de proficiência; elas desaparecem ao terminar um descanso longo. Enquanto tiver pelo menos uma ficha, recebe vantagem em testes de resistência contra morte e Constituição. Ao causar Ataque Furtivo no seu turno, pode destruir uma ficha para usar Lamento do Túmulo sem gastar um uso da característica.",
+          "description": "Quando uma criatura que você possa ver morre a até 9 m de você, use sua reação para capturar uma parte de sua alma em uma ficha espiritual. Pode manter um número de fichas igual ao seu bônus de proficiência; elas desaparecem ao terminar um descanso longo. Enquanto tiver pelo menos uma ficha, recebe vantagem em testes de resistência contra morte e Constituição. Ao causar Ataque Furtivo no seu turno, pode destruir uma ficha para usar Lamento do Túmulo sem gastar um uso da característica. Como ação, também pode destruir uma ficha para fazer uma pergunta ao espírito associado; ele aparece e responde em um idioma que conhecia em vida, mas não é obrigado a dizer a verdade.",
           "source": "Tasha's Cauldron of Everything (2020)",
-          "activation": "Reação, quando uma criatura visível morre a até 9 m",
+          "activation": "Reação para capturar alma; ação para consultar o espírito",
           "range": "9 m",
           "uses": "Até um número de fichas igual ao bônus de proficiência",
-          "recovery": "As fichas restantes desaparecem ao terminar um descanso longo"
+          "recovery": "As fichas restantes desaparecem ao terminar um descanso longo",
+          "notes": "Limite de fichas igual ao bônus de proficiência. As fichas restantes desaparecem ao terminar um descanso longo."
         },
         {
           "id": "phantom-supp-04",
@@ -988,9 +990,10 @@
           "id": "phantom-supp-05",
           "level": 17,
           "name": "Amigo da Morte",
-          "description": "Lamento do Túmulo aprimorado: quando usa Lamento do Túmulo, a criatura secundária sofre o dano necrótico integral rolado, em vez da metade dos dados de Ataque Furtivo. Além disso, quando uma criatura que você possa ver morre a até 9 m, você pode capturar sua alma sem gastar reação.",
+          "description": "Amigo da Morte concede dois benefícios. Primeiro, quando usa Lamento do Túmulo, o dano necrótico da característica é aplicado tanto à criatura que recebeu seu Ataque Furtivo quanto à criatura secundária escolhida. Segundo, ao terminar um descanso longo sem nenhuma ficha espiritual, uma ficha aparece em sua mão.",
           "source": "Tasha's Cauldron of Everything (2020)",
-          "activation": "Passiva, ao usar Lamento do Túmulo ou capturar uma alma"
+          "activation": "Passiva, ao usar Lamento do Túmulo ou capturar uma alma",
+          "notes": "O dano necrótico de Lamento do Túmulo continua sendo calculado com metade dos dados de Ataque Furtivo, arredondada para cima."
         }
       ]
     },
