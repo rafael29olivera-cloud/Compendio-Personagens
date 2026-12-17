@@ -19,7 +19,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -119,14 +119,16 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
           ? "O Bruxo escolhe seu Patrono Sobrenatural no 1º nível. O patrono concede características nos níveis 1, 6, 10 e 14."
           : data.archetypes
             ? "O Ladino escolhe seu Arquétipo no 3º nível. O arquétipo concede características nos níveis 3, 9, 13 e 17."
-            : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+            : data.circles
+              ? "O Druida escolhe seu Círculo Druídico no 2º nível. O círculo concede características nos níveis 2, 6, 10 e 14."
+              : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -255,6 +257,7 @@ function drawDetails() {
   const isWarlock=data.id==="warlock";
   const isWizard=data.id==="wizard";
   const isRogue=data.id==="rogue";
+  const isDruid=data.id==="druid";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -270,6 +273,14 @@ function drawDetails() {
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
+  if(isDruid){
+    const moon=specialization.id==="moon";
+    stats+='<div class="stat"><b>Magias preparadas</b><span>'+esc(progression.preparedSpells)+'</span></div>'+
+      '<div class="stat"><b>Usos de Forma Selvagem</b><span>'+esc(progression.wildShapeUses)+(level===20?'':' por descanso curto ou longo')+'</span></div>'+
+      '<div class="stat"><b>ND máximo da Forma Selvagem</b><span>'+esc(moon?progression.moonWildShapeCR:progression.wildShapeCR)+'</span></div>'+
+      '<div class="stat wide-stat"><b>Limites de forma</b><span>'+esc(progression.wildShapeLimits)+'</span></div>'+
+      '<div class="stat"><b>Duração da Forma Selvagem</b><span>'+esc(progression.wildShapeDuration)+'</span></div>';
+  }
   if(specialization.spellcasting){
     const casting=specialization.spellcasting;
     stats+='<div class="stat"><b>Truques do arquétipo</b><span>'+esc(casting.cantripsByLevel?.[level]||0)+'</span></div>'+
@@ -324,7 +335,7 @@ function drawDetails() {
   }
 
   if(spellRows.length){
-    content+='<section class="panel"><h3>'+(data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':'Magias de domínio sempre preparadas')+'</h3>'+
+    content+='<section class="panel"><h3>'+(data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
       '<p>'+(isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
       spellRows.map(entry=>'<div class="spellgroup"><b>Nível '+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
       '</section>';
@@ -332,12 +343,14 @@ function drawDetails() {
   if(isWarlock && specialization.expandedSpellList?.length){
     content+='<section class="panel"><h3>Magias expandidas registradas na ficha</h3><p>Opções adicionais da lista do patrono. Não são automaticamente conhecidas.</p><p>'+list(specialization.expandedSpellList)+'</p></section>';
   }
-  if(isWarlock && specialization.spellListsByChoice){
-    content+='<section class="panel"><h3>Magias expandidas por linhagem do Gênio</h3><p>Ao escolher O Gênio, selecione uma linhagem: dao, djinni, efreeti ou marid.</p>'+
+  if(specialization.spellListsByChoice){
+    const title=isDruid?'Terrenos de iniciação e magias do Círculo da Terra':'Magias expandidas por linhagem do Gênio';
+    const intro=isDruid?'Escolha o terreno em que foi iniciado. A lista correspondente fica sempre preparada nos níveis indicados e não conta no limite diário.':'Ao escolher O Gênio, selecione a linhagem correspondente.';
+    content+='<section class="panel"><h3>'+title+'</h3><p>'+intro+'</p>'+
       Object.entries(specialization.spellListsByChoice).map(([kind,spells])=>'<div class="spellgroup"><b>'+esc(kind.toUpperCase())+'</b><p>'+list(spells)+'</p></div>').join("")+'</section>';
   }
-  if(isWarlock && specialization.bonusCantrips?.length){
-    content+='<section class="panel"><h3>Truques adicionais do patrono</h3><p>'+list(specialization.bonusCantrips)+'</p></section>';
+  if(specialization.bonusCantrips?.length){
+    content+='<section class="panel"><h3>Truques adicionais</h3><p>'+list(specialization.bonusCantrips)+'</p></section>';
   }
   content+='<p class="muted">Descrições explicativas em linguagem própria, baseadas nas regras de D&D 5e 2014. As magias serão detalhadas no Grimório. Fontes e opções de cenário estão identificadas em cada característica.</p>';
   $("#details").innerHTML=content;
