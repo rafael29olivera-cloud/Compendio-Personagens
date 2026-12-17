@@ -394,7 +394,7 @@ function drawDetails() {
     if(available.length)content+='<section class="panel"><h3>Características opcionais da classe</h3>'+available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
   }
 
-  if(isMonk && progression.kiPoints){
+  if(isMonk && level>=2){
     content+='<section class="panel"><h3>Técnicas de Ki do Monge</h3><p>O Ki máximo é igual ao nível de Monge. Recupera todos os pontos gastos ao terminar descanso curto ou longo, após meditar pelo menos 30 minutos. CD das técnicas: 8 + bônus de proficiência + Sabedoria.</p>'+[
       ["Rajada de Golpes","Após usar a ação Atacar, gasta 1 Ki como ação bônus para fazer dois ataques desarmados."],
       ["Defesa Paciente","Gasta 1 Ki para usar a ação Esquivar como ação bônus."],
@@ -408,7 +408,8 @@ function drawDetails() {
   }
 
   if(specialization.elementalDisciplines?.length && level>=3){
-    content+='<section class="panel"><h3>Disciplinas Elementais</h3><p>O Monge aprende Elemental Attunement e uma disciplina adicional no 3º nível; aprende mais uma disciplina nos níveis 6, 11 e 17. Os custos abaixo são pagos em Ki, não em espaços de magia. Confira os requisitos de nível de cada disciplina antes de escolhê-la.</p>'+specialization.elementalDisciplines.map(x=>'<article class="feature"><div class="meta">'+esc(x.cost)+'</div><h4>'+esc(x.name)+'</h4><p>'+esc(x.description)+'</p></article>').join('')+'</section>';
+    const disciplines=specialization.elementalDisciplines.filter(x=>(x.minimumLevel||3)<=level);
+    content+='<section class="panel"><h3>Disciplinas Elementais disponíveis</h3><p>O Monge aprende Sintonização Elemental e uma disciplina adicional no 3º nível; aprende mais uma disciplina nos níveis 6, 11 e 17. Os custos abaixo são pagos em Ki, não em espaços de magia. A lista mostra apenas disciplinas cujo requisito de nível já foi alcançado; a quantidade que você conhece depende das escolhas feitas ao subir de nível.</p>'+disciplines.map(x=>'<article class="feature"><div class="meta">'+esc(x.cost)+'</div><h4>'+esc(x.name)+'</h4><p>'+esc(x.description)+'</p></article>').join('')+'</section>';
   }
 
   if(specialization.weaponChoices?.length && level>=3){
