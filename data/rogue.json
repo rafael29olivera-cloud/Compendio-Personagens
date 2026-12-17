@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "rogue",
+  "name": "Ladino",
+  "source": "Player's Handbook (2014)",
+  "summary": "Especialista em perícias, furtividade, precisão e oportunismo. O Ladino combina Ataque Furtivo, Ação Ardilosa, Especialização e um Arquétipo Ladino escolhido no 3º nível.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Ladino após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Besta de mão",
+    "Espada longa",
+    "Rapieira",
+    "Espada curta"
+  ],
+  "toolProficiencies": [
+    "Ferramentas de ladrão"
+  ],
+  "savingThrows": [
+    "Destreza",
+    "Inteligência"
+  ],
+  "skillChoices": {
+    "count": 4,
+    "options": [
+      "Acrobacia",
+      "Atletismo",
+      "Enganação",
+      "Intuição",
+      "Intimidação",
+      "Investigação",
+      "Percepção",
+      "Atuação",
+      "Persuasão",
+      "Prestidigitação",
+      "Furtividade"
+    ]
+  },
+  "startingEquipment": [
+    "Uma rapieira ou uma espada curta.",
+    "Um arco curto e 20 flechas ou uma espada curta.",
+    "Um pacote de assaltante, um pacote de aventureiro ou um pacote de explorador.",
+    "Armadura de couro, duas adagas e ferramentas de ladrão."
+  ],
+  "spellcasting": null,
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    10,
+    12,
+    16,
+    19
+  ],
+  "expertiseChoices": [
+    {
+      "level": 1,
+      "count": 2,
+      "name": "Especialização"
+    },
+    {
+      "level": 6,
+      "count": 2,
+      "name": "Especialização adicional"
+    }
+  ],
+  "sneakAttack": {
+    "progression": "1d6 no nível 1; aumenta em 1d6 a cada dois níveis ímpares, chegando a 10d6 no nível 19.",
+    "conditions": "Uma vez por turno, ao acertar com arma de acuidade ou à distância, exige vantagem no ataque ou um inimigo do alvo a até 1,5 m dele; você não pode ter desvantagem."
+  },
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "1d6",
+      "expertiseCount": 2,
+      "features": [
+        "Especialização (2), Ataque Furtivo (1d6) e Gíria dos Ladrões"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "1d6",
+      "expertiseCount": 2,
+      "features": [
+        "Ação Ardilosa"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "2d6",
+      "expertiseCount": 2,
+      "features": [
+        "Arquétipo Ladino; Ataque Furtivo (2d6)"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "2d6",
+      "expertiseCount": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "3d6",
+      "expertiseCount": 2,
+      "features": [
+        "Esquiva Sobrenatural; Ataque Furtivo (3d6)"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "3d6",
+      "expertiseCount": 4,
+      "features": [
+        "Especialização adicional (mais 2 escolhas)"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "4d6",
+      "expertiseCount": 4,
+      "features": [
+        "Evasão; Ataque Furtivo (4d6)"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "4d6",
+      "expertiseCount": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "5d6",
+      "expertiseCount": 4,
+      "features": [
+        "Característica do Arquétipo; Ataque Furtivo (5d6)"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "5d6",
+      "expertiseCount": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "6d6",
+      "expertiseCount": 4,
+      "features": [
+        "Talento Confiável; Ataque Furtivo (6d6)"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "6d6",
+      "expertiseCount": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "7d6",
+      "expertiseCount": 4,
+      "features": [
+        "Característica do Arquétipo; Ataque Furtivo (7d6)"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "7d6",
+      "expertiseCount": 4,
+      "features": [
+        "Sentido Cego"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "8d6",
+      "expertiseCount": 4,
+      "features": [
+        "Mente Escorregadia; Ataque Furtivo (8d6)"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "8d6",
+      "expertiseCount": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "9d6",
+      "expertiseCount": 4,
+      "features": [
+        "Característica do Arquétipo; Ataque Furtivo (9d6)"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "9d6",
+      "expertiseCount": 4,
+      "features": [
+        "Evasivo"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "10d6",
+      "expertiseCount": 4,
+      "features": [
+        "Aumento de Atributo ou Talento; Ataque Furtivo (10d6)"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 0,
+      "slots": {},
+      "sneakAttack": "10d6",
+      "expertiseCount": 4,
+      "features": [
+        "Golpe de Sorte"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "rogue-level-1",
+      "level": 1,
+      "name": "Especialização, Ataque Furtivo e Gíria dos Ladrões",
+      "description": "Especialização: escolha duas perícias nas quais seja proficiente ou uma perícia e uma ferramenta; seu bônus de proficiência é dobrado nos testes que as utilizem. Ataque Furtivo: uma vez por turno, quando acertar uma criatura com um ataque usando arma de acuidade ou à distância, causa dano adicional de 1d6 se tiver vantagem na jogada de ataque, ou se um inimigo do alvo estiver a até 1,5 m dele, estiver consciente e você não tiver desvantagem no ataque. Gíria dos Ladrões: aprende uma mistura secreta de dialeto, código e sinais usada por criminosos; transmitir uma mensagem codificada leva quatro vezes mais tempo que falar normalmente.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-2",
+      "level": 2,
+      "name": "Ação Ardilosa",
+      "description": "Em cada um dos seus turnos, pode usar uma ação bônus para Disparar, Desengajar ou Esconder-se. Isso permite reposicionar-se, escapar do alcance de inimigos ou tentar ocultar-se sem gastar sua ação principal.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação bônus"
+    },
+    {
+      "id": "rogue-level-3",
+      "level": 3,
+      "name": "Arquétipo Ladino",
+      "description": "Escolha um Arquétipo Ladino. Ele concede características nos níveis 3, 9, 13 e 17. O arquétipo escolhido aparece na seção abaixo e não substitui as características da classe-base.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre. O aumento normal não pode elevar um atributo acima de 20.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-5",
+      "level": 5,
+      "name": "Esquiva Sobrenatural",
+      "description": "Quando um atacante que você possa ver acertar você com um ataque, use sua reação para reduzir à metade o dano causado por esse ataque. A reação deve ser decidida quando o acerto acontece, antes de aplicar o dano.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Reação, quando um ataque visível acerta você",
+      "damage": "Reduz à metade o dano daquele ataque"
+    },
+    {
+      "id": "rogue-level-6",
+      "level": 6,
+      "name": "Especialização adicional",
+      "description": "Escolha outras duas perícias nas quais seja proficiente ou uma perícia e uma ferramenta com proficiência. Seu bônus de proficiência é dobrado nos testes que utilizem essas escolhas. Você passa a ter quatro escolhas de Especialização no total.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-7",
+      "level": 7,
+      "name": "Evasão",
+      "description": "Quando um efeito que você possa ver exigir um teste de resistência de Destreza para sofrer metade do dano, você não sofre dano se passar no teste e sofre apenas metade se falhar. Não recebe esse benefício se estiver incapacitado.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre. O aumento normal não pode elevar um atributo acima de 20.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-9",
+      "level": 9,
+      "name": "Característica do Arquétipo",
+      "description": "Seu Arquétipo Ladino concede uma característica adicional neste nível. Consulte a habilidade de 9º nível do arquétipo selecionado.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-10",
+      "level": 10,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre. O Ladino recebe este aumento adicional no nível 10.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-11",
+      "level": 11,
+      "name": "Talento Confiável",
+      "description": "Sempre que fizer um teste de atributo que permita adicionar seu bônus de proficiência, trate qualquer resultado 9 ou inferior no d20 como 10. Some normalmente os modificadores e bônus aplicáveis depois de substituir o resultado do dado.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-13",
+      "level": 13,
+      "name": "Característica do Arquétipo Ladino",
+      "description": "Seu Arquétipo Ladino concede uma característica adicional neste nível. Consulte a habilidade de 13º nível do arquétipo selecionado.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-14",
+      "level": 14,
+      "name": "Sentido Cego",
+      "description": "Se puder ouvir, você percebe a localização de qualquer criatura escondida ou invisível a até 3 m de você. Isso não revela a criatura se ela estiver completamente oculta por uma barreira ou se você não puder ouvi-la.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-15",
+      "level": 15,
+      "name": "Mente Escorregadia",
+      "description": "Você adquire proficiência em testes de resistência de Sabedoria.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-17",
+      "level": 17,
+      "name": "Característica do Arquétipo Ladino",
+      "description": "Seu Arquétipo Ladino concede sua característica de 17º nível. Consulte a habilidade correspondente ao arquétipo selecionado.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-18",
+      "level": 18,
+      "name": "Evasivo",
+      "description": "Nenhuma jogada de ataque contra você pode ter vantagem enquanto você não estiver incapacitado. Isso não impede que uma jogada tenha desvantagem ou que vantagens e desvantagens se anulem.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "rogue-level-20",
+      "level": 20,
+      "name": "Golpe de Sorte",
+      "description": "Quando sua jogada de ataque errar um alvo ao alcance, transforme o erro em acerto. Como alternativa, quando falhar em um teste de atributo, trate o resultado do d20 como 20. Depois de usar esta característica, precisa terminar um descanso curto ou longo para usá-la novamente.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Sem ação adicional; quando errar um ataque ou falhar em um teste",
+      "uses": "1 uso",
+      "recovery": "Descanso curto ou longo"
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "thief",
+      "name": "Ladrão",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Especialista em infiltração, agilidade, escalada e uso criativo de objetos e itens mágicos.",
+      "features": [
+        {
+          "id": "thief-level-3",
+          "level": 3,
+          "name": "Mãos Rápidas e Trabalho no Segundo Andar",
+          "description": "Mãos Rápidas: ao usar Ação Ardilosa, pode fazer um teste de Destreza (Prestidigitação) para abrir uma fechadura ou desarmar uma armadilha com ferramentas de ladrão, realizar a ação Usar um Objeto ou fazer o teste de Prestidigitação para esconder/pegar algo. Trabalho no Segundo Andar: recebe deslocamento de escalada igual ao deslocamento de caminhada; também aumenta a distância dos saltos em valor igual ao modificador de Destreza.",
+          "source": "Player's Handbook 2014",
+          "activation": "Mãos Rápidas: ação bônus como parte da Ação Ardilosa; Trabalho no Segundo Andar: passiva",
+          "notes": "Mãos Rápidas não permite ativar um item mágico como ação bônus. A ação Usar um Objeto não inclui ativação de item mágico."
+        },
+        {
+          "id": "thief-level-9",
+          "level": 9,
+          "name": "Furtividade Suprema",
+          "description": "Se não se mover mais do que metade do seu deslocamento em um turno, recebe vantagem em testes de Destreza (Furtividade) realizados nesse mesmo turno.",
+          "source": "Player's Handbook 2014",
+          "activation": "Passiva, ao mover-se no máximo metade do deslocamento"
+        },
+        {
+          "id": "thief-level-13",
+          "level": 13,
+          "name": "Usar Dispositivo Mágico",
+          "description": "Você ignora todos os requisitos de classe, raça e nível para usar itens mágicos. Ainda precisa atender a qualquer outro requisito do item que não seja um desses três.",
+          "source": "PHB 2014",
+          "activation": "Passiva"
+        },
+        {
+          "id": "thief-level-17",
+          "level": 17,
+          "name": "Reflexos de Ladrão",
+          "description": "Na primeira rodada de cada combate, você pode realizar dois turnos: o primeiro na sua iniciativa normal e o segundo na sua iniciativa menos 10. Não pode usar esta característica quando estiver surpreso.",
+          "source": "PHB 2014",
+          "activation": "Passiva, no início do combate",
+          "notes": "A característica concede um segundo turno completo na primeira rodada, não apenas uma ação adicional."
+        }
+      ]
+    },
+    {
+      "id": "assassin",
+      "name": "Assassino",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Especialista em disfarces, venenos, emboscadas e golpes letais contra alvos desprevenidos.",
+      "features": [
+        {
+          "id": "assassin-level-3",
+          "level": 3,
+          "name": "Proficiências Bônus e Assassinar",
+          "description": "Proficiências Bônus: recebe proficiência com kit de disfarce e kit de envenenador. Assassinar: tem vantagem nas jogadas de ataque contra qualquer criatura que ainda não tenha realizado um turno no combate. Além disso, qualquer ataque que acerte uma criatura surpresa é um acerto crítico.",
+          "source": "Player's Handbook 2014",
+          "activation": "Assassinar: passiva durante o combate"
+        },
+        {
+          "id": "assassin-level-9",
+          "level": 9,
+          "name": "Especialização em Infiltração",
+          "description": "Pode criar uma identidade falsa impecável. Deve gastar sete dias e 25 PO para estabelecer o histórico, a profissão e as relações sociais da identidade. Depois disso, pode assumir esse disfarce; outras pessoas acreditam que você é a pessoa representada, a menos que tenham motivo claro para desconfiar. Criar uma nova identidade exige repetir o processo.",
+          "source": "Player's Handbook 2014",
+          "activation": "Preparação: 7 dias e 25 PO; uso conforme a situação",
+          "notes": "É necessário estabelecer documentos, conhecidos e familiaridade suficientes para sustentar a identidade."
+        },
+        {
+          "id": "assassin-level-13",
+          "level": 13,
+          "name": "Impostor",
+          "description": "Após observar uma pessoa por pelo menos 3 horas, estudando fala, escrita e comportamento, pode imitar esses elementos. Deve ter ouvido a pessoa falar por pelo menos 1 hora e conhecer o idioma. Uma criatura que suspeite pode contestar sua Enganação com um teste de Intuição; a criatura tem vantagem se conhecer bem a pessoa imitada.",
+          "source": "PHB 2014",
+          "activation": "Preparação: observar a pessoa por pelo menos 3 horas"
+        },
+        {
+          "id": "assassin-level-17",
+          "level": 17,
+          "name": "Golpe Mortal",
+          "description": "Quando acerta uma criatura surpresa com um ataque, o alvo deve fazer um teste de resistência de Constituição contra CD 8 + seu modificador de Destreza + bônus de proficiência. Se falhar, dobre todo o dano do ataque contra essa criatura. O acerto de Assassinar já é crítico, então os dados dobrados pelo crítico são incluídos antes de dobrar o dano pelo Golpe Mortal.",
+          "source": "PHB 2014",
+          "activation": "Quando acerta uma criatura surpresa",
+          "save": "Constituição; CD 8 + modificador de Destreza + bônus de proficiência",
+          "damage": "Dobra todo o dano do ataque em caso de falha"
+        }
+      ]
+    },
+    {
+      "id": "arcane-trickster",
+      "name": "Trapaceiro Arcano",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Combina furtividade e Ataque Furtivo com magia de ilusão, encantamento e uma Mão Mágica invisível.",
+      "features": [
+        {
+          "id": "arcane-trickster-level-3",
+          "level": 3,
+          "name": "Conjuração e Mão Mágica Legerdemain",
+          "description": "Conjuração: usa Inteligência para suas magias de Mago. Começa com três truques de Mago, incluindo Mão Mágica, e três magias de 1º círculo; duas das magias iniciais devem ser de ilusão ou encantamento. Ao subir de nível, aprende mais magias conforme a progressão do Trapaceiro Arcano. Mão Mágica Legerdemain: pode conjurar Mão Mágica sem componentes verbais ou somáticos, torná-la invisível e usar uma ação bônus para controlá-la. Pode usar a mão para abrir fechaduras, desarmar armadilhas, guardar ou retirar objetos e fazer Prestidigitação à distância.",
+          "source": "Player's Handbook 2014",
+          "activation": "Conjuração: conforme a magia; controlar a Mão Mágica: ação bônus",
+          "range": "Mão Mágica: 9 m",
+          "duration": "Mão Mágica: 1 minuto",
+          "notes": "CD das magias = 8 + bônus de proficiência + modificador de Inteligência. Ataque mágico = bônus de proficiência + modificador de Inteligência. A lista e os espaços por nível são mostrados na seção de conjuração do arquétipo."
+        },
+        {
+          "id": "arcane-trickster-level-9",
+          "level": 9,
+          "name": "Emboscada Mágica",
+          "description": "Se estiver escondido de uma criatura quando conjurar uma magia sobre ela, essa criatura tem desvantagem em qualquer teste de resistência que fizer contra a magia durante esse turno.",
+          "source": "Player's Handbook 2014",
+          "activation": "Passiva, ao conjurar magia estando escondido do alvo"
+        },
+        {
+          "id": "arcane-trickster-level-13",
+          "level": 13,
+          "name": "Trapaceiro Versátil",
+          "description": "Como ação bônus, escolha uma criatura a até 1,5 m da sua Mão Mágica. Até o fim do turno, você tem vantagem nas jogadas de ataque contra essa criatura.",
+          "source": "PHB 2014",
+          "activation": "Ação bônus",
+          "range": "Criatura a até 1,5 m da Mão Mágica",
+          "duration": "Até o fim do turno"
+        },
+        {
+          "id": "arcane-trickster-level-17",
+          "level": 17,
+          "name": "Ladrão de Magia",
+          "description": "Imediatamente depois que uma criatura conjurar uma magia que tenha você como alvo ou inclua você na área, use sua reação para forçá-la a fazer um teste de resistência de Inteligência contra a CD das suas magias. Se falhar, a magia não tem efeito contra você e você aprende a magia se ela for de 1º a 4º círculo e puder conjurá-la. Até terminar seu próximo descanso longo, você pode conjurá-la usando seus espaços de magia e o conjurador original não pode conjurá-la. Se o alvo passar no teste, você não pode usar esta característica contra ele novamente até terminar um descanso longo.",
+          "source": "PHB 2014",
+          "activation": "Reação, imediatamente após uma magia afetar você",
+          "save": "Inteligência contra a CD das suas magias",
+          "uses": "1 uso por descanso longo contra cada criatura (se ela passar, não pode tentar novamente contra ela até o descanso longo)",
+          "duration": "Até o próximo descanso longo"
+        }
+      ],
+      "spellcasting": {
+        "ability": "Inteligência",
+        "abilityLabel": "Inteligência",
+        "saveDc": "8 + bônus de proficiência + modificador de Inteligência",
+        "attackBonus": "bônus de proficiência + modificador de Inteligência",
+        "cantripsByLevel": {
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 3,
+          "7": 3,
+          "8": 3,
+          "9": 3,
+          "10": 4,
+          "11": 4,
+          "12": 4,
+          "13": 4,
+          "14": 4,
+          "15": 4,
+          "16": 4,
+          "17": 4,
+          "18": 4,
+          "19": 4,
+          "20": 4
+        },
+        "spellsKnownByLevel": {
+          "3": 3,
+          "4": 4,
+          "5": 4,
+          "6": 4,
+          "7": 5,
+          "8": 6,
+          "9": 6,
+          "10": 7,
+          "11": 8,
+          "12": 8,
+          "13": 9,
+          "14": 10,
+          "15": 10,
+          "16": 11,
+          "17": 11,
+          "18": 11,
+          "19": 12,
+          "20": 13
+        },
+        "slotsByCharacterLevel": {
+          "1": {},
+          "2": {},
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 3
+          },
+          "5": {
+            "1": 3
+          },
+          "6": {
+            "1": 3
+          },
+          "7": {
+            "1": 4,
+            "2": 2
+          },
+          "8": {
+            "1": 4,
+            "2": 2
+          },
+          "9": {
+            "1": 4,
+            "2": 2
+          },
+          "10": {
+            "1": 4,
+            "2": 3
+          },
+          "11": {
+            "1": 4,
+            "2": 3
+          },
+          "12": {
+            "1": 4,
+            "2": 3
+          },
+          "13": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "14": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "15": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "16": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "17": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "18": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "19": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          },
+          "20": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          }
+        },
+        "description": "O Trapaceiro Arcano usa a tabela de conjuração de um terço de conjurador. Recupera os espaços de magia em descanso longo. Suas magias são escolhidas da lista de Mago.",
+        "rules": "No nível 3, conhece três magias de Mago de 1º círculo: duas devem ser de ilusão ou encantamento e uma pode ser de qualquer escola. A cada novo nível de Ladino, aprende uma magia adicional, exceto nos níveis 8, 14 e 20; as novas magias normalmente devem ser de ilusão ou encantamento. Ao subir de nível, pode substituir uma magia conhecida por outra magia de Mago de círculo para o qual tenha espaços. Mão Mágica é um dos três truques iniciais obrigatórios; aprende um quarto truque no nível 10."
+      }
+    },
+    {
+      "id": "inquisitive",
+      "name": "Inquisitivo",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Detetive atento a mentiras, pistas, fraquezas e detalhes que outros deixam passar.",
+      "features": [
+        {
+          "id": "inquisitive-supp-01",
+          "level": 3,
+          "name": "Ouvido para Engano",
+          "description": "Sempre que fizer um teste de Sabedoria (Intuição) para determinar se alguém está mentindo, trate um resultado 7 ou inferior no d20 como 8.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, em testes de Intuição para detectar mentiras"
+        },
+        {
+          "id": "inquisitive-supp-02",
+          "level": 3,
+          "name": "Olho para Detalhes",
+          "description": "Como ação bônus, faça um teste de Sabedoria (Percepção) para encontrar uma criatura ou objeto escondido, ou um teste de Inteligência (Investigação) para descobrir ou decifrar pistas.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus"
+        },
+        {
+          "id": "inquisitive-supp-03",
+          "level": 3,
+          "name": "Luta Perspicaz",
+          "description": "Como ação bônus, faça um teste de Sabedoria (Intuição) contra um teste de Carisma (Enganação) de uma criatura que possa ver. Se vencer, pode aplicar Ataque Furtivo contra ela mesmo sem vantagem na jogada e sem precisar de um aliado a até 1,5 m dela, desde que não tenha desvantagem no ataque. O benefício dura 1 minuto ou até usar esta característica contra outro alvo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "target": "Uma criatura que você possa ver",
+          "duration": "1 minuto ou até escolher outro alvo"
+        },
+        {
+          "id": "inquisitive-supp-04",
+          "level": 9,
+          "name": "Olhar Firme",
+          "description": "Se não se mover mais do que metade do seu deslocamento em um turno, recebe vantagem em testes de Sabedoria (Percepção) e Inteligência (Investigação) realizados nesse mesmo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, ao mover-se no máximo metade do deslocamento"
+        },
+        {
+          "id": "inquisitive-supp-05",
+          "level": 13,
+          "name": "Olho Infalível",
+          "description": "Como ação, percebe a presença de ilusões, metamorfos que não estejam em sua forma original e outras magias destinadas a enganar os sentidos em até 9 m, desde que não esteja cego nem surdo. Você descobre que algo está presente, mas não necessariamente sua localização ou a natureza exata do efeito.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "9 m",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "inquisitive-supp-06",
+          "level": 17,
+          "name": "Fraqueza Exposta",
+          "description": "Enquanto sua Luta Perspicaz estiver ativa contra uma criatura, seus ataques que aplicam Ataque Furtivo contra ela causam 3d6 de dano adicional. Esse dano se soma aos dados normais de Ataque Furtivo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, enquanto Luta Perspicaz estiver ativa contra o alvo",
+          "damage": "+3d6"
+        }
+      ]
+    },
+    {
+      "id": "mastermind",
+      "name": "Mestre da Intriga",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Manipula conversas, identidades e posicionamento de aliados para controlar o rumo do conflito.",
+      "features": [
+        {
+          "id": "mastermind-supp-01",
+          "level": 3,
+          "name": "Mestre da Intriga",
+          "description": "Recebe proficiência com kit de disfarce, kit de falsificação e um tipo de conjunto de jogo à sua escolha. Aprende dois idiomas. Também consegue imitar sotaques e padrões de fala de uma pessoa se ouvi-la falar por pelo menos 1 minuto; uma criatura pode perceber a imitação com um teste de Sabedoria (Intuição) contestado por sua Inteligência (Enganação).",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "mastermind-supp-02",
+          "level": 3,
+          "name": "Mestre das Táticas",
+          "description": "Pode usar a ação Ajudar como ação bônus. Quando usa Ajudar para auxiliar um aliado em um ataque, o alvo que seu aliado ataca pode estar a até 9 m de você, em vez de 1,5 m, desde que possa ver ou ouvir você.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "Ajudar em ataque: alvo a até 9 m de você"
+        },
+        {
+          "id": "mastermind-supp-03",
+          "level": 9,
+          "name": "Manipulador Perspicaz",
+          "description": "Após observar ou interagir com uma criatura fora de combate por pelo menos 1 minuto, pode descobrir se seus valores de Inteligência, Sabedoria ou Carisma são iguais, superiores ou inferiores aos seus. Também descobre seus níveis de classe, se possuir algum. O Mestre pode não revelar informações que a criatura esteja escondendo ou que não sejam discerníveis.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Pelo menos 1 minuto observando ou interagindo"
+        },
+        {
+          "id": "mastermind-supp-04",
+          "level": 13,
+          "name": "Desorientar",
+          "description": "Quando for alvo de um ataque e houver uma criatura a até 1,5 m de você que lhe conceda cobertura contra esse ataque, use sua reação para fazer o ataque atingir essa outra criatura em vez de você.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação, quando um ataque mira você",
+          "range": "A criatura que servirá de cobertura deve estar a até 1,5 m"
+        },
+        {
+          "id": "mastermind-supp-05",
+          "level": 17,
+          "name": "Alma do Engano",
+          "description": "Seus pensamentos não podem ser lidos por telepatia ou outros meios, a menos que você permita. Você pode apresentar pensamentos falsos ao tentar proteger sua mente. Além disso, magia que determina se você está dizendo a verdade indica que você está sendo sincero, e você não pode ser compelido magicamente a dizer a verdade.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        }
+      ]
+    },
+    {
+      "id": "scout",
+      "name": "Batedor",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Batedor ágil, especialista em sobrevivência, reconhecimento, emboscadas e combate móvel.",
+      "features": [
+        {
+          "id": "scout-supp-01",
+          "level": 3,
+          "name": "Escaramuça",
+          "description": "Quando uma criatura termina seu turno a até 1,5 m de você, use sua reação para se mover até metade do seu deslocamento. Esse movimento não provoca ataques de oportunidade da criatura que ativou a característica.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação, quando uma criatura termina o turno a até 1,5 m",
+          "range": "Até metade do seu deslocamento"
+        },
+        {
+          "id": "scout-supp-02",
+          "level": 3,
+          "name": "Sobrevivencialista",
+          "description": "Recebe proficiência em Natureza e Sobrevivência. Se já for proficiente em uma dessas perícias, em vez disso recebe Especialização nela, dobrando seu bônus de proficiência nos testes correspondentes.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "scout-supp-03",
+          "level": 9,
+          "name": "Mobilidade Superior",
+          "description": "Seu deslocamento de caminhada aumenta em 3 m. Se ainda não possuir deslocamento de escalada ou natação, recebe ambos iguais ao seu deslocamento de caminhada.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "bonus": "+3 m ao deslocamento de caminhada; escalada e natação iguais ao deslocamento de caminhada"
+        },
+        {
+          "id": "scout-supp-04",
+          "level": 13,
+          "name": "Mestre da Emboscada",
+          "description": "Você tem vantagem nas jogadas de iniciativa. Além disso, durante a primeira rodada de cada combate, a primeira criatura que você acertar com um ataque torna-se mais fácil de atingir: as jogadas de ataque contra ela têm vantagem até o início do seu próximo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, no início do combate",
+          "duration": "Até o início do seu próximo turno para a criatura atingida"
+        },
+        {
+          "id": "scout-supp-05",
+          "level": 17,
+          "name": "Ataque Súbito",
+          "description": "Quando usa a ação Atacar no seu turno, pode fazer um ataque adicional como ação bônus. Esse segundo ataque pode receber Ataque Furtivo mesmo que você já o tenha usado neste turno, mas não pode aplicar Ataque Furtivo duas vezes contra a mesma criatura no mesmo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus, depois de usar a ação Atacar",
+          "notes": "O segundo Ataque Furtivo precisa atingir uma criatura diferente daquela que recebeu o primeiro Ataque Furtivo no turno."
+        }
+      ]
+    },
+    {
+      "id": "swashbuckler",
+      "name": "Espadachim",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Duelista veloz e carismático que enfrenta inimigos de perto sem depender de aliados próximos.",
+      "features": [
+        {
+          "id": "swashbuckler-supp-01",
+          "level": 3,
+          "name": "Jogo de Pernas Elegante",
+          "description": "Quando faz um ataque corpo a corpo contra uma criatura, acertando ou errando, ela não pode realizar ataques de oportunidade contra você pelo restante do seu turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, quando faz um ataque corpo a corpo contra a criatura",
+          "duration": "Até o fim do seu turno"
+        },
+        {
+          "id": "swashbuckler-supp-02",
+          "level": 3,
+          "name": "Audácia Temerária",
+          "description": "Adiciona seu modificador de Carisma às jogadas de iniciativa. Também pode aplicar Ataque Furtivo a uma criatura se estiver a até 1,5 m dela, nenhum outro inimigo estiver a até 1,5 m de você e você não tiver desvantagem no ataque. Não precisa de vantagem nem de um aliado adjacente ao alvo nessa situação.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "bonus": "Modificador de Carisma nas jogadas de iniciativa"
+        },
+        {
+          "id": "swashbuckler-supp-03",
+          "level": 9,
+          "name": "Panache",
+          "description": "Como ação, faça um teste de Carisma (Persuasão) contestado por Sabedoria (Intuição) do alvo; ele precisa ouvir você e compartilhar um idioma. Se for hostil e você vencer, fica com desvantagem nos ataques contra criaturas que não sejam você e não pode fazer ataques de oportunidade contra elas por 1 minuto ou até um aliado seu atacá-lo ou causar dano. Se não for hostil, fica enfeitiçado por você por 1 minuto ou até você ou seus aliados fazerem algo nocivo contra ele.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "target": "Uma criatura que possa ouvir você e compartilhe um idioma",
+          "duration": "Até 1 minuto, conforme a reação do alvo"
+        },
+        {
+          "id": "swashbuckler-supp-04",
+          "level": 13,
+          "name": "Manobra Elegante",
+          "description": "Como ação bônus, escolha ganhar vantagem no próximo teste de Destreza (Acrobacia) ou Força (Atletismo) que fizer durante o mesmo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "duration": "Até fazer o teste escolhido ou terminar o turno"
+        },
+        {
+          "id": "swashbuckler-supp-05",
+          "level": 17,
+          "name": "Duelista Mestre",
+          "description": "Quando errar uma jogada de ataque, pode fazer essa jogada novamente com vantagem. Depois de usar esta característica, precisa terminar um descanso curto ou longo para usá-la novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Sem ação adicional, quando errar um ataque",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        }
+      ]
+    },
+    {
+      "id": "phantom",
+      "name": "Fantasma",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Ladino ligado aos mortos, capaz de canalizar ecos espirituais e causar dano necrótico.",
+      "features": [
+        {
+          "id": "phantom-supp-01",
+          "level": 3,
+          "name": "Sussurros dos Mortos",
+          "description": "Ao terminar um descanso curto ou longo, escolha uma perícia ou ferramenta. Você recebe proficiência nela até escolher outra proficiência com esta característica após um descanso. A proficiência anterior é substituída pela nova.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao terminar um descanso curto ou longo",
+          "recovery": "Nova escolha após descanso curto ou longo"
+        },
+        {
+          "id": "phantom-supp-02",
+          "level": 3,
+          "name": "Lamento do Túmulo",
+          "description": "Imediatamente depois de causar Ataque Furtivo a uma criatura no seu turno, escolha uma segunda criatura que possa ver a até 9 m da primeira. A segunda criatura sofre dano necrótico igual à metade dos dados de Ataque Furtivo usados, arredondada para cima. Pode usar esta característica um número de vezes igual ao seu bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Imediatamente após aplicar Ataque Furtivo",
+          "range": "Segunda criatura a até 9 m da primeira",
+          "damage": "Metade dos dados de Ataque Furtivo, arredondada para cima, em dano necrótico",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "phantom-supp-03",
+          "level": 9,
+          "name": "Fichas dos Falecidos",
+          "description": "Quando uma criatura que você possa ver morre a até 9 m de você, use sua reação para capturar uma parte de sua alma em uma ficha espiritual. Pode manter um número de fichas igual ao seu bônus de proficiência; elas desaparecem ao terminar um descanso longo. Enquanto tiver pelo menos uma ficha, recebe vantagem em testes de resistência contra morte e Constituição. Ao causar Ataque Furtivo no seu turno, pode destruir uma ficha para usar Lamento do Túmulo sem gastar um uso da característica.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação, quando uma criatura visível morre a até 9 m",
+          "range": "9 m",
+          "uses": "Até um número de fichas igual ao bônus de proficiência",
+          "recovery": "As fichas restantes desaparecem ao terminar um descanso longo"
+        },
+        {
+          "id": "phantom-supp-04",
+          "level": 13,
+          "name": "Caminhada Fantasma",
+          "description": "Como ação bônus, assume forma espectral por 10 minutos. Enquanto estiver nessa forma, tem deslocamento de voo de 3 m e pode pairar; jogadas de ataque contra você têm desvantagem; pode atravessar criaturas e objetos como se fossem terreno difícil. Se terminar seu turno dentro de um objeto, sofre 1d10 de dano de força. Pode usar uma vez por descanso longo ou destruir uma ficha espiritual para ativar novamente.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "damage": "1d10 de força se terminar o turno dentro de um objeto",
+          "bonus": "Voo 3 m e pairar; ataques contra você têm desvantagem",
+          "uses": "1 uso",
+          "recovery": "Descanso longo; pode gastar uma ficha espiritual para usar novamente",
+          "duration": "10 minutos"
+        },
+        {
+          "id": "phantom-supp-05",
+          "level": 17,
+          "name": "Amigo da Morte",
+          "description": "Lamento do Túmulo aprimorado: quando usa Lamento do Túmulo, a criatura secundária sofre o dano necrótico integral rolado, em vez da metade dos dados de Ataque Furtivo. Além disso, quando uma criatura que você possa ver morre a até 9 m, você pode capturar sua alma sem gastar reação.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva, ao usar Lamento do Túmulo ou capturar uma alma"
+        }
+      ]
+    },
+    {
+      "id": "soulknife",
+      "name": "Lâmina Psíquica",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Usa energia psiônica para criar lâminas mentais, comunicar-se telepaticamente e mover-se pelo pensamento.",
+      "features": [
+        {
+          "id": "soulknife-supp-01",
+          "level": 3,
+          "name": "Poder Psiônico",
+          "description": "Poder Psiônico: possui dados de Energia Psiônica em quantidade igual a duas vezes seu bônus de proficiência. Eles são d6 no nível 3, d8 no nível 5, d10 no nível 11 e d12 no nível 17. Recupera todos ao terminar um descanso longo; uma vez por descanso curto ou longo, pode usar ação bônus para recuperar um dado gasto. Talento Reforçado por Psiônicos: quando falhar em um teste de atributo usando uma perícia ou ferramenta com proficiência, pode gastar um dado psiônico, rolá-lo e somá-lo ao resultado; se ainda falhar, o dado não é gasto. Sussurros Psíquicos: como ação, cria comunicação telepática com até seu bônus de proficiência em criaturas que possa ver a até 1,6 km, por 1 hora. A primeira conexão após cada descanso longo não gasta dado; as seguintes gastam um.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Talento Reforçado: quando falha em teste; Sussurros: ação; recuperar dado: ação bônus",
+          "uses": "Dados iguais a 2 × bônus de proficiência",
+          "recovery": "Todos no descanso longo; 1 dado adicional com ação bônus uma vez por descanso curto ou longo",
+          "notes": "Os dados mudam de d6 para d8 no nível 5, d10 no 11 e d12 no 17."
+        },
+        {
+          "id": "soulknife-supp-02",
+          "level": 3,
+          "name": "Lâminas Psíquicas",
+          "description": "Sempre que usa a ação Atacar, pode manifestar uma lâmina psíquica em uma mão livre e realizar o ataque com ela. É uma arma simples corpo a corpo com acuidade e arremesso (alcance 6 m/18 m), causa 1d6 de dano psíquico e desaparece imediatamente após acertar ou errar. Depois de atacar com a lâmina como parte da ação Atacar, pode manifestar uma segunda lâmina na outra mão como ação bônus e atacar; ela causa 1d4 de dano psíquico. As lâminas não deixam ferimentos físicos nem permanecem depois do ataque.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ataque: parte da ação Atacar; segunda lâmina: ação bônus",
+          "range": "Arremesso 6 m/18 m",
+          "damage": "1d6 psíquico; segunda lâmina 1d4 psíquico"
+        },
+        {
+          "id": "soulknife-supp-03",
+          "level": 9,
+          "name": "Lâminas da Alma",
+          "description": "Golpes Guiados: quando errar uma jogada de ataque com sua lâmina psíquica, pode gastar um dado de Energia Psiônica, rolá-lo e somar o resultado ao ataque; se isso transformar o erro em acerto, o dado é gasto, caso contrário não é. Teleporte Psíquico: como ação bônus, manifeste uma lâmina psíquica, role um dado psiônico e arremesse-a para um espaço desocupado que possa ver a até 3 m × o resultado do dado. Você se teleporta para esse espaço e a lâmina desaparece.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Golpes Guiados: quando errar ataque; Teleporte: ação bônus",
+          "range": "Teleporte até 3 m × resultado do dado psiônico",
+          "uses": "Gasta 1 dado psiônico em cada uso"
+        },
+        {
+          "id": "soulknife-supp-04",
+          "level": 13,
+          "name": "Véu Psíquico",
+          "description": "Como ação, fica invisível por até 1 hora. A invisibilidade termina imediatamente se você ficar incapacitado. Pode usar uma vez por descanso longo ou gastar um dado de Energia Psiônica para usar novamente.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "uses": "1 uso",
+          "recovery": "Descanso longo; pode gastar 1 dado psiônico para usar novamente",
+          "duration": "Até 1 hora ou até ficar incapacitado"
+        },
+        {
+          "id": "soulknife-supp-05",
+          "level": 17,
+          "name": "Rasgar a Mente",
+          "description": "Quando causa dano a uma criatura com sua Lâmina Psíquica, pode forçá-la a fazer um teste de resistência de Sabedoria (CD 8 + bônus de proficiência + modificador de Destreza). Em falha, fica atordoada por 1 minuto. No fim de cada turno dela, pode repetir o teste, encerrando o efeito em caso de sucesso. Pode usar uma vez por descanso longo ou gastar três dados de Energia Psiônica para usar novamente.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Quando acerta e causa dano com Lâmina Psíquica",
+          "save": "Sabedoria; CD 8 + bônus de proficiência + modificador de Destreza",
+          "uses": "1 uso",
+          "recovery": "Descanso longo; pode gastar 3 dados psiônicos para usar novamente",
+          "duration": "Até 1 minuto; o alvo repete o teste no fim de cada turno",
+          "condition": "Atordoado"
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "archetypes": 9,
+    "classFeatures": 20,
+    "subclassFeatures": 43,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Tasha's Cauldron of Everything (2020)"
+    ],
+    "notes": [
+      "A progressão do Ataque Furtivo segue a tabela do Ladino 2014: 1d6 no nível 1 até 10d6 no nível 19.",
+      "Aumentos de atributo ou Talentos do Ladino ocorrem nos níveis 4, 8, 10, 12, 16 e 19.",
+      "O Trapaceiro Arcano possui conjuração própria, com Inteligência e espaços de magia conforme a progressão de um terço de conjurador.",
+      "A lista de arquétipos foi limitada às nove opções presentes no catálogo da ficha original."
+    ]
+  }
+}
