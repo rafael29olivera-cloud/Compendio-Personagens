@@ -1,0 +1,2151 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "fighter",
+  "name": "Guerreiro",
+  "source": "Player's Handbook (2014)",
+  "summary": "Especialista em combate armado e defesa. O Guerreiro domina muitos estilos de luta, recebe mais aumentos de atributo que outras classes e pode especializar-se em técnicas marciais, magia, runas, energia psiônica ou liderança.",
+  "hitDie": "d10",
+  "hitPoints": "1º nível: 10 + modificador de Constituição. Níveis seguintes: 1d10 (ou 6) + modificador de Constituição por nível de Guerreiro após o 1º.",
+  "armorProficiencies": [
+    "Todas as armaduras",
+    "Escudos"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Armas marciais"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Força",
+    "Constituição"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Acrobacia",
+      "Adestrar Animais",
+      "Atletismo",
+      "História",
+      "Intuição",
+      "Intimidação",
+      "Percepção",
+      "Sobrevivência"
+    ]
+  },
+  "startingEquipment": [
+    "Cota de malha ou armadura de couro, arco longo e 20 flechas.",
+    "Uma arma marcial e um escudo ou duas armas marciais.",
+    "Uma besta leve e 20 virotes ou duas machadinhas.",
+    "Um pacote de explorador ou um pacote de aventureiro."
+  ],
+  "startingWealth": "5d4 × 10 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
+  "spellcasting": null,
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    6,
+    8,
+    12,
+    14,
+    16,
+    19
+  ],
+  "resourcePools": [
+    {
+      "id": "second-wind",
+      "name": "Segundo Fôlego",
+      "availableAt": 1,
+      "maximum": 1,
+      "recovery": "short-or-long-rest",
+      "activation": "Ação bônus",
+      "effect": "Recupera 1d10 + nível de Guerreiro em PV."
+    },
+    {
+      "id": "action-surge",
+      "name": "Surto de Ação",
+      "availableAt": 2,
+      "maximum": {
+        "byLevel": [
+          {
+            "from": 2,
+            "to": 16,
+            "value": 1
+          },
+          {
+            "from": 17,
+            "value": 2
+          }
+        ]
+      },
+      "recovery": "short-or-long-rest",
+      "notes": "A partir do nível 17, possui dois usos, mas pode gastar no máximo um por turno."
+    },
+    {
+      "id": "indomitable",
+      "name": "Indomável",
+      "availableAt": 9,
+      "maximum": {
+        "byLevel": [
+          {
+            "from": 9,
+            "to": 12,
+            "value": 1
+          },
+          {
+            "from": 13,
+            "to": 16,
+            "value": 2
+          },
+          {
+            "from": 17,
+            "value": 3
+          }
+        ]
+      },
+      "recovery": "long-rest",
+      "notes": "Permite repetir um teste de resistência falho e usar o novo resultado."
+    }
+  ],
+  "fightingStyles": [
+    {
+      "name": "Arquearia",
+      "source": "Player's Handbook (2014)",
+      "description": "+2 nas jogadas de ataque realizadas com armas à distância."
+    },
+    {
+      "name": "Defesa",
+      "source": "Player's Handbook (2014)",
+      "description": "+1 na CA enquanto estiver usando armadura."
+    },
+    {
+      "name": "Duelismo",
+      "source": "Player's Handbook (2014)",
+      "description": "+2 nas jogadas de dano com arma corpo a corpo empunhada em uma mão, desde que não esteja empunhando outra arma. Pode usar escudo na outra mão."
+    },
+    {
+      "name": "Combate com Armas Grandes",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando rolar 1 ou 2 em um dado de dano de ataque com arma corpo a corpo empunhada com duas mãos, pode rolar o dado novamente e deve usar o novo resultado. Aplica-se aos dados da arma, não aos dados adicionais de outras fontes."
+    },
+    {
+      "name": "Proteção",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando uma criatura que você possa ver atacar um alvo diferente de você a até 1,5 m, pode usar sua reação para impor desvantagem à jogada de ataque. Precisa estar empunhando um escudo."
+    },
+    {
+      "name": "Combate com Duas Armas",
+      "source": "Player's Handbook (2014)",
+      "description": "Você pode somar seu modificador de atributo ao dano do ataque adicional de combate com duas armas."
+    },
+    {
+      "name": "Luta às Cegas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Você tem percepção às cegas em um raio de 3 m. Dentro desse alcance, percebe criaturas e objetos mesmo sem visão, desde que não estejam atrás de cobertura total."
+    },
+    {
+      "name": "Intercepção",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Quando uma criatura que você possa ver acerta um alvo a até 1,5 m de você com um ataque, pode usar sua reação para reduzir o dano em 1d10 + bônus de proficiência (mínimo 0). Precisa estar empunhando escudo ou arma simples/marcial."
+    },
+    {
+      "name": "Técnica Superior",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Aprende uma manobra do Mestre de Batalha e recebe um dado de superioridade d6. Se já tiver dados de superioridade, este dado é acrescentado ao conjunto. O dado gasto é recuperado em descanso curto ou longo."
+    },
+    {
+      "name": "Arremesso de Armas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Pode sacar uma arma com a propriedade arremesso como parte do ataque feito com ela. Quando acerta um ataque à distância com uma arma arremessada, recebe +2 na jogada de dano."
+    },
+    {
+      "name": "Combate Desarmado",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Seus golpes desarmados causam 1d6 + Força de dano contundente. Se não estiver empunhando armas nem escudo ao fazer o golpe, o dado passa a 1d8. No início de cada um dos seus turnos, pode causar 1d4 de dano contundente a uma criatura que esteja agarrando."
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 0,
+      "indomitable": 0,
+      "extraAttacks": 1,
+      "profBonus": 2,
+      "features": [
+        "Estilo de Luta",
+        "Segundo Fôlego"
+      ]
+    },
+    {
+      "level": 2,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 1,
+      "profBonus": 2,
+      "features": [
+        "Surto de Ação"
+      ]
+    },
+    {
+      "level": 3,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 1,
+      "profBonus": 2,
+      "features": [
+        "Arquétipo Marcial"
+      ]
+    },
+    {
+      "level": 4,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 1,
+      "profBonus": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 2,
+      "profBonus": 3,
+      "features": [
+        "Ataque Extra (2 ataques)"
+      ]
+    },
+    {
+      "level": 6,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 2,
+      "profBonus": 3,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 7,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 2,
+      "profBonus": 3,
+      "features": [
+        "Característica do Arquétipo Marcial"
+      ]
+    },
+    {
+      "level": 8,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 0,
+      "extraAttacks": 2,
+      "profBonus": 3,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 1,
+      "extraAttacks": 2,
+      "profBonus": 4,
+      "features": [
+        "Indomável (1 uso)"
+      ]
+    },
+    {
+      "level": 10,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 1,
+      "extraAttacks": 2,
+      "profBonus": 4,
+      "features": [
+        "Característica do Arquétipo Marcial"
+      ]
+    },
+    {
+      "level": 11,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 1,
+      "extraAttacks": 3,
+      "profBonus": 4,
+      "features": [
+        "Ataque Extra (3 ataques)"
+      ]
+    },
+    {
+      "level": 12,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 1,
+      "extraAttacks": 3,
+      "profBonus": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 2,
+      "extraAttacks": 3,
+      "profBonus": 5,
+      "features": [
+        "Indomável (2 usos)"
+      ]
+    },
+    {
+      "level": 14,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 2,
+      "extraAttacks": 3,
+      "profBonus": 5,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 15,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 2,
+      "extraAttacks": 3,
+      "profBonus": 5,
+      "features": [
+        "Característica do Arquétipo Marcial"
+      ]
+    },
+    {
+      "level": 16,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 1,
+      "indomitable": 2,
+      "extraAttacks": 3,
+      "profBonus": 5,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 2,
+      "indomitable": 3,
+      "extraAttacks": 3,
+      "profBonus": 6,
+      "features": [
+        "Surto de Ação (2 usos)",
+        "Indomável (3 usos)"
+      ]
+    },
+    {
+      "level": 18,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 2,
+      "indomitable": 3,
+      "extraAttacks": 3,
+      "profBonus": 6,
+      "features": [
+        "Característica do Arquétipo Marcial"
+      ]
+    },
+    {
+      "level": 19,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 2,
+      "indomitable": 3,
+      "extraAttacks": 3,
+      "profBonus": 6,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "styleChoices": 1,
+      "secondWind": 1,
+      "actionSurge": 2,
+      "indomitable": 3,
+      "extraAttacks": 4,
+      "profBonus": 6,
+      "features": [
+        "Ataque Extra (4 ataques)"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "fighter-level-1",
+      "level": 1,
+      "name": "Estilo de Luta e Segundo Fôlego",
+      "description": "Escolha um Estilo de Luta, que representa sua especialidade marcial. Segundo Fôlego: no seu turno, pode usar uma ação bônus para recuperar 1d10 + seu nível de Guerreiro em pontos de vida. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Estilo de Luta: escolha permanente; Segundo Fôlego: ação bônus",
+      "healing": "1d10 + nível de Guerreiro",
+      "uses": "1 uso",
+      "recovery": "Descanso curto ou longo"
+    },
+    {
+      "id": "fighter-level-2",
+      "level": 2,
+      "name": "Surto de Ação (1 uso)",
+      "description": "Você pode forçar seus limites por um instante. No seu turno, realiza uma ação adicional além da ação normal e de uma possível ação bônus. Recupera o uso ao terminar um descanso curto ou longo. A ação adicional não concede outra ação bônus nem outra reação.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Sem ação adicional: no seu turno",
+      "uses": "1 uso",
+      "recovery": "Descanso curto ou longo",
+      "notes": "A partir do nível 17, recebe um segundo uso, mas não pode usar dois Surtos de Ação no mesmo turno."
+    },
+    {
+      "id": "fighter-level-3",
+      "level": 3,
+      "name": "Arquétipo Marcial",
+      "description": "Escolha o arquétipo que representa seu treinamento e estilo de combate. Ele concede características nos níveis 3, 7, 10, 15 e 18. O compêndio inclui os dez arquétipos do catálogo original.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha no 3º nível"
+    },
+    {
+      "id": "fighter-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. Um atributo não pode ultrapassar 20 por meio desta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-5",
+      "level": 5,
+      "name": "Ataque Extra (1 ataque adicional)",
+      "description": "Sempre que usar a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "2 ataques ao usar a ação Atacar"
+    },
+    {
+      "id": "fighter-level-6",
+      "level": 6,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O Guerreiro recebe mais aumentos de atributo que a maioria das classes.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-7",
+      "level": 7,
+      "name": "Característica do Arquétipo Marcial",
+      "description": "Seu arquétipo concede uma característica adicional de 7º nível. Cavaleiros Arcanos recebem também progressão de conjuração; outros arquétipos avançam em suas especialidades.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-9",
+      "level": 9,
+      "name": "Indomável (1 uso)",
+      "description": "Quando falhar em um teste de resistência, pode repetir a jogada. Deve usar o novo resultado. Recupera o uso ao terminar um descanso longo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Quando falhar em um teste de resistência",
+      "uses": "1 uso",
+      "recovery": "Descanso longo",
+      "notes": "A característica ganha um segundo uso no nível 13 e um terceiro no nível 17."
+    },
+    {
+      "id": "fighter-level-10",
+      "level": 10,
+      "name": "Característica do Arquétipo Marcial",
+      "description": "Seu arquétipo concede uma característica adicional de 10º nível. O Cavaleiro Arcano recebe Golpe Místico; o Mestre de Batalha melhora seus dados de superioridade; o Campeão recebe outro Estilo de Luta.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-11",
+      "level": 11,
+      "name": "Ataque Extra (2 ataques adicionais)",
+      "description": "Sempre que usar a ação Atacar no seu turno, pode realizar três ataques em vez de um.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "3 ataques ao usar a ação Atacar"
+    },
+    {
+      "id": "fighter-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-13",
+      "level": 13,
+      "name": "Indomável (2 usos)",
+      "description": "Você pode usar Indomável duas vezes entre descansos longos. Deve usar o novo resultado ao repetir um teste de resistência.",
+      "source": "Player's Handbook (2014)",
+      "uses": "2 usos",
+      "recovery": "Descanso longo"
+    },
+    {
+      "id": "fighter-level-14",
+      "level": 14,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-15",
+      "level": 15,
+      "name": "Característica do Arquétipo Marcial",
+      "description": "Seu arquétipo concede uma característica adicional de 15º nível. Por exemplo, o Campeão amplia ainda mais a faixa de acerto crítico e o Samurai ganha Ataque Rápido.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-17",
+      "level": 17,
+      "name": "Surto de Ação (2 usos) e Indomável (3 usos)",
+      "description": "Você passa a ter dois usos de Surto de Ação por descanso curto ou longo, mas só pode usar um por turno. Indomável passa a ter três usos por descanso longo.",
+      "source": "Player's Handbook (2014)",
+      "uses": "Surto de Ação: 2 por descanso curto ou longo; Indomável: 3 por descanso longo",
+      "notes": "Os dois usos de Surto de Ação não podem ser gastos no mesmo turno."
+    },
+    {
+      "id": "fighter-level-18",
+      "level": 18,
+      "name": "Característica do Arquétipo Marcial",
+      "description": "Seu arquétipo concede sua característica de 18º nível. O Cavaleiro Arcano melhora a combinação entre magia e ataques, e vários outros arquétipos recebem seu recurso máximo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "fighter-level-20",
+      "level": 20,
+      "name": "Ataque Extra (3 ataques adicionais)",
+      "description": "Sempre que usar a ação Atacar no seu turno, pode realizar quatro ataques em vez de um.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "4 ataques ao usar a ação Atacar"
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "champion",
+      "name": "Campeão",
+      "source": "Player's Handbook (2014)",
+      "style": "Especialista em excelência física, técnica simples e golpes críticos devastadores.",
+      "features": [
+        {
+          "id": "champion-level-3",
+          "level": 3,
+          "name": "Crítico Aprimorado",
+          "description": "Seus ataques com arma conseguem um acerto crítico com resultado 19 ou 20 no d20.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "bonus": "Acerto crítico com 19–20"
+        },
+        {
+          "id": "champion-level-7",
+          "level": 7,
+          "name": "Atleta Notável",
+          "description": "Escolha entre Atletismo, Acrobacia, Adestrar Animais, Intuição, Intimidação, Percepção ou Sobrevivência. Se não tiver proficiência na perícia escolhida, ganha proficiência nela. Além disso, soma metade do bônus de proficiência (arredondado para cima) a qualquer teste de Força, Destreza ou Constituição que ainda não inclua seu bônus de proficiência. Quando faz salto em distância correndo, a distância que pode cobrir aumenta em metros igual ao seu modificador de Força.",
+          "source": "Player's Handbook (2014)",
+          "bonus": "Meio bônus de proficiência em testes de Força, Destreza ou Constituição sem proficiência; salto em distância correndo + modificador de Força em metros",
+          "notes": "O benefício de meio bônus não se aplica a salvaguardas nem a testes que já incluam proficiência."
+        },
+        {
+          "id": "champion-level-10",
+          "level": 10,
+          "name": "Estilo de Luta Adicional",
+          "description": "Escolha um segundo Estilo de Luta disponível para Guerreiro. Você não pode escolher novamente um estilo que já possua.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Escolha permanente",
+          "notes": "A lista completa de Estilos de Luta aparece na seção geral da classe."
+        },
+        {
+          "id": "champion-level-15",
+          "level": 15,
+          "name": "Crítico Superior",
+          "description": "Seus ataques com arma conseguem um acerto crítico com resultado 18, 19 ou 20 no d20.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "bonus": "Acerto crítico com 18–20"
+        },
+        {
+          "id": "champion-level-18",
+          "level": 18,
+          "name": "Sobrevivente",
+          "description": "No início de cada um dos seus turnos, se tiver pelo menos 1 PV e estiver com metade ou menos dos seus PV máximos, recupera PV iguais a 5 + seu modificador de Constituição.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, início do seu turno",
+          "healing": "5 + modificador de Constituição",
+          "condition": "PV atuais iguais ou inferiores à metade do máximo, mas acima de 0"
+        }
+      ]
+    },
+    {
+      "id": "battle-master",
+      "name": "Mestre de Batalha",
+      "source": "Player's Handbook (2014)",
+      "style": "Tático e versátil, transforma dados de superioridade em manobras que alteram ataques, movimento, defesa e apoio ao grupo.",
+      "features": [
+        {
+          "id": "battle-master-level-3",
+          "level": 3,
+          "name": "Superioridade em Combate, Manobras e Estudante da Guerra",
+          "description": "Você aprende três manobras à sua escolha da lista. Recebe quatro dados de superioridade d8, usados para alimentar as manobras. Recupera todos ao terminar descanso curto ou longo. A CD das salvaguardas de suas manobras é 8 + bônus de proficiência + modificador de Força ou Destreza (à sua escolha). Estudante da Guerra concede proficiência em um tipo de ferramenta de artesão à sua escolha.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Conforme cada manobra; dados gastos conforme o efeito",
+          "uses": "4 dados de superioridade d8",
+          "recovery": "Descanso curto ou longo",
+          "save": "CD 8 + proficiência + Força ou Destreza",
+          "notes": "Aprende mais duas manobras nos níveis 7, 10 e 15. No nível 7, recebe também outra proficiência em ferramenta de artesão."
+        },
+        {
+          "id": "battle-master-level-7",
+          "level": 7,
+          "name": "Conheça seu Inimigo",
+          "description": "Se passar pelo menos 1 minuto observando ou interagindo com uma criatura fora de combate, pode descobrir se ela é superior, igual ou inferior a você em duas características à sua escolha: valor de Força, valor de Destreza, valor de Constituição, CA, PV atuais, total de níveis de classe (se houver) ou níveis de Guerreiro.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Observação ou interação por pelo menos 1 minuto",
+          "notes": "Compara as características em termos relativos: superior, igual ou inferior. Não revela os valores numéricos exatos."
+        },
+        {
+          "id": "battle-master-level-10",
+          "level": 10,
+          "name": "Superioridade Aprimorada",
+          "description": "Seus dados de superioridade passam de d8 para d10.",
+          "source": "Player's Handbook (2014)",
+          "bonus": "Dados de superioridade d10"
+        },
+        {
+          "id": "battle-master-level-15",
+          "level": 15,
+          "name": "Implacável",
+          "description": "Quando rolar iniciativa e não tiver nenhum dado de superioridade restante, recupera um dado de superioridade.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao rolar iniciativa sem dados de superioridade",
+          "recovery": "Recupera 1 dado"
+        },
+        {
+          "id": "battle-master-level-18",
+          "level": 18,
+          "name": "Inimigo Superior",
+          "description": "Seus dados de superioridade passam de d10 para d12.",
+          "source": "Player's Handbook (2014)",
+          "bonus": "Dados de superioridade d12"
+        }
+      ],
+      "maneuvers": [
+        {
+          "id": "maneuver-1",
+          "name": "Ataque do Comandante",
+          "description": "Ao realizar a ação Atacar, pode desistir de um ataque e usar ação bônus para orientar um aliado que possa vê-lo ou ouvi-lo. O aliado usa sua reação para fazer um ataque com arma e soma o dado de superioridade ao dano.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-2",
+          "name": "Ataque Desarmante",
+          "description": "Ao acertar uma criatura com ataque com arma, gasta o dado de superioridade para somá-lo ao dano e força o alvo a fazer salvaguarda de Força. Em falha, deixa cair um objeto que esteja segurando à sua escolha; o objeto cai aos pés dele.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-3",
+          "name": "Ataque Distrativo",
+          "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano. O próximo ataque feito contra o alvo por um aliado diferente de você antes do início do seu próximo turno tem vantagem.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-4",
+          "name": "Movimentação Evasiva",
+          "description": "Ao se mover, gasta o dado de superioridade e soma o resultado à CA até parar de se mover.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-5",
+          "name": "Ataque Fintado",
+          "description": "Como ação bônus, escolhe uma criatura a até 1,5 m e ganha vantagem na próxima jogada de ataque contra ela neste turno. Se acertar, soma o dado de superioridade ao dano.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-6",
+          "name": "Ataque Ameaçador",
+          "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano e força salvaguarda de Sabedoria. Em falha, o alvo fica amedrontado até o fim do seu próximo turno.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-7",
+          "name": "Ataque de Alcance",
+          "description": "Ao fazer ataque corpo a corpo com arma no seu turno, gasta o dado para aumentar seu alcance naquele ataque em 1,5 m. Se acertar, soma o dado de superioridade ao dano.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-8",
+          "name": "Ataque de Manobra",
+          "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado pode usar reação para se mover até metade do deslocamento sem provocar ataques de oportunidade do alvo atingido.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-9",
+          "name": "Ataque Ameaçador (Goading)",
+          "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-10",
+          "name": "Aparar",
+          "description": "Quando outra criatura causa dano a você com ataque corpo a corpo, usa reação e gasta o dado para reduzir o dano em resultado do dado + modificador de Destreza.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-11",
+          "name": "Ataque Preciso",
+          "description": "Quando faz jogada de ataque com arma contra uma criatura, pode gastar o dado e somar seu resultado à jogada de ataque. Pode decidir depois de rolar o d20, mas antes de saber se acertou.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-12",
+          "name": "Ataque Empurrador",
+          "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, empurra o alvo até 4,5 m para longe de você.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-13",
+          "name": "Ataque de Varredura",
+          "description": "Ao acertar uma criatura com ataque corpo a corpo com arma, pode gastar o dado para tentar atingir outra criatura a até 1,5 m do alvo original e dentro do seu alcance. Se o ataque original teria acertado a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade. O dano é do mesmo tipo do ataque original.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-14",
+          "name": "Ataque de Incentivo",
+          "description": "Como ação bônus, gasta o dado e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado recebe pontos de vida temporários iguais ao resultado do dado + modificador de Carisma.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-15",
+          "name": "Ataque de Retaliação",
+          "description": "Quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação para fazer ataque corpo a corpo com arma contra ela. Se acertar, soma o dado de superioridade ao dano.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-16",
+          "name": "Ataque Derrubador",
+          "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, o alvo fica caído. Criaturas Grandes ou menores podem ser derrubadas.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "maneuver-17",
+          "name": "Emboscada",
+          "description": "Quando faz teste de Destreza (Furtividade) ou iniciativa, gasta o dado de superioridade e soma o resultado ao teste.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
+          "id": "maneuver-18",
+          "name": "Troca de Posição",
+          "description": "Como ação bônus, gasta o dado e troca de posição com uma criatura voluntária a até 1,5 m. O resultado do dado é somado à CA de vocês dois até o início do próximo turno.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
+          "id": "maneuver-19",
+          "name": "Presença de Comando",
+          "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
+          "id": "maneuver-20",
+          "name": "Golpe de Agarrão",
+          "description": "Imediatamente após acertar uma criatura com ataque corpo a corpo no seu turno, gasta o dado e tenta agarrar o alvo como ação bônus. Soma o dado ao teste de Força (Atletismo).",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
+          "id": "maneuver-21",
+          "name": "Arremesso Rápido",
+          "description": "Como ação bônus, gasta o dado e faz um ataque à distância com arma que tenha a propriedade arremesso. Se acertar, soma o dado de superioridade ao dano.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        },
+        {
+          "id": "maneuver-22",
+          "name": "Avaliação Tática",
+          "description": "Quando faz teste de Inteligência (Investigação), Inteligência (História) ou Sabedoria (Intuição), gasta o dado e soma o resultado ao teste.",
+          "source": "Tasha's Cauldron of Everything (2020)"
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Manobras iniciais — escolha 3",
+          "options": [
+            {
+              "name": "Ataque do Comandante",
+              "description": "Ao realizar a ação Atacar, pode desistir de um ataque e usar ação bônus para orientar um aliado que possa vê-lo ou ouvi-lo. O aliado usa sua reação para fazer um ataque com arma e soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Desarmante",
+              "description": "Ao acertar uma criatura com ataque com arma, gasta o dado de superioridade para somá-lo ao dano e força o alvo a fazer salvaguarda de Força. Em falha, deixa cair um objeto que esteja segurando à sua escolha; o objeto cai aos pés dele."
+            },
+            {
+              "name": "Ataque Distrativo",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano. O próximo ataque feito contra o alvo por um aliado diferente de você antes do início do seu próximo turno tem vantagem."
+            },
+            {
+              "name": "Movimentação Evasiva",
+              "description": "Ao se mover, gasta o dado de superioridade e soma o resultado à CA até parar de se mover."
+            },
+            {
+              "name": "Ataque Fintado",
+              "description": "Como ação bônus, escolhe uma criatura a até 1,5 m e ganha vantagem na próxima jogada de ataque contra ela neste turno. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Ameaçador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano e força salvaguarda de Sabedoria. Em falha, o alvo fica amedrontado até o fim do seu próximo turno."
+            },
+            {
+              "name": "Ataque de Alcance",
+              "description": "Ao fazer ataque corpo a corpo com arma no seu turno, gasta o dado para aumentar seu alcance naquele ataque em 1,5 m. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque de Manobra",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado pode usar reação para se mover até metade do deslocamento sem provocar ataques de oportunidade do alvo atingido."
+            },
+            {
+              "name": "Ataque Ameaçador (Goading)",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno."
+            },
+            {
+              "name": "Aparar",
+              "description": "Quando outra criatura causa dano a você com ataque corpo a corpo, usa reação e gasta o dado para reduzir o dano em resultado do dado + modificador de Destreza."
+            },
+            {
+              "name": "Ataque Preciso",
+              "description": "Quando faz jogada de ataque com arma contra uma criatura, pode gastar o dado e somar seu resultado à jogada de ataque. Pode decidir depois de rolar o d20, mas antes de saber se acertou."
+            },
+            {
+              "name": "Ataque Empurrador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, empurra o alvo até 4,5 m para longe de você."
+            },
+            {
+              "name": "Ataque de Varredura",
+              "description": "Ao acertar uma criatura com ataque corpo a corpo com arma, pode gastar o dado para tentar atingir outra criatura a até 1,5 m do alvo original e dentro do seu alcance. Se o ataque original teria acertado a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade. O dano é do mesmo tipo do ataque original."
+            },
+            {
+              "name": "Ataque de Incentivo",
+              "description": "Como ação bônus, gasta o dado e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado recebe pontos de vida temporários iguais ao resultado do dado + modificador de Carisma."
+            },
+            {
+              "name": "Ataque de Retaliação",
+              "description": "Quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação para fazer ataque corpo a corpo com arma contra ela. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Derrubador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, o alvo fica caído. Criaturas Grandes ou menores podem ser derrubadas."
+            },
+            {
+              "name": "Emboscada",
+              "description": "Quando faz teste de Destreza (Furtividade) ou iniciativa, gasta o dado de superioridade e soma o resultado ao teste."
+            },
+            {
+              "name": "Troca de Posição",
+              "description": "Como ação bônus, gasta o dado e troca de posição com uma criatura voluntária a até 1,5 m. O resultado do dado é somado à CA de vocês dois até o início do próximo turno."
+            },
+            {
+              "name": "Presença de Comando",
+              "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste."
+            },
+            {
+              "name": "Golpe de Agarrão",
+              "description": "Imediatamente após acertar uma criatura com ataque corpo a corpo no seu turno, gasta o dado e tenta agarrar o alvo como ação bônus. Soma o dado ao teste de Força (Atletismo)."
+            },
+            {
+              "name": "Arremesso Rápido",
+              "description": "Como ação bônus, gasta o dado e faz um ataque à distância com arma que tenha a propriedade arremesso. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Avaliação Tática",
+              "description": "Quando faz teste de Inteligência (Investigação), Inteligência (História) ou Sabedoria (Intuição), gasta o dado e soma o resultado ao teste."
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "title": "Novas manobras — escolha mais 2",
+          "options": [
+            {
+              "name": "Ataque do Comandante",
+              "description": "Ao realizar a ação Atacar, pode desistir de um ataque e usar ação bônus para orientar um aliado que possa vê-lo ou ouvi-lo. O aliado usa sua reação para fazer um ataque com arma e soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Desarmante",
+              "description": "Ao acertar uma criatura com ataque com arma, gasta o dado de superioridade para somá-lo ao dano e força o alvo a fazer salvaguarda de Força. Em falha, deixa cair um objeto que esteja segurando à sua escolha; o objeto cai aos pés dele."
+            },
+            {
+              "name": "Ataque Distrativo",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano. O próximo ataque feito contra o alvo por um aliado diferente de você antes do início do seu próximo turno tem vantagem."
+            },
+            {
+              "name": "Movimentação Evasiva",
+              "description": "Ao se mover, gasta o dado de superioridade e soma o resultado à CA até parar de se mover."
+            },
+            {
+              "name": "Ataque Fintado",
+              "description": "Como ação bônus, escolhe uma criatura a até 1,5 m e ganha vantagem na próxima jogada de ataque contra ela neste turno. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Ameaçador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano e força salvaguarda de Sabedoria. Em falha, o alvo fica amedrontado até o fim do seu próximo turno."
+            },
+            {
+              "name": "Ataque de Alcance",
+              "description": "Ao fazer ataque corpo a corpo com arma no seu turno, gasta o dado para aumentar seu alcance naquele ataque em 1,5 m. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque de Manobra",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado pode usar reação para se mover até metade do deslocamento sem provocar ataques de oportunidade do alvo atingido."
+            },
+            {
+              "name": "Ataque Ameaçador (Goading)",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno."
+            },
+            {
+              "name": "Aparar",
+              "description": "Quando outra criatura causa dano a você com ataque corpo a corpo, usa reação e gasta o dado para reduzir o dano em resultado do dado + modificador de Destreza."
+            },
+            {
+              "name": "Ataque Preciso",
+              "description": "Quando faz jogada de ataque com arma contra uma criatura, pode gastar o dado e somar seu resultado à jogada de ataque. Pode decidir depois de rolar o d20, mas antes de saber se acertou."
+            },
+            {
+              "name": "Ataque Empurrador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, empurra o alvo até 4,5 m para longe de você."
+            },
+            {
+              "name": "Ataque de Varredura",
+              "description": "Ao acertar uma criatura com ataque corpo a corpo com arma, pode gastar o dado para tentar atingir outra criatura a até 1,5 m do alvo original e dentro do seu alcance. Se o ataque original teria acertado a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade. O dano é do mesmo tipo do ataque original."
+            },
+            {
+              "name": "Ataque de Incentivo",
+              "description": "Como ação bônus, gasta o dado e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado recebe pontos de vida temporários iguais ao resultado do dado + modificador de Carisma."
+            },
+            {
+              "name": "Ataque de Retaliação",
+              "description": "Quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação para fazer ataque corpo a corpo com arma contra ela. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Derrubador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, o alvo fica caído. Criaturas Grandes ou menores podem ser derrubadas."
+            },
+            {
+              "name": "Emboscada",
+              "description": "Quando faz teste de Destreza (Furtividade) ou iniciativa, gasta o dado de superioridade e soma o resultado ao teste."
+            },
+            {
+              "name": "Troca de Posição",
+              "description": "Como ação bônus, gasta o dado e troca de posição com uma criatura voluntária a até 1,5 m. O resultado do dado é somado à CA de vocês dois até o início do próximo turno."
+            },
+            {
+              "name": "Presença de Comando",
+              "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste."
+            },
+            {
+              "name": "Golpe de Agarrão",
+              "description": "Imediatamente após acertar uma criatura com ataque corpo a corpo no seu turno, gasta o dado e tenta agarrar o alvo como ação bônus. Soma o dado ao teste de Força (Atletismo)."
+            },
+            {
+              "name": "Arremesso Rápido",
+              "description": "Como ação bônus, gasta o dado e faz um ataque à distância com arma que tenha a propriedade arremesso. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Avaliação Tática",
+              "description": "Quando faz teste de Inteligência (Investigação), Inteligência (História) ou Sabedoria (Intuição), gasta o dado e soma o resultado ao teste."
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "title": "Novas manobras — escolha mais 2",
+          "options": [
+            {
+              "name": "Ataque do Comandante",
+              "description": "Ao realizar a ação Atacar, pode desistir de um ataque e usar ação bônus para orientar um aliado que possa vê-lo ou ouvi-lo. O aliado usa sua reação para fazer um ataque com arma e soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Desarmante",
+              "description": "Ao acertar uma criatura com ataque com arma, gasta o dado de superioridade para somá-lo ao dano e força o alvo a fazer salvaguarda de Força. Em falha, deixa cair um objeto que esteja segurando à sua escolha; o objeto cai aos pés dele."
+            },
+            {
+              "name": "Ataque Distrativo",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano. O próximo ataque feito contra o alvo por um aliado diferente de você antes do início do seu próximo turno tem vantagem."
+            },
+            {
+              "name": "Movimentação Evasiva",
+              "description": "Ao se mover, gasta o dado de superioridade e soma o resultado à CA até parar de se mover."
+            },
+            {
+              "name": "Ataque Fintado",
+              "description": "Como ação bônus, escolhe uma criatura a até 1,5 m e ganha vantagem na próxima jogada de ataque contra ela neste turno. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Ameaçador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano e força salvaguarda de Sabedoria. Em falha, o alvo fica amedrontado até o fim do seu próximo turno."
+            },
+            {
+              "name": "Ataque de Alcance",
+              "description": "Ao fazer ataque corpo a corpo com arma no seu turno, gasta o dado para aumentar seu alcance naquele ataque em 1,5 m. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque de Manobra",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado pode usar reação para se mover até metade do deslocamento sem provocar ataques de oportunidade do alvo atingido."
+            },
+            {
+              "name": "Ataque Ameaçador (Goading)",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno."
+            },
+            {
+              "name": "Aparar",
+              "description": "Quando outra criatura causa dano a você com ataque corpo a corpo, usa reação e gasta o dado para reduzir o dano em resultado do dado + modificador de Destreza."
+            },
+            {
+              "name": "Ataque Preciso",
+              "description": "Quando faz jogada de ataque com arma contra uma criatura, pode gastar o dado e somar seu resultado à jogada de ataque. Pode decidir depois de rolar o d20, mas antes de saber se acertou."
+            },
+            {
+              "name": "Ataque Empurrador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, empurra o alvo até 4,5 m para longe de você."
+            },
+            {
+              "name": "Ataque de Varredura",
+              "description": "Ao acertar uma criatura com ataque corpo a corpo com arma, pode gastar o dado para tentar atingir outra criatura a até 1,5 m do alvo original e dentro do seu alcance. Se o ataque original teria acertado a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade. O dano é do mesmo tipo do ataque original."
+            },
+            {
+              "name": "Ataque de Incentivo",
+              "description": "Como ação bônus, gasta o dado e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado recebe pontos de vida temporários iguais ao resultado do dado + modificador de Carisma."
+            },
+            {
+              "name": "Ataque de Retaliação",
+              "description": "Quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação para fazer ataque corpo a corpo com arma contra ela. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Derrubador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, o alvo fica caído. Criaturas Grandes ou menores podem ser derrubadas."
+            },
+            {
+              "name": "Emboscada",
+              "description": "Quando faz teste de Destreza (Furtividade) ou iniciativa, gasta o dado de superioridade e soma o resultado ao teste."
+            },
+            {
+              "name": "Troca de Posição",
+              "description": "Como ação bônus, gasta o dado e troca de posição com uma criatura voluntária a até 1,5 m. O resultado do dado é somado à CA de vocês dois até o início do próximo turno."
+            },
+            {
+              "name": "Presença de Comando",
+              "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste."
+            },
+            {
+              "name": "Golpe de Agarrão",
+              "description": "Imediatamente após acertar uma criatura com ataque corpo a corpo no seu turno, gasta o dado e tenta agarrar o alvo como ação bônus. Soma o dado ao teste de Força (Atletismo)."
+            },
+            {
+              "name": "Arremesso Rápido",
+              "description": "Como ação bônus, gasta o dado e faz um ataque à distância com arma que tenha a propriedade arremesso. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Avaliação Tática",
+              "description": "Quando faz teste de Inteligência (Investigação), Inteligência (História) ou Sabedoria (Intuição), gasta o dado e soma o resultado ao teste."
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "title": "Novas manobras — escolha mais 2",
+          "options": [
+            {
+              "name": "Ataque do Comandante",
+              "description": "Ao realizar a ação Atacar, pode desistir de um ataque e usar ação bônus para orientar um aliado que possa vê-lo ou ouvi-lo. O aliado usa sua reação para fazer um ataque com arma e soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Desarmante",
+              "description": "Ao acertar uma criatura com ataque com arma, gasta o dado de superioridade para somá-lo ao dano e força o alvo a fazer salvaguarda de Força. Em falha, deixa cair um objeto que esteja segurando à sua escolha; o objeto cai aos pés dele."
+            },
+            {
+              "name": "Ataque Distrativo",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano. O próximo ataque feito contra o alvo por um aliado diferente de você antes do início do seu próximo turno tem vantagem."
+            },
+            {
+              "name": "Movimentação Evasiva",
+              "description": "Ao se mover, gasta o dado de superioridade e soma o resultado à CA até parar de se mover."
+            },
+            {
+              "name": "Ataque Fintado",
+              "description": "Como ação bônus, escolhe uma criatura a até 1,5 m e ganha vantagem na próxima jogada de ataque contra ela neste turno. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Ameaçador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado de superioridade ao dano e força salvaguarda de Sabedoria. Em falha, o alvo fica amedrontado até o fim do seu próximo turno."
+            },
+            {
+              "name": "Ataque de Alcance",
+              "description": "Ao fazer ataque corpo a corpo com arma no seu turno, gasta o dado para aumentar seu alcance naquele ataque em 1,5 m. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque de Manobra",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado pode usar reação para se mover até metade do deslocamento sem provocar ataques de oportunidade do alvo atingido."
+            },
+            {
+              "name": "Ataque Ameaçador (Goading)",
+              "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno."
+            },
+            {
+              "name": "Aparar",
+              "description": "Quando outra criatura causa dano a você com ataque corpo a corpo, usa reação e gasta o dado para reduzir o dano em resultado do dado + modificador de Destreza."
+            },
+            {
+              "name": "Ataque Preciso",
+              "description": "Quando faz jogada de ataque com arma contra uma criatura, pode gastar o dado e somar seu resultado à jogada de ataque. Pode decidir depois de rolar o d20, mas antes de saber se acertou."
+            },
+            {
+              "name": "Ataque Empurrador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, empurra o alvo até 4,5 m para longe de você."
+            },
+            {
+              "name": "Ataque de Varredura",
+              "description": "Ao acertar uma criatura com ataque corpo a corpo com arma, pode gastar o dado para tentar atingir outra criatura a até 1,5 m do alvo original e dentro do seu alcance. Se o ataque original teria acertado a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade. O dano é do mesmo tipo do ataque original."
+            },
+            {
+              "name": "Ataque de Incentivo",
+              "description": "Como ação bônus, gasta o dado e escolhe um aliado que possa vê-lo ou ouvi-lo. O aliado recebe pontos de vida temporários iguais ao resultado do dado + modificador de Carisma."
+            },
+            {
+              "name": "Ataque de Retaliação",
+              "description": "Quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação para fazer ataque corpo a corpo com arma contra ela. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Ataque Derrubador",
+              "description": "Ao acertar uma criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Força. Em falha, o alvo fica caído. Criaturas Grandes ou menores podem ser derrubadas."
+            },
+            {
+              "name": "Emboscada",
+              "description": "Quando faz teste de Destreza (Furtividade) ou iniciativa, gasta o dado de superioridade e soma o resultado ao teste."
+            },
+            {
+              "name": "Troca de Posição",
+              "description": "Como ação bônus, gasta o dado e troca de posição com uma criatura voluntária a até 1,5 m. O resultado do dado é somado à CA de vocês dois até o início do próximo turno."
+            },
+            {
+              "name": "Presença de Comando",
+              "description": "Quando faz teste de Carisma (Intimidação), Carisma (Atuação) ou Carisma (Persuasão), gasta o dado e soma o resultado ao teste."
+            },
+            {
+              "name": "Golpe de Agarrão",
+              "description": "Imediatamente após acertar uma criatura com ataque corpo a corpo no seu turno, gasta o dado e tenta agarrar o alvo como ação bônus. Soma o dado ao teste de Força (Atletismo)."
+            },
+            {
+              "name": "Arremesso Rápido",
+              "description": "Como ação bônus, gasta o dado e faz um ataque à distância com arma que tenha a propriedade arremesso. Se acertar, soma o dado de superioridade ao dano."
+            },
+            {
+              "name": "Avaliação Tática",
+              "description": "Quando faz teste de Inteligência (Investigação), Inteligência (História) ou Sabedoria (Intuição), gasta o dado e soma o resultado ao teste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eldritch-knight",
+      "name": "Cavaleiro Arcano",
+      "source": "Player's Handbook (2014)",
+      "style": "Une treinamento marcial à magia arcana, conjurando magias de mago enquanto luta com armas e armadura.",
+      "features": [
+        {
+          "id": "eldritch-knight-level-3",
+          "level": 3,
+          "name": "Conjuração e Vínculo com Arma",
+          "description": "Aprende dois truques da lista de mago e três magias de 1º círculo, duas das quais devem ser de Abjuração ou Evocação. A terceira pode ser de qualquer escola. Inteligência é seu atributo de conjuração. Ao subir de nível nesta classe, aprende uma magia adicional de mago, em geral de Abjuração ou Evocação; nos níveis 8, 14 e 20, pode escolher uma magia de qualquer escola. Pode substituir uma magia conhecida ao subir de nível, respeitando as regras do arquétipo. Vínculo com Arma: realiza um ritual de 1 hora com uma arma para vinculá-la; pode manter vínculo com até duas armas. Não pode ser desarmado delas, a menos que esteja incapacitado, e pode invocar uma delas para sua mão vazia como ação bônus, desde que esteja no mesmo plano de existência.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Truques e magias conforme suas conjurações; vínculo ritual de 1 hora",
+          "uses": "Espaços conforme a tabela do Cavaleiro Arcano",
+          "recovery": "Descanso longo para recuperar espaços de magia",
+          "notes": "A progressão de espaços é de conjurador de 1/3. O vínculo não exige concentração e não torna a arma mágica por si só."
+        },
+        {
+          "id": "eldritch-knight-level-7",
+          "level": 7,
+          "name": "Magia de Guerra",
+          "description": "Quando usa sua ação para conjurar um truque, pode fazer um ataque com arma como ação bônus.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação para conjurar truque e ação bônus para atacar",
+          "notes": "O ataque adicional é uma ação bônus e não é concedido ao conjurar uma magia de 1º círculo ou superior."
+        },
+        {
+          "id": "eldritch-knight-level-10",
+          "level": 10,
+          "name": "Golpe Místico",
+          "description": "Quando acerta uma criatura com um ataque com arma, ela tem desvantagem no próximo teste de resistência que fizer contra uma magia conjurada por você antes do fim do seu próximo turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao acertar criatura com ataque com arma",
+          "duration": "Até o fim do seu próximo turno",
+          "bonus": "Desvantagem na próxima salvaguarda contra magia sua"
+        },
+        {
+          "id": "eldritch-knight-level-15",
+          "level": 15,
+          "name": "Carga Arcana",
+          "description": "Quando usa Surto de Ação, pode se teleportar até 9 m para um espaço desocupado que possa ver. Pode fazer esse teleporte antes ou depois da ação adicional.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao usar Surto de Ação",
+          "range": "9 m",
+          "notes": "O teleporte é parte do mesmo uso de Surto de Ação."
+        },
+        {
+          "id": "eldritch-knight-level-18",
+          "level": 18,
+          "name": "Golpe Arcano Aprimorado",
+          "description": "Quando usa sua ação para conjurar uma magia, pode fazer um ataque com arma como ação bônus.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação para conjurar magia e ação bônus para atacar",
+          "notes": "A partir daqui, a ação bônus pode ser usada após conjurar magia, não apenas truque."
+        }
+      ],
+      "spellcasting": {
+        "ability": "Inteligência",
+        "abilityLabel": "Inteligência",
+        "recovery": "long",
+        "description": "Você aprende magia de mago com foco em Abjuração e Evocação. No 3º nível, conhece dois truques e três magias de 1º círculo. Duas das três magias iniciais devem pertencer às escolas de Abjuração ou Evocação; a terceira pode ser de qualquer escola. A cada novo nível de Guerreiro, aprende mais uma magia, respeitando as restrições de escola; nos níveis 8, 14 e 20 pode escolher magia de qualquer escola. Pode substituir uma magia conhecida por outra válida ao subir de nível.",
+        "rules": "CD para resistir às suas magias = 8 + bônus de proficiência + modificador de Inteligência. Ataque mágico = bônus de proficiência + modificador de Inteligência. Recupera todos os espaços ao terminar descanso longo. Usa a tabela de espaços abaixo; é um conjurador de um terço.",
+        "cantripsByLevel": {
+          "1": 0,
+          "2": 0,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 3,
+          "11": 3,
+          "12": 3,
+          "13": 3,
+          "14": 3,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "18": 3,
+          "19": 3,
+          "20": 3
+        },
+        "spellsKnownByLevel": {
+          "3": 3,
+          "4": 4,
+          "5": 4,
+          "6": 4,
+          "7": 5,
+          "8": 6,
+          "9": 6,
+          "10": 7,
+          "11": 8,
+          "12": 8,
+          "13": 9,
+          "14": 10,
+          "15": 10,
+          "16": 11,
+          "17": 11,
+          "18": 11,
+          "19": 12,
+          "20": 13
+        },
+        "slotsByCharacterLevel": {
+          "1": {},
+          "2": {},
+          "3": {
+            "1": 2
+          },
+          "4": {
+            "1": 3
+          },
+          "5": {
+            "1": 3
+          },
+          "6": {
+            "1": 3
+          },
+          "7": {
+            "1": 4,
+            "2": 2
+          },
+          "8": {
+            "1": 4,
+            "2": 2
+          },
+          "9": {
+            "1": 4,
+            "2": 2
+          },
+          "10": {
+            "1": 4,
+            "2": 3
+          },
+          "11": {
+            "1": 4,
+            "2": 3
+          },
+          "12": {
+            "1": 4,
+            "2": 3
+          },
+          "13": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "14": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "15": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          },
+          "16": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "17": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "18": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          },
+          "19": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          },
+          "20": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "arcane-archer",
+      "name": "Arqueiro Arcano",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Um arqueiro que combina técnica precisa com flechas imbuídas de efeitos mágicos.",
+      "features": [
+        {
+          "id": "arcane-archer-supp-01",
+          "level": 3,
+          "name": "Conhecimento do Arqueiro Arcano",
+          "description": "Ganha proficiência em uma das seguintes perícias à sua escolha: Arcanismo ou Natureza. Se já tiver proficiência nas duas, escolhe outra perícia à sua escolha.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "A escolha é feita ao selecionar o arquétipo."
+        },
+        {
+          "id": "arcane-archer-supp-02",
+          "level": 3,
+          "name": "Disparo Arcano",
+          "description": "Aprende duas opções de Disparo Arcano à sua escolha. Uma vez por turno, quando acerta uma criatura com ataque à distância usando arco curto ou arco longo, pode aplicar uma opção conhecida. Tem dois usos, recuperados após descanso curto ou longo; no nível 15, passa a ter três usos. Se uma opção exigir salvaguarda, a CD é 8 + bônus de proficiência + modificador de Inteligência. Aprende mais uma opção nos níveis 7, 10, 15 e 18; sempre que aprende uma nova, pode substituir uma já conhecida.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao acertar ataque à distância com arco curto ou longo; uma vez por turno",
+          "uses": "2 usos; 3 a partir do nível 15",
+          "recovery": "Descanso curto ou longo",
+          "save": "CD 8 + proficiência + Inteligência",
+          "notes": "As oito opções estão descritas na seção Disparos Arcanos. Em nível 18, várias opções causam dano adicional maior."
+        },
+        {
+          "id": "arcane-archer-supp-03",
+          "level": 7,
+          "name": "Flecha Mágica",
+          "description": "Quando dispara uma flecha não mágica com arco curto ou longo, ela se torna mágica para superar resistência e imunidade a ataques e dano não mágicos.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "Aplica-se às flechas não mágicas disparadas pelos seus arcos curtos e longos."
+        },
+        {
+          "id": "arcane-archer-supp-04",
+          "level": 7,
+          "name": "Disparo Curvado",
+          "description": "Quando faz uma jogada de ataque com uma flecha mágica e erra, pode usar ação bônus para repetir o ataque contra um alvo diferente que esteja a até 18 m do alvo original.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus após errar um ataque com flecha mágica",
+          "range": "Novo alvo a até 18 m do alvo original",
+          "notes": "A nova jogada deve ter como alvo uma criatura diferente."
+        },
+        {
+          "id": "arcane-archer-shot-choice-10",
+          "level": 10,
+          "name": "Nova Opção de Disparo Arcano",
+          "description": "Aprende uma quarta opção de Disparo Arcano. Escolha uma opção que ainda não conheça; também pode substituir uma das opções conhecidas por outra.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao alcançar o nível 10",
+          "uses": "4 opções conhecidas"
+        },
+        {
+          "id": "arcane-archer-supp-05",
+          "level": 15,
+          "name": "Disparo Sempre Pronto",
+          "description": "Quando rola iniciativa e não tem nenhum uso de Disparo Arcano restante, recupera um uso.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao rolar iniciativa sem usos restantes",
+          "recovery": "Recupera 1 uso"
+        },
+        {
+          "id": "arcane-archer-supp-06",
+          "level": 18,
+          "name": "Disparo Arcano Aprimorado",
+          "description": "Os danos adicionais de 2d6 de Banimento, Flecha Enfraquecedora, Flecha Agarradora, Flecha Explosiva e Flecha Sombria aumentam para 4d6. O dano adicional de Flecha Perfurante e Flecha Buscadora aumenta de 1d6 para 2d6.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "bonus": "Aprimora os dados de dano de várias opções de Disparo Arcano",
+          "notes": "O dano extra de Banimento também passa a 2d6 de força."
+        }
+      ],
+      "arcaneShots": [
+        {
+          "name": "Banimento",
+          "description": "Após acertar uma criatura com a flecha, o alvo faz salvaguarda de Carisma. Em falha, é banido para o Reino das Fadas, fica incapacitado e com deslocamento 0 até o fim do seu próximo turno; então retorna ao espaço de onde saiu ou ao espaço desocupado mais próximo. No nível 18, sofre também 2d6 de dano de força."
+        },
+        {
+          "name": "Flecha Encantadora",
+          "description": "Após acertar, causa 2d6 de dano psíquico adicional. O alvo faz salvaguarda de Sabedoria; em falha, fica enfeitiçado por você ou por outra criatura à sua escolha a até 9 m de você, até o início do seu próximo turno. No nível 18, o dano adicional aumenta para 4d6."
+        },
+        {
+          "name": "Flecha Explosiva",
+          "description": "Após acertar, a flecha explode. O alvo e cada criatura a até 3 m dele sofrem 2d6 de dano de força. No nível 18, o dano aumenta para 4d6."
+        },
+        {
+          "name": "Flecha Enfraquecedora",
+          "description": "Após acertar, causa 2d6 de dano necrótico adicional. O alvo faz salvaguarda de Constituição; em falha, o dano causado pelos ataques com arma dele é reduzido à metade até o início do seu próximo turno. No nível 18, o dano adicional aumenta para 4d6."
+        },
+        {
+          "name": "Flecha Agarradora",
+          "description": "Após acertar, causa 2d6 de dano venenoso adicional e envolve o alvo em vinhas mágicas. O deslocamento do alvo é reduzido em 3 m. Na primeira vez em cada turno que ele se mover pelo menos 30 cm sem se teleportar, sofre 2d6 de dano cortante. O alvo ou uma criatura a até 1,5 m dele pode usar ação e passar em teste de Força (Atletismo) contra sua CD de Disparo Arcano para remover as vinhas. No nível 18, os dois danos aumentam para 4d6."
+        },
+        {
+          "name": "Flecha Perfurante",
+          "description": "Não faz jogada de ataque. Dispara em uma linha de 9 m de comprimento e 30 cm de largura, atravessando objetos e ignorando cobertura. Cada criatura na linha faz salvaguarda de Destreza. Em falha, sofre dano como se tivesse sido atingida pela flecha mais 1d6 perfurante; em sucesso, metade desse dano. No nível 18, o dano perfurante adicional aumenta para 2d6."
+        },
+        {
+          "name": "Flecha Buscadora",
+          "description": "Não faz jogada de ataque. Escolha uma criatura que tenha visto no último minuto. Se estiver dentro do alcance longo do arco e houver caminho para a flecha, o alvo faz salvaguarda de Destreza. Em falha, sofre dano como se tivesse sido atingido pela flecha mais 1d6 de força e você descobre sua localização atual; em sucesso, sofre metade e você não descobre sua localização. No nível 18, o dano adicional aumenta para 2d6."
+        },
+        {
+          "name": "Flecha Sombria",
+          "description": "Após acertar, causa 2d6 de dano psíquico adicional. O alvo faz salvaguarda de Sabedoria; em falha, não consegue enxergar nada a mais de 1,5 m até o início do seu próximo turno. No nível 18, o dano adicional aumenta para 4d6."
+        }
+      ]
+    },
+    {
+      "id": "cavalier",
+      "name": "Cavaleiro",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Combatente montado e protetor de aliados, especializado em marcar adversários e controlar o espaço ao redor.",
+      "features": [
+        {
+          "id": "cavalier-supp-01",
+          "level": 3,
+          "name": "Proficiência Adicional e Nascido na Sela",
+          "description": "Escolha proficiência em Adestrar Animais, História, Intuição, Atuação ou Persuasão, ou aprenda um idioma. Nascido na Sela: tem vantagem em salvaguardas para evitar cair da montaria. Se cair e descer no máximo 3 m, pode aterrissar de pé, se não estiver incapacitado. Montar ou desmontar uma criatura custa apenas 1,5 m de deslocamento.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "A redução do custo para montar/desmontar não exige teste."
+        },
+        {
+          "id": "cavalier-supp-02",
+          "level": 3,
+          "name": "Marca Inabalável",
+          "description": "Quando acerta uma criatura com ataque corpo a corpo com arma, pode marcá-la até o fim do seu próximo turno. Enquanto estiver a até 1,5 m de você, a criatura tem desvantagem em ataques que não tenham você como alvo. Se causar dano a outra criatura, pode fazer contra ela um ataque corpo a corpo especial como ação bônus no seu próximo turno, com vantagem; se acertar, soma dano adicional igual à metade do seu nível de Guerreiro. Pode realizar esse ataque especial um número de vezes igual ao modificador de Força (mínimo 1) por descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao acertar ataque corpo a corpo com arma; ataque especial como ação bônus posterior",
+          "range": "1,5 m para impor desvantagem",
+          "uses": "Modificador de Força (mínimo 1) ataques especiais por descanso longo",
+          "recovery": "Descanso longo",
+          "damage": "Metade do nível de Guerreiro como dano adicional no ataque especial"
+        },
+        {
+          "id": "cavalier-supp-03",
+          "level": 7,
+          "name": "Manobra de Proteção",
+          "description": "Quando você ou uma criatura que possa ver a até 1,5 m é atingida por um ataque, pode usar sua reação se estiver empunhando uma arma corpo a corpo ou escudo. Role 1d8 e some o resultado à CA do alvo contra aquele ataque. Se o ataque ainda acertar, o alvo tem resistência ao dano desse ataque. Usos por descanso longo iguais ao modificador de Constituição (mínimo 1).",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando você ou aliado próximo é atingido",
+          "range": "1,5 m",
+          "bonus": "+1d8 à CA contra o ataque; se ainda acertar, resistência ao dano",
+          "uses": "Modificador de Constituição (mínimo 1)",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "cavalier-supp-04",
+          "level": 10,
+          "name": "Manter a Linha",
+          "description": "Criaturas provocam ataque de oportunidade de você quando se movem 1,5 m ou mais enquanto estiverem dentro do seu alcance. Se acertar uma criatura com esse ataque de oportunidade, o deslocamento dela torna-se 0 até o fim do turno atual.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva; ao provocar movimento dentro do seu alcance",
+          "notes": "O efeito de reduzir o deslocamento depende de acertar o ataque de oportunidade."
+        },
+        {
+          "id": "cavalier-supp-05",
+          "level": 15,
+          "name": "Investida Feroz",
+          "description": "Se mover pelo menos 3 m em linha reta imediatamente antes de acertar uma criatura com ataque, o alvo deve passar em salvaguarda de Força contra CD 8 + bônus de proficiência + modificador de Força ou ficará caído. Pode usar este efeito uma vez em cada um dos seus turnos.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Uma vez por turno, após deslocamento em linha reta",
+          "save": "Força contra CD 8 + proficiência + Força",
+          "condition": "Caído"
+        },
+        {
+          "id": "cavalier-supp-06",
+          "level": 18,
+          "name": "Defensor Vigilante",
+          "description": "Durante combate, recebe uma reação especial que pode usar uma vez no turno de cada outra criatura, mas não no seu próprio turno. Essa reação especial só pode ser usada para realizar um ataque de oportunidade e não pode ser usada no mesmo turno em que você usar sua reação normal.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação especial no turno de cada outra criatura",
+          "notes": "Não substitui a reação normal; não pode usar as duas no mesmo turno de outra criatura."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Proficiência adicional — escolha uma",
+          "options": [
+            {
+              "name": "Adestrar Animais",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            },
+            {
+              "name": "História",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            },
+            {
+              "name": "Intuição",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            },
+            {
+              "name": "Atuação",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            },
+            {
+              "name": "Persuasão",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            },
+            {
+              "name": "Um idioma à sua escolha",
+              "description": "Escolha esta proficiência ou idioma ao selecionar o Cavaleiro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samurai",
+      "name": "Samurai",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Guerreiro de espírito inquebrantável, combinando disciplina, foco ofensivo e presença social.",
+      "features": [
+        {
+          "id": "samurai-supp-01",
+          "level": 3,
+          "name": "Proficiência Adicional",
+          "description": "Escolha proficiência em uma destas perícias: História, Intuição, Atuação ou Persuasão; ou aprenda um idioma à sua escolha.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "A escolha é feita ao selecionar o arquétipo."
+        },
+        {
+          "id": "samurai-supp-02",
+          "level": 3,
+          "name": "Espírito de Luta",
+          "description": "Como ação bônus, ganha vantagem em todas as jogadas de ataque com arma até o fim do turno atual e recebe pontos de vida temporários: 5 no nível 3, 10 no nível 10 e 15 no nível 15. Possui três usos por descanso curto ou longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "3 usos",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Vantagem até o fim do turno atual",
+          "temporaryHP": "5; 10 a partir do nível 10; 15 a partir do nível 15"
+        },
+        {
+          "id": "samurai-supp-03",
+          "level": 7,
+          "name": "Cortesão Elegante",
+          "description": "Soma seu modificador de Sabedoria a testes de Carisma (Persuasão). Também ganha proficiência em salvaguardas de Sabedoria. Se já tiver essa proficiência, escolhe proficiência em salvaguardas de Inteligência ou Carisma.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "bonus": "Modificador de Sabedoria em testes de Persuasão",
+          "notes": "A proficiência de salvaguarda alternativa só é escolhida se já tiver proficiência em Sabedoria."
+        },
+        {
+          "id": "samurai-supp-04",
+          "level": 10,
+          "name": "Espírito Incansável",
+          "description": "Quando rola iniciativa e não tem nenhum uso de Espírito de Luta restante, recupera um uso.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao rolar iniciativa sem usos restantes",
+          "recovery": "Recupera 1 uso"
+        },
+        {
+          "id": "samurai-supp-05",
+          "level": 15,
+          "name": "Ataque Rápido",
+          "description": "Uma vez por turno, quando usa a ação Atacar e tem vantagem em uma jogada de ataque com arma contra um alvo, pode abrir mão da vantagem nessa jogada para fazer um ataque adicional com arma contra o mesmo alvo como parte da mesma ação.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Uma vez por turno, durante a ação Atacar",
+          "notes": "A jogada escolhida é feita sem vantagem; o ataque adicional é contra o mesmo alvo."
+        },
+        {
+          "id": "samurai-supp-06",
+          "level": 18,
+          "name": "Força Antes da Morte",
+          "description": "Quando um dano reduzir seus PV a 0 sem matá-lo instantaneamente, pode usar sua reação para adiar a inconsciência e realizar imediatamente um turno adicional, interrompendo o turno atual. Ao fim desse turno extra, se ainda estiver com 0 PV, fica inconsciente. Os efeitos de dano e salvaguardas contra a morte continuam valendo durante o turno adicional. Uma vez usada, recupera após descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando dano o reduzir a 0 PV sem morte instantânea",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "notes": "Você ainda pode morrer durante o turno extra se acumular três falhas em salvaguardas contra a morte."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Proficiência adicional — escolha uma",
+          "options": [
+            {
+              "name": "História",
+              "description": "Escolha esta perícia ou idioma ao selecionar o Samurai."
+            },
+            {
+              "name": "Intuição",
+              "description": "Escolha esta perícia ou idioma ao selecionar o Samurai."
+            },
+            {
+              "name": "Atuação",
+              "description": "Escolha esta perícia ou idioma ao selecionar o Samurai."
+            },
+            {
+              "name": "Persuasão",
+              "description": "Escolha esta perícia ou idioma ao selecionar o Samurai."
+            },
+            {
+              "name": "Um idioma à sua escolha",
+              "description": "Escolha esta perícia ou idioma ao selecionar o Samurai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psi-warrior",
+      "name": "Guerreiro Psiônico",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Usa energia psíquica para proteger aliados, reforçar golpes e mover criaturas e objetos pela telecinese.",
+      "features": [
+        {
+          "id": "psi-warrior-supp-01",
+          "level": 3,
+          "name": "Poder Psiônico",
+          "description": "Recebe dados de Energia Psiônica d6 em quantidade igual a duas vezes seu bônus de proficiência. Recupera todos ao terminar descanso longo; também pode recuperar um dado gasto como ação bônus uma vez por descanso curto ou longo. Campo Protetor: como reação, quando você ou criatura a até 9 m sofre dano, gasta um dado e reduz o dano pelo resultado + modificador de Inteligência (mínimo 1). Golpe Psiônico: uma vez por turno, imediatamente após acertar criatura a até 9 m com ataque, pode gastar dado para causar dano de força adicional igual ao resultado + Inteligência. Movimento Telecinético: como ação, move objeto solto Grande ou menor ou criatura voluntária a até 9 m para espaço desocupado visível; criatura involuntária faz salvaguarda de Força contra CD 8 + proficiência + Inteligência. Pode usar essa movimentação uma vez por descanso curto ou longo sem gastar dado.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Campo Protetor: reação; Golpe Psiônico: após acertar; Movimento Telecinético: ação",
+          "range": "9 m",
+          "uses": "2 dados por bônus de proficiência; dado d6",
+          "recovery": "Todos em descanso longo; recupera 1 como ação bônus uma vez por descanso curto ou longo",
+          "save": "Força contra CD 8 + proficiência + Inteligência",
+          "damage": "Golpe Psiônico: dado + modificador de Inteligência de dano de força",
+          "notes": "O tamanho dos dados aumenta para d8 no nível 5, d10 no 11 e d12 no 17."
+        },
+        {
+          "id": "psi-warrior-supp-02",
+          "level": 7,
+          "name": "Adepto Telecinético",
+          "description": "Aprende a mover a si mesmo e a resistir a ameaças. Salto Psiônico: como ação bônus, ganha deslocamento de voo igual ao dobro do deslocamento de caminhada até o fim do turno. Pode gastar um dado psiônico para usar; se não tiver dados, pode usar uma vez por descanso longo sem gastá-lo. Investida Telecinética: quando causa dano com Golpe Psiônico, pode forçar o alvo a fazer salvaguarda de Força; em falha, fica caído ou é movido horizontalmente até 3 m.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Salto Psiônico: ação bônus; Investida: após Golpe Psiônico",
+          "uses": "Salto gasta 1 dado ou 1 uso gratuito por descanso longo",
+          "recovery": "Uso gratuito recupera em descanso longo",
+          "save": "Força contra CD 8 + proficiência + Inteligência",
+          "range": "Movimento forçado até 3 m"
+        },
+        {
+          "id": "psi-warrior-supp-03",
+          "level": 10,
+          "name": "Mente Protegida",
+          "description": "Você recebe resistência a dano psíquico. Além disso, se começar seu turno enfeitiçado ou amedrontado, pode gastar um dado de Energia Psiônica para encerrar cada uma dessas condições em si mesmo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva; no início do turno para encerrar condição",
+          "resistance": "Dano psíquico",
+          "uses": "Gasta 1 dado psiônico para encerrar enfeitiçado e/ou amedrontado"
+        },
+        {
+          "id": "psi-warrior-supp-04",
+          "level": 15,
+          "name": "Baluarte de Força",
+          "description": "Como ação bônus, escolha criaturas voluntárias que possa ver a até 9 m, em quantidade máxima igual ao seu bônus de proficiência. Cada criatura escolhida, incluindo você, recebe meia cobertura por 1 minuto ou até você ficar incapacitado. Pode usar esta característica uma vez por descanso longo sem gastar dado; depois disso, cada uso exige gastar um dado psiônico.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "range": "9 m",
+          "uses": "1 uso gratuito por descanso longo; usos adicionais gastam dados psiônicos",
+          "duration": "1 minuto",
+          "bonus": "Meia cobertura para até bônus de proficiência criaturas"
+        },
+        {
+          "id": "psi-warrior-supp-05",
+          "level": 18,
+          "name": "Mestre Telecinético",
+          "description": "Aprende a magia Telecinese. Inteligência é seu atributo de conjuração. Pode conjurá-la sem componentes e, uma vez por descanso longo, sem gastar espaço de magia. Quando conjura Telecinese — inclusive por esse uso gratuito — pode fazer um ataque com arma como ação bônus em cada um dos seus turnos enquanto mantiver concentração na magia.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Conjuração de Telecinese; ataque adicional como ação bônus em turnos com concentração",
+          "uses": "1 conjuração sem espaço por descanso longo",
+          "recovery": "Descanso longo para conjuração gratuita",
+          "notes": "O espaço de magia não é consumido quando usa a conjuração gratuita. A magia normalmente exige concentração."
+        }
+      ]
+    },
+    {
+      "id": "rune-knight",
+      "name": "Cavaleiro Rúnico",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Inscreve runas de gigantes em seu equipamento e canaliza a força ancestral dos gigantes para crescer e proteger aliados.",
+      "features": [
+        {
+          "id": "rune-knight-supp-01",
+          "level": 3,
+          "name": "Proficiências Adicionais",
+          "description": "Aprende a falar, ler e escrever em Gigante. Também ganha proficiência com ferramentas de ferreiro.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "rune-knight-supp-02",
+          "level": 3,
+          "name": "Entalhador de Runas",
+          "description": "Aprende a inscrever duas runas entre as disponíveis. Pode inscrever cada runa em um objeto que esteja carregando ou vestindo. Cada runa concede um benefício passivo e uma habilidade ativável. Para ativar uma runa, usa a ação bônus, salvo indicação diferente. As habilidades ativadas têm seus próprios limites e recuperações; as salvaguardas usam CD 8 + bônus de proficiência + Constituição. Aprende uma runa adicional nos níveis 7, 10 e 15; ao subir um nível de Guerreiro, pode substituir uma runa conhecida por outra.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Inscrição permanente; ativação conforme a runa",
+          "uses": "2 runas no nível 3; 3 no 7; 4 no 10; 5 no 15",
+          "save": "CD 8 + proficiência + Constituição",
+          "notes": "As seis runas estão detalhadas na seção de Runas. A maioria das ativações recupera em descanso curto ou longo."
+        },
+        {
+          "id": "rune-knight-supp-03",
+          "level": 3,
+          "name": "Poder do Gigante",
+          "description": "Como ação bônus, transforma-se por 1 minuto. Se for menor que Grande, torna-se Grande, desde que haja espaço. Tem vantagem em testes e salvaguardas de Força. Uma vez em cada um dos seus turnos, ao acertar criatura com ataque usando arma ou ataque desarmado, causa 1d6 de dano adicional. Pode usar um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "damage": "+1d6 uma vez por turno",
+          "notes": "O dano adicional aumenta para d8 no nível 10 e d10 no nível 18."
+        },
+        {
+          "id": "rune-knight-supp-04",
+          "level": 7,
+          "name": "Escudo Rúnico",
+          "description": "Quando outra criatura que você possa ver é atingida por uma jogada de ataque, pode usar sua reação para forçar o atacante a repetir a jogada contra o mesmo alvo. O atacante deve usar o novo resultado. Pode usar um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação quando criatura visível é atingida por ataque",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "O alvo do ataque permanece o mesmo; apenas a jogada é repetida."
+        },
+        {
+          "id": "rune-knight-supp-05",
+          "level": 10,
+          "name": "Grande Estatura",
+          "description": "Aprende a ampliar sua forma. Quando usa Poder do Gigante, pode aumentar seu tamanho em uma categoria adicional, até Enorme, se houver espaço. Enquanto estiver Grande ou maior, seu alcance aumenta em 1,5 m. O dano adicional de Poder do Gigante passa a 1d8.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva quando Poder do Gigante está ativo",
+          "bonus": "Alcance +1,5 m enquanto Grande ou maior",
+          "damage": "Poder do Gigante: +1d8"
+        },
+        {
+          "id": "rune-knight-supp-06",
+          "level": 15,
+          "name": "Mestre das Runas",
+          "description": "Pode ativar cada uma de suas runas duas vezes, em vez de uma, antes que precise terminar um descanso curto ou longo para recuperar seus usos.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "bonus": "Cada runa pode ser ativada duas vezes antes de recuperar",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "rune-knight-supp-07",
+          "level": 18,
+          "name": "Mestre dos Gigantes",
+          "description": "Poder do Gigante permite que você se torne Enorme, se houver espaço. Enquanto estiver Enorme, seu alcance aumenta em 3 m. O dano adicional de Poder do Gigante passa a 1d10.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao ativar Poder do Gigante",
+          "bonus": "Tamanho Enorme; alcance +3 m enquanto Enorme",
+          "damage": "Poder do Gigante: +1d10"
+        }
+      ],
+      "runes": [
+        {
+          "name": "Nuvem",
+          "passive": "Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação).",
+          "active": "Quando você ou uma criatura que possa ver a até 9 m é alvo de um ataque, pode usar sua reação para invocar a runa e redirecionar o ataque para outra criatura à sua escolha a até 9 m do alvo original. O atacante deve repetir a jogada contra o novo alvo.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        },
+        {
+          "name": "Fogo",
+          "passive": "Você tem proficiência com ferramentas de artesão; se já tiver, escolha outra proficiência de ferramenta. Além disso, tem vantagem em testes usando ferramentas.",
+          "active": "Quando acerta criatura com ataque usando arma, pode invocar a runa para tentar prendê-la com grilhões flamejantes. O alvo faz salvaguarda de Força; em falha, fica impedido por 1 minuto. Enquanto impedido, sofre 2d6 de dano de fogo no início de cada turno. Pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        },
+        {
+          "name": "Gelo",
+          "passive": "Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação).",
+          "active": "Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        },
+        {
+          "name": "Pedra",
+          "passive": "Você tem vantagem em testes de Sabedoria (Intuição). Também recebe visão no escuro de 36 m; se já possuir visão no escuro, seu alcance aumenta em 9 m.",
+          "active": "Como ação bônus, invoca a runa e recebe vantagem em testes de Sabedoria por 10 minutos. Enquanto isso, quando uma criatura terminar o turno a até 9 m de você, pode usar reação para forçá-la a fazer salvaguarda de Sabedoria; em falha, fica enfeitiçada por você por 1 minuto e incapacitada, com deslocamento 0. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        },
+        {
+          "name": "Colina",
+          "passive": "Você tem vantagem em salvaguardas contra veneno e resistência a dano de veneno.",
+          "active": "Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        },
+        {
+          "name": "Tempestade",
+          "passive": "Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado.",
+          "active": "Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem.",
+          "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Runas iniciais — escolha 2",
+          "options": [
+            {
+              "name": "Nuvem",
+              "description": "Passivo: Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação). Ativação: Quando você ou uma criatura que possa ver a até 9 m é alvo de um ataque, pode usar sua reação para invocar a runa e redirecionar o ataque para outra criatura à sua escolha a até 9 m do alvo original. O atacante deve repetir a jogada contra o novo alvo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Fogo",
+              "description": "Passivo: Você tem proficiência com ferramentas de artesão; se já tiver, escolha outra proficiência de ferramenta. Além disso, tem vantagem em testes usando ferramentas. Ativação: Quando acerta criatura com ataque usando arma, pode invocar a runa para tentar prendê-la com grilhões flamejantes. O alvo faz salvaguarda de Força; em falha, fica impedido por 1 minuto. Enquanto impedido, sofre 2d6 de dano de fogo no início de cada turno. Pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Gelo",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação). Ativação: Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Pedra",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Intuição). Também recebe visão no escuro de 36 m; se já possuir visão no escuro, seu alcance aumenta em 9 m. Ativação: Como ação bônus, invoca a runa e recebe vantagem em testes de Sabedoria por 10 minutos. Enquanto isso, quando uma criatura terminar o turno a até 9 m de você, pode usar reação para forçá-la a fazer salvaguarda de Sabedoria; em falha, fica enfeitiçada por você por 1 minuto e incapacitada, com deslocamento 0. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Colina",
+              "description": "Passivo: Você tem vantagem em salvaguardas contra veneno e resistência a dano de veneno. Ativação: Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Tempestade",
+              "description": "Passivo: Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado. Ativação: Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "title": "Aprende mais 1 runa",
+          "options": [
+            {
+              "name": "Nuvem",
+              "description": "Passivo: Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação). Ativação: Quando você ou uma criatura que possa ver a até 9 m é alvo de um ataque, pode usar sua reação para invocar a runa e redirecionar o ataque para outra criatura à sua escolha a até 9 m do alvo original. O atacante deve repetir a jogada contra o novo alvo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Fogo",
+              "description": "Passivo: Você tem proficiência com ferramentas de artesão; se já tiver, escolha outra proficiência de ferramenta. Além disso, tem vantagem em testes usando ferramentas. Ativação: Quando acerta criatura com ataque usando arma, pode invocar a runa para tentar prendê-la com grilhões flamejantes. O alvo faz salvaguarda de Força; em falha, fica impedido por 1 minuto. Enquanto impedido, sofre 2d6 de dano de fogo no início de cada turno. Pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Gelo",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação). Ativação: Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Pedra",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Intuição). Também recebe visão no escuro de 36 m; se já possuir visão no escuro, seu alcance aumenta em 9 m. Ativação: Como ação bônus, invoca a runa e recebe vantagem em testes de Sabedoria por 10 minutos. Enquanto isso, quando uma criatura terminar o turno a até 9 m de você, pode usar reação para forçá-la a fazer salvaguarda de Sabedoria; em falha, fica enfeitiçada por você por 1 minuto e incapacitada, com deslocamento 0. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Colina",
+              "description": "Passivo: Você tem vantagem em salvaguardas contra veneno e resistência a dano de veneno. Ativação: Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Tempestade",
+              "description": "Passivo: Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado. Ativação: Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "title": "Aprende mais 1 runa",
+          "options": [
+            {
+              "name": "Nuvem",
+              "description": "Passivo: Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação). Ativação: Quando você ou uma criatura que possa ver a até 9 m é alvo de um ataque, pode usar sua reação para invocar a runa e redirecionar o ataque para outra criatura à sua escolha a até 9 m do alvo original. O atacante deve repetir a jogada contra o novo alvo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Fogo",
+              "description": "Passivo: Você tem proficiência com ferramentas de artesão; se já tiver, escolha outra proficiência de ferramenta. Além disso, tem vantagem em testes usando ferramentas. Ativação: Quando acerta criatura com ataque usando arma, pode invocar a runa para tentar prendê-la com grilhões flamejantes. O alvo faz salvaguarda de Força; em falha, fica impedido por 1 minuto. Enquanto impedido, sofre 2d6 de dano de fogo no início de cada turno. Pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Gelo",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação). Ativação: Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Pedra",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Intuição). Também recebe visão no escuro de 36 m; se já possuir visão no escuro, seu alcance aumenta em 9 m. Ativação: Como ação bônus, invoca a runa e recebe vantagem em testes de Sabedoria por 10 minutos. Enquanto isso, quando uma criatura terminar o turno a até 9 m de você, pode usar reação para forçá-la a fazer salvaguarda de Sabedoria; em falha, fica enfeitiçada por você por 1 minuto e incapacitada, com deslocamento 0. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Colina",
+              "description": "Passivo: Você tem vantagem em salvaguardas contra veneno e resistência a dano de veneno. Ativação: Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Tempestade",
+              "description": "Passivo: Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado. Ativação: Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "title": "Aprende mais 1 runa",
+          "options": [
+            {
+              "name": "Nuvem",
+              "description": "Passivo: Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação). Ativação: Quando você ou uma criatura que possa ver a até 9 m é alvo de um ataque, pode usar sua reação para invocar a runa e redirecionar o ataque para outra criatura à sua escolha a até 9 m do alvo original. O atacante deve repetir a jogada contra o novo alvo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Fogo",
+              "description": "Passivo: Você tem proficiência com ferramentas de artesão; se já tiver, escolha outra proficiência de ferramenta. Além disso, tem vantagem em testes usando ferramentas. Ativação: Quando acerta criatura com ataque usando arma, pode invocar a runa para tentar prendê-la com grilhões flamejantes. O alvo faz salvaguarda de Força; em falha, fica impedido por 1 minuto. Enquanto impedido, sofre 2d6 de dano de fogo no início de cada turno. Pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Gelo",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação). Ativação: Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Pedra",
+              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Intuição). Também recebe visão no escuro de 36 m; se já possuir visão no escuro, seu alcance aumenta em 9 m. Ativação: Como ação bônus, invoca a runa e recebe vantagem em testes de Sabedoria por 10 minutos. Enquanto isso, quando uma criatura terminar o turno a até 9 m de você, pode usar reação para forçá-la a fazer salvaguarda de Sabedoria; em falha, fica enfeitiçada por você por 1 minuto e incapacitada, com deslocamento 0. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Colina",
+              "description": "Passivo: Você tem vantagem em salvaguardas contra veneno e resistência a dano de veneno. Ativação: Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            },
+            {
+              "name": "Tempestade",
+              "description": "Passivo: Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado. Ativação: Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purple-dragon-knight",
+      "name": "Cavaleiro do Dragão Púrpura (Bannerete)",
+      "source": "Sword Coast Adventurer's Guide (2015)",
+      "style": "Líder inspirador que compartilha parte de seus recursos de combate com os aliados.",
+      "features": [
+        {
+          "id": "purple-dragon-knight-audit-01",
+          "level": 3,
+          "name": "Grito de Reunião",
+          "description": "Quando usa Segundo Fôlego, pode escolher até três criaturas a até 18 m que possam ver ou ouvir você. Cada uma recupera pontos de vida iguais ao seu nível de Guerreiro.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Junto ao uso de Segundo Fôlego",
+          "range": "18 m",
+          "healing": "PV iguais ao nível de Guerreiro para até três aliados",
+          "notes": "Não aumenta a cura recebida por você; beneficia as criaturas escolhidas."
+        },
+        {
+          "id": "purple-dragon-knight-audit-02",
+          "level": 7,
+          "name": "Enviado Real",
+          "description": "Ganha proficiência em Persuasão. Se já tiver essa proficiência, escolhe proficiência em Adestrar Animais, Intuição, Intimidação ou Atuação. Seu bônus de proficiência é dobrado em testes de Carisma (Persuasão).",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "bonus": "Especialização em Persuasão",
+          "notes": "O bônus dobrado não se soma a outro efeito que já dobre o bônus de proficiência."
+        },
+        {
+          "id": "purple-dragon-knight-audit-03",
+          "level": 10,
+          "name": "Surto Inspirador",
+          "description": "Quando usa Surto de Ação, pode escolher um aliado a até 18 m que possa ver ou ouvir você. Esse aliado pode usar sua reação para fazer um ataque com arma. A partir do nível 18, pode escolher dois aliados em vez de um.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ao usar Surto de Ação",
+          "range": "18 m",
+          "uses": "1 aliado; 2 aliados a partir do nível 18",
+          "notes": "O aliado usa a própria reação, não recebe uma ação adicional completa."
+        },
+        {
+          "id": "purple-dragon-knight-audit-04",
+          "level": 15,
+          "name": "Baluarte",
+          "description": "Quando usa Indomável para repetir uma salvaguarda de Inteligência, Sabedoria ou Carisma e não está incapacitado, pode escolher um aliado a até 18 m que também tenha falhado na mesma salvaguarda contra o mesmo efeito. Esse aliado pode repetir sua salvaguarda.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Junto ao uso de Indomável",
+          "range": "18 m",
+          "notes": "O aliado precisa ter falhado na mesma salvaguarda contra o mesmo efeito. Ele usa o novo resultado."
+        }
+      ]
+    },
+    {
+      "id": "echo-knight",
+      "name": "Cavaleiro do Eco",
+      "source": "Explorer's Guide to Wildemount (2020)",
+      "optional": true,
+      "style": "Manipula ecos de linhas temporais alternativas para atacar de posições diferentes, proteger aliados e atravessar o campo de batalha.",
+      "features": [
+        {
+          "id": "echo-knight-audit-01",
+          "level": 3,
+          "name": "Manifestar Eco",
+          "description": "Como ação bônus, manifesta uma imagem translúcida de si mesmo em um espaço desocupado que possa ver a até 4,5 m. O eco tem CA 14 + bônus de proficiência, 1 PV, imunidade a todas as condições e usa seus bônus de salvaguarda. Ele é destruído ao sofrer dano, se você ficar incapacitado, manifestar outro eco ou dispensá-lo como ação bônus. No seu turno, pode movê-lo mentalmente até 9 m em qualquer direção, sem ação. Quando usa a ação Atacar, cada ataque pode partir do seu espaço ou do espaço do eco. Pode trocar de lugar com o eco como ação bônus, gastando 4,5 m de deslocamento. Pode fazer ataques de oportunidade a partir do espaço do eco.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Ação bônus para manifestar; movimento mental sem ação; troca de lugar como ação bônus",
+          "range": "Manifestação a até 4,5 m; movimento do eco até 9 m por turno",
+          "resistance": "Eco: CA 14 + proficiência, 1 PV, imune a condições",
+          "notes": "O eco não é uma criatura nem um aliado; é uma imagem mágica. O ataque parte do espaço escolhido, mas usa suas próprias estatísticas."
+        },
+        {
+          "id": "echo-knight-audit-02",
+          "level": 3,
+          "name": "Incorporação Liberada",
+          "description": "Quando usa a ação Atacar, pode realizar um ataque corpo a corpo adicional a partir da posição do eco. Pode usar esta característica um número de vezes igual ao modificador de Constituição (mínimo 1) por descanso longo.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Durante a ação Atacar",
+          "uses": "Modificador de Constituição (mínimo 1)",
+          "recovery": "Descanso longo",
+          "notes": "É um ataque adicional, não uma ação Atacar completa."
+        },
+        {
+          "id": "echo-knight-audit-03",
+          "level": 7,
+          "name": "Avatar do Eco",
+          "description": "Como ação, transfere sua percepção para o eco, vendo por seus olhos e ouvindo por seus ouvidos. Durante o efeito, fica cego e surdo em relação ao próprio corpo. Pode manter essa percepção por até 10 minutos e encerrá-la sem ação. Enquanto estiver usando o eco dessa forma, ele pode ficar a até 300 m de você sem desaparecer.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Ação",
+          "range": "Eco a até 300 m durante a percepção",
+          "duration": "Até 10 minutos",
+          "condition": "Você fica cego e surdo em relação ao próprio corpo"
+        },
+        {
+          "id": "echo-knight-audit-04",
+          "level": 10,
+          "name": "Mártir das Sombras",
+          "description": "Antes que seja feita uma jogada de ataque contra outra criatura que você possa ver, pode usar sua reação para teleportar seu eco para um espaço desocupado a até 1,5 m do alvo. A jogada de ataque passa a ter o eco como alvo. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Reação antes da jogada de ataque contra criatura visível",
+          "range": "Teleporta o eco para até 1,5 m do alvo",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "notes": "O eco precisa existir e ser capaz de ser teleportado para um espaço desocupado válido."
+        },
+        {
+          "id": "echo-knight-audit-05",
+          "level": 15,
+          "name": "Recuperar Potencial",
+          "description": "Quando um eco seu é destruído por sofrer dano, pode receber pontos de vida temporários iguais a 2d6 + seu modificador de Constituição, desde que ainda não tenha pontos de vida temporários. Pode usar esta característica um número de vezes igual ao modificador de Constituição (mínimo 1) por descanso longo.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Quando o eco é destruído por dano",
+          "temporaryHP": "2d6 + modificador de Constituição",
+          "uses": "Modificador de Constituição (mínimo 1)",
+          "recovery": "Descanso longo",
+          "notes": "Não recebe os PV temporários se já tiver PV temporários."
+        },
+        {
+          "id": "echo-knight-audit-06",
+          "level": 18,
+          "name": "Legião de Um",
+          "description": "Como ação bônus, pode criar dois ecos com Manifestar Eco, e ambos podem coexistir. Se criar um terceiro, os dois anteriores são destruídos. Qualquer capacidade sua que possa ser usada a partir da posição de um eco também pode ser usada a partir da posição do outro. Além disso, quando rola iniciativa sem usos de Incorporação Liberada restantes, recupera um uso.",
+          "source": "Explorer's Guide to Wildemount (2020)",
+          "activation": "Ação bônus",
+          "uses": "Dois ecos simultâneos",
+          "recovery": "Recupera 1 uso de Incorporação Liberada ao rolar iniciativa sem usos restantes"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "As regras da classe-base seguem D&D 5e de 2014; não incluem recursos da revisão de 2024.",
+    "Os dez Arquétipos Marciais foram mantidos conforme o catálogo original, incluindo o Cavaleiro do Eco, que pertence a uma publicação de cenário e depende da aprovação do Mestre.",
+    "Os estilos Luta às Cegas, Intercepção, Técnica Superior, Arremesso de Armas e Combate Desarmado são opções adicionais de Tasha's Cauldron of Everything.",
+    "A classe tem Aumento de Atributo nos níveis 4, 6, 8, 12, 14, 16 e 19."
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "classFeatures": 20,
+    "archetypes": 10,
+    "archetypeFeatures": 56,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Sword Coast Adventurer's Guide (2015)",
+      "Tasha's Cauldron of Everything (2020)",
+      "Explorer's Guide to Wildemount (2020)"
+    ],
+    "notes": [
+      "Progression of prof bonus, Extra Attack, Action Surge, Indomitable and ASIs checked against 2014 Fighter table.",
+      "Included fighting styles from PHB and additional options from Tasha's.",
+      "Included ten archetypes from the original class catalog.",
+      "Subclass selection at levels 3, 7, 10, 15 and 18, according to catalog."
+    ]
+  }
+}
