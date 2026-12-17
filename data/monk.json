@@ -759,13 +759,13 @@
           "minimumLevel": 17
         },
         {
-          "name": "Clench do Vento do Norte",
+          "name": "Aperto do Vento do Norte",
           "cost": "3 Ki · requisito: Monge 6",
           "minimumLevel": 6,
-          "description": "Gasta 3 Ki para conjurar Imobilizar Pessoa (Hold Person). A magia exige concentração e segue as regras normais de alcance, alvo e salvaguarda."
+          "description": "Gasta 3 Ki para conjurar Imobilizar Pessoa (Hold Person), seguindo os requisitos de alvo e concentração da magia."
         },
         {
-          "name": "Sopro do Inverno",
+          "name": "Bafo do Inverno",
           "cost": "6 Ki · requisito: Monge 17",
           "minimumLevel": 17,
           "description": "Gasta 6 Ki para conjurar Cone de Frio (Cone of Cold), seguindo as regras normais da magia."
@@ -798,12 +798,12 @@
           "id": "drunken-master-supp-02",
           "level": 6,
           "name": "Balanço do Bêbado",
-          "description": "Levantar-se da condição caído custa apenas 1,5 m de deslocamento, em vez de metade do deslocamento. Além disso, quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação e gastar 1 Ki para fazer esse ataque atingir outra criatura à sua escolha, que não seja o atacante, a até 1,5 m de você e dentro do alcance do ataque.",
+          "description": "Levantar-se da condição caído custa apenas 1,5 m de deslocamento, em vez de metade do deslocamento. Além disso, quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação e gastar 1 Ki para redirecionar o ataque contra outra criatura que você veja a até 1,5 m de você, diferente do atacante. O ataque mantém a jogada original.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Levantar-se: passiva; redirecionar ataque: reação",
           "uses": "1 Ki para redirecionar um ataque",
           "recovery": "Ki recuperado em descanso curto ou longo",
-          "notes": "Você pode redirecionar o ataque para qualquer criatura diferente do atacante que esteja a até 1,5 m de você e dentro do alcance do ataque."
+          "notes": "A criatura escolhida não precisa estar originalmente dentro do alcance do ataque; basta estar a até 1,5 m de você e ser um alvo válido para a característica."
         },
         {
           "id": "drunken-master-supp-03",
@@ -838,7 +838,7 @@
           "id": "kensei-supp-01",
           "level": 3,
           "name": "Armas Kensei",
-          "description": "Escolha uma arma corpo a corpo e uma arma à distância para serem suas armas Kensei. Cada uma deve ser simples ou marcial, não pode ter a propriedade Pesada ou Especial; o arco longo pode ser escolhido como exceção. Você ganha proficiência com elas se ainda não tiver. Elas contam como armas de monge para você. Escolha outra arma em descanso curto ou longo ao subir nível de Monge.",
+          "description": "Escolha uma arma corpo a corpo e uma arma à distância para serem suas armas Kensei. Cada uma deve ser simples ou marcial e não pode ter as propriedades Pesada ou Especial; o arco longo é uma exceção permitida. Você ganha proficiência com elas se ainda não tiver. Elas contam como armas de monge para você. Ao alcançar os níveis 6, 11 e 17 de Monge, escolha mais um tipo de arma elegível, corpo a corpo ou à distância. Você também recebe proficiência com suprimentos de calígrafo ou suprimentos de pintor à sua escolha.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Escolha permanente; pode substituir ao subir nível e terminar descanso",
           "notes": "Uma arma Kensei corpo a corpo e uma à distância no 3º nível. Arco longo é a exceção explícita à regra de armas não pesadas."
@@ -890,7 +890,7 @@
           "id": "kensei-supp-06",
           "level": 17,
           "name": "Precisão Infalível",
-          "description": "Uma vez em cada um dos seus turnos, quando errar uma jogada de ataque com uma arma Kensei, pode repetir a jogada. Deve usar o novo resultado.",
+          "description": "Uma vez em cada um dos seus turnos, quando errar uma jogada de ataque com uma arma de monge, pode repetir a jogada. Deve usar o novo resultado.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Uma vez por turno, ao errar ataque com arma Kensei",
           "uses": "1 repetição por turno"
@@ -898,24 +898,89 @@
       ],
       "weaponChoices": [
         {
-          "name": "Arma corpo a corpo Kensei",
+          "level": 3,
+          "name": "Arma Kensei corpo a corpo — escolha 1",
           "options": [
-            "Machado de batalha",
-            "Espada longa",
-            "Lança",
-            "Chicote",
-            "Bordão",
-            "Outras armas simples ou marciais elegíveis"
+            "Qualquer arma corpo a corpo simples ou marcial elegível, sem as propriedades Pesada ou Especial."
           ]
         },
         {
-          "name": "Arma à distância Kensei",
+          "level": 3,
+          "name": "Arma Kensei à distância — escolha 1",
           "options": [
-            "Arco longo",
-            "Arco curto",
-            "Besta leve",
-            "Besta de mão",
-            "Outras armas simples ou marciais elegíveis"
+            "Qualquer arma à distância simples ou marcial elegível, sem as propriedades Pesada ou Especial. O arco longo é uma exceção permitida."
+          ]
+        },
+        {
+          "level": 6,
+          "name": "Nova arma Kensei — escolha 1",
+          "options": [
+            "Ao alcançar o nível 6, escolha um tipo de arma corpo a corpo ou à distância elegível."
+          ]
+        },
+        {
+          "level": 11,
+          "name": "Nova arma Kensei — escolha 1",
+          "options": [
+            "Ao alcançar o nível 11, escolha mais um tipo de arma corpo a corpo ou à distância elegível."
+          ]
+        },
+        {
+          "level": 17,
+          "name": "Nova arma Kensei — escolha 1",
+          "options": [
+            "Ao alcançar o nível 17, escolha mais um tipo de arma corpo a corpo ou à distância elegível."
+          ]
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Armas Kensei iniciais — duas escolhas",
+          "description": "Escolha uma arma corpo a corpo e uma arma à distância. A regra geral permite tipos elegíveis de armas simples ou marciais; o arco longo é uma exceção permitida apesar de sua propriedade Pesada.",
+          "options": [
+            {
+              "name": "Arma corpo a corpo",
+              "description": "Escolha qualquer arma corpo a corpo simples ou marcial que não tenha as propriedades Pesada ou Especial."
+            },
+            {
+              "name": "Arma à distância",
+              "description": "Escolha qualquer arma à distância simples ou marcial que não tenha as propriedades Pesada ou Especial; o arco longo é permitido."
+            },
+            {
+              "name": "Ferramenta de caligrafia ou pintura",
+              "description": "Escolha proficiência com suprimentos de calígrafo ou suprimentos de pintor."
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "title": "Arma Kensei adicional",
+          "options": [
+            {
+              "name": "Uma nova arma",
+              "description": "Escolha mais um tipo elegível de arma Kensei, corpo a corpo ou à distância."
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "title": "Arma Kensei adicional",
+          "options": [
+            {
+              "name": "Uma nova arma",
+              "description": "Escolha mais um tipo elegível de arma Kensei, corpo a corpo ou à distância."
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "title": "Arma Kensei adicional",
+          "options": [
+            {
+              "name": "Uma nova arma",
+              "description": "Escolha mais um tipo elegível de arma Kensei, corpo a corpo ou à distância."
+            }
           ]
         }
       ]
@@ -930,10 +995,10 @@
           "id": "sun-soul-supp-01",
           "level": 3,
           "name": "Raio Solar Radiante",
-          "description": "Você pode disparar raios de energia radiante com as mãos. Ao realizar a ação Atacar, pode substituir um ataque por um raio solar: ataque mágico à distância com alcance normal de 9 m e longo de 18 m, usando Destreza para ataque e dano. Em acerto, causa dano radiante igual ao dado de Artes Marciais + modificador de Destreza.",
+          "description": "Você pode disparar raios de energia radiante com as mãos. Ao realizar a ação Atacar, pode substituir um ataque por um raio solar: ataque mágico à distância com alcance de 9 m, usando Destreza para ataque e dano. Em acerto, causa dano radiante igual ao dado de Artes Marciais + modificador de Destreza. Quando realiza a ação Atacar e usa ao menos um raio solar nela, pode gastar 1 ponto de Ki para fazer dois raios solares como ação bônus.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Substitui um ataque da ação Atacar",
-          "range": "9/18 m",
+          "range": "9 m",
           "damage": "Dado de Artes Marciais + Destreza, radiante",
           "bonus": "Conta como ataque mágico à distância"
         },
@@ -941,7 +1006,7 @@
           "id": "sun-soul-supp-02",
           "level": 6,
           "name": "Golpe Solar Abrasador",
-          "description": "Imediatamente após usar a ação Atacar no seu turno, pode gastar 2 pontos de Ki para conjurar Mãos Flamejantes como ação bônus. Pode gastar Ki adicional para conjurar a magia como círculo superior: cada ponto adicional aumenta o círculo em 1.",
+          "description": "Imediatamente após usar a ação Atacar no seu turno, pode gastar 2 pontos de Ki para conjurar Mãos Flamejantes como ação bônus. Pode gastar Ki adicional para aumentar o círculo da magia em 1 por ponto gasto.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação bônus após Atacar",
           "uses": "2 Ki; Ki adicional para elevar o círculo",
@@ -1029,12 +1094,13 @@
           "id": "mercy-supp-06",
           "level": 17,
           "name": "Mão da Misericórdia Suprema",
-          "description": "Como ação, toca uma criatura morta há no máximo 24 horas e gasta 5 pontos de Ki. A criatura retorna à vida com pontos de vida iguais a 4d10 + seu modificador de Sabedoria. Remove também doenças e qualquer uma das seguintes condições que a afetavam ao morrer: cego, surdo, paralisado ou envenenado.",
+          "description": "Como ação, toca o cadáver de uma criatura que morreu nas últimas 24 horas e gasta 5 pontos de Ki. A criatura retorna à vida com pontos de vida iguais a 4d10 + seu modificador de Sabedoria. Se morreu enquanto estava cega, surda, paralisada, envenenada ou atordoada, retorna sem essas condições. Depois de usar esta característica, precisa terminar um descanso longo para usá-la novamente.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação e toque",
-          "uses": "5 Ki",
+          "uses": "5 Ki; 1 uso por descanso longo",
           "healing": "4d10 + Sabedoria PV",
-          "condition": "Ressuscita criatura morta há até 24 horas; remove doenças e condições indicadas"
+          "condition": "Ressuscita criatura morta há até 24 horas; remove doenças e condições indicadas",
+          "recovery": "Descanso longo"
         }
       ]
     },
