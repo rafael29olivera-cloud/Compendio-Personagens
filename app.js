@@ -198,7 +198,7 @@ function featureCard(feature) {
     ["Teste de resistência",feature.save],["Dano",feature.damage],["Cura",feature.healing],
     ["Pontos de vida temporários",feature.temporaryHP],["Bônus na jogada",feature.attackBonus],
     ["Bônus aplicado",feature.bonus],["Usos",feature.uses],["Recuperação",feature.recovery],
-    ["Duração",feature.duration],["Resistência",feature.resistance],["Progressão",feature.scaling]
+    ["Duração",feature.duration],["Condição",feature.condition],["Resistência",feature.resistance],["Progressão",feature.scaling]
   ].filter(entry=>entry[1]);
   return '<article class="feature">'+
     '<div class="meta">Nível '+esc(feature.level)+(feature.source?' · '+esc(feature.source):'')+'</div>'+
