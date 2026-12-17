@@ -214,6 +214,8 @@ function invocationCard(invocation) {
     ["Usos",invocation.uses],
     ["Recuperação",invocation.recovery],
     ["Dano",invocation.damage],
+    ["Pontos de vida temporários",invocation.temporaryHP],
+    ["Bônus",invocation.bonus],
     ["Alcance",invocation.range]
   ].filter(x=>x[1]);
   return '<article class="invocation-card">'+
