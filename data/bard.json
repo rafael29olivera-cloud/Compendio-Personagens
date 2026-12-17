@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "bard",
+  "name": "Bardo",
+  "source": "Player's Handbook (2014)",
+  "summary": "Artista e estudioso da magia das palavras e da música, o Bardo inspira aliados, manipula emoções, domina perícias e conjura magias usando Carisma.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Bardo após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Besta de mão",
+    "Espada longa",
+    "Rapieira",
+    "Espada curta"
+  ],
+  "toolProficiencies": [
+    "Três instrumentos musicais à escolha"
+  ],
+  "savingThrows": [
+    "Destreza",
+    "Carisma"
+  ],
+  "skillChoices": {
+    "count": 3,
+    "options": [
+      "Acrobacia",
+      "Adestrar Animais",
+      "Arcanismo",
+      "Atletismo",
+      "Atuação",
+      "Enganação",
+      "Furtividade",
+      "História",
+      "Intimidação",
+      "Intuição",
+      "Investigação",
+      "Medicina",
+      "Natureza",
+      "Percepção",
+      "Persuasão",
+      "Prestidigitação",
+      "Religião",
+      "Sobrevivência"
+    ]
+  },
+  "startingEquipment": [
+    "Uma rapieira, uma espada longa ou qualquer arma simples à escolha.",
+    "Um pacote de diplomata ou um pacote de artista.",
+    "Um alaúde ou outro instrumento musical à escolha.",
+    "Armadura de couro e uma adaga."
+  ],
+  "startingWealth": "5d4 × 10 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
+  "spellcasting": {
+    "ability": "Carisma",
+    "saveDc": "8 + bônus de proficiência + modificador de Carisma",
+    "attackBonus": "bônus de proficiência + modificador de Carisma",
+    "prepared": "Não prepara magias diariamente; conhece um número definido pela tabela. Ao ganhar um nível de Bardo, pode substituir uma magia conhecida por outra da lista de Bardo, desde que seja de um círculo para o qual possua espaços.",
+    "known": "Conhece 4 magias no nível 1; o total cresce conforme a progressão até 22 no nível 20. Truques também são conhecidos e não gastam espaços.",
+    "cantrips": "2 truques no nível 1; 3 a partir do nível 4; 4 a partir do nível 10.",
+    "recovery": "Todos os espaços de magia gastos são recuperados ao terminar um descanso longo.",
+    "ritual": "Pode conjurar como ritual qualquer magia de Bardo que conheça e tenha a etiqueta Ritual; o tempo de conjuração aumenta em 10 minutos e nenhum espaço é gasto.",
+    "focus": "Pode usar um instrumento musical como foco de conjuração para magias de Bardo.",
+    "notes": "O Bardo é um conjurador completo e recebe espaços até o 9º círculo no nível 17. Segredos Mágicos permite escolher magias de qualquer lista de classe; essas magias contam como magias conhecidas de Bardo e obedecem ao limite indicado na característica."
+  },
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "expertiseChoices": [
+    {
+      "level": 3,
+      "count": 2,
+      "id": "bard-expertise-3",
+      "name": "Especialização",
+      "options": "Escolha duas perícias nas quais já tenha proficiência."
+    },
+    {
+      "level": 10,
+      "count": 2,
+      "id": "bard-expertise-10",
+      "name": "Especialização adicional",
+      "options": "Escolha outras duas perícias nas quais já tenha proficiência."
+    }
+  ],
+  "resourcePools": [
+    {
+      "id": "bardic-inspiration",
+      "name": "Inspiração de Bardo",
+      "availableAt": 1,
+      "maximum": "Modificador de Carisma (mínimo 1)",
+      "recovery": "long-rest",
+      "recoveryChangesAt": {
+        "level": 5,
+        "recovery": "short-or-long-rest"
+      },
+      "duration": "10 minutos",
+      "activation": "Ação bônus",
+      "notes": "O dado é d6 nos níveis 1–4, d8 nos níveis 5–9, d10 nos níveis 10–14 e d12 a partir do nível 15."
+    },
+    {
+      "id": "countercharm",
+      "name": "Contracanto",
+      "availableAt": 6,
+      "maximum": "À vontade",
+      "recovery": "none",
+      "activation": "Ação",
+      "duration": "Até o fim do próximo turno",
+      "notes": "Inicia apresentação audível que concede vantagem em salvaguardas contra amedrontado e enfeitiçado a aliados a até 9 m."
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 4,
+      "slots": {
+        "1": 2
+      },
+      "inspirationDie": "d6",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso longo",
+      "songOfRest": "—",
+      "expertiseCount": 0,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Conjuração; Inspiração de Bardo (d6)"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 5,
+      "slots": {
+        "1": 3
+      },
+      "inspirationDie": "d6",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso longo",
+      "songOfRest": "d6",
+      "expertiseCount": 0,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Especialização em Tudo; Canção de Descanso (d6)"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 6,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "inspirationDie": "d6",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Colégio de Bardo; Especialização"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 3,
+      "spellsKnown": 7,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "inspirationDie": "d6",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 8,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "inspirationDie": "d8",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Inspiração de Bardo (d8); Fonte de Inspiração"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 9,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "inspirationDie": "d8",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Contracanto; característica do Colégio"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 10,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "inspirationDie": "d8",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Acesso a magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 11,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "inspirationDie": "d8",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d6",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 3,
+      "spellsKnown": 12,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "inspirationDie": "d8",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d8",
+      "expertiseCount": 2,
+      "magicalSecretsTotal": 0,
+      "features": [
+        "Canção de Descanso (d8)"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 14,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "inspirationDie": "d10",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d8",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 2,
+      "features": [
+        "Inspiração de Bardo (d10); Especialização adicional; Segredos Mágicos"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 15,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "inspirationDie": "d10",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d8",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 2,
+      "features": [
+        "Acesso a magias de 6º círculo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 15,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "inspirationDie": "d10",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d8",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 16,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "inspirationDie": "d10",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d10",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 2,
+      "features": [
+        "Canção de Descanso (d10)"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 16,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "inspirationDie": "d10",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d10",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 4,
+      "features": [
+        "Segredos Mágicos; característica do Colégio"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 17,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d10",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 4,
+      "features": [
+        "Inspiração de Bardo (d12)"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 18,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d10",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 19,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d12",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 4,
+      "features": [
+        "Canção de Descanso (d12)"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 20,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d12",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 6,
+      "features": [
+        "Segredos Mágicos"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 21,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d12",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 6,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 22,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "inspirationDie": "d12",
+      "inspirationUses": "Modificador de Carisma (mínimo 1)",
+      "inspirationRecovery": "Descanso curto ou longo",
+      "songOfRest": "d12",
+      "expertiseCount": 4,
+      "magicalSecretsTotal": 6,
+      "features": [
+        "Inspiração Superior"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "bard-level-1",
+      "level": 1,
+      "name": "Conjuração e Inspiração de Bardo",
+      "description": "Conjuração: Carisma é seu atributo de magia. Você conhece magias de Bardo em vez de prepará-las diariamente; ao ganhar um nível de Bardo, pode substituir uma magia conhecida por outra da lista de Bardo, respeitando os círculos para os quais tem espaços. Pode conjurar como ritual uma magia conhecida com a etiqueta Ritual, sem gastar espaço, acrescentando 10 minutos ao tempo normal. Pode usar um instrumento musical como foco para magias de Bardo. Inspiração de Bardo: como ação bônus, escolha uma criatura diferente de você, a até 18 m, que possa ouvir você. Ela recebe um dado d6 que pode usar uma vez nos próximos 10 minutos para somar a um teste de habilidade, jogada de ataque ou salvaguarda. Ela decide depois de rolar o d20, mas antes de o Mestre declarar sucesso ou falha. Uma criatura só pode manter um dado de Inspiração por vez.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conjuração: conforme a magia; Inspiração: ação bônus",
+      "range": "Inspiração: 18 m",
+      "uses": "Modificador de Carisma (mínimo 1)",
+      "recovery": "Descanso longo",
+      "duration": "Dado de Inspiração: 10 minutos",
+      "notes": "CD das magias = 8 + bônus de proficiência + modificador de Carisma. Ataque mágico = bônus de proficiência + modificador de Carisma. O dado aumenta para d8 no nível 5, d10 no 10 e d12 no 15."
+    },
+    {
+      "id": "bard-level-2",
+      "level": 2,
+      "name": "Especialização em Tudo e Canção de Descanso (d6)",
+      "description": "Especialização em Tudo: some metade do bônus de proficiência, arredondada para baixo, a qualquer teste de atributo que ainda não inclua seu bônus de proficiência. Canção de Descanso: durante um descanso curto, se você ou uma criatura aliada que possa ouvir sua apresentação recuperar PV ao gastar um ou mais Dados de Vida, cada criatura beneficiada recupera mais 1d6 PV.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Especialização em Tudo: passiva; Canção: durante descanso curto",
+      "healing": "1d6 PV adicionais por criatura que gastar Dados de Vida",
+      "notes": "O dado adicional melhora para d8 no nível 9, d10 no 13 e d12 no 17. Não concede cura se nenhum Dado de Vida for gasto."
+    },
+    {
+      "id": "bard-level-3",
+      "level": 3,
+      "name": "Colégio de Bardo e Especialização",
+      "description": "Colégio de Bardo: escolha um colégio, que concede características nos níveis 3, 6 e 14. Especialização: escolha duas perícias nas quais já tenha proficiência; seu bônus de proficiência é dobrado em testes que usem essas perícias. A Especialização não dobra o bônus mais de uma vez.",
+      "source": "Player's Handbook (2014)",
+      "notes": "A Especialização adicional do nível 10 permite escolher outras duas perícias nas quais já tenha proficiência."
+    },
+    {
+      "id": "bard-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 pontos, aumente dois atributos diferentes em 1 ponto cada ou escolha um talento para o qual cumpra os pré-requisitos, caso o Mestre use talentos. Este aumento de atributo não pode elevar um atributo acima de 20.",
+      "source": "Player's Handbook (2014)",
+      "notes": "O Bardo recebe esta característica novamente nos níveis 8, 12, 16 e 19."
+    },
+    {
+      "id": "bard-level-5",
+      "level": 5,
+      "name": "Inspiração de Bardo (d8) e Fonte de Inspiração",
+      "description": "Seu dado de Inspiração de Bardo passa de d6 para d8. Fonte de Inspiração: você recupera todos os usos gastos de Inspiração de Bardo ao terminar um descanso curto ou longo, em vez de depender apenas de descanso longo.",
+      "source": "Player's Handbook (2014)",
+      "uses": "Modificador de Carisma (mínimo 1)",
+      "recovery": "Descanso curto ou longo",
+      "scaling": "Dado d8; o dado aumenta para d10 no nível 10 e d12 no nível 15."
+    },
+    {
+      "id": "bard-level-6",
+      "level": 6,
+      "name": "Contracanto",
+      "description": "Como ação, comece uma apresentação que dura até o fim do seu próximo turno. Enquanto ela durar, você e criaturas aliadas a até 9 m que possam ouvir você têm vantagem em salvaguardas contra as condições amedrontado e enfeitiçado. A apresentação termina antes se você ficar incapacitado, for silenciado ou decidir encerrá-la (sem ação).",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação",
+      "range": "9 m",
+      "duration": "Até o fim do seu próximo turno",
+      "condition": "Vantagem em salvaguardas contra amedrontado e enfeitiçado",
+      "notes": "Não remove uma condição já aplicada; concede vantagem nas salvaguardas realizadas durante a apresentação. Você também recebe o benefício se puder ouvir a si mesmo."
+    },
+    {
+      "id": "bard-level-7",
+      "level": 7,
+      "name": "Magias de 4º círculo",
+      "description": "Sua progressão de conjuração passa a permitir que você conheça e conjure magias de Bardo de 4º círculo. A quantidade de magias conhecidas e os espaços disponíveis são indicados na progressão do nível.",
+      "source": "Player's Handbook (2014)",
+      "notes": "Não é uma habilidade ativável separada: amplia as opções de magia que podem ser escolhidas como magias conhecidas."
+    },
+    {
+      "id": "bard-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre, respeitando o limite normal de 20 para aumentos concedidos por esta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "bard-level-9",
+      "level": 9,
+      "name": "Canção de Descanso (d8)",
+      "description": "O dado adicional de cura da Canção de Descanso aumenta de d6 para d8. Durante um descanso curto, criaturas aliadas que possam ouvir sua apresentação e recuperem PV gastando Dados de Vida recebem 1d8 PV adicionais.",
+      "source": "Player's Handbook (2014)",
+      "healing": "1d8 PV adicionais",
+      "activation": "Durante descanso curto"
+    },
+    {
+      "id": "bard-level-10",
+      "level": 10,
+      "name": "Inspiração (d10), Especialização adicional e Segredos Mágicos",
+      "description": "Seu dado de Inspiração de Bardo aumenta para d10. Escolha outras duas perícias nas quais já tenha proficiência para receber Especialização. Segredos Mágicos: aprenda duas magias de sua escolha de qualquer lista de classe, que podem ser truques ou magias de círculos para os quais você possua espaços. Elas contam como magias de Bardo conhecidas e entram no limite de magias conhecidas da classe.",
+      "source": "Player's Handbook (2014)",
+      "scaling": "Dado de Inspiração d10; quatro perícias com Especialização no total; 2 magias de qualquer lista escolhidas como parte das magias conhecidas."
+    },
+    {
+      "id": "bard-level-11",
+      "level": 11,
+      "name": "Magias de 6º círculo",
+      "description": "Sua progressão permite conhecer e conjurar magias de Bardo de 6º círculo. Consulte a tabela para os espaços e para a quantidade total de magias conhecidas.",
+      "source": "Player's Handbook (2014)",
+      "notes": "O Bardo não recebe acesso a magias de 6º círculo no nível 10; esse acesso começa no nível 11."
+    },
+    {
+      "id": "bard-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre, respeitando o limite de 20 para aumentos concedidos por esta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "bard-level-13",
+      "level": 13,
+      "name": "Canção de Descanso (d10)",
+      "description": "O dado adicional de cura da Canção de Descanso aumenta para d10. Aliados que possam ouvir sua apresentação e gastem Dados de Vida durante um descanso curto recebem 1d10 PV adicionais.",
+      "source": "Player's Handbook (2014)",
+      "healing": "1d10 PV adicionais"
+    },
+    {
+      "id": "bard-level-14",
+      "level": 14,
+      "name": "Segredos Mágicos adicionais",
+      "description": "Aprenda mais duas magias de qualquer lista de classe, como truques ou magias de círculos para os quais tenha espaços. Elas contam como magias de Bardo conhecidas e entram no limite de magias conhecidas da classe. Você também recebe a característica de 14º nível do Colégio escolhido.",
+      "source": "Player's Handbook (2014)",
+      "scaling": "Total de 4 escolhas de Segredos Mágicos da classe até este nível; a característica do Colégio é descrita na seção da subclasse."
+    },
+    {
+      "id": "bard-level-15",
+      "level": 15,
+      "name": "Inspiração de Bardo (d12)",
+      "description": "Seu dado de Inspiração de Bardo aumenta de d10 para d12. Todas as características que usam o dado de Inspiração passam a utilizar d12, salvo quando indicarem expressamente outro dado.",
+      "source": "Player's Handbook (2014)",
+      "scaling": "Dado de Inspiração d12"
+    },
+    {
+      "id": "bard-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre, respeitando o limite de 20 para aumentos concedidos por esta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "bard-level-17",
+      "level": 17,
+      "name": "Canção de Descanso (d12)",
+      "description": "O dado adicional de cura da Canção de Descanso aumenta para d12. Aliados que possam ouvir sua apresentação e gastem Dados de Vida durante um descanso curto recebem 1d12 PV adicionais.",
+      "source": "Player's Handbook (2014)",
+      "healing": "1d12 PV adicionais"
+    },
+    {
+      "id": "bard-level-18",
+      "level": 18,
+      "name": "Segredos Mágicos adicionais",
+      "description": "Aprenda mais duas magias de qualquer lista de classe, como truques ou magias de círculos para os quais tenha espaços. Elas contam como magias de Bardo conhecidas e entram no limite de magias conhecidas da classe.",
+      "source": "Player's Handbook (2014)",
+      "scaling": "Total de 6 magias escolhidas por Segredos Mágicos da classe nos níveis 10, 14 e 18."
+    },
+    {
+      "id": "bard-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre, respeitando o limite de 20 para aumentos concedidos por esta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "bard-level-20",
+      "level": 20,
+      "name": "Inspiração Superior",
+      "description": "Quando rolar iniciativa e não tiver nenhum uso de Inspiração de Bardo disponível, recupere um uso. Se ainda tiver pelo menos um uso disponível, esta característica não recupera outro.",
+      "source": "Player's Handbook (2014)",
+      "recovery": "Recupera 1 uso ao rolar iniciativa somente se estiver sem usos disponíveis."
+    }
+  ],
+  "colleges": [
+    {
+      "id": "lore",
+      "name": "Colégio do Conhecimento",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Especialista em perícias, saberes e em enfraquecer adversários com palavras certeiras.",
+      "features": [
+        {
+          "id": "lore-level-3",
+          "level": 3,
+          "name": "Proficiências Adicionais e Palavras Cortantes",
+          "description": "Proficiências Adicionais: escolha três perícias quaisquer; você se torna proficiente nelas. Palavras Cortantes: quando uma criatura que você possa ver a até 18 m fizer uma jogada de ataque, um teste de atributo ou uma rolagem de dano, você pode usar sua reação e gastar um uso de Inspiração de Bardo. Role o dado de Inspiração e subtraia o resultado da rolagem da criatura. Você pode decidir depois de ver o resultado, mas antes de o Mestre determinar o sucesso do ataque/teste ou antes que o dano seja aplicado.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Proficiências: passiva; Palavras Cortantes: reação",
+          "range": "18 m",
+          "uses": "1 uso de Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "notes": "A criatura precisa poder ouvir você e não pode ser imune à condição enfeitiçado. A redução também pode diminuir dano, além de transformar um acerto ou sucesso em falha."
+        },
+        {
+          "id": "lore-level-6",
+          "level": 6,
+          "name": "Segredos Mágicos Adicionais",
+          "description": "Aprenda duas magias à sua escolha de qualquer lista de classe. Cada escolha pode ser um truque ou uma magia de um círculo para o qual você tenha espaços de magia. Essas magias contam como magias de Bardo para você, mas não contam no limite de magias conhecidas de Bardo.",
+          "source": "Player's Handbook (2014)",
+          "notes": "É uma escolha separada dos Segredos Mágicos da classe no nível 10. As magias podem ser substituídas de acordo com as regras da característica se você ganhar níveis de Bardo, respeitando os requisitos."
+        },
+        {
+          "id": "lore-level-14",
+          "level": 14,
+          "name": "Perícias Incomparáveis",
+          "description": "Quando fizer um teste de atributo, você pode gastar um uso de Inspiração de Bardo para rolar o dado e somar o resultado ao teste. Você pode decidir depois de rolar o d20, mas antes de o Mestre declarar se o teste foi bem-sucedido ou não.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Sem ação adicional; ao realizar um teste de atributo",
+          "uses": "1 uso de Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo"
+        }
+      ]
+    },
+    {
+      "id": "valor",
+      "name": "Colégio da Bravura",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Bardo combatente que fortalece aliados e luta com armaduras, escudos e armas marciais.",
+      "features": [
+        {
+          "id": "valor-level-3",
+          "level": 3,
+          "name": "Proficiências Adicionais e Inspiração de Combate",
+          "description": "Recebe proficiência com armaduras médias, escudos e armas marciais. Inspiração de Combate: uma criatura que recebeu seu dado de Inspiração de Bardo pode usá-lo também para uma destas opções: somar o resultado a uma rolagem de dano de arma que acabou de realizar; ou, quando for atingida por um ataque, usar sua reação para rolar o dado e somá-lo à CA contra aquele ataque, podendo fazer o ataque errar.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Proficiências: passiva; Inspiração de Combate: o aliado decide quando usa o dado",
+          "uses": "Dado concedido por Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "notes": "A opção defensiva é usada depois de saber que o ataque acertou, mas antes de sofrer o dano. O dado é consumido ao ser rolado."
+        },
+        {
+          "id": "valor-level-6",
+          "level": 6,
+          "name": "Ataque Extra",
+          "description": "Quando usar a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação Atacar",
+          "scaling": "2 ataques por ação Atacar"
+        },
+        {
+          "id": "valor-level-14",
+          "level": 14,
+          "name": "Magia de Batalha",
+          "description": "Depois de usar sua ação para conjurar uma magia de Bardo, você pode realizar um ataque com arma como ação bônus no mesmo turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus após conjurar magia de Bardo com a ação",
+          "notes": "A magia precisa ter sido conjurada usando a ação; magias lançadas com ação bônus ou reação não ativam esta característica."
+        }
+      ]
+    },
+    {
+      "id": "glamour",
+      "name": "Colégio do Glamour",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Inspirado na magia feérica: protege aliados, encanta audiências e impõe uma presença sobrenatural.",
+      "features": [
+        {
+          "id": "glamour-supp-01",
+          "level": 3,
+          "name": "Manto da Inspiração",
+          "description": "Como ação bônus, gaste um uso de Inspiração de Bardo e escolha criaturas que você possa ver e que possam ver você a até 18 m, em quantidade máxima igual ao seu modificador de Carisma (mínimo 1). Cada uma recebe PV temporários e pode imediatamente usar sua reação para se mover até seu deslocamento sem provocar ataques de oportunidade. Os PV temporários são 5 no nível 3, 8 no 5, 11 no 10 e 14 no 15.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "range": "18 m",
+          "temporaryHP": "5 (nível 3), 8 (nível 5), 11 (nível 10), 14 (nível 15)",
+          "uses": "1 uso de Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "notes": "Você pode escolher a si mesmo, desde que consiga ver a si mesmo? Não: a característica exige criaturas que você veja e que possam ver você; normalmente isso inclui aliados, mas não exige que sejam aliados."
+        },
+        {
+          "id": "glamour-supp-02",
+          "level": 3,
+          "name": "Desempenho Encantador",
+          "description": "Depois de atuar por pelo menos 1 minuto, escolha humanoides a até 18 m que tenham assistido e ouvido toda a apresentação, em quantidade máxima igual ao seu modificador de Carisma (mínimo 1). Cada alvo faz uma salvaguarda de Sabedoria contra sua CD de magia. Em falha, fica enfeitiçado por você por 1 hora: passa a admirá-lo, fala bem de você e tende a atrapalhar quem se opõe a você, evitando violência salvo se já estivesse disposto a lutar por você. O efeito termina se o alvo sofrer dano, se você o atacar ou se presenciar você atacando ou causando dano a um aliado dele.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Atuação de pelo menos 1 minuto; efeito ao terminar",
+          "range": "18 m",
+          "save": "Sabedoria contra sua CD de magia",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "condition": "Enfeitiçado",
+          "notes": "Um alvo que passa na salvaguarda não percebe que você tentou encantá-lo. O efeito também termina se o alvo sofrer dano."
+        },
+        {
+          "id": "glamour-supp-03",
+          "level": 6,
+          "name": "Manto da Majestade",
+          "description": "Como ação bônus, envolva-se em uma presença feérica por 1 minuto ou até ficar incapacitado. Durante esse período, você pode conjurar Comando como ação bônus em cada um dos seus turnos, sem gastar espaço de magia. Uma criatura já enfeitiçada por você falha automaticamente na salvaguarda contra Comando conjurado dessa forma.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "uses": "1 ativação",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "notes": "A conjuração de Comando continua respeitando os demais requisitos da magia e afeta apenas alvos válidos. A característica não exige concentração."
+        },
+        {
+          "id": "glamour-supp-04",
+          "level": 14,
+          "name": "Majestade Inquebrável",
+          "description": "Como ação bônus, assuma uma presença majestosa por 1 minuto ou até ficar incapacitado. Durante esse período, quando uma criatura tentar atingir você com um ataque pela primeira vez em cada turno dela, deve fazer uma salvaguarda de Carisma contra sua CD de magia. Em falha, não pode atacá-lo nesse turno e precisa escolher outro alvo ou desperdiçar o ataque. Em sucesso, pode atacá-lo, mas terá desvantagem nas salvaguardas contra suas magias até o fim do seu próximo turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "save": "Carisma contra sua CD de magia",
+          "uses": "1 ativação",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto"
+        }
+      ]
+    },
+    {
+      "id": "swords",
+      "name": "Colégio das Espadas",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Duelista performático que usa armas, estilo de combate e floreios alimentados por Inspiração.",
+      "features": [
+        {
+          "id": "swords-supp-01",
+          "level": 3,
+          "name": "Proficiências Adicionais",
+          "description": "Recebe proficiência com armaduras médias e cimitarras. Além disso, pode usar qualquer arma corpo a corpo simples ou marcial com a qual tenha proficiência como foco de conjuração para suas magias de Bardo.",
+          "source": "Player's Handbook (2014)",
+          "notes": "Esta proficiência com armas não concede automaticamente proficiência com escudos."
+        },
+        {
+          "id": "swords-supp-02",
+          "level": 3,
+          "name": "Estilo de Combate",
+          "description": "Escolha um estilo: Duelos ou Combate com Duas Armas. Duelos: enquanto empunhar uma arma corpo a corpo em uma mão e nenhuma outra arma, recebe +2 nas jogadas de dano com essa arma. Combate com Duas Armas: quando fizer o ataque adicional de combate com duas armas, pode adicionar seu modificador de atributo ao dano desse ataque.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Escolha permanente ao obter a característica",
+          "bonus": "Duelos: +2 dano; Duas Armas: adiciona modificador de atributo ao dano do ataque adicional",
+          "notes": "Você escolhe apenas um dos dois estilos concedidos por esta característica."
+        },
+        {
+          "id": "swords-supp-03",
+          "level": 3,
+          "name": "Floreio de Lâmina",
+          "description": "Quando usa a ação Atacar no seu turno, seu deslocamento aumenta em 3 m até o fim do turno. Se um ataque com arma feito como parte dessa ação acertar, pode gastar um uso de Inspiração de Bardo para aplicar um único floreio por turno. Floreio Defensivo: some o dado de Inspiração ao dano do ataque e à sua CA até o início do próximo turno. Floreio Cortante: some o dado ao dano do alvo atingido e também causa essa quantidade de dano a outra criatura à sua escolha que você possa ver a até 1,5 m de você. Floreio Móvel: some o dado ao dano, empurre o alvo até 1,5 m + o resultado do dado em pés convertido à distância correspondente e use imediatamente sua reação para mover-se até seu deslocamento para um espaço desocupado a até 1,5 m do alvo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Gatilho ao acertar um ataque com arma na ação Atacar",
+          "uses": "1 uso de Inspiração de Bardo por floreio",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "scaling": "O dano extra e o bônus defensivo usam o dado de Inspiração atual",
+          "notes": "A característica permite apenas um Floreio de Lâmina por turno. No Floreio Móvel, o empurrão é de 1,5 m + o número rolado no dado em pés; depois, o movimento adicional usa sua reação."
+        },
+        {
+          "id": "swords-supp-04",
+          "level": 6,
+          "name": "Ataque Extra",
+          "description": "Quando usa a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação Atacar",
+          "scaling": "2 ataques por ação Atacar"
+        },
+        {
+          "id": "swords-supp-05",
+          "level": 14,
+          "name": "Floreio de Mestre",
+          "description": "Quando usar uma opção de Floreio de Lâmina, pode rolar 1d6 em vez de gastar um uso de Inspiração de Bardo. O resultado substitui o dado de Inspiração para o dano adicional e para qualquer bônus ou distância concedidos pelo floreio.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao usar Floreio de Lâmina",
+          "damage": "1d6 em vez de gastar Inspiração",
+          "recovery": "Não gasta uso de Inspiração de Bardo"
+        }
+      ]
+    },
+    {
+      "id": "whispers",
+      "name": "Colégio dos Sussurros",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Manipulador que transforma segredos, medo e energia psíquica em armas.",
+      "features": [
+        {
+          "id": "whispers-supp-01",
+          "level": 3,
+          "name": "Lâminas Psíquicas",
+          "description": "Quando acertar uma criatura com um ataque com arma, pode gastar um uso de Inspiração de Bardo para causar dano psíquico adicional. O dano é 2d6 no nível 3 de Bardo, 3d6 no 5, 5d6 no 10 e 8d6 no 15. Você só pode usar esta característica uma vez por turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao acertar um ataque com arma; sem ação adicional",
+          "uses": "1 uso de Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "damage": "2d6 (nível 3), 3d6 (5), 5d6 (10), 8d6 (15)",
+          "notes": "O dano adicional é psíquico e pode ser aplicado uma vez por turno, não uma vez por ataque."
+        },
+        {
+          "id": "whispers-supp-02",
+          "level": 3,
+          "name": "Palavras de Terror",
+          "description": "Se conversar em particular com um humanoide por pelo menos 1 minuto, pode tentar semear terror nele. Ao final, o alvo faz uma salvaguarda de Sabedoria contra sua CD de magia. Em falha, fica amedrontado por você ou por outra criatura à sua escolha por 1 hora, até sofrer dano ou até presenciar você ou seus aliados atacando ou causando dano a qualquer aliado dele.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Conversa privada de pelo menos 1 minuto",
+          "save": "Sabedoria contra sua CD de magia",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "condition": "Amedrontado",
+          "notes": "O alvo precisa ser um humanoide e compartilhar um idioma com você. Uma criatura que passa na salvaguarda não percebe que você tentou amedrontá-la."
+        },
+        {
+          "id": "whispers-supp-03",
+          "level": 6,
+          "name": "Manto dos Sussurros",
+          "description": "Quando um humanoide morre a até 9 m de você, pode usar sua reação para capturar magicamente sua sombra. Você mantém essa sombra até usá-la ou até terminar um descanso curto ou longo. Como ação, use a sombra para assumir a aparência do humanoide morto, como se ele estivesse vivo e saudável; a aparência dura 1 hora ou até encerrá-la como ação bônus. Enquanto estiver disfarçado, recebe informações que o morto compartilharia livremente com um conhecido casual, mas não segredos. Uma criatura pode desconfiar do disfarce ao vencer um teste de Sabedoria (Intuição) resistido pelo seu teste de Carisma (Enganação); você recebe +5 nesse teste.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação ao morrer um humanoide; ação para assumir a aparência",
+          "range": "9 m para capturar a sombra",
+          "uses": "1 sombra",
+          "recovery": "Descanso curto ou longo para capturar outra sombra",
+          "duration": "1 hora",
+          "bonus": "+5 em Enganação para sustentar a identidade",
+          "notes": "A característica não concede memórias secretas nem conhecimento que o morto não compartilharia casualmente. A sombra fica disponível até ser usada ou até o descanso indicado."
+        },
+        {
+          "id": "whispers-supp-04",
+          "level": 14,
+          "name": "Conhecimento das Sombras",
+          "description": "Como ação, sussurre magicamente uma frase que apenas um humanoide escolhido por você possa ouvir, a até 9 m. O alvo faz uma salvaguarda de Sabedoria contra sua CD de magia; ele passa automaticamente se não compartilhar um idioma com você ou não puder ouvi-lo. Em falha, fica enfeitiçado por 8 horas ou até você ou seus aliados atacarem ou causarem dano a ele. A criatura acredita que você conhece seu segredo mais vergonhoso e obedece a seus comandos por medo de que o revele, mas não arrisca a vida nem luta por você, salvo se já estivesse inclinado a fazê-lo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra sua CD de magia",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "8 horas",
+          "condition": "Enfeitiçado",
+          "notes": "Você não descobre o segredo real do alvo. Uma criatura que passa na salvaguarda percebe apenas um sussurro incompreensível e não sabe que foi alvo da característica."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Colégio da Criação",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Canaliza a Canção da Criação para fortalecer aliados, materializar objetos e animar matéria inerte.",
+      "features": [
+        {
+          "id": "creation-supp-01",
+          "level": 3,
+          "name": "Mote do Potencial",
+          "description": "Quando concede um dado de Inspiração de Bardo, um mote aparece junto à criatura escolhida e permanece até o dado ser usado ou perdido. Quando a criatura usa o dado, o mote concede um efeito: em teste de atributo, ela rola o dado de Inspiração duas vezes e escolhe um resultado; em jogada de ataque, o alvo atingido sofre dano trovejante igual ao resultado e criaturas à sua escolha a até 1,5 m dele fazem salvaguarda de Constituição contra sua CD de magia ou sofrem o mesmo dano; em salvaguarda, a criatura que usou o dado recebe PV temporários iguais ao resultado + seu modificador de Carisma (mínimo 1).",
+          "source": "Player's Handbook (2014)",
+          "activation": "Quando concede Inspiração de Bardo; efeito quando o dado é usado",
+          "uses": "Acompanha cada dado de Inspiração concedido",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "damage": "Dano trovejante igual ao dado em ataques; criaturas próximas fazem salvaguarda de Constituição",
+          "temporaryHP": "Resultado do dado + modificador de Carisma (mínimo 1)",
+          "notes": "O mote não é gasto no momento em que o dado é entregue; seu efeito ocorre quando o dado é efetivamente utilizado."
+        },
+        {
+          "id": "creation-performance",
+          "level": 3,
+          "name": "Desempenho da Criação",
+          "description": "Como ação, crie um objeto não mágico à sua escolha em um espaço desocupado a até 3 m. Ele deve surgir sobre uma superfície ou em um líquido que possa sustentá-lo, ter valor máximo de 20 vezes seu nível de Bardo em peças de ouro e ser Médio ou menor. O objeto brilha suavemente e emite uma música quase inaudível quando tocado. Ele desaparece após um número de horas igual ao seu bônus de proficiência. Você pode usar a característica uma vez por descanso longo; para usá-la novamente antes disso, gaste um espaço de magia de 2º círculo ou superior. Só pode manter um objeto criado por esta característica; criar outro faz o anterior desaparecer.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "3 m",
+          "uses": "1 uso",
+          "recovery": "Descanso longo; pode reutilizar gastando espaço de magia de 2º círculo ou superior",
+          "duration": "Horas iguais ao bônus de proficiência",
+          "notes": "O tamanho máximo aumenta para Grande no nível 6 e Enorme no nível 14. O limite de valor em PO é 20 × seu nível de Bardo até o nível 13; no nível 14, Crescendo Criativo remove o limite de valor."
+        },
+        {
+          "id": "creation-supp-02",
+          "level": 6,
+          "name": "Desempenho Animado",
+          "description": "Como ação, escolha um objeto não mágico Grande ou menor que você possa ver a até 9 m e anime-o. Ele usa as estatísticas do Item Dançante, é amistoso a você e seus aliados e obedece a seus comandos. Permanece animado por 1 hora, até chegar a 0 PV ou até você morrer. Em combate, tem sua própria iniciativa igual à sua e age logo depois de você; move-se e usa reações livremente, mas normalmente realiza apenas a ação Esquivar. Como ação bônus, você pode comandá-lo a realizar outra ação; ao usar Inspiração de Bardo, pode dar esse comando na mesma ação bônus. Se você estiver incapacitado, o item pode escolher suas ações.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação para animar; ação bônus para comandar",
+          "range": "9 m",
+          "uses": "1 item animado",
+          "recovery": "Descanso longo; pode reutilizar gastando espaço de magia de 3º círculo ou superior",
+          "duration": "1 hora",
+          "notes": "Item Dançante: CA 16; PV 10 + 5 × nível de Bardo; deslocamento 9 m e voo 9 m (pairar); For 18, Des 14, Con 16, Int 4, Sab 10, Car 6; imunidade a dano de veneno e psíquico; imunidade às condições enfeitiçado, exaustão, envenenado e amedrontado; visão no escuro 18 m; entende os idiomas que você fala. Forma Imutável: imune a efeitos que alterem sua forma. Dança Irrefreável: no início do turno de uma criatura a até 3 m, pode aumentar ou reduzir o deslocamento de caminhada dela em 3 m até o fim do turno. Pancada Potencializada: ataque corpo a corpo usando seu bônus de ataque mágico, alcance 1,5 m, dano 1d10 + bônus de proficiência como dano de força. Se animar outro item, o anterior volta a ser inanimado."
+        },
+        {
+          "id": "creation-supp-03",
+          "level": 14,
+          "name": "Crescendo Criativo",
+          "description": "Ao usar Desempenho da Criação, pode criar simultaneamente uma quantidade de objetos igual ao seu modificador de Carisma (mínimo 2). Se ultrapassar esse número, escolha qual dos objetos anteriores desaparece. Apenas um pode ter o tamanho máximo permitido pela característica; os demais devem ser Pequenos ou Miúdos. Você deixa de ter limite de valor em peças de ouro para os objetos criados.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao usar Desempenho da Criação",
+          "uses": "Quantidade igual ao modificador de Carisma (mínimo 2)",
+          "notes": "No nível 14, o tamanho máximo de cada objeto passa a Enorme. O limite de valor em PO deixa de se aplicar."
+        }
+      ]
+    },
+    {
+      "id": "eloquence",
+      "name": "Colégio da Eloquência",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Orador magistral que torna sua persuasão confiável e enfraquece a resistência de inimigos.",
+      "features": [
+        {
+          "id": "eloquence-supp-01",
+          "level": 3,
+          "name": "Língua de Prata",
+          "description": "Quando fizer um teste de Carisma (Persuasão) ou Carisma (Enganação), qualquer resultado de 9 ou menos no d20 é tratado como 10. Some normalmente os modificadores e o bônus de proficiência aplicáveis depois de substituir o resultado do dado.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "notes": "Afeta apenas Persuasão e Enganação baseadas em Carisma; não transforma um resultado natural do d20 em 10 para outros testes."
+        },
+        {
+          "id": "eloquence-supp-02",
+          "level": 3,
+          "name": "Palavras Desconcertantes",
+          "description": "Como ação bônus, gaste um uso de Inspiração de Bardo e escolha uma criatura que possa ver a até 18 m. Role o dado de Inspiração; a criatura deve subtrair esse resultado da próxima salvaguarda que fizer antes do início do seu próximo turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "range": "18 m",
+          "uses": "1 uso de Inspiração de Bardo",
+          "recovery": "Usos compartilhados com Inspiração de Bardo",
+          "duration": "Até o início do seu próximo turno ou até a próxima salvaguarda do alvo",
+          "notes": "O efeito é aplicado a apenas uma salvaguarda do alvo, a primeira que ocorrer no período."
+        },
+        {
+          "id": "eloquence-supp-03",
+          "level": 6,
+          "name": "Inspiração Infalível",
+          "description": "Quando uma criatura adicionar seu dado de Inspiração de Bardo a um teste de atributo, jogada de ataque ou salvaguarda e ainda assim falhar, ela não perde o dado. Ela mantém o dado e pode tentar usá-lo novamente em outra rolagem válida antes de o dado expirar.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, quando o aliado falha após usar seu dado",
+          "notes": "O dado só é preservado quando a rolagem continua sendo uma falha; se o resultado for sucesso, o dado é consumido normalmente."
+        },
+        {
+          "id": "eloquence-supp-04",
+          "level": 6,
+          "name": "Discurso Universal",
+          "description": "Como ação, escolha criaturas em quantidade máxima igual ao seu modificador de Carisma (mínimo 1), a até 18 m. Durante 1 hora, as criaturas escolhidas conseguem entender qualquer idioma que você fale, mesmo que não conheçam esse idioma.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "18 m",
+          "uses": "1 ativação",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "notes": "O benefício permite entender você; não concede automaticamente capacidade de falar, escrever ou compreender qualquer outra criatura."
+        },
+        {
+          "id": "eloquence-supp-05",
+          "level": 14,
+          "name": "Inspiração Contagiante",
+          "description": "Quando uma criatura a até 18 m de você adicionar um dos seus dados de Inspiração a um teste de atributo, ataque ou salvaguarda e tiver sucesso, você pode usar sua reação para conceder um dado de Inspiração a outra criatura diferente de você que possa ouvir você a até 18 m. Essa nova concessão não gasta um uso de Inspiração de Bardo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação quando um aliado usa seu dado e tem sucesso",
+          "range": "18 m",
+          "uses": "Modificador de Carisma (mínimo 1)",
+          "recovery": "Descanso longo",
+          "notes": "O dado concedido pela reação segue as regras normais de Inspiração de Bardo e não pode ser concedido a você mesmo."
+        }
+      ]
+    },
+    {
+      "id": "spirits",
+      "name": "Colégio dos Espíritos",
+      "source": "Van Richten's Guide to Ravenloft (2021)",
+      "selectionLevel": 3,
+      "style": "Canaliza histórias e vozes do além para orientar, proteger, curar ou atacar de maneiras imprevisíveis.",
+      "features": [
+        {
+          "id": "spirits-audit-01",
+          "level": 3,
+          "name": "Sussurros Orientadores",
+          "description": "Aprende o truque Orientação. Ele não conta no limite de truques de Bardo conhecidos. Quando você o conjura, o alcance para você é de 18 m em vez do alcance normal.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Conforme o tempo de conjuração de Orientação",
+          "range": "18 m",
+          "notes": "Continua exigindo concentração e funciona com as demais regras normais do truque."
+        },
+        {
+          "id": "spirits-audit-02",
+          "level": 3,
+          "name": "Foco Espiritual",
+          "description": "Você pode usar uma vela, bola de cristal, caveira, tabuleiro espiritual ou baralho tarokka como foco de conjuração para suas magias de Bardo. A partir do nível 6, quando conjurar por esse foco uma magia de Bardo que cause dano ou restaure PV, role 1d6 e some o resultado a uma única rolagem de dano ou cura da magia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva; bônus de 1d6 quando conjura magia elegível pelo foco",
+          "damage": "+1d6 a uma rolagem de dano ou cura da magia a partir do nível 6",
+          "notes": "Para receber o bônus, a magia precisa ser conjurada através do Foco Espiritual; normalmente isso exige que ela use componente material substituível pelo foco."
+        },
+        {
+          "id": "spirits-audit-03",
+          "level": 3,
+          "name": "Contos do Além",
+          "description": "Enquanto segura seu Foco Espiritual, use uma ação bônus e gaste um uso de Inspiração de Bardo para rolar na tabela Contos Espirituais usando seu dado de Inspiração. Você mantém o conto em mente até conceder seu efeito ou terminar um descanso curto ou longo. Como ação, escolha uma criatura que possa ver a até 9 m (inclusive você) para receber o efeito. Só é possível manter um conto por vez; rolar outro substitui o anterior. Se o conto exigir salvaguarda, use sua CD de magia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus para rolar; ação para conceder o efeito",
+          "range": "9 m para escolher o alvo do conto",
+          "uses": "1 uso de Inspiração de Bardo para rolar na tabela",
+          "recovery": "Usos compartilhados com Inspiração de Bardo; conto guardado até uso ou descanso curto/longo",
+          "duration": "Varia conforme o conto",
+          "notes": "A tabela completa de 1 a 12 está disponível abaixo. O dado de Inspiração determina quais resultados podem ser obtidos: d6 libera 1–6, d8 libera 1–8, d10 libera 1–10 e d12 libera 1–12."
+        },
+        {
+          "id": "spirits-focus-6",
+          "level": 6,
+          "name": "Aprimoramento do Foco Espiritual",
+          "description": "A partir deste nível, quando conjurar uma magia de Bardo que cause dano ou restaure PV através do seu Foco Espiritual, role 1d6 e some o resultado a uma rolagem de dano ou cura da magia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao conjurar magia de Bardo através do Foco Espiritual",
+          "damage": "+1d6 a uma rolagem de dano ou cura",
+          "notes": "A magia precisa ser conjurada através do foco. Se a magia tiver várias rolagens, o bônus é adicionado a apenas uma delas."
+        },
+        {
+          "id": "spirits-audit-04",
+          "level": 6,
+          "name": "Sessão Espiritual",
+          "description": "Conduza um ritual de 1 hora usando seu Foco Espiritual com um número de criaturas voluntárias igual ao seu bônus de proficiência, incluindo você. Ao terminar, escolha uma magia de qualquer lista de classe que seja de Adivinhação ou Necromancia; seu círculo não pode exceder o número de participantes nem o maior círculo de magia para o qual você tenha espaços. A magia conta como magia de Bardo para você, não conta no limite de magias conhecidas e pode ser conjurada uma vez sem gastar espaço nem componentes materiais. Você não pode usar esta característica novamente até terminar um descanso longo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ritual de 1 hora",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "A magia temporária fica disponível até o próximo descanso longo",
+          "notes": "O nível máximo é limitado simultaneamente pela quantidade de participantes e pelo maior círculo que você pode conjurar. A magia escolhida deve ser de Adivinhação ou Necromancia."
+        },
+        {
+          "id": "spirits-audit-05",
+          "level": 14,
+          "name": "Conexão Mística",
+          "description": "Quando usar Contos do Além, role duas vezes na tabela e escolha qual dos dois resultados deseja manter. Se os dois resultados forem iguais, você pode escolher qualquer conto da tabela, inclusive um resultado que ainda não poderia obter com seu dado de Inspiração.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao rolar na tabela Contos Espirituais",
+          "notes": "A característica melhora a escolha do conto; não elimina o gasto de Inspiração de Bardo exigido por Contos do Além."
+        }
+      ],
+      "talesTable": [
+        {
+          "roll": 1,
+          "name": "Animal Astuto",
+          "description": "Por 10 minutos, sempre que o alvo fizer um teste de Inteligência, Sabedoria ou Carisma, pode rolar um dado adicional do mesmo tipo que sua Inspiração e somá-lo ao teste."
+        },
+        {
+          "roll": 2,
+          "name": "Duelista Renomado",
+          "description": "Faça um ataque mágico corpo a corpo contra o alvo. Em acerto, causa dano de força igual a duas rolagens do dado de Inspiração + seu modificador de Carisma."
+        },
+        {
+          "roll": 3,
+          "name": "Amigos Queridos",
+          "description": "O alvo e outra criatura que ele escolha e possa ver a até 1,5 m recebem PV temporários iguais a uma rolagem do dado de Inspiração + seu modificador de Carisma."
+        },
+        {
+          "roll": 4,
+          "name": "Fugitivo",
+          "description": "O alvo pode usar sua reação para se teleportar até 9 m para um espaço desocupado que possa ver. Ao fazê-lo, pode escolher criaturas que veja a até 9 m, em quantidade até seu modificador de Carisma (mínimo 0), para também se teleportarem usando suas reações."
+        },
+        {
+          "roll": 5,
+          "name": "Vingador",
+          "description": "Por 1 minuto, qualquer criatura que acerte o alvo com um ataque corpo a corpo sofre dano de força igual a uma rolagem do seu dado de Inspiração."
+        },
+        {
+          "roll": 6,
+          "name": "Viajante",
+          "description": "O alvo recebe PV temporários iguais a uma rolagem do dado de Inspiração + seu nível de Bardo. Enquanto mantiver esses PV temporários, seu deslocamento de caminhada aumenta em 3 m e sua CA recebe +1."
+        },
+        {
+          "roll": 7,
+          "name": "Sedutor",
+          "description": "O alvo faz uma salvaguarda de Sabedoria. Em falha, sofre dano psíquico igual a duas rolagens do dado de Inspiração e fica incapacitado até o fim do próximo turno dele."
+        },
+        {
+          "roll": 8,
+          "name": "Fantasma",
+          "description": "O alvo fica invisível até o fim do próximo turno dele ou até acertar uma criatura com um ataque. Se acertar um ataque enquanto invisível por este efeito, o alvo atingido sofre dano necrótico igual a uma rolagem do dado de Inspiração e fica amedrontado pelo atacante até o fim do próximo turno da criatura amedrontada."
+        },
+        {
+          "roll": 9,
+          "name": "Brutamontes",
+          "description": "Cada criatura que o alvo escolher e que possa ver a até 9 m faz uma salvaguarda de Força. Em falha, sofre dano trovejante igual a três rolagens do dado de Inspiração e fica caída. Em sucesso, sofre metade do dano e não cai."
+        },
+        {
+          "roll": 10,
+          "name": "Dragão",
+          "description": "O alvo expele fogo em um cone de 9 m. Cada criatura na área faz uma salvaguarda de Destreza, sofrendo dano de fogo igual a quatro rolagens do dado de Inspiração em falha, ou metade em sucesso."
+        },
+        {
+          "roll": 11,
+          "name": "Anjo",
+          "description": "O alvo recupera PV iguais a duas rolagens do dado de Inspiração + seu modificador de Carisma. Você também encerra nele uma destas condições: cego, surdo, paralisado, petrificado ou envenenado."
+        },
+        {
+          "roll": 12,
+          "name": "Distorcedor da Mente",
+          "description": "O alvo faz uma salvaguarda de Inteligência. Em falha, sofre dano psíquico igual a três rolagens do dado de Inspiração e fica atordoado até o fim do próximo turno dele."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "A tabela de espaços é de conjurador completo e foi conferida com a progressão da classe Bardo 2014.",
+    "O Bardo escolhe seu Colégio no nível 3; as características de subclasse aparecem nos níveis 3, 6 e 14.",
+    "Especialização dobra o bônus de proficiência apenas nas perícias escolhidas; Especialização em Tudo não se aplica a testes que já incluam proficiência.",
+    "Inspiração de Bardo tem usos iguais ao modificador de Carisma, mínimo 1; a recuperação passa a ocorrer também em descanso curto no nível 5.",
+    "Segredos Mágicos da classe nos níveis 10, 14 e 18 contam no limite de magias conhecidas; Segredos Mágicos Adicionais do Colégio do Conhecimento no nível 6 não contam.",
+    "O Colégio da Criação possui Desempenho da Criação no nível 3, Desempenho Animado no 6 e Crescendo Criativo no 14. O tamanho máximo do objeto criado aumenta nos níveis 6 e 14.",
+    "O Colégio dos Espíritos está presente no catálogo original e vem de Van Richten's Guide to Ravenloft (2021)."
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "classFeatures": 20,
+    "colleges": 8,
+    "collegeFeatures": 34,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Tasha's Cauldron of Everything (2020)",
+      "Van Richten's Guide to Ravenloft (2021)"
+    ],
+    "notes": [
+      "Progressão de proficiência, truques, magias conhecidas e espaços conferida na tabela oficial do Bardo 2014.",
+      "Subclasses conferidas contra a lista do catálogo da ficha original: 2 colégios do PHB, 3 de Xanathar, 2 de Tasha e 1 de Van Richten.",
+      "Conferidos os marcos de Inspiração, Canção de Descanso, Especialização, Segredos Mágicos e Aumentos de Atributo.",
+      "Criado o quadro completo de 12 resultados de Contos do Além do Colégio dos Espíritos.",
+      "O Desempenho da Criação e o Desempenho Animado foram separados nos níveis corretos.",
+      "As regras foram reescritas em português para consulta, sem reproduzir blocos integrais dos livros."
+    ]
+  }
+}
