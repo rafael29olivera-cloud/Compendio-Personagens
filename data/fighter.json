@@ -1070,7 +1070,9 @@
             "3": 3,
             "4": 1
           }
-        }
+        },
+        "saveDc": "8 + bônus de proficiência + modificador de Inteligência",
+        "attackBonus": "bônus de proficiência + modificador de Inteligência"
       }
     },
     {
@@ -1193,7 +1195,7 @@
         },
         {
           "name": "Flecha Agarradora",
-          "description": "Após acertar, causa 2d6 de dano venenoso adicional e envolve o alvo em vinhas mágicas. O deslocamento do alvo é reduzido em 3 m. Na primeira vez em cada turno que ele se mover pelo menos 30 cm sem se teleportar, sofre 2d6 de dano cortante. O alvo ou uma criatura a até 1,5 m dele pode usar ação e passar em teste de Força (Atletismo) contra sua CD de Disparo Arcano para remover as vinhas. No nível 18, os dois danos aumentam para 4d6."
+          "description": "Após acertar, causa 2d6 de dano venenoso adicional e envolve o alvo em vinhas mágicas por 1 minuto. O deslocamento do alvo é reduzido em 3 m. Na primeira vez em cada turno que ele se mover pelo menos 30 cm sem se teleportar, sofre 2d6 de dano cortante. O alvo ou uma criatura a até 1,5 m dele pode usar ação e passar em teste de Força (Atletismo) contra sua CD de Disparo Arcano para remover as vinhas. No nível 18, os dois danos aumentam para 4d6."
         },
         {
           "name": "Flecha Perfurante",
@@ -1596,39 +1598,14 @@
           "uses": "1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
         }
       ],
-      "choiceGroups": [
-        {
-          "level": 3,
-          "title": "Runas — escolha 2 no nível 3; aprenda mais uma nos níveis 7, 10 e 15",
-          "description": "Nuvem, Fogo, Gelo e Pedra estão disponíveis no 3º nível. Colina e Tempestade exigem Guerreiro 7.",
-          "options": [
-            {
-              "name": "Nuvem",
-              "description": "Passivo: Você tem vantagem em testes de Destreza (Prestidigitação) e Carisma (Enganação). Ativação: Quando você ou uma criatura que possa ver a até 9 m é atingida por uma jogada de ataque, pode usar sua reação para invocar a runa e escolher outra criatura, diferente do atacante, a até 9 m de você. A criatura escolhida se torna o alvo do ataque, usando a mesma jogada, mesmo que esteja fora do alcance normal do ataque. A runa se recupera em descanso curto ou longo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            },
-            {
-              "name": "Fogo",
-              "description": "Passivo: Enquanto portar um objeto inscrito com esta runa, seu bônus de proficiência é dobrado em testes de atributo que usem uma proficiência sua com ferramentas. Ativação: Quando acerta uma criatura com ataque usando arma, pode invocar a runa para causar 2d6 de dano de fogo adicional e exigir salvaguarda de Força. Em falha, o alvo fica impedido por 1 minuto. Enquanto estiver impedido, sofre mais 2d6 de dano de fogo no início de cada turno. O alvo repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            },
-            {
-              "name": "Gelo",
-              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Adestrar Animais) e Carisma (Intimidação). Ativação: Como ação bônus, invoca a runa para receber +2 em testes de atributo e salvaguardas de Força e Constituição por 10 minutos. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            },
-            {
-              "name": "Pedra",
-              "description": "Passivo: Você tem vantagem em testes de Sabedoria (Intuição) e visão no escuro de 36 m. Ativação: Quando uma criatura que você possa ver termina o turno a até 9 m de você, pode usar sua reação para invocar a runa e exigir uma salvaguarda de Sabedoria. Em falha, ela fica enfeitiçada por você por 1 minuto, com deslocamento 0 e incapacitada. Ela repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Recupera em descanso curto ou longo. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            },
-            {
-              "name": "Colina",
-              "description": "Passivo: Você tem vantagem em salvaguardas contra envenenamento e resistência a dano de veneno. Esta runa só pode ser escolhida a partir do 7º nível de Guerreiro. Ativação: Como ação bônus, invoca a runa para ganhar resistência a dano contundente, cortante e perfurante por 1 minuto. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            },
-            {
-              "name": "Tempestade",
-              "description": "Passivo: Você tem vantagem em testes de Inteligência (Arcanismo) e não pode ser surpreendido enquanto não estiver incapacitado. Esta runa só pode ser escolhida a partir do 7º nível de Guerreiro. Ativação: Como ação bônus, invoca a runa para entrar em um estado profético por 1 minuto. Durante esse período, quando você ou outra criatura que possa ver a até 18 m fizer jogada de ataque, teste de atributo ou salvaguarda, pode usar reação para fazer a jogada ter vantagem ou desvantagem. Usos: 1 ativação por descanso curto ou longo antes do nível 15; 2 a partir do nível 15."
-            }
-          ]
-        }
-      ]
+      "choiceGroups": [],
+      "runeSelectionCounts": {
+        "3": 2,
+        "7": 3,
+        "10": 4,
+        "15": 5
+      },
+      "runeNotes": "Ao terminar descanso longo, inscreve cada runa conhecida em um objeto diferente que esteja vestindo ou carregando. Cada objeto só pode conter uma runa, e as inscrições permanecem até o próximo descanso longo. Pode trocar uma runa conhecida por outra quando ganha um nível de Guerreiro. Colina e Tempestade só podem ser aprendidas a partir do 7º nível."
     },
     {
       "id": "purple-dragon-knight",
@@ -1690,7 +1667,7 @@
           "id": "echo-knight-audit-01",
           "level": 3,
           "name": "Manifestar Eco",
-          "description": "Como ação bônus, manifesta uma imagem translúcida de si mesmo em um espaço desocupado que possa ver a até 4,5 m. O eco tem CA 14 + bônus de proficiência, 1 PV, imunidade a todas as condições e usa seus bônus de salvaguarda. Ele é destruído ao sofrer dano, se você ficar incapacitado, manifestar outro eco ou dispensá-lo como ação bônus. No seu turno, pode movê-lo mentalmente até 9 m em qualquer direção, sem ação. Quando usa a ação Atacar, cada ataque pode partir do seu espaço ou do espaço do eco. Pode trocar de lugar com o eco como ação bônus, gastando 4,5 m de deslocamento. Pode fazer ataques de oportunidade a partir do espaço do eco.",
+          "description": "Como ação bônus, manifesta uma imagem translúcida de si mesmo em um espaço desocupado que possa ver a até 4,5 m. O eco tem CA 14 + bônus de proficiência, 1 PV, imunidade a todas as condições e usa seus bônus de salvaguarda. Ele é destruído ao sofrer dano, se você ficar incapacitado, manifestar outro eco ou dispensá-lo como ação bônus; também desaparece se terminar seu turno a mais de 9 m de você. No seu turno, pode movê-lo mentalmente até 9 m em qualquer direção, sem ação. Quando usa a ação Atacar, cada ataque pode partir do seu espaço ou do espaço do eco. Pode trocar de lugar com o eco como ação bônus, gastando 4,5 m de deslocamento. Pode fazer ataques de oportunidade a partir do espaço do eco.",
           "source": "Explorer's Guide to Wildemount (2020)",
           "activation": "Ação bônus para manifestar; movimento mental sem ação; troca de lugar como ação bônus",
           "range": "Manifestação a até 4,5 m; movimento do eco até 9 m por turno",
