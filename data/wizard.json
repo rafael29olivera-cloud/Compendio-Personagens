@@ -449,12 +449,12 @@
           "id": "arcane-ward",
           "level": 2,
           "name": "Proteção Arcana",
-          "description": "Quando conjura uma magia de Abjuração de 1º círculo ou superior, você pode criar uma barreira mágica ao seu redor. A barreira tem pontos de vida máximos iguais a 2 × seu nível de Mago + seu modificador de Inteligência. Ela dura até você terminar um descanso longo. Quando você sofre dano, a barreira recebe o dano primeiro; se chegar a 0 PV, você recebe o excedente. Enquanto estiver em 0 PV, não absorve dano, mas permanece ativa. Sempre que conjura outra magia de Abjuração de 1º círculo ou superior, a barreira recupera PV iguais a 2 × o círculo da magia, sem ultrapassar seu máximo.",
+          "description": "Quando conjura uma magia de Abjuração de 1º círculo ou superior, pode criar uma barreira mágica ao seu redor. A barreira tem PV máximos iguais a 2 × seu nível de Mago + seu modificador de Inteligência e dura até terminar um descanso longo. Quando você sofre dano, a barreira recebe o dano primeiro; se chegar a 0 PV, você recebe o excedente. Enquanto estiver em 0 PV, não absorve dano, mas permanece ativa. Sempre que conjura outra magia de Abjuração de 1º círculo ou superior, a barreira recupera PV iguais a 2 × o círculo da magia, sem ultrapassar seu máximo. Depois de criar a barreira, não pode criar uma nova até terminar um descanso longo.",
           "activation": "Ao conjurar magia de Abjuração de 1º círculo ou superior",
           "uses": "Uma barreira ativa por vez",
           "recovery": "A barreira é restaurada parcialmente ao conjurar outra magia de Abjuração; termina no descanso longo",
           "healing": "PV máximos = 2 × nível de Mago + modificador de Inteligência",
-          "notes": "A barreira não é uma reserva de PV temporários e recebe o dano antes de você. A magia que a cria pode ser a mesma que inicia sua proteção."
+          "notes": "A barreira pode ser recarregada com magias de Abjuração, mas só pode ser criada uma vez por descanso longo. Não é uma reserva de PV temporários."
         },
         {
           "id": "projected-ward",
@@ -629,13 +629,13 @@
           "id": "instinctive-charm",
           "level": 6,
           "name": "Encanto Instintivo",
-          "description": "Quando uma criatura que você possa ver a até 9 m fizer uma jogada de ataque contra você e não houver outra criatura entre vocês, use sua reação para tentar redirecionar o ataque. O atacante faz um teste de resistência de Sabedoria contra sua CD de magia. Se falhar, deve escolher como alvo outra criatura que esteja ao alcance do ataque. Se passar, fica imune a esta característica até seu próximo descanso longo.",
+          "description": "Quando uma criatura que você possa ver a até 9 m faz uma jogada de ataque contra você, use sua reação para tentar redirecionar o ataque, desde que outra criatura esteja dentro do alcance daquele ataque. O atacante faz resistência de Sabedoria contra sua CD de magia. Em falha, deve escolher como novo alvo a criatura mais próxima dele que não seja você nem ele próprio; se houver empate, escolhe entre as criaturas empatadas. Em sucesso, fica imune a esta característica até terminar um descanso longo.",
           "activation": "Reação, quando criatura visível ataca você",
           "range": "9 m",
           "save": "Sabedoria contra sua CD de magia",
           "uses": "1 uso; após resistência bem-sucedida do alvo, ele fica imune até descanso longo",
           "recovery": "A imunidade do alvo termina em descanso longo",
-          "notes": "O ataque precisa ter você como alvo e outra criatura precisa ser uma opção válida para o ataque redirecionado."
+          "notes": "Precisa existir outra criatura dentro do alcance daquele ataque. O alvo escolhido pelo atacante é a criatura mais próxima dele, excluindo você e o próprio atacante."
         },
         {
           "id": "split-enchantment",
@@ -930,10 +930,10 @@
           "id": "war-magic-14",
           "level": 14,
           "name": "Deflexão Destruidora",
-          "description": "Quando usa Deflexão Arcana, pode fazer energia mágica atingir até três criaturas à sua escolha que consiga ver a até 18 m. Cada alvo sofre dano de força igual à metade do seu nível de Mago, arredondada para baixo.",
+          "description": "Quando usa Deflexão Arcana, energia mágica pode atingir até três criaturas à sua escolha a até 18 m de você. Cada alvo sofre dano de força igual à metade do seu nível de Mago, arredondada para baixo.",
           "activation": "Ao usar Deflexão Arcana",
           "range": "18 m",
-          "target": "Até 3 criaturas que você possa ver",
+          "target": "Até 3 criaturas à sua escolha a até 18 m; não exige que você as veja",
           "damage": "Dano de força = metade do nível de Mago, arredondada para baixo",
           "notes": "O dano adicional acontece junto da reação de Deflexão Arcana."
         }
@@ -1050,13 +1050,13 @@
           "id": "scribes-14",
           "level": 14,
           "name": "Um com a Palavra",
-          "description": "Enquanto segura seu Grimório Desperto e sua Mente Manifestada estiver ativa, pode usar uma ação para trocar de posição com a mente espectral, teleportando-se para o espaço dela. Pode fazer isso um número de vezes igual ao bônus de proficiência por descanso longo. Além disso, se morrer enquanto ainda houver ao menos uma magia no grimório, sua consciência pode restaurar seu corpo: 1 minuto depois, você retorna com 1 PV em um espaço desocupado a até 1,5 m do livro. Ao retornar, role 3d6; o grimório perde magias cujos círculos somados sejam iguais ou superiores ao resultado. Você não pode conjurar as magias perdidas novamente, mesmo que as encontre em outro lugar.",
+          "description": "Enquanto segura o Grimório Desperto e sua Mente Manifestada está ativa, use uma ação para trocar de posição com ela. Pode fazer isso um número de vezes igual ao bônus de proficiência por descanso longo. Além disso, se morrer e ainda houver ao menos uma magia no grimório, você retorna 1 minuto depois com 1 PV em espaço desocupado a até 1,5 m do livro. Role 3d6; o grimório perde magias cujos círculos somados sejam iguais ou superiores ao resultado. Você não pode conjurar as magias perdidas novamente, mesmo que as encontre em outro lugar.",
           "activation": "Ação para trocar de lugar com a Mente Manifestada; retorno automático após morte sob condição",
           "uses": "Bônus de proficiência por descanso longo para teleporte",
           "recovery": "Descanso longo",
           "range": "Teleporte para o espaço da Mente Manifestada",
           "healing": "Retorna à vida com 1 PV",
-          "notes": "A ressurreição exige que ao menos uma magia continue registrada no grimório e que a Mente Manifestada esteja ativa na hora da morte. Após o retorno, perde magias do grimório com círculo total igual ou maior ao resultado de 3d6."
+          "notes": "O retorno à vida exige que ao menos uma magia ainda esteja registrada no grimório; não exige que a Mente Manifestada esteja ativa no momento da morte. Após retornar, perde magias com círculo total igual ou superior ao resultado de 3d6."
         }
       ]
     },
@@ -1168,7 +1168,7 @@
           "id": "graviturgy-14",
           "level": 14,
           "name": "Horizonte de Eventos",
-          "description": "Como ação, cria um campo gravitacional de 9 m de raio ao seu redor por até 1 minuto, exigindo concentração. Quando uma criatura hostil começa seu turno na área, deve fazer um teste de resistência de Força contra sua CD de magia. Em falha, sofre 2d10 de dano de força e seu deslocamento fica 0 até o início do próximo turno dela. Em sucesso, sofre metade do dano e cada metro de movimento custa 2 m de deslocamento durante aquele turno. Depois de usar, só pode ativar novamente após um descanso longo ou gastando um espaço de magia de 3º círculo ou superior.",
+          "description": "Como ação, cria um campo gravitacional de 9 m de raio ao seu redor por até 1 minuto, exigindo concentração. Quando uma criatura hostil começa seu turno na área, faz resistência de Força contra sua CD de magia. Em falha, sofre 2d10 de dano de força e seu deslocamento fica 0 até o início do próximo turno. Em sucesso, sofre metade do dano e cada metro percorrido durante aquele turno custa 3 m de deslocamento. Depois de usar, só pode ativar novamente após descanso longo ou gastando um espaço de magia de 3º círculo ou superior.",
           "activation": "Ação",
           "range": "Campo de 9 m de raio ao seu redor",
           "duration": "Até 1 minuto, concentração",
@@ -1176,7 +1176,7 @@
           "damage": "2d10 de força; metade no sucesso",
           "uses": "1 uso",
           "recovery": "Descanso longo ou gasto de espaço de magia de 3º círculo ou superior",
-          "notes": "A criatura faz o teste no início de cada turno em que começar dentro da área enquanto o campo durar."
+          "notes": "Em um sucesso, cada metro de movimento custa o metro normal mais 2 metros adicionais: na prática, 3 m de deslocamento por metro percorrido. Cada criatura hostil faz o teste no início do turno se começar na área."
         }
       ]
     }
