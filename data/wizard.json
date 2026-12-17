@@ -409,6 +409,33 @@
       "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
     },
     {
+      "id": "wizard-asi-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Nos níveis 4, 8, 12, 16 e 19, aumente um atributo em 2 ou dois atributos em 1. O valor máximo normal é 20; alternativamente, pode escolher um talento se a campanha usar essa regra.",
+      "activation": "Escolha ao alcançar nível 4, 8, 12, 16 ou 19",
+      "uses": "Níveis 4, 8, 12, 16 e 19",
+      "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
+    },
+    {
+      "id": "wizard-asi-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Nos níveis 4, 8, 12, 16 e 19, aumente um atributo em 2 ou dois atributos em 1. O valor máximo normal é 20; alternativamente, pode escolher um talento se a campanha usar essa regra.",
+      "activation": "Escolha ao alcançar nível 4, 8, 12, 16 ou 19",
+      "uses": "Níveis 4, 8, 12, 16 e 19",
+      "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
+    },
+    {
+      "id": "wizard-asi-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Nos níveis 4, 8, 12, 16 e 19, aumente um atributo em 2 ou dois atributos em 1. O valor máximo normal é 20; alternativamente, pode escolher um talento se a campanha usar essa regra.",
+      "activation": "Escolha ao alcançar nível 4, 8, 12, 16 ou 19",
+      "uses": "Níveis 4, 8, 12, 16 e 19",
+      "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
+    },
+    {
       "id": "wizard-spell-mastery",
       "level": 18,
       "name": "Maestria em Magia",
@@ -417,6 +444,15 @@
       "uses": "Duas magias escolhidas: uma de 1º e uma de 2º círculo",
       "recovery": "Troca após 8 horas de estudo",
       "notes": "As magias precisam estar preparadas para serem conjuradas à vontade. A regra não permite conjurá-las em círculos superiores sem gastar espaço."
+    },
+    {
+      "id": "wizard-asi-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Nos níveis 4, 8, 12, 16 e 19, aumente um atributo em 2 ou dois atributos em 1. O valor máximo normal é 20; alternativamente, pode escolher um talento se a campanha usar essa regra.",
+      "activation": "Escolha ao alcançar nível 4, 8, 12, 16 ou 19",
+      "uses": "Níveis 4, 8, 12, 16 e 19",
+      "notes": "Um aumento de atributo não pode elevar um atributo acima de 20 sem outra regra específica."
     },
     {
       "id": "wizard-signature-spells",
