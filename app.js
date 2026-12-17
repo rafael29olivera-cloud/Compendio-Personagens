@@ -319,7 +319,7 @@ function drawDetails() {
   }
   let content=
     '<section class="panel"><div class="eyebrow">Progressão · nível '+level+'</div>'+
-    '<h2>'+esc(specialization.name)+'</h2><p>'+esc(specialization.style||"")+'</p>'+
+    '<h2>'+esc(specialization.name)+'</h2><p>'+esc(specialization.style||"")+'</p>'+(specialization.notes?'<p class="muted">'+esc(specialization.notes)+'</p>':'')+
     '<div class="summary">'+stats+'</div>'+
     (progression.features?.length?'<div class="progress-features"><b>Marcos deste nível:</b><p>'+list(progression.features)+'</p></div>':'')+
     (specialization.optional?'<p class="notice">Esta é uma opção adicional de Tasha. Confirme se o Mestre permite o Pacto do Talismã nesta campanha.</p>':'')+
@@ -350,7 +350,7 @@ function drawDetails() {
   }
 
   if(specialization.choiceGroups?.length){
-    const groups=specialization.choiceGroups.filter(group=>!group.level||group.level<=level);
+    const groups=specialization.choiceGroups.filter(group=>!group.level||(mode==="all"?group.level<=level:group.level===level));
     if(groups.length){
       content+='<section class="panel"><h3>Escolhas do caminho</h3>'+
         groups.map(group=>'<div class="spellgroup"><b>'+esc(group.title)+'</b>'+
@@ -360,7 +360,7 @@ function drawDetails() {
     }
   }
 
-  if(specialization.surgeTable?.length){
+  if(level>=3 && specialization.surgeTable?.length){
     content+='<section class="panel"><h3>Tabela de Surto Selvagem (1d8)</h3>'+
       specialization.surgeTable.map(item=>'<article class="feature"><div class="meta">Resultado '+esc(item.roll)+'</div><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+
       '</section>';
