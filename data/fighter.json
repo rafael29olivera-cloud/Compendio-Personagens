@@ -1700,7 +1700,7 @@
           "id": "echo-knight-audit-04",
           "level": 10,
           "name": "Mártir das Sombras",
-          "description": "Antes que seja feita uma jogada de ataque contra outra criatura que você possa ver, pode usar sua reação para teleportar seu eco para um espaço desocupado a até 1,5 m do alvo. A jogada de ataque passa a ter o eco como alvo. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
+          "description": "Quando uma criatura que você possa ver a até 9 m está prestes a ser atingida por uma jogada de ataque, pode usar sua reação para teleportar seu eco a um espaço desocupado a até 1,5 m do alvo. A jogada de ataque passa a ter o eco como alvo. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
           "source": "Explorer's Guide to Wildemount (2020)",
           "activation": "Reação antes da jogada de ataque contra criatura visível",
           "range": "Teleporta o eco para até 1,5 m do alvo",
@@ -1745,7 +1745,7 @@
     "classLevels": 20,
     "classFeatures": 20,
     "archetypes": 10,
-    "archetypeFeatures": 56,
+    "archetypeFeatures": 59,
     "sources": [
       "Player's Handbook (2014)",
       "Xanathar's Guide to Everything (2017)",
