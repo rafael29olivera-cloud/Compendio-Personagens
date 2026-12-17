@@ -707,7 +707,7 @@
           }
         },
         "description": "O Trapaceiro Arcano usa a tabela de conjuração de um terço de conjurador. Recupera os espaços de magia em descanso longo. Suas magias são escolhidas da lista de Mago.",
-        "rules": "No nível 3, conhece três magias de Mago de 1º círculo: duas devem ser de ilusão ou encantamento e uma pode ser de qualquer escola. A cada novo nível de Ladino, aprende uma magia adicional, exceto nos níveis 8, 14 e 20; as novas magias normalmente devem ser de ilusão ou encantamento. Ao subir de nível, pode substituir uma magia conhecida por outra magia de Mago de círculo para o qual tenha espaços. Mão Mágica é um dos três truques iniciais obrigatórios; aprende um quarto truque no nível 10."
+        "rules": "No 3º nível, conhece três magias de Mago de 1º círculo: duas devem ser de ilusão ou encantamento e uma pode ser de qualquer escola. Aprende novas magias nos níveis de Ladino 4, 7, 8, 10, 11, 13, 14, 16, 19 e 20, seguindo a coluna Magias Conhecidas. As novas magias normalmente devem ser de ilusão ou encantamento; as aprendidas nos níveis 8, 14 e 20 podem ser de qualquer escola. Sempre que sobe um nível de Ladino, pode substituir uma magia conhecida por outra magia de Mago de um círculo para o qual possua espaços, respeitando a regra de escola: ilusão ou encantamento, exceto ao substituir uma magia de qualquer escola aprendida nos níveis 3, 8, 14 ou 20. Mão Mágica é um dos três truques iniciais obrigatórios; aprende um quarto truque no nível 10."
       }
     },
     {
@@ -852,10 +852,10 @@
           "id": "scout-supp-03",
           "level": 9,
           "name": "Mobilidade Superior",
-          "description": "Seu deslocamento de caminhada aumenta em 3 m. Se ainda não possuir deslocamento de escalada ou natação, recebe ambos iguais ao seu deslocamento de caminhada.",
+          "description": "Seu deslocamento de caminhada aumenta em 3 m. Se já possuir deslocamento de escalada ou de natação, esse deslocamento também aumenta em 3 m. A característica não concede automaticamente deslocamento de escalada ou natação se você ainda não os possuir.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Passiva",
-          "bonus": "+3 m ao deslocamento de caminhada; escalada e natação iguais ao deslocamento de caminhada"
+          "bonus": "+3 m ao deslocamento de caminhada e aos deslocamentos de escalada/natação que já possua"
         },
         {
           "id": "scout-supp-04",
@@ -897,7 +897,7 @@
           "id": "swashbuckler-supp-02",
           "level": 3,
           "name": "Audácia Temerária",
-          "description": "Adiciona seu modificador de Carisma às jogadas de iniciativa. Também pode aplicar Ataque Furtivo a uma criatura se estiver a até 1,5 m dela, nenhum outro inimigo estiver a até 1,5 m de você e você não tiver desvantagem no ataque. Não precisa de vantagem nem de um aliado adjacente ao alvo nessa situação.",
+          "description": "Adiciona seu modificador de Carisma às jogadas de iniciativa. Também pode aplicar Ataque Furtivo a uma criatura se estiver a até 1,5 m dela, nenhuma outra criatura estiver a até 1,5 m de você e você não tiver desvantagem no ataque. Não precisa de vantagem nem de um aliado adjacente ao alvo nessa situação.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Passiva",
           "bonus": "Modificador de Carisma nas jogadas de iniciativa"
@@ -977,14 +977,14 @@
           "id": "phantom-supp-04",
           "level": 13,
           "name": "Caminhada Fantasma",
-          "description": "Como ação bônus, assume forma espectral por 10 minutos. Enquanto estiver nessa forma, tem deslocamento de voo de 3 m e pode pairar; jogadas de ataque contra você têm desvantagem; pode atravessar criaturas e objetos como se fossem terreno difícil. Se terminar seu turno dentro de um objeto, sofre 1d10 de dano de força. Pode usar uma vez por descanso longo ou destruir uma ficha espiritual para ativar novamente.",
+          "description": "Como ação bônus, assume forma espectral por 10 minutos ou até encerrar o efeito antecipadamente com outra ação bônus. Enquanto estiver nessa forma, tem deslocamento de voo de 3 m e pode pairar; jogadas de ataque contra você têm desvantagem; pode atravessar criaturas e objetos como se fossem terreno difícil. Se terminar seu turno dentro de uma criatura ou objeto, sofre 1d10 de dano de força. Pode usar uma vez por descanso longo ou destruir uma ficha espiritual como parte da ação bônus para ativar novamente.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação bônus",
-          "damage": "1d10 de força se terminar o turno dentro de um objeto",
+          "damage": "1d10 de força se terminar o turno dentro de uma criatura ou objeto",
           "bonus": "Voo 3 m e pairar; ataques contra você têm desvantagem",
           "uses": "1 uso",
-          "recovery": "Descanso longo; pode gastar uma ficha espiritual para usar novamente",
-          "duration": "10 minutos"
+          "recovery": "Descanso longo; pode destruir uma ficha espiritual para usar novamente",
+          "duration": "10 minutos; pode encerrar com outra ação bônus"
         },
         {
           "id": "phantom-supp-05",
