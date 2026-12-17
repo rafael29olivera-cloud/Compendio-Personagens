@@ -21,7 +21,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -121,7 +121,7 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? "Escolha um Caminho Primitivo" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
@@ -132,7 +132,9 @@ function classView() {
               ? "O Druida escolhe seu Círculo Druídico no 2º nível. O círculo concede características nos níveis 2, 6, 10 e 14."
               : data.colleges
                 ? "O Bardo escolhe seu Colégio no 3º nível. Cada colégio concede características próprias nos níveis 3, 6 e 14."
-                : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+                : data.paths
+                  ? "O Bárbaro escolhe seu Caminho Primitivo no 3º nível. O caminho concede características nos níveis 3, 6, 10 e 14."
+                  : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -263,6 +265,7 @@ function drawDetails() {
   const isRogue=data.id==="rogue";
   const isDruid=data.id==="druid";
   const isBard=data.id==="bard";
+  const isBarbarian=data.id==="barbarian";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -273,9 +276,16 @@ function drawDetails() {
   if(isRogue){
     stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
       '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
-  }else{
+  }else if(!isBarbarian){
     stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
+  }
+  if(isBarbarian){
+    stats+='<div class="stat"><b>Usos de Fúria</b><span>'+esc(progression.rageUses)+'</span></div>'+
+      '<div class="stat"><b>Dano adicional da Fúria</b><span>+'+esc(progression.rageDamage)+'</span></div>'+
+      '<div class="stat"><b>Crítico Brutal</b><span>'+(progression.brutalCriticalDice?esc(progression.brutalCriticalDice)+' dado(s) adicional(is)':'Ainda não disponível')+'</span></div>'+
+      '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
+      '<div class="stat"><b>Movimento Rápido</b><span>'+esc(progression.fastMovement)+'</span></div>';
   }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
   if(isBard){
@@ -336,6 +346,23 @@ function drawDetails() {
   if(specialization.talesTable?.length){
     content+='<section class="panel"><h3>Contos Espirituais — tabela completa</h3><p>O dado de Inspiração indica o resultado. A partir do nível 5, o d8 permite resultados 1–8; no nível 10, o d10 permite 1–10; e no nível 15, o d12 permite 1–12.</p>'+
       specialization.talesTable.map(tale=>'<article class="feature"><div class="meta">Resultado '+esc(tale.roll)+'</div><h4>'+esc(tale.name)+'</h4><p>'+esc(tale.description)+'</p></article>').join('')+
+      '</section>';
+  }
+
+  if(specialization.choiceGroups?.length){
+    const groups=specialization.choiceGroups.filter(group=>!group.level||group.level<=level);
+    if(groups.length){
+      content+='<section class="panel"><h3>Escolhas do caminho</h3>'+
+        groups.map(group=>'<div class="spellgroup"><b>'+esc(group.title)+'</b>'+
+          (group.description?'<p>'+esc(group.description)+'</p>':'')+
+          (group.options||[]).map(option=>'<article class="feature"><h4>'+esc(option.name)+'</h4><p>'+esc(option.description)+'</p></article>').join('')+
+        '</div>').join('')+'</section>';
+    }
+  }
+
+  if(specialization.surgeTable?.length){
+    content+='<section class="panel"><h3>Tabela de Surto Selvagem (1d8)</h3>'+
+      specialization.surgeTable.map(item=>'<article class="feature"><div class="meta">Resultado '+esc(item.roll)+'</div><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+
       '</section>';
   }
 
