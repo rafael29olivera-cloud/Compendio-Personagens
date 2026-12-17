@@ -834,7 +834,7 @@
           "temporaryHP": "5 (nível 3), 8 (nível 5), 11 (nível 10), 14 (nível 15)",
           "uses": "1 uso de Inspiração de Bardo",
           "recovery": "Usos compartilhados com Inspiração de Bardo",
-          "notes": "Você pode escolher a si mesmo, desde que consiga ver a si mesmo? Não: a característica exige criaturas que você veja e que possam ver você; normalmente isso inclui aliados, mas não exige que sejam aliados."
+          "notes": "O limite de criaturas escolhidas é o modificador de Carisma (mínimo 1). Cada criatura pode usar a reação imediatamente após receber os PV temporários."
         },
         {
           "id": "glamour-supp-02",
@@ -855,13 +855,13 @@
           "id": "glamour-supp-03",
           "level": 6,
           "name": "Manto da Majestade",
-          "description": "Como ação bônus, envolva-se em uma presença feérica por 1 minuto ou até ficar incapacitado. Durante esse período, você pode conjurar Comando como ação bônus em cada um dos seus turnos, sem gastar espaço de magia. Uma criatura já enfeitiçada por você falha automaticamente na salvaguarda contra Comando conjurado dessa forma.",
+          "description": "Como ação bônus, envolva-se em uma presença feérica por 1 minuto, como se estivesse concentrado em uma magia, ou até ficar incapacitado. Durante esse período, você pode conjurar Comando como ação bônus em cada um dos seus turnos, sem gastar espaço de magia. Uma criatura já enfeitiçada por você falha automaticamente na salvaguarda contra Comando conjurado dessa forma.",
           "source": "Player's Handbook (2014)",
           "activation": "Ação bônus",
           "uses": "1 ativação",
           "recovery": "Descanso longo",
-          "duration": "1 minuto",
-          "notes": "A conjuração de Comando continua respeitando os demais requisitos da magia e afeta apenas alvos válidos. A característica não exige concentração."
+          "duration": "1 minuto (concentração)",
+          "notes": "A concentração funciona como a de uma magia. A conjuração de Comando continua respeitando os demais requisitos da magia."
         },
         {
           "id": "glamour-supp-04",
@@ -906,13 +906,13 @@
           "id": "swords-supp-03",
           "level": 3,
           "name": "Floreio de Lâmina",
-          "description": "Quando usa a ação Atacar no seu turno, seu deslocamento aumenta em 3 m até o fim do turno. Se um ataque com arma feito como parte dessa ação acertar, pode gastar um uso de Inspiração de Bardo para aplicar um único floreio por turno. Floreio Defensivo: some o dado de Inspiração ao dano do ataque e à sua CA até o início do próximo turno. Floreio Cortante: some o dado ao dano do alvo atingido e também causa essa quantidade de dano a outra criatura à sua escolha que você possa ver a até 1,5 m de você. Floreio Móvel: some o dado ao dano, empurre o alvo até 1,5 m + o resultado do dado em pés convertido à distância correspondente e use imediatamente sua reação para mover-se até seu deslocamento para um espaço desocupado a até 1,5 m do alvo.",
+          "description": "Quando usa a ação Atacar no seu turno, seu deslocamento aumenta em 3 m até o fim do turno. Se um ataque com arma feito como parte dessa ação acertar, pode gastar um uso de Inspiração de Bardo para aplicar um único floreio por turno. Floreio Defensivo: some o dado de Inspiração ao dano do ataque e à sua CA até o início do próximo turno. Floreio Cortante: some o dado ao dano do alvo atingido e também causa essa quantidade de dano a outra criatura à sua escolha que você possa ver a até 1,5 m de você. Floreio Móvel: some o dado ao dano, empurre o alvo até 1,5 m + 0,3 m por ponto obtido no dado e use imediatamente sua reação para mover-se até seu deslocamento para um espaço desocupado a até 1,5 m do alvo.",
           "source": "Player's Handbook (2014)",
           "activation": "Gatilho ao acertar um ataque com arma na ação Atacar",
           "uses": "1 uso de Inspiração de Bardo por floreio",
           "recovery": "Usos compartilhados com Inspiração de Bardo",
           "scaling": "O dano extra e o bônus defensivo usam o dado de Inspiração atual",
-          "notes": "A característica permite apenas um Floreio de Lâmina por turno. No Floreio Móvel, o empurrão é de 1,5 m + o número rolado no dado em pés; depois, o movimento adicional usa sua reação."
+          "notes": "A característica permite apenas um Floreio de Lâmina por turno. No Floreio Móvel, o empurrão é de 1,5 m + 0,3 m por ponto obtido no dado; depois, você usa sua reação para mover-se até seu deslocamento para um espaço desocupado a até 1,5 m do alvo."
         },
         {
           "id": "swords-supp-04",
@@ -1036,14 +1036,14 @@
           "id": "creation-supp-02",
           "level": 6,
           "name": "Desempenho Animado",
-          "description": "Como ação, escolha um objeto não mágico Grande ou menor que você possa ver a até 9 m e anime-o. Ele usa as estatísticas do Item Dançante, é amistoso a você e seus aliados e obedece a seus comandos. Permanece animado por 1 hora, até chegar a 0 PV ou até você morrer. Em combate, tem sua própria iniciativa igual à sua e age logo depois de você; move-se e usa reações livremente, mas normalmente realiza apenas a ação Esquivar. Como ação bônus, você pode comandá-lo a realizar outra ação; ao usar Inspiração de Bardo, pode dar esse comando na mesma ação bônus. Se você estiver incapacitado, o item pode escolher suas ações.",
+          "description": "Como ação, escolha um objeto não mágico Grande ou menor, que não esteja sendo usado ou carregado por uma criatura, e que você possa ver a até 9 m e anime-o. Ele usa as estatísticas do Item Dançante, é amistoso a você e seus aliados e obedece a seus comandos. Permanece animado por 1 hora, até chegar a 0 PV ou até você morrer. Em combate, tem sua própria iniciativa igual à sua e age logo depois de você; move-se e usa reações livremente, mas normalmente realiza apenas a ação Esquivar. Como ação bônus, você pode comandá-lo a realizar outra ação; ao usar Inspiração de Bardo, pode dar esse comando na mesma ação bônus. Se você estiver incapacitado, o item pode escolher suas ações.",
           "source": "Player's Handbook (2014)",
           "activation": "Ação para animar; ação bônus para comandar",
           "range": "9 m",
           "uses": "1 item animado",
           "recovery": "Descanso longo; pode reutilizar gastando espaço de magia de 3º círculo ou superior",
           "duration": "1 hora",
-          "notes": "Item Dançante: CA 16; PV 10 + 5 × nível de Bardo; deslocamento 9 m e voo 9 m (pairar); For 18, Des 14, Con 16, Int 4, Sab 10, Car 6; imunidade a dano de veneno e psíquico; imunidade às condições enfeitiçado, exaustão, envenenado e amedrontado; visão no escuro 18 m; entende os idiomas que você fala. Forma Imutável: imune a efeitos que alterem sua forma. Dança Irrefreável: no início do turno de uma criatura a até 3 m, pode aumentar ou reduzir o deslocamento de caminhada dela em 3 m até o fim do turno. Pancada Potencializada: ataque corpo a corpo usando seu bônus de ataque mágico, alcance 1,5 m, dano 1d10 + bônus de proficiência como dano de força. Se animar outro item, o anterior volta a ser inanimado."
+          "notes": "Item Dançante: CA 16; PV 10 + 5 × nível de Bardo; deslocamento 9 m e voo 9 m (pairar); For 18, Des 14, Con 16, Int 4, Sab 10, Car 6; imunidade a dano de veneno e psíquico; imunidade às condições enfeitiçado, exaustão, envenenado e amedrontado; visão no escuro 18 m; entende os idiomas que você fala. Forma Imutável: imune a efeitos que alterem sua forma. Dança Irrefreável: no início do turno de uma criatura a até 3 m, pode aumentar ou reduzir o deslocamento de caminhada dela em 3 m até o fim do turno. Pancada Potencializada: ataque corpo a corpo usando seu bônus de ataque mágico, alcance 1,5 m, dano 1d10 + bônus de proficiência como dano de força. O item só pode ser animado se não estiver sendo usado ou carregado. Se animar outro item, o anterior volta a ser inanimado."
         },
         {
           "id": "creation-supp-03",
