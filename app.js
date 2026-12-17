@@ -276,7 +276,7 @@ function drawDetails() {
   if(isDruid){
     const moon=specialization.id==="moon";
     stats+='<div class="stat"><b>Magias preparadas</b><span>'+esc(progression.preparedSpells)+'</span></div>'+
-      '<div class="stat"><b>Usos de Forma Selvagem</b><span>'+esc(progression.wildShapeUses)+(level===20?'':' por descanso curto ou longo')+'</span></div>'+
+      '<div class="stat"><b>Usos de Forma Selvagem</b><span>'+esc(progression.wildShapeUses)+(level>=2&&level<20?' por descanso curto ou longo':'')+'</span></div>'+
       '<div class="stat"><b>ND máximo da Forma Selvagem</b><span>'+esc(moon?progression.moonWildShapeCR:progression.wildShapeCR)+'</span></div>'+
       '<div class="stat wide-stat"><b>Limites de forma</b><span>'+esc(progression.wildShapeLimits)+'</span></div>'+
       '<div class="stat"><b>Duração da Forma Selvagem</b><span>'+esc(progression.wildShapeDuration)+'</span></div>';
