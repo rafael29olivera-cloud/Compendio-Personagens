@@ -1,0 +1,1203 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "monk",
+  "name": "Monge",
+  "source": "Player's Handbook (2014)",
+  "summary": "Guerreiro disciplinado que domina o próprio corpo e canaliza o Ki. Seus ataques desarmados, deslocamento extraordinário e técnicas especiais permitem combinar mobilidade, defesa, controle e dano.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Monge após o 1º.",
+  "armorProficiencies": [],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Espadas curtas"
+  ],
+  "toolProficiencies": [
+    "Uma ferramenta de artesão ou um instrumento musical à sua escolha"
+  ],
+  "savingThrows": [
+    "Força",
+    "Destreza"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Acrobacia",
+      "Atletismo",
+      "História",
+      "Intuição",
+      "Religião",
+      "Furtividade"
+    ]
+  },
+  "startingEquipment": [
+    "Uma espada curta ou qualquer arma simples.",
+    "Um pacote de explorador ou um pacote de aventureiro.",
+    "10 dardos."
+  ],
+  "startingWealth": "5d4 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
+  "spellcasting": null,
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "resourcePools": [
+    {
+      "id": "ki",
+      "name": "Ki",
+      "availableAt": 2,
+      "maximum": "Igual ao nível de Monge",
+      "recovery": "short-or-long-rest",
+      "duration": "Recupera ao terminar descanso curto ou longo, após meditar 30 minutos",
+      "activation": "Varia conforme a técnica",
+      "saveDC": "8 + bônus de proficiência + modificador de Sabedoria",
+      "notes": "Ki alimenta Rajada de Golpes, Defesa Paciente, Passo do Vento, Golpe Atordoante e técnicas de Tradição Monástica."
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "kiPoints": 1,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d4",
+      "unarmoredMovement": "—",
+      "extraAttacks": 1,
+      "features": [
+        "Defesa sem Armadura",
+        "Artes Marciais"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "kiPoints": 2,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d4",
+      "unarmoredMovement": "+3 m",
+      "extraAttacks": 1,
+      "features": [
+        "Ki",
+        "Movimento sem Armadura"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "kiPoints": 3,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d4",
+      "unarmoredMovement": "+3 m",
+      "extraAttacks": 1,
+      "features": [
+        "Tradição Monástica",
+        "Aparar Projéteis"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "kiPoints": 4,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d4",
+      "unarmoredMovement": "+3 m",
+      "extraAttacks": 1,
+      "features": [
+        "Aumento de Atributo ou Talento",
+        "Queda Lenta"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "kiPoints": 5,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+3 m",
+      "extraAttacks": 2,
+      "features": [
+        "Ataque Extra",
+        "Golpe Atordoante"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "kiPoints": 6,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+4.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Golpes com Ki",
+        "Característica da Tradição"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "kiPoints": 7,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+4.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Evasão",
+        "Quietude da Mente"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "kiPoints": 8,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+4.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "kiPoints": 9,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+4.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Movimento sem Armadura Aprimorado"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "kiPoints": 10,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d6",
+      "unarmoredMovement": "+6 m",
+      "extraAttacks": 2,
+      "features": [
+        "Pureza Corporal"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "kiPoints": 11,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+6 m",
+      "extraAttacks": 2,
+      "features": [
+        "Característica da Tradição",
+        "Artes Marciais d8"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "kiPoints": 12,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+6 m",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "kiPoints": 13,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+6 m",
+      "extraAttacks": 2,
+      "features": [
+        "Língua do Sol e da Lua"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "kiPoints": 14,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+7.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Alma de Diamante"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "kiPoints": 15,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+7.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Corpo Atemporal"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "kiPoints": 16,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d8",
+      "unarmoredMovement": "+7.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "kiPoints": 17,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d10",
+      "unarmoredMovement": "+7.5 m",
+      "extraAttacks": 2,
+      "features": [
+        "Característica da Tradição",
+        "Artes Marciais d10"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "kiPoints": 18,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d10",
+      "unarmoredMovement": "+9 m",
+      "extraAttacks": 2,
+      "features": [
+        "Corpo Vazio"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "kiPoints": 19,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d10",
+      "unarmoredMovement": "+9 m",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "kiPoints": 20,
+      "kiSaveDc": "8 + bônus de proficiência + Sabedoria",
+      "martialArtsDie": "d10",
+      "unarmoredMovement": "+9 m",
+      "extraAttacks": 2,
+      "features": [
+        "Eu Perfeito"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "monk-level-1",
+      "level": 1,
+      "name": "Defesa sem Armadura e Artes Marciais",
+      "description": "Defesa sem Armadura: enquanto não estiver usando armadura nem escudo, sua CA é 10 + modificador de Destreza + modificador de Sabedoria. Artes Marciais: enquanto não usar armadura nem escudo e estiver desarmado ou empunhando apenas armas de monge, pode usar Destreza em vez de Força nas jogadas de ataque e dano de ataques desarmados e armas de monge. Pode rolar o dado de Artes Marciais no lugar do dano normal do ataque desarmado ou arma de monge. Além disso, quando usa a ação Atacar com ataque desarmado ou arma de monge no seu turno, pode fazer um ataque desarmado como ação bônus.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ataque desarmado adicional: ação bônus após ação Atacar",
+      "bonus": "Pode usar Destreza em ataques e dano; ataque desarmado adicional como ação bônus",
+      "notes": "Armas de monge: espadas curtas e armas corpo a corpo simples que não tenham as propriedades Pesada ou Especial. Benefícios de Artes Marciais e Defesa sem Armadura exigem não usar armadura nem escudo."
+    },
+    {
+      "id": "monk-level-2",
+      "level": 2,
+      "name": "Ki e Movimento sem Armadura",
+      "description": "Ki: recebe uma reserva de pontos de Ki igual ao seu nível de Monge. Recupera todos os pontos gastos ao terminar descanso curto ou longo, desde que passe pelo menos 30 minutos meditando durante o descanso. A CD das características de Ki é 8 + bônus de proficiência + modificador de Sabedoria. Rajada de Golpes: após usar a ação Atacar, gasta 1 Ki para fazer dois ataques desarmados como ação bônus. Defesa Paciente: gasta 1 Ki para usar a ação Esquivar como ação bônus. Passo do Vento: gasta 1 Ki para usar Disparada ou Desengajar como ação bônus; seu salto também tem distância dobrada nesse turno. Movimento sem Armadura: seu deslocamento aumenta em 3 m enquanto não usa armadura nem escudo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Rajada: após Atacar; Defesa Paciente e Passo do Vento: ação bônus",
+      "uses": "Pontos de Ki iguais ao nível de Monge",
+      "recovery": "Descanso curto ou longo, com 30 minutos de meditação",
+      "save": "CD de Ki = 8 + proficiência + Sabedoria",
+      "bonus": "Deslocamento +3 m sem armadura nem escudo",
+      "notes": "O ataque desarmado de Artes Marciais e as opções de Ki não são a mesma coisa: Rajada de Golpes custa 1 Ki e fornece dois ataques."
+    },
+    {
+      "id": "monk-level-3",
+      "level": 3,
+      "name": "Tradição Monástica e Aparar Projéteis",
+      "description": "Escolha uma Tradição Monástica, que concede características nos níveis 3, 6, 11 e 17. Aparar Projéteis: quando é atingido por um ataque com arma à distância, pode usar reação para reduzir o dano em 1d10 + modificador de Destreza + nível de Monge. Se reduzir o dano a 0, pode agarrar o projétil se ele for pequeno o suficiente para uma mão e tiver ao menos uma mão livre. Se o agarrar, pode gastar 1 Ki para arremessá-lo como parte da mesma reação, fazendo um ataque à distância com proficiência; alcance normal 6 m, longo 18 m, dano 1d6 + modificador de Destreza.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Reação ao ser atingido por ataque com arma à distância",
+      "damage": "Redução de 1d10 + Destreza + nível de Monge",
+      "range": "Arremesso do projétil capturado: 6/18 m",
+      "uses": "1 Ki para arremessar projétil capturado",
+      "notes": "Para agarrar o projétil, precisa de uma mão livre e o projétil deve caber nela. Se arremessar, faz ataque à distância como parte da reação."
+    },
+    {
+      "id": "monk-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento e Queda Lenta",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. Queda Lenta: quando cai, pode usar reação para reduzir o dano de queda em uma quantidade igual a cinco vezes seu nível de Monge.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Queda Lenta: reação enquanto cai",
+      "bonus": "Reduz dano de queda em 5 × nível de Monge"
+    },
+    {
+      "id": "monk-level-5",
+      "level": 5,
+      "name": "Ataque Extra e Golpe Atordoante",
+      "description": "Ataque Extra: quando usa a ação Atacar, pode realizar dois ataques em vez de um. Golpe Atordoante: quando acerta outra criatura com ataque corpo a corpo com arma, pode gastar 1 Ki para tentar atordoá-la. O alvo faz salvaguarda de Constituição contra sua CD de Ki; em falha, fica atordoado até o fim do seu próximo turno.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Golpe Atordoante: ao acertar ataque corpo a corpo com arma",
+      "uses": "1 Ki por tentativa",
+      "save": "Constituição contra CD de Ki",
+      "condition": "Atordoado até o fim do seu próximo turno",
+      "notes": "Pode tentar aplicar novamente em outro acerto, gastando Ki novamente. Ataques desarmados são ataques corpo a corpo, mas a redação original diz ataque corpo a corpo com arma; a característica foi interpretada como ataque corpo a corpo usando arma de monge, de acordo com a regra publicada."
+    },
+    {
+      "id": "monk-level-6",
+      "level": 6,
+      "name": "Golpes com Ki e característica da Tradição",
+      "description": "Golpes com Ki: seus ataques desarmados contam como mágicos para superar resistência e imunidade a ataques e dano não mágicos. Sua Tradição Monástica também concede a característica de 6º nível.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Ataques desarmados contam como mágicos",
+      "notes": "Armas de monge mágicas podem depender de uma característica própria da tradição, como Uma Arma com a Lâmina do Kensei."
+    },
+    {
+      "id": "monk-level-7",
+      "level": 7,
+      "name": "Evasão e Quietude da Mente",
+      "description": "Evasão: quando for submetido a um efeito que permita salvaguarda de Destreza para sofrer metade do dano, não sofre dano se passar e sofre apenas metade se falhar. Quietude da Mente: pode usar sua ação para encerrar em si uma condição que o esteja enfeitiçando ou amedrontando.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Quietude da Mente: ação",
+      "resistance": "Evasão em salvaguardas de Destreza para metade do dano",
+      "notes": "Evasão não funciona se estiver incapacitado."
+    },
+    {
+      "id": "monk-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "monk-level-9",
+      "level": 9,
+      "name": "Movimento sem Armadura Aprimorado",
+      "description": "Você pode se mover por superfícies verticais e sobre líquidos durante seu turno sem cair durante o movimento.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Corre por paredes e líquidos durante o movimento",
+      "notes": "Precisa terminar o movimento em uma superfície capaz de sustentá-lo; caso contrário, cai conforme as regras normais."
+    },
+    {
+      "id": "monk-level-10",
+      "level": 10,
+      "name": "Pureza Corporal e Movimento sem Armadura",
+      "description": "Você fica imune a doenças e venenos. Seu deslocamento sem armadura aumenta para +6 m.",
+      "source": "Player's Handbook (2014)",
+      "resistance": "Imunidade a doenças e venenos",
+      "bonus": "Deslocamento sem armadura +6 m"
+    },
+    {
+      "id": "monk-level-11",
+      "level": 11,
+      "name": "Característica da Tradição Monástica",
+      "description": "Sua Tradição Monástica concede a característica de 11º nível. Seu dado de Artes Marciais também aumenta para d8.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Dado de Artes Marciais d8"
+    },
+    {
+      "id": "monk-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "monk-level-13",
+      "level": 13,
+      "name": "Língua do Sol e da Lua",
+      "description": "Você aprende a tocar o Ki de outras mentes e pode compreender todos os idiomas falados. Além disso, qualquer criatura que consiga entender um idioma pode compreender o que você fala.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Compreende todos os idiomas falados e é compreendido por criaturas que conheçam ao menos um idioma"
+    },
+    {
+      "id": "monk-level-14",
+      "level": 14,
+      "name": "Alma de Diamante e Movimento sem Armadura",
+      "description": "Você ganha proficiência em todos os testes de resistência. Além disso, quando falhar em uma salvaguarda, pode gastar 1 ponto de Ki para rolar novamente e deve usar o novo resultado. Seu deslocamento sem armadura aumenta para +7,5 m.",
+      "source": "Player's Handbook (2014)",
+      "uses": "1 Ki para repetir uma salvaguarda falha",
+      "recovery": "Ki recuperado em descanso curto ou longo",
+      "bonus": "Proficiência em todas as salvaguardas; deslocamento sem armadura +7,5 m"
+    },
+    {
+      "id": "monk-level-15",
+      "level": 15,
+      "name": "Corpo Atemporal",
+      "description": "Seu Ki o sustenta de tal forma que não sofre as fragilidades da velhice e não pode envelhecer magicamente. Ainda pode morrer de velhice. Além disso, não precisa mais de comida nem água.",
+      "source": "Player's Handbook (2014)",
+      "resistance": "Não sofre fragilidade da velhice nem envelhecimento mágico; dispensa comida e água",
+      "notes": "Ainda precisa respirar e ainda pode morrer de velhice."
+    },
+    {
+      "id": "monk-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "monk-level-17",
+      "level": 17,
+      "name": "Característica da Tradição Monástica",
+      "description": "Sua Tradição Monástica concede sua característica de 17º nível. Seu dado de Artes Marciais também aumenta para d10.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Dado de Artes Marciais d10"
+    },
+    {
+      "id": "monk-level-18",
+      "level": 18,
+      "name": "Corpo Vazio e Movimento sem Armadura",
+      "description": "Como ação, gasta 4 pontos de Ki para ficar invisível por 1 minuto. Durante esse tempo, também tem resistência a todo dano, exceto dano de força. Além disso, pode gastar 8 pontos de Ki para conjurar Projeção Astral sobre si mesmo, sem componentes materiais e sem poder levar outras criaturas. Seu deslocamento sem armadura aumenta para +9 m.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação",
+      "uses": "4 Ki para invisibilidade e resistência; 8 Ki para Projeção Astral",
+      "duration": "1 minuto para a invisibilidade",
+      "resistance": "Resistência a todo dano, exceto força",
+      "bonus": "Deslocamento sem armadura +9 m",
+      "notes": "A Projeção Astral segue suas regras normais, mas não pode levar outras criaturas por meio desta característica."
+    },
+    {
+      "id": "monk-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "monk-level-20",
+      "level": 20,
+      "name": "Eu Perfeito",
+      "description": "Quando rola iniciativa e não tem nenhum ponto de Ki restante, recupera 4 pontos de Ki.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ao rolar iniciativa com 0 Ki",
+      "healing": "Recupera 4 pontos de Ki"
+    }
+  ],
+  "paths": [
+    {
+      "id": "open-hand",
+      "name": "Caminho da Mão Aberta",
+      "source": "Player's Handbook (2014)",
+      "style": "Mestre das técnicas desarmadas e do controle do fluxo de combate.",
+      "features": [
+        {
+          "id": "open-hand-level-3",
+          "level": 3,
+          "name": "Técnica da Mão Aberta",
+          "description": "Sempre que acertar uma criatura com um dos ataques concedidos por Rajada de Golpes, pode impor um dos efeitos: o alvo faz salvaguarda de Destreza ou cai; faz salvaguarda de Força ou é empurrado até 4,5 m para longe; ou não pode realizar reações até o fim do seu próximo turno. A salvaguarda usa sua CD de Ki.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao acertar com um ataque de Rajada de Golpes",
+          "save": "Destreza ou Força contra CD de Ki, conforme o efeito",
+          "condition": "Caído ou sem reações até o fim do seu próximo turno",
+          "range": "Empurrão de até 4,5 m"
+        },
+        {
+          "id": "open-hand-level-6",
+          "level": 6,
+          "name": "Integridade Corporal",
+          "description": "Como ação, recupera pontos de vida iguais a três vezes seu nível de Monge. Depois de usar, precisa terminar um descanso longo para usar novamente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "healing": "3 × nível de Monge",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "open-hand-level-11",
+          "level": 11,
+          "name": "Tranquilidade",
+          "description": "Ao terminar um descanso longo, recebe o efeito da magia Santuário. O efeito dura até o início do próximo descanso longo ou até terminar antes conforme as regras normais da magia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao terminar descanso longo",
+          "duration": "Até o início do próximo descanso longo ou até ser encerrado normalmente",
+          "notes": "A CD para resistir ao efeito é sua CD de Ki."
+        },
+        {
+          "id": "open-hand-level-17",
+          "level": 17,
+          "name": "Palma Vibrante",
+          "description": "Quando acerta uma criatura com ataque desarmado, pode gastar 3 pontos de Ki para iniciar vibrações letais imperceptíveis no corpo do alvo. Você pode ter apenas uma criatura sob esse efeito por vez. As vibrações duram por um número de dias igual ao seu nível de Monge. Como ação, pode encerrar as vibrações; o alvo faz salvaguarda de Constituição. Em falha, seus pontos de vida caem a 0. Em sucesso, sofre 10d10 de dano necrótico. O efeito também termina se você morrer ou se estiver em outro plano de existência que o alvo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao acertar ataque desarmado; depois, ação para encerrar",
+          "uses": "3 pontos de Ki",
+          "duration": "Dias iguais ao nível de Monge",
+          "save": "Constituição contra CD de Ki",
+          "damage": "Em sucesso: 10d10 necrótico; em falha: PV caem a 0",
+          "notes": "Só pode manter uma criatura sob as vibrações por vez."
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Caminho da Sombra",
+      "source": "Player's Handbook (2014)",
+      "style": "Ninja místico que manipula a escuridão, o silêncio e a furtividade.",
+      "features": [
+        {
+          "id": "shadow-level-3",
+          "level": 3,
+          "name": "Artes das Sombras",
+          "description": "Você aprende o truque Ilusão Menor. Além disso, pode gastar 2 pontos de Ki para conjurar Escuridão, Visão no Escuro, Passos sem Pegadas ou Silêncio, sem precisar de componentes materiais. Sabedoria é seu atributo de conjuração para essas magias.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Conforme a magia; custo de 2 Ki",
+          "uses": "2 Ki por magia",
+          "recovery": "Ki recuperado em descanso curto ou longo",
+          "notes": "Ilusão Menor é aprendida gratuitamente. As outras magias são conjuradas usando Ki, não espaços de magia."
+        },
+        {
+          "id": "shadow-level-6",
+          "level": 6,
+          "name": "Passo das Sombras",
+          "description": "Quando estiver em penumbra ou escuridão, pode usar ação bônus para se teleportar até 18 m para um espaço desocupado que também esteja em penumbra ou escuridão e que possa ver. Depois do teleporte, tem vantagem no primeiro ataque corpo a corpo que fizer antes do fim do turno.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "range": "18 m",
+          "condition": "Origem e destino em penumbra ou escuridão",
+          "bonus": "Vantagem no primeiro ataque corpo a corpo antes do fim do turno",
+          "uses": "À vontade; não gasta Ki"
+        },
+        {
+          "id": "shadow-level-11",
+          "level": 11,
+          "name": "Manto das Sombras",
+          "description": "Quando estiver em uma área de penumbra ou escuridão, pode usar sua ação para ficar invisível. A invisibilidade termina quando você faz um ataque, conjura uma magia ou entra em uma área de luz plena.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "duration": "Até atacar, conjurar magia ou entrar em luz plena",
+          "condition": "Precisa estar em penumbra ou escuridão",
+          "uses": "À vontade; não gasta Ki"
+        },
+        {
+          "id": "shadow-level-17",
+          "level": 17,
+          "name": "Oportunista",
+          "description": "Quando uma criatura a até 1,5 m de você é atingida por um ataque feito por uma criatura diferente de você, pode usar sua reação para fazer um ataque corpo a corpo contra a criatura atingida.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação quando criatura a até 1,5 m é atingida por ataque de outra criatura",
+          "range": "1,5 m",
+          "notes": "Não exige gastar Ki."
+        }
+      ],
+      "shadowArts": [
+        {
+          "name": "Ilusão Menor",
+          "cost": "Gratuito",
+          "description": "Aprende o truque Ilusão Menor."
+        },
+        {
+          "name": "Escuridão",
+          "cost": "2 Ki",
+          "description": "Conjura Escuridão sem componentes materiais."
+        },
+        {
+          "name": "Visão no Escuro",
+          "cost": "2 Ki",
+          "description": "Conjura Visão no Escuro sem componentes materiais."
+        },
+        {
+          "name": "Passos sem Pegadas",
+          "cost": "2 Ki",
+          "description": "Conjura Passos sem Pegadas sem componentes materiais."
+        },
+        {
+          "name": "Silêncio",
+          "cost": "2 Ki",
+          "description": "Conjura Silêncio sem componentes materiais."
+        }
+      ]
+    },
+    {
+      "id": "four-elements",
+      "name": "Caminho dos Quatro Elementos",
+      "source": "Player's Handbook (2014)",
+      "style": "Canaliza os elementos por meio de disciplinas que imitam efeitos mágicos, pagando Ki em vez de espaços de magia.",
+      "features": [
+        {
+          "id": "four-elements-level-3",
+          "level": 3,
+          "name": "Discípulo dos Elementos",
+          "description": "Aprende a disciplina Elemental Attunement (Sintonização Elemental) e escolhe uma disciplina elemental adicional. Aprende mais uma disciplina nos níveis 6, 11 e 17. Algumas disciplinas permitem conjurar magias; outras produzem efeitos especiais. Se uma disciplina conjurar magia, seu custo em Ki é indicado na descrição, e a magia não exige componentes materiais salvo quando indicado.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Conforme a disciplina",
+          "uses": "Custos de Ki específicos para cada disciplina",
+          "recovery": "Ki recuperado em descanso curto ou longo",
+          "save": "CD de Ki = 8 + proficiência + Sabedoria"
+        },
+        {
+          "id": "four-elements-level-6",
+          "level": 6,
+          "name": "Disciplina Elemental Adicional",
+          "description": "Aprende uma disciplina elemental adicional à sua escolha, respeitando os requisitos de nível e os custos de Ki.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Escolha permanente ao alcançar o nível",
+          "notes": "A lista de disciplinas disponíveis está abaixo."
+        },
+        {
+          "id": "four-elements-level-11",
+          "level": 11,
+          "name": "Disciplina Elemental Adicional",
+          "description": "Aprende mais uma disciplina elemental à sua escolha, respeitando os requisitos de nível e os custos de Ki.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Escolha permanente ao alcançar o nível"
+        },
+        {
+          "id": "four-elements-level-17",
+          "level": 17,
+          "name": "Disciplina Elemental Adicional",
+          "description": "Aprende uma última disciplina elemental à sua escolha, respeitando os requisitos de nível e os custos de Ki.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Escolha permanente ao alcançar o nível"
+        }
+      ],
+      "elementalDisciplines": [
+        {
+          "name": "Sintonização Elemental",
+          "cost": "Gratuito",
+          "description": "Pode usar sua ação para controlar por instantes os elementos próximos: criar efeitos sensoriais inofensivos, acender ou apagar pequena chama, limpar ou sujar objeto, resfriar ou aquecer material inerte, mover terra ou água em pequena quantidade ou moldar pedra/terra/água em forma simples. Não causa dano e não cria materiais valiosos."
+        },
+        {
+          "name": "Presas da Serpente de Fogo",
+          "cost": "1 Ki; Ki adicional aumenta dano",
+          "description": "Quando usa a ação Atacar, pode gastar 1 Ki para estender o alcance dos seus ataques desarmados em 3 m até o fim do turno e converter o dano desses ataques em fogo. Ao acertar, pode gastar Ki adicional para causar 1d10 de dano de fogo adicional por ponto gasto."
+        },
+        {
+          "name": "Punho dos Quatro Trovões",
+          "cost": "2 Ki",
+          "description": "Conjura Onda Trovejante (Thunderwave) como magia de 1º círculo."
+        },
+        {
+          "name": "Punho do Ar Inquebrável",
+          "cost": "2 Ki; Ki adicional aumenta dano",
+          "description": "Como ação, escolha criatura a até 9 m. Ela faz salvaguarda de Força; em falha, sofre 3d10 de dano contundente e é empurrada até 6 m para longe de você. Em sucesso, sofre metade e não é empurrada. Pode gastar Ki adicional para aumentar dano em 1d10 por ponto."
+        },
+        {
+          "name": "Chamas da Fênix",
+          "cost": "3 Ki",
+          "description": "Conjura Bola de Fogo como magia de 3º círculo."
+        },
+        {
+          "name": "Gongo do Cume",
+          "cost": "3 Ki",
+          "description": "Conjura Estilhaçar como magia de 2º círculo."
+        },
+        {
+          "name": "Postura da Névoa",
+          "cost": "4 Ki",
+          "description": "Conjura Forma Gasosa sobre si mesmo."
+        },
+        {
+          "name": "Rio de Chamas Famintas",
+          "cost": "5 Ki",
+          "description": "Conjura Muralha de Fogo como magia de 4º círculo."
+        },
+        {
+          "name": "Cavalgando o Vento",
+          "cost": "2 Ki",
+          "description": "Conjura Voo sobre si mesmo."
+        },
+        {
+          "name": "Ímpeto dos Espíritos da Ventania",
+          "cost": "2 Ki",
+          "description": "Conjura Lufada de Vento."
+        },
+        {
+          "name": "Modelando o Rio Fluido",
+          "cost": "1 Ki",
+          "description": "Como ação, escolhe uma área de água ou gelo de até 9 m quadrados a até 36 m. Pode mover a água, mudar seu fluxo, congelá-la ou descongelá-la, desde que não haja criaturas nela. Não pode criar água nem causar dano diretamente."
+        },
+        {
+          "name": "Golpe Abrasador",
+          "cost": "2 Ki",
+          "description": "Conjura Mãos Flamejantes como magia de 1º círculo."
+        },
+        {
+          "name": "Chicote de Água",
+          "cost": "2 Ki; Ki adicional aumenta dano",
+          "description": "Como ação, escolha criatura a até 9 m. Ela faz salvaguarda de Destreza; em falha, sofre 3d10 de dano contundente e você pode derrubá-la ou puxá-la até 7,5 m em sua direção. Em sucesso, sofre metade e não é movida. Pode gastar Ki adicional para aumentar o dano em 1d10 por ponto."
+        },
+        {
+          "name": "Onda de Terra Rolante",
+          "cost": "6 Ki",
+          "description": "Conjura Muralha de Pedra como magia de 5º círculo."
+        }
+      ]
+    },
+    {
+      "id": "drunken-master",
+      "name": "Caminho do Mestre Bêbado",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Lutador errático que transforma passos cambaleantes e fintas em defesa e ataques imprevisíveis.",
+      "features": [
+        {
+          "id": "drunken-master-supp-01",
+          "level": 3,
+          "name": "Proficiência Adicional e Técnica do Bêbado",
+          "description": "Recebe proficiência em Atuação. Técnica do Bêbado: sempre que gastar 1 Ki ou mais como parte de Rajada de Golpes, recebe os benefícios da ação Desengajar e seu deslocamento aumenta em 3 m até o fim do turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao usar Rajada de Golpes",
+          "bonus": "Desengajar e +3 m de deslocamento até o fim do turno",
+          "notes": "O benefício acontece quando usa Rajada de Golpes, mesmo se não acertar os ataques."
+        },
+        {
+          "id": "drunken-master-supp-02",
+          "level": 6,
+          "name": "Balanço do Bêbado",
+          "description": "Levantar-se da condição caído custa apenas 1,5 m de deslocamento, em vez de metade do deslocamento. Além disso, quando uma criatura erra um ataque corpo a corpo contra você, pode usar reação e gastar 1 Ki para fazer esse ataque atingir outra criatura à sua escolha, que não seja o atacante, a até 1,5 m de você e dentro do alcance do ataque.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Levantar-se: passiva; redirecionar ataque: reação",
+          "uses": "1 Ki para redirecionar um ataque",
+          "recovery": "Ki recuperado em descanso curto ou longo",
+          "notes": "O ataque redirecionado mantém a jogada original; você escolhe outro alvo válido."
+        },
+        {
+          "id": "drunken-master-supp-03",
+          "level": 11,
+          "name": "Sorte do Bêbado",
+          "description": "Quando faz um teste de atributo, uma jogada de ataque ou uma salvaguarda e tem desvantagem na jogada, pode gastar 2 pontos de Ki para cancelar a desvantagem naquela jogada.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Quando faria uma jogada com desvantagem",
+          "uses": "2 Ki",
+          "recovery": "Ki recuperado em descanso curto ou longo"
+        },
+        {
+          "id": "drunken-master-supp-04",
+          "level": 17,
+          "name": "Frenesi Embriagado",
+          "description": "Quando usa Rajada de Golpes, pode fazer até três ataques adicionais com essa característica, desde que cada ataque adicional tenha como alvo uma criatura diferente e que você já tenha atacado neste turno. Custa 3 pontos de Ki adicionais além do custo normal de Rajada de Golpes.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao usar Rajada de Golpes",
+          "uses": "3 Ki adicionais",
+          "recovery": "Ki recuperado em descanso curto ou longo",
+          "bonus": "Até 3 ataques desarmados adicionais, cada um contra criatura diferente"
+        }
+      ]
+    },
+    {
+      "id": "kensei",
+      "name": "Caminho do Kensei",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Monge que transforma armas escolhidas em extensão de seu treinamento e aperfeiçoa sua precisão marcial.",
+      "features": [
+        {
+          "id": "kensei-supp-01",
+          "level": 3,
+          "name": "Armas Kensei",
+          "description": "Escolha uma arma corpo a corpo e uma arma à distância para serem suas armas Kensei. Cada uma deve ser simples ou marcial, não pode ter a propriedade Pesada ou Especial; o arco longo pode ser escolhido como exceção. Você ganha proficiência com elas se ainda não tiver. Elas contam como armas de monge para você. Escolha outra arma em descanso curto ou longo ao subir nível de Monge.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Escolha permanente; pode substituir ao subir nível e terminar descanso",
+          "notes": "Uma arma Kensei corpo a corpo e uma à distância no 3º nível. Arco longo é a exceção explícita à regra de armas não pesadas."
+        },
+        {
+          "id": "kensei-supp-02",
+          "level": 3,
+          "name": "Aparar Ágil",
+          "description": "Se fizer um ataque desarmado como parte da ação Atacar no seu turno e estiver empunhando uma arma Kensei corpo a corpo, pode usá-la para aparar. Até o início do próximo turno, recebe +2 à CA enquanto empunhar a arma e não estiver incapacitado.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Após fazer ataque desarmado na ação Atacar",
+          "bonus": "+2 CA até o início do próximo turno",
+          "notes": "Precisa empunhar arma Kensei corpo a corpo e não pode estar incapacitado."
+        },
+        {
+          "id": "kensei-supp-03",
+          "level": 3,
+          "name": "Disparo Kensei",
+          "description": "Como ação bônus, pode tornar seus ataques à distância com arma Kensei mais precisos. Até o fim do turno atual, quando acertar um ataque à distância com arma Kensei, causa 1d4 de dano adicional do mesmo tipo da arma.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "duration": "Até o fim do turno",
+          "damage": "+1d4 por acerto à distância com arma Kensei"
+        },
+        {
+          "id": "kensei-supp-04",
+          "level": 6,
+          "name": "Uma Arma com a Lâmina",
+          "description": "Seus ataques com armas Kensei contam como mágicos para superar resistência e imunidade a ataques e dano não mágicos. Além disso, quando acerta uma criatura com arma Kensei, pode gastar 1 Ki uma vez por turno para causar dano adicional igual ao seu dado de Artes Marciais.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva; dano adicional ao acertar",
+          "uses": "1 Ki, uma vez por turno",
+          "damage": "Um dado de Artes Marciais adicional",
+          "notes": "O gasto de Ki para causar dano adicional é chamado Golpe Hábil (Deft Strike)."
+        },
+        {
+          "id": "kensei-supp-05",
+          "level": 11,
+          "name": "Afiar a Lâmina",
+          "description": "Como ação bônus, pode gastar até 3 pontos de Ki para conceder a uma arma Kensei que esteja empunhando um bônus mágico às jogadas de ataque e dano igual ao número de pontos de Ki gastos. O bônus dura 1 minuto. O efeito não se acumula com bônus mágico que a arma já possua.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "Até 3 Ki",
+          "duration": "1 minuto",
+          "bonus": "+1 a +3 nas jogadas de ataque e dano",
+          "notes": "Não se acumula com bônus mágico preexistente da arma."
+        },
+        {
+          "id": "kensei-supp-06",
+          "level": 17,
+          "name": "Precisão Infalível",
+          "description": "Uma vez em cada um dos seus turnos, quando errar uma jogada de ataque com uma arma Kensei, pode repetir a jogada. Deve usar o novo resultado.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Uma vez por turno, ao errar ataque com arma Kensei",
+          "uses": "1 repetição por turno"
+        }
+      ],
+      "weaponChoices": [
+        {
+          "name": "Arma corpo a corpo Kensei",
+          "options": [
+            "Machado de batalha",
+            "Espada longa",
+            "Lança",
+            "Chicote",
+            "Bordão",
+            "Outras armas simples ou marciais elegíveis"
+          ]
+        },
+        {
+          "name": "Arma à distância Kensei",
+          "options": [
+            "Arco longo",
+            "Arco curto",
+            "Besta leve",
+            "Besta de mão",
+            "Outras armas simples ou marciais elegíveis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sun-soul",
+      "name": "Caminho da Alma Solar",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "Canaliza energia radiante em projéteis e explosões, tornando-se uma arma viva de luz.",
+      "features": [
+        {
+          "id": "sun-soul-supp-01",
+          "level": 3,
+          "name": "Raio Solar Radiante",
+          "description": "Você pode disparar raios de energia radiante com as mãos. Ao realizar a ação Atacar, pode substituir um ataque por um raio solar: ataque mágico à distância com alcance normal de 9 m e longo de 18 m, usando Destreza para ataque e dano. Em acerto, causa dano radiante igual ao dado de Artes Marciais + modificador de Destreza.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Substitui um ataque da ação Atacar",
+          "range": "9/18 m",
+          "damage": "Dado de Artes Marciais + Destreza, radiante",
+          "bonus": "Conta como ataque mágico à distância"
+        },
+        {
+          "id": "sun-soul-supp-02",
+          "level": 6,
+          "name": "Golpe Solar Abrasador",
+          "description": "Imediatamente após usar a ação Atacar no seu turno, pode gastar 2 pontos de Ki para conjurar Mãos Flamejantes como ação bônus. Pode gastar Ki adicional para conjurar a magia como círculo superior: cada ponto adicional aumenta o círculo em 1.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus após Atacar",
+          "uses": "2 Ki; Ki adicional para elevar o círculo",
+          "recovery": "Ki recuperado em descanso curto ou longo"
+        },
+        {
+          "id": "sun-soul-supp-03",
+          "level": 11,
+          "name": "Explosão Solar Abrasadora",
+          "description": "Como ação, cria uma esfera luminosa e a arremessa a um ponto que possa ver a até 45 m. Cada criatura em uma esfera de raio de 6 m centrada nesse ponto faz salvaguarda de Constituição. Em falha, sofre 2d6 de dano radiante; em sucesso, metade. Pode gastar até 3 pontos de Ki adicionais para aumentar o dano em 2d6 por ponto gasto. Criaturas atrás de cobertura total opaca não precisam fazer a salvaguarda.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "45 m",
+          "area": "Esfera de raio 6 m",
+          "save": "Constituição contra CD de Ki",
+          "damage": "2d6 radiante; até +6d6 gastando até 3 Ki adicionais",
+          "uses": "3 Ki básicos; até 3 adicionais",
+          "recovery": "Ki recuperado em descanso curto ou longo"
+        },
+        {
+          "id": "sun-soul-supp-04",
+          "level": 17,
+          "name": "Escudo Solar",
+          "description": "Você emite luz plena em um raio de 9 m e penumbra por mais 9 m. Pode apagar ou reacender essa luz como ação bônus. Quando uma criatura acerta você com ataque corpo a corpo enquanto a luz está ativa, pode usar reação para causar a ela dano radiante igual a 5 + seu modificador de Sabedoria.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva; reação quando atingido por ataque corpo a corpo; ação bônus para apagar/acender",
+          "range": "Luz plena 9 m; penumbra por mais 9 m",
+          "damage": "5 + Sabedoria de dano radiante"
+        }
+      ]
+    },
+    {
+      "id": "mercy",
+      "name": "Caminho da Misericórdia",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Médico marcial que oferece cura e alívio, mas também pode canalizar energia necrótica para ferir os inimigos.",
+      "features": [
+        {
+          "id": "mercy-supp-01",
+          "level": 3,
+          "name": "Instrumentos da Misericórdia",
+          "description": "Recebe proficiência na perícia Medicina e com o kit de herbalismo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "mercy-supp-02",
+          "level": 3,
+          "name": "Mão da Cura",
+          "description": "Como ação, toca uma criatura e gasta 1 ponto de Ki para restaurar pontos de vida iguais a um dado de Artes Marciais + modificador de Sabedoria. Como alternativa, quando usa Rajada de Golpes, pode substituir um dos ataques desarmados por esta cura sem gastar Ki.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação e toque; alternativa substitui um ataque da Rajada",
+          "uses": "1 Ki (gratuita ao substituir ataque de Rajada)",
+          "healing": "Dado de Artes Marciais + Sabedoria"
+        },
+        {
+          "id": "mercy-supp-03",
+          "level": 3,
+          "name": "Mão do Dano",
+          "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com ataque desarmado, pode gastar 1 ponto de Ki para causar dano necrótico adicional igual a um dado de Artes Marciais + modificador de Sabedoria.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao acertar ataque desarmado",
+          "uses": "1 Ki, uma vez por turno",
+          "damage": "Dado de Artes Marciais + Sabedoria, necrótico"
+        },
+        {
+          "id": "mercy-supp-04",
+          "level": 6,
+          "name": "Toque do Médico",
+          "description": "Quando usa Mão da Cura, também pode encerrar uma doença ou uma das seguintes condições no alvo: cego, surdo, paralisado, envenenado ou atordoado. Quando usa Mão do Dano, pode impor a condição envenenado ao alvo até o fim do seu próximo turno.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Junto à Mão da Cura ou Mão do Dano",
+          "condition": "Mão da Cura encerra doença ou condição; Mão do Dano pode envenenar até o fim do próximo turno"
+        },
+        {
+          "id": "mercy-supp-05",
+          "level": 11,
+          "name": "Rajada de Cura e Dano",
+          "description": "Quando usa Rajada de Golpes, pode substituir cada ataque desarmado por Mão da Cura sem gastar Ki. Além disso, quando acerta um ataque desarmado como parte de Rajada de Golpes, pode usar Mão do Dano sem gastar Ki. Continua limitado a uma aplicação de Mão do Dano por turno.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Durante Rajada de Golpes",
+          "uses": "Mão da Cura e uma aplicação de Mão do Dano gratuitas por Rajada"
+        },
+        {
+          "id": "mercy-supp-06",
+          "level": 17,
+          "name": "Mão da Misericórdia Suprema",
+          "description": "Como ação, toca uma criatura morta há no máximo 24 horas e gasta 5 pontos de Ki. A criatura retorna à vida com pontos de vida iguais a 4d10 + seu modificador de Sabedoria. Remove também doenças e qualquer uma das seguintes condições que a afetavam ao morrer: cego, surdo, paralisado ou envenenado.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação e toque",
+          "uses": "5 Ki",
+          "healing": "4d10 + Sabedoria PV",
+          "condition": "Ressuscita criatura morta há até 24 horas; remove doenças e condições indicadas"
+        }
+      ]
+    },
+    {
+      "id": "astral-self",
+      "name": "Caminho do Eu Astral",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Manifesta uma versão espiritual de si mesmo, usando braços, rosto e corpo astral para ampliar força, percepção e proteção.",
+      "features": [
+        {
+          "id": "astral-self-supp-01",
+          "level": 3,
+          "name": "Braços do Eu Astral",
+          "description": "Como ação bônus, gasta 1 ponto de Ki para invocar braços espectrais por 10 minutos. Enquanto estiverem manifestos: pode usar Sabedoria em vez de Força para testes e salvaguardas de Força; pode usar alcance de 3 m com os braços; os ataques desarmados feitos com eles podem usar Sabedoria em vez de Força ou Destreza para ataque e dano e causam dano de força. Quando usa a ação Atacar com os braços, pode fazer o ataque desarmado adicional de Artes Marciais como ação bônus.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "1 Ki",
+          "duration": "10 minutos",
+          "range": "Alcance de 3 m com os braços",
+          "damage": "Dano de força; ataque e dano usam Sabedoria"
+        },
+        {
+          "id": "astral-self-supp-02",
+          "level": 6,
+          "name": "Visagem do Eu Astral",
+          "description": "Enquanto seus braços astrais estiverem manifestos, pode gastar 1 ponto de Ki como ação bônus para invocar a visagem por 10 minutos. Você enxerga normalmente na escuridão, mágica ou não, até 36 m; tem vantagem em testes de Sabedoria (Intuição) e Carisma (Intimidação); e pode falar telepaticamente com criaturas que possa ver a até 18 m, que também podem responder telepaticamente. Não é necessário compartilhar idioma.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "1 Ki",
+          "duration": "10 minutos",
+          "range": "Visão na escuridão 36 m; telepatia 18 m",
+          "bonus": "Vantagem em Intuição e Intimidação"
+        },
+        {
+          "id": "astral-self-supp-03",
+          "level": 11,
+          "name": "Corpo do Eu Astral",
+          "description": "Quando seus braços e visagem astrais estão manifestos, pode fazer o torso espiritual aparecer. Enquanto o torso estiver presente, quando uma criatura que você possa ver começa seu turno a até 1,5 m de você, pode usar reação para causar dano de força igual ao seu dado de Artes Marciais. Além disso, os braços astrais podem causar dano de força uma vez adicional por turno quando você usa a ação Atacar, se acertarem.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Manifestação junto aos braços e à visagem; reação contra criatura próxima",
+          "range": "1,5 m",
+          "damage": "Dado de Artes Marciais de dano de força com reação"
+        },
+        {
+          "id": "astral-self-supp-04",
+          "level": 17,
+          "name": "Eu Astral Desperto",
+          "description": "Quando manifesta braços, visagem e torso, pode gastar 5 pontos de Ki para fortalecer sua forma astral por 10 minutos. Durante esse tempo, recebe +2 à CA e pode realizar três ataques com os braços astrais quando usa a ação Atacar, em vez de dois.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao manifestar a forma completa",
+          "uses": "5 Ki adicionais",
+          "duration": "10 minutos",
+          "bonus": "+2 CA; três ataques com os braços astrais na ação Atacar"
+        }
+      ]
+    },
+    {
+      "id": "long-death",
+      "name": "Caminho da Longa Morte",
+      "source": "Sword Coast Adventurer's Guide (2015)",
+      "style": "Estudioso da mortalidade que transforma a derrota dos inimigos em vigor e pode desafiar a própria morte.",
+      "features": [
+        {
+          "id": "long-death-audit-01",
+          "level": 3,
+          "name": "Toque da Morte",
+          "description": "Quando reduz uma criatura a 0 PV a até 1,5 m de você, recebe pontos de vida temporários iguais ao seu nível de Monge + modificador de Sabedoria (mínimo 1).",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Quando reduz criatura a 0 PV a até 1,5 m",
+          "range": "1,5 m",
+          "temporaryHP": "Nível de Monge + Sabedoria (mínimo 1)"
+        },
+        {
+          "id": "long-death-audit-02",
+          "level": 6,
+          "name": "Hora da Ceifa",
+          "description": "Como ação, cada criatura à sua escolha a até 9 m que possa ver você deve fazer salvaguarda de Sabedoria. Em falha, fica amedrontada até o fim do seu próximo turno.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de Ki",
+          "condition": "Amedrontado até o fim do seu próximo turno"
+        },
+        {
+          "id": "long-death-audit-03",
+          "level": 11,
+          "name": "Maestria da Morte",
+          "description": "Quando seus pontos de vida são reduzidos a 0, pode gastar 1 ponto de Ki (sem ação) para ficar com 1 PV em vez de cair a 0.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Sem ação, quando seria reduzido a 0 PV",
+          "uses": "1 Ki",
+          "healing": "Fica com 1 PV"
+        },
+        {
+          "id": "long-death-audit-04",
+          "level": 17,
+          "name": "Toque da Longa Morte",
+          "description": "Como ação, toque uma criatura a até 1,5 m e gaste de 1 a 10 pontos de Ki. O alvo faz salvaguarda de Constituição. Em falha, sofre 2d10 de dano necrótico por ponto de Ki gasto; em sucesso, sofre metade.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação e toque",
+          "range": "1,5 m",
+          "uses": "1 a 10 Ki",
+          "save": "Constituição contra CD de Ki",
+          "damage": "2d10 necrótico por Ki gasto; metade em sucesso"
+        }
+      ]
+    },
+    {
+      "id": "ascendant-dragon",
+      "name": "Caminho do Dragão Ascendente",
+      "source": "Fizban's Treasury of Dragons (2021)",
+      "optional": true,
+      "style": "Canaliza a força e a essência dos dragões, manifestando sopros elementais, asas e uma aura dracônica.",
+      "features": [
+        {
+          "id": "ascendant-dragon-audit-01",
+          "level": 3,
+          "name": "Discípulo Dracônico",
+          "description": "Aprende a falar, ler e escrever Dracônico. Se já conhece o idioma, pode aprender outro. Ao fazer teste de Carisma para interagir com dragões, pode tratar resultados 7 ou menores no d20 como 8. Além disso, quando causa dano com ataque desarmado, pode escolher que o dano seja ácido, frio, fogo, elétrico ou veneno.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Passiva",
+          "bonus": "Dano desarmado pode ser ácido, frio, fogo, elétrico ou veneno; mínimo 8 em testes de Carisma para interagir com dragões"
+        },
+        {
+          "id": "ascendant-dragon-audit-02",
+          "level": 3,
+          "name": "Sopro do Dragão",
+          "description": "Quando usa a ação Atacar, pode substituir um ataque por um sopro em cone de 6 m ou linha de 9 m por 1,5 m. Cada criatura na área faz salvaguarda de Destreza contra CD de Ki. Em falha, sofre dano igual a duas rolagens do seu dado de Artes Marciais; em sucesso, metade. O tipo de dano é escolhido por Discípulo Dracônico. Usos gratuitos iguais ao bônus de proficiência por descanso longo; após gastar todos, pode gastar 1 Ki por uso adicional.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Substitui um ataque na ação Atacar",
+          "area": "Cone de 6 m ou linha de 9 m × 1,5 m",
+          "save": "Destreza contra CD de Ki",
+          "damage": "2 dados de Artes Marciais do tipo escolhido",
+          "uses": "Bônus de proficiência por descanso longo; depois 1 Ki por uso adicional"
+        },
+        {
+          "id": "ascendant-dragon-audit-03",
+          "level": 6,
+          "name": "Asas Desdobradas",
+          "description": "Quando usa Passo do Vento, pode manifestar asas espectrais por um instante e ganhar deslocamento de voo igual ao seu deslocamento de caminhada até o fim do turno. Pode usar esta característica um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Ao usar Passo do Vento",
+          "bonus": "Deslocamento de voo igual ao deslocamento de caminhada até o fim do turno",
+          "uses": "Bônus de proficiência por descanso longo"
+        },
+        {
+          "id": "ascendant-dragon-audit-04",
+          "level": 11,
+          "name": "Aspecto do Dragão",
+          "description": "Como ação bônus, cria uma aura dracônica de 9 m de raio por 1 minuto. Escolha um efeito: Presença Aterradora, em que inimigos que entrem na aura ou comecem o turno nela fazem salvaguarda de Sabedoria ou ficam amedrontados até o início do próximo turno; ou Resistência, em que você e aliados na aura recebem resistência ao tipo de dano escolhido para Discípulo Dracônico. Pode usar uma vez por descanso longo sem custo; usos adicionais custam 3 Ki.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Ação bônus",
+          "range": "Aura de 9 m de raio",
+          "uses": "1 uso gratuito por descanso longo; usos adicionais custam 3 Ki",
+          "duration": "1 minuto",
+          "save": "Sabedoria contra CD de Ki",
+          "resistance": "Você e aliados na aura podem receber resistência ao tipo elemental escolhido"
+        },
+        {
+          "id": "ascendant-dragon-audit-05",
+          "level": 17,
+          "name": "Aspecto Ascendente",
+          "description": "Sua conexão dracônica se fortalece. Você recebe visão às cegas de 3 m. Além disso, quando usa Aspecto do Dragão, pode escolher ambos os efeitos da aura em vez de apenas um. Quando um inimigo começa o turno na aura, sofre dano igual ao seu bônus de proficiência do tipo escolhido para Discípulo Dracônico.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Passiva enquanto Aspecto do Dragão está ativo",
+          "bonus": "Visão às cegas 3 m; ativa ambos os efeitos da aura",
+          "damage": "Bônus de proficiência como dano elemental a inimigo que inicia o turno na aura"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Progressão e características base seguem D&D 5e de 2014, sem misturar as regras revisadas de 2024.",
+    "O dado de Artes Marciais cresce de d4 a d10; o Ki máximo é igual ao nível de Monge.",
+    "As Tradições Monásticas seguem o catálogo original da ficha, incluindo opções de suplementos e cenário.",
+    "O Caminho dos Quatro Elementos detalha as disciplinas e os custos em Ki em vez de tratar suas magias como espaços de magia."
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "classFeatures": 20,
+    "traditions": 10,
+    "traditionFeatures": 45,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Tasha's Cauldron of Everything (2020)",
+      "Sword Coast Adventurer's Guide (2015)",
+      "Fizban's Treasury of Dragons (2021)"
+    ],
+    "notes": [
+      "Monk progression, martial arts die, ki points and movement scaling checked against 2014 table.",
+      "Ten traditions retained from original catalog.",
+      "Subclass features include activation, Ki expenditure, range, saving throws and recovery when relevant.",
+      "Elemental and Shadow disciplines exposed as tables for detailed lookup."
+    ]
+  }
+}
