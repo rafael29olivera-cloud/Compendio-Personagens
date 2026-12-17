@@ -6,9 +6,10 @@ const CLASS_FILES = {
   rogue: "./data/rogue.json",
   druid: "./data/druid.json",
   bard: "./data/bard.json",
-  barbarian: "./data/barbarian.json"
+  barbarian: "./data/barbarian.json",
+  fighter: "./data/fighter.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -122,13 +123,13 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? "Escolha um Arquétipo Ladino" : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? "Escolha um Caminho Primitivo" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? "Escolha um Caminho Primitivo" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
           ? "O Bruxo escolhe seu Patrono Sobrenatural no 1º nível. O patrono concede características nos níveis 1, 6, 10 e 14."
           : data.archetypes
-            ? "O Ladino escolhe seu Arquétipo no 3º nível. O arquétipo concede características nos níveis 3, 9, 13 e 17."
+            ? (data.id==="fighter" ? "O Guerreiro escolhe seu Arquétipo Marcial no 3º nível. Ele concede características nos níveis 3, 7, 10, 15 e 18." : "O Ladino escolhe seu Arquétipo no 3º nível. O arquétipo concede características nos níveis 3, 9, 13 e 17.")
             : data.circles
               ? "O Druida escolhe seu Círculo Druídico no 2º nível. O círculo concede características nos níveis 2, 6, 10 e 14."
               : data.colleges
@@ -267,6 +268,7 @@ function drawDetails() {
   const isDruid=data.id==="druid";
   const isBard=data.id==="bard";
   const isBarbarian=data.id==="barbarian";
+  const isFighter=data.id==="fighter";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -277,7 +279,7 @@ function drawDetails() {
   if(isRogue){
     stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
       '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
-  }else if(!isBarbarian){
+  }else if(!isBarbarian&&!isFighter){
     stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
@@ -287,6 +289,12 @@ function drawDetails() {
       '<div class="stat"><b>Crítico Brutal</b><span>'+(progression.brutalCriticalDice?esc(progression.brutalCriticalDice)+' dado(s) adicional(is)':'Ainda não disponível')+'</span></div>'+
       '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
       '<div class="stat"><b>Movimento Rápido</b><span>'+esc(progression.fastMovement)+'</span></div>';
+  }
+  if(isFighter){
+    stats+='<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
+      '<div class="stat"><b>Usos de Surto de Ação</b><span>'+(progression.actionSurgeUses?esc(progression.actionSurgeUses):'Ainda não disponível')+'</span></div>'+
+      '<div class="stat"><b>Usos de Indomável</b><span>'+(progression.indomitableUses?esc(progression.indomitableUses):'Ainda não disponível')+'</span></div>'+
+      '<div class="stat"><b>Segundo Fôlego</b><span>1 uso · descanso curto ou longo</span></div>';
   }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
   if(isBard){
@@ -332,9 +340,9 @@ function drawDetails() {
     (specializationFeatures.length?specializationFeatures.map(featureCard).join(""):'<p class="muted">Nenhuma característica nova desta subclasse é adquirida exatamente neste nível.</p>')+
     '</section>';
 
-  if(specialization.spellcasting){
+  if(specialization.spellcasting && level>=(specialization.selectionLevel||3)){
     const casting=specialization.spellcasting;
-    content+='<section class="panel"><h3>Conjuração do Trapaceiro Arcano</h3>'+
+    content+='<section class="panel"><h3>Conjuração de '+esc(specialization.name)+'</h3>'+
       '<p>'+esc(casting.description)+'</p>'+
       '<p><b>Atributo de conjuração:</b> '+esc(casting.abilityLabel)+' · <b>CD:</b> '+esc(casting.saveDc)+' · <b>Ataque mágico:</b> '+esc(casting.attackBonus)+'.</p>'+
       '<p><b>Truques conhecidos:</b> '+esc(casting.cantripsByLevel[level])+' · <b>Magias conhecidas:</b> '+esc(casting.spellsKnownByLevel[level])+'</p>'+
@@ -348,6 +356,33 @@ function drawDetails() {
     content+='<section class="panel"><h3>Contos Espirituais — tabela completa</h3><p>O dado de Inspiração indica o resultado. A partir do nível 5, o d8 permite resultados 1–8; no nível 10, o d10 permite 1–10; e no nível 15, o d12 permite 1–12.</p>'+
       specialization.talesTable.map(tale=>'<article class="feature"><div class="meta">Resultado '+esc(tale.roll)+'</div><h4>'+esc(tale.name)+'</h4><p>'+esc(tale.description)+'</p></article>').join('')+
       '</section>';
+  }
+
+  if(data.fightingStyles?.length){
+    content+='<section class="panel"><h3>Estilos de Luta</h3><p>No 1º nível, escolha um estilo. O Campeão recebe um segundo estilo no 10º nível. As opções adicionais de Tasha são opcionais e dependem do Mestre.</p><details><summary>Consultar '+data.fightingStyles.length+' estilos disponíveis</summary>'+data.fightingStyles.map(style=>'<article class="feature"><div class="meta">'+esc(style.source)+(style.optional?' · Opção adicional':'')+'</div><h4>'+esc(style.name)+'</h4><p>'+esc(style.description)+'</p></article>').join('')+'</details></section>';
+  }
+
+  if(specialization.maneuvers?.length && level>=3){
+    const dice=level>=18?'d12':level>=10?'d10':'d8';
+    const diceCount=level>=15?6:level>=7?5:4;
+    const known=level>=15?9:level>=10?7:level>=7?5:3;
+    content+='<section class="panel"><h3>Manobras do Mestre de Batalha</h3><p>Você conhece '+known+' manobras neste nível e tem '+diceCount+' dados de superioridade '+dice+'. A maioria das manobras gasta um dado; os dados são recuperados em descanso curto ou longo. A lista inclui as opções adicionais de Tasha.</p><details><summary>Consultar '+specialization.maneuvers.length+' manobras</summary>'+specialization.maneuvers.map(m=>'<article class="feature"><div class="meta">'+esc(m.source)+'</div><h4>'+esc(m.name)+'</h4><p>'+esc(m.description)+'</p></article>').join('')+'</details></section>';
+  }
+
+  if(specialization.arcaneShots?.length && level>=3){
+    const available=Object.entries(specialization.arcaneShotCounts||{}).filter(([lv])=>Number(lv)<=level).sort((a,b)=>Number(a[0])-Number(b[0]));
+    const shotCount=available.length?available[available.length-1][1]:2;
+    content+='<section class="panel"><h3>Disparos Arcanos</h3><p>Você conhece '+shotCount+' opções neste nível. Pode aplicar uma opção por turno quando acerta um ataque à distância com arco curto ou longo; possui 2 usos por descanso curto ou longo, ou 3 a partir do nível 15. A CD das salvaguardas é 8 + bônus de proficiência + Inteligência.</p>'+specialization.arcaneShots.map(s=>'<article class="feature"><h4>'+esc(s.name)+'</h4><p>'+esc(s.description)+'</p></article>').join('')+'</section>';
+  }
+
+  if(specialization.runes?.length && level>=3){
+    const known=level>=15?5:level>=10?4:level>=7?3:2;
+    content+='<section class="panel"><h3>Runas do Cavaleiro Rúnico</h3><p>Você conhece '+known+' runas neste nível. Inscreve cada uma em um objeto diferente ao terminar descanso longo; a inscrição dura até o próximo descanso longo. Cada runa tem efeito passivo e ativação própria. Colina e Tempestade exigem Guerreiro 7; cada runa recupera em descanso curto ou longo até o nível 15, quando pode ser ativada duas vezes antes de descansar.</p>'+specialization.runes.map(r=>'<article class="feature"><h4>'+esc(r.name)+'</h4><p><b>Passivo:</b> '+esc(r.passive)+'</p><p><b>Ativação:</b> '+esc(r.active)+'</p></article>').join('')+'</section>';
+  }
+
+  if(data.optionalFeatures?.length){
+    const available=data.optionalFeatures.filter(f=>f.level<=level);
+    if(available.length)content+='<section class="panel"><h3>Características opcionais da classe</h3>'+available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
   }
 
   if(specialization.choiceGroups?.length){
