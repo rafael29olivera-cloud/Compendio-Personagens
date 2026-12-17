@@ -6,7 +6,7 @@ const CLASS_FILES = {
 const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago" };
 
 let classRecords = {};
-let currentClassId = "cleric";
+let currentClassId = "wizard";
 let selectedSpecializationId = null;
 let activeTab = "classes";
 
