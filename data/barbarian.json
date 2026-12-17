@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "barbarian",
+  "name": "Bárbaro",
+  "source": "Player's Handbook (2014)",
+  "summary": "Combatente de resistência e força primal. Sua Fúria aumenta o dano, protege contra golpes físicos e sustenta estilos muito diferentes conforme o Caminho Primitivo escolhido.",
+  "hitDie": "d12",
+  "hitPoints": "1º nível: 12 + modificador de Constituição. Níveis seguintes: 1d12 (ou 7) + modificador de Constituição por nível de Bárbaro após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves",
+    "Armaduras médias",
+    "Escudos"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Armas marciais"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Força",
+    "Constituição"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Adestrar Animais",
+      "Atletismo",
+      "Intimidação",
+      "Natureza",
+      "Percepção",
+      "Sobrevivência"
+    ]
+  },
+  "startingEquipment": [
+    "Um machado grande ou qualquer arma corpo a corpo marcial à escolha.",
+    "Duas machadinhas ou qualquer arma simples à escolha.",
+    "Um pacote de explorador e quatro azagaias."
+  ],
+  "startingWealth": "2d4 × 10 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
+  "spellcasting": null,
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "resourcePools": [
+    {
+      "id": "rage",
+      "name": "Fúria",
+      "availableAt": 1,
+      "maximum": "Conforme a progressão: 2, 3, 4, 5 ou 6 usos; ilimitado no nível 20",
+      "recovery": "long-rest",
+      "activation": "Ação bônus",
+      "duration": "Até 1 minuto",
+      "notes": "Apenas enquanto não estiver usando armadura pesada. Os benefícios incluem vantagem em testes e salvaguardas de Força, resistência a dano contundente/cortante/perfurante e dano adicional em ataques corpo a corpo usando Força."
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "rageUses": 2,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": false,
+      "extraAttacks": 1,
+      "fastMovement": "—",
+      "features": [
+        "Fúria",
+        "Defesa sem Armadura"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "rageUses": 2,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 1,
+      "fastMovement": "—",
+      "features": [
+        "Ataque Descuidado",
+        "Sentido de Perigo"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "rageUses": 3,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 1,
+      "fastMovement": "—",
+      "features": [
+        "Caminho Primitivo"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "rageUses": 3,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 1,
+      "fastMovement": "—",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "rageUses": 3,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Ataque Extra",
+        "Movimento Rápido"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "rageUses": 4,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Característica do Caminho Primitivo"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "rageUses": 4,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Instinto Selvagem"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "rageUses": 4,
+      "rageDamage": 2,
+      "brutalCriticalDice": 0,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "rageUses": 4,
+      "rageDamage": 3,
+      "brutalCriticalDice": 1,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Crítico Brutal (1 dado)"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "rageUses": 4,
+      "rageDamage": 3,
+      "brutalCriticalDice": 1,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Característica do Caminho Primitivo"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "rageUses": 4,
+      "rageDamage": 3,
+      "brutalCriticalDice": 1,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Fúria Implacável"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "rageUses": 5,
+      "rageDamage": 3,
+      "brutalCriticalDice": 1,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "rageUses": 5,
+      "rageDamage": 3,
+      "brutalCriticalDice": 2,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Crítico Brutal (2 dados)"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "rageUses": 5,
+      "rageDamage": 3,
+      "brutalCriticalDice": 2,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Característica do Caminho Primitivo"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "rageUses": 5,
+      "rageDamage": 3,
+      "brutalCriticalDice": 2,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Fúria Persistente"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "rageUses": 5,
+      "rageDamage": 4,
+      "brutalCriticalDice": 2,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "rageUses": 6,
+      "rageDamage": 4,
+      "brutalCriticalDice": 3,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Crítico Brutal (3 dados)"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "rageUses": 6,
+      "rageDamage": 4,
+      "brutalCriticalDice": 3,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Força Indomável"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "rageUses": 6,
+      "rageDamage": 4,
+      "brutalCriticalDice": 3,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "rageUses": "Ilimitado",
+      "rageDamage": 4,
+      "brutalCriticalDice": 3,
+      "recklessAttack": true,
+      "extraAttacks": 2,
+      "fastMovement": "+3 m",
+      "features": [
+        "Campeão Primal"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "barbarian-level-1",
+      "level": 1,
+      "name": "Fúria e Defesa sem Armadura",
+      "description": "Fúria: como ação bônus, entre em Fúria por até 1 minuto. Enquanto estiver em Fúria e não usar armadura pesada, você tem vantagem em testes e salvaguardas de Força, resistência a dano contundente, cortante e perfurante e, ao acertar um ataque corpo a corpo usando Força, soma o bônus de dano de Fúria indicado na progressão. Não pode conjurar magias nem manter concentração. A Fúria termina se ficar inconsciente, se encerrá-la como ação bônus ou se terminar seu turno sem atacar uma criatura hostil nem sofrer dano desde o turno anterior. Defesa sem Armadura: sem armadura, sua CA é 10 + modificador de Destreza + modificador de Constituição; ainda pode usar escudo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Fúria: ação bônus",
+      "uses": "2 usos no nível 1; aumenta conforme a progressão",
+      "recovery": "Descanso longo",
+      "duration": "Até 1 minuto",
+      "resistance": "Dano contundente, cortante e perfurante enquanto em Fúria",
+      "bonus": "Vantagem em testes e salvaguardas de Força; dano adicional em ataques corpo a corpo usando Força",
+      "notes": "Os benefícios da Fúria não funcionam se você estiver usando armadura pesada. Defesa sem Armadura permite usar escudo."
+    },
+    {
+      "id": "barbarian-level-2",
+      "level": 2,
+      "name": "Ataque Descuidado e Sentido de Perigo",
+      "description": "Ataque Descuidado: ao fazer o primeiro ataque do seu turno usando Força, você pode decidir atacar descuidadamente. Até o início do próximo turno, tem vantagem em jogadas de ataque corpo a corpo usando Força, mas jogadas de ataque contra você também têm vantagem. Sentido de Perigo: tem vantagem em salvaguardas de Destreza contra efeitos que possa ver, como armadilhas e magias. Não recebe esse benefício se estiver cego, surdo ou incapacitado.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ataque Descuidado: ao fazer o primeiro ataque do turno; Sentido de Perigo: passivo",
+      "duration": "Ataque Descuidado: até o início do seu próximo turno",
+      "notes": "Ataque Descuidado não exige estar em Fúria, mas a vantagem concedida aos inimigos também se aplica a ataques feitos contra você."
+    },
+    {
+      "id": "barbarian-level-3",
+      "level": 3,
+      "name": "Caminho Primitivo",
+      "description": "Escolha um Caminho Primitivo, que representa a origem de sua Fúria. O caminho concede características nos níveis 3, 6, 10 e 14. Consulte a seção da subclasse para ver suas escolhas, condições, recursos e efeitos.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha no 3º nível",
+      "notes": "Os nove caminhos disponíveis nesta biblioteca são os que constam no catálogo original da ficha."
+    },
+    {
+      "id": "barbarian-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre, caso a campanha utilize talentos. Um atributo não pode ultrapassar 20 por meio desta característica.",
+      "source": "Player's Handbook (2014)",
+      "notes": "O Bárbaro recebe esta característica novamente nos níveis 8, 12, 16 e 19."
+    },
+    {
+      "id": "barbarian-level-5",
+      "level": 5,
+      "name": "Ataque Extra e Movimento Rápido",
+      "description": "Ataque Extra: quando usa a ação Atacar no seu turno, pode realizar dois ataques em vez de um. Movimento Rápido: seu deslocamento aumenta em 3 m enquanto não estiver usando armadura pesada.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Deslocamento +3 m sem armadura pesada",
+      "scaling": "2 ataques quando usa a ação Atacar"
+    },
+    {
+      "id": "barbarian-level-6",
+      "level": 6,
+      "name": "Característica do Caminho Primitivo",
+      "description": "Seu Caminho Primitivo concede uma característica de 6º nível. O efeito depende do caminho escolhido; pode conceder uma resistência, uma opção de combate, uma adaptação ou uma habilidade sobrenatural.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a subclasse escolhida"
+    },
+    {
+      "id": "barbarian-level-7",
+      "level": 7,
+      "name": "Instinto Selvagem",
+      "description": "Você tem vantagem nas jogadas de iniciativa. Além disso, se estiver surpreso no início de um combate e não estiver incapacitado, pode agir normalmente no primeiro turno se entrar em Fúria antes de fazer qualquer outra coisa nesse turno.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Vantagem nas jogadas de iniciativa",
+      "notes": "Para agir normalmente quando surpreso, a primeira coisa que você faz no seu turno deve ser entrar em Fúria."
+    },
+    {
+      "id": "barbarian-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O limite normal de 20 continua valendo para aumentos desta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "barbarian-level-9",
+      "level": 9,
+      "name": "Crítico Brutal (1 dado)",
+      "description": "Quando consegue um acerto crítico com um ataque corpo a corpo usando uma arma, role um dado adicional de dano da arma e some-o aos dados extras do crítico.",
+      "source": "Player's Handbook (2014)",
+      "damage": "+1 dado da arma em um acerto crítico corpo a corpo",
+      "scaling": "Nível 13: +2 dados; nível 17: +3 dados"
+    },
+    {
+      "id": "barbarian-level-10",
+      "level": 10,
+      "name": "Característica do Caminho Primitivo",
+      "description": "Seu Caminho Primitivo concede a característica de 10º nível. Consulte a seção do caminho escolhido para conhecer o efeito, sua ativação e eventuais usos limitados.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a subclasse escolhida"
+    },
+    {
+      "id": "barbarian-level-11",
+      "level": 11,
+      "name": "Fúria Implacável",
+      "description": "Seus ferimentos não o impedem facilmente de continuar lutando. Se seus pontos de vida chegarem a 0 enquanto estiver em Fúria e você não morrer instantaneamente, pode fazer uma salvaguarda de Constituição CD 10. Em sucesso, seus pontos de vida passam a 1 em vez de 0. Cada vez que usar esta característica novamente antes de terminar um descanso curto ou longo, a CD aumenta em 5. A CD volta a 10 após um desses descansos.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Quando chegaria a 0 PV durante a Fúria",
+      "save": "Constituição CD 10; aumenta em 5 a cada uso adicional antes de descansar",
+      "uses": "Sem limite fixo; a CD aumenta após cada uso",
+      "recovery": "Descanso curto ou longo redefine a CD para 10",
+      "healing": "Fica com 1 PV em vez de chegar a 0",
+      "notes": "Não impede morte instantânea. A característica só pode ser usada se você estiver em Fúria e não morreria instantaneamente."
+    },
+    {
+      "id": "barbarian-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre, respeitando o limite normal de 20.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "barbarian-level-13",
+      "level": 13,
+      "name": "Crítico Brutal (2 dados)",
+      "description": "Seu Crítico Brutal melhora: quando consegue um acerto crítico com um ataque corpo a corpo usando uma arma, role dois dados adicionais de dano da arma.",
+      "source": "Player's Handbook (2014)",
+      "damage": "+2 dados da arma em um acerto crítico corpo a corpo"
+    },
+    {
+      "id": "barbarian-level-14",
+      "level": 14,
+      "name": "Característica do Caminho Primitivo",
+      "description": "Seu Caminho Primitivo concede sua característica de 14º nível. Consulte a seção do caminho escolhido para conhecer seu efeito e suas condições de uso.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a subclasse escolhida"
+    },
+    {
+      "id": "barbarian-level-15",
+      "level": 15,
+      "name": "Fúria Persistente",
+      "description": "Sua Fúria torna-se tão intensa que só termina antes de completar 1 minuto se você ficar inconsciente ou decidir encerrá-la. Você não precisa mais atacar uma criatura hostil nem sofrer dano para mantê-la ativa.",
+      "source": "Player's Handbook (2014)",
+      "duration": "Até 1 minuto; termina antecipadamente apenas se ficar inconsciente ou encerrá-la"
+    },
+    {
+      "id": "barbarian-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O limite normal de 20 continua valendo para aumentos desta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "barbarian-level-17",
+      "level": 17,
+      "name": "Crítico Brutal (3 dados)",
+      "description": "Seu Crítico Brutal melhora novamente: quando consegue um acerto crítico com um ataque corpo a corpo usando uma arma, role três dados adicionais de dano da arma.",
+      "source": "Player's Handbook (2014)",
+      "damage": "+3 dados da arma em um acerto crítico corpo a corpo"
+    },
+    {
+      "id": "barbarian-level-18",
+      "level": 18,
+      "name": "Força Indomável",
+      "description": "Se o resultado total de um teste de Força ficar abaixo do seu valor de Força, você pode usar o próprio valor de Força como resultado total do teste.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Resultado mínimo em testes de Força igual ao valor de Força",
+      "notes": "Aplica-se a testes de Força, não a salvaguardas de Força."
+    },
+    {
+      "id": "barbarian-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O limite normal de 20 continua valendo para aumentos desta característica.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "barbarian-level-20",
+      "level": 20,
+      "name": "Campeão Primal",
+      "description": "Você incorpora o poder primal. Seus valores de Força e Constituição aumentam em 4, e o máximo desses atributos passa a ser 24. O aumento de Constituição também eleva seus pontos de vida máximos e atuais conforme o novo modificador.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "Força +4 e Constituição +4",
+      "scaling": "Máximo de Força e Constituição passa a 24",
+      "notes": "Esta é uma exceção expressa ao limite normal de 20 para atributos."
+    }
+  ],
+  "paths": [
+    {
+      "id": "berserker",
+      "name": "Caminho do Furioso",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Um combatente que transforma a Fúria em uma sequência implacável de ataques e intimidação.",
+      "features": [
+        {
+          "id": "berserker-level-3",
+          "level": 3,
+          "name": "Frenesi",
+          "description": "Ao entrar em Fúria, você pode escolher entrar em Frenesi. Enquanto durar essa Fúria, pode fazer um único ataque corpo a corpo com arma como ação bônus em cada turno após este, inclusive no turno em que usar a ação Atacar. Quando a Fúria termina, recebe um nível de exaustão. A exaustão permanece até ser removida pelos meios normais.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Decide ao entrar em Fúria; ataques adicionais como ação bônus",
+          "uses": "1 Frenesi por Fúria",
+          "recovery": "A Fúria recupera usos após descanso longo; o custo de exaustão não é removido automaticamente",
+          "duration": "Enquanto a Fúria durar",
+          "damage": "Ataque normal com arma corpo a corpo",
+          "notes": "O ataque adicional do Frenesi usa a ação bônus, então disputa essa ação com outras características. A exaustão é recebida quando a Fúria em Frenesi termina."
+        },
+        {
+          "id": "berserker-level-6",
+          "level": 6,
+          "name": "Fúria Irracional",
+          "description": "Você não pode ser enfeitiçado nem amedrontado enquanto estiver em Fúria. Se já estiver enfeitiçado ou amedrontado quando entrar em Fúria, o efeito fica suspenso enquanto a Fúria durar.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, enquanto em Fúria",
+          "resistance": "Imunidade temporária às condições enfeitiçado e amedrontado",
+          "duration": "Enquanto a Fúria durar",
+          "notes": "A condição suspensa volta a produzir efeito quando a Fúria termina, caso sua duração ainda não tenha acabado."
+        },
+        {
+          "id": "berserker-level-10",
+          "level": 10,
+          "name": "Presença Intimidante",
+          "description": "Como ação, escolha uma criatura que possa ver a até 9 m. Ela deve fazer uma salvaguarda de Sabedoria contra CD 8 + seu bônus de proficiência + seu modificador de Carisma. Em falha, fica amedrontada por você até o fim do seu próximo turno. Nos turnos seguintes, você pode usar sua ação para estender a duração até o fim do próximo turno. O efeito termina se a criatura terminar seu turno fora da sua linha de visão ou a mais de 18 m de você. Se passar na salvaguarda, fica imune a esta característica por 24 horas.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD 8 + proficiência + Carisma",
+          "duration": "Até o fim do próximo turno; pode ser estendida com ação",
+          "condition": "Amedrontado",
+          "notes": "A característica não tem um número fixo de usos por descanso. Uma criatura que passa na salvaguarda fica imune a ela por 24 horas."
+        },
+        {
+          "id": "berserker-level-14",
+          "level": 14,
+          "name": "Retaliação",
+          "description": "Quando uma criatura a até 1,5 m causar dano a você, pode usar sua reação para realizar um ataque corpo a corpo com arma contra ela.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação quando uma criatura a até 1,5 m causa dano a você",
+          "range": "1,5 m",
+          "notes": "O ataque usa sua reação; não exige estar em Fúria."
+        }
+      ],
+      "choiceGroups": []
+    },
+    {
+      "id": "totem-warrior",
+      "name": "Caminho do Guerreiro Totêmico",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Um bárbaro que estabelece uma ligação espiritual com animais totêmicos e recebe seus dons.",
+      "features": [
+        {
+          "id": "totem-warrior-level-3",
+          "level": 3,
+          "name": "Buscador Espiritual e Espírito Totêmico",
+          "description": "Buscador Espiritual: pode conjurar Falar com Animais e Sentido Bestial como rituais, sem componentes materiais. Espírito Totêmico: escolha um espírito animal — Urso, Águia ou Lobo — e receba o benefício correspondente enquanto estiver em Fúria. Você pode usar o mesmo animal ou escolher outro quando receber Aspecto da Besta e Sintonia Totêmica.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Rituais conforme a magia; benefício totêmico enquanto em Fúria",
+          "notes": "Os rituais não gastam espaços de magia. Sentido Bestial ainda exige concentração."
+        },
+        {
+          "id": "totem-warrior-level-6",
+          "level": 6,
+          "name": "Aspecto da Besta",
+          "description": "Escolha um animal totêmico: Urso, Águia ou Lobo. Você recebe o benefício correspondente, que não exige estar em Fúria. Pode escolher o mesmo animal de seu Espírito Totêmico ou um diferente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "notes": "A descrição das três opções aparece na seção de escolhas do Caminho."
+        },
+        {
+          "id": "totem-warrior-level-10",
+          "level": 10,
+          "name": "Andarilho Espiritual",
+          "description": "Você pode conjurar Comunhão com a Natureza como ritual. Quando o faz, uma versão espiritual de um dos animais totêmicos aparece para transmitir as informações da magia. A magia não exige componentes materiais e é conjurada sem espaço de magia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ritual de 10 minutos",
+          "uses": "À vontade como ritual",
+          "recovery": "Não consome recurso",
+          "notes": "A magia continua limitada às informações que Comunhão com a Natureza permite obter."
+        },
+        {
+          "id": "totem-warrior-level-14",
+          "level": 14,
+          "name": "Sintonia Totêmica",
+          "description": "Escolha uma sintonia adicional entre Urso, Águia ou Lobo. O benefício funciona enquanto você estiver em Fúria. Você pode escolher o mesmo animal usado anteriormente ou um diferente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva ou ação bônus conforme a opção escolhida",
+          "notes": "Consulte as opções de Urso, Águia e Lobo na seção abaixo."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Espírito Totêmico — escolha 1",
+          "options": [
+            {
+              "name": "Urso",
+              "description": "Enquanto estiver em Fúria, você tem resistência a todos os tipos de dano, exceto dano psíquico."
+            },
+            {
+              "name": "Águia",
+              "description": "Enquanto estiver em Fúria e não estiver usando armadura pesada, ataques de oportunidade contra você são feitos com desvantagem. Você pode usar Disparada como ação bônus."
+            },
+            {
+              "name": "Lobo",
+              "description": "Enquanto estiver em Fúria, seus aliados têm vantagem nas jogadas de ataque corpo a corpo contra criaturas hostis a até 1,5 m de você, desde que você não esteja incapacitado."
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "title": "Aspecto da Besta — escolha 1",
+          "options": [
+            {
+              "name": "Urso",
+              "description": "Sua capacidade de carga é dobrada e você tem vantagem em testes de Força para empurrar, puxar, erguer ou quebrar objetos."
+            },
+            {
+              "name": "Águia",
+              "description": "Você enxerga com clareza até 1,6 km, sem dificuldade para distinguir detalhes, e a luz fraca não impõe desvantagem em seus testes de Sabedoria (Percepção)."
+            },
+            {
+              "name": "Lobo",
+              "description": "Você pode rastrear outras criaturas enquanto viaja em ritmo rápido e pode mover-se furtivamente em ritmo normal."
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "title": "Sintonia Totêmica — escolha 1",
+          "options": [
+            {
+              "name": "Urso",
+              "description": "Enquanto estiver em Fúria, criaturas hostis a até 1,5 m de você têm desvantagem nas jogadas de ataque contra alvos que não sejam você ou outro bárbaro com esta característica."
+            },
+            {
+              "name": "Águia",
+              "description": "Enquanto estiver em Fúria, pode voar com deslocamento igual ao seu deslocamento de caminhada. Deve terminar cada turno no chão e não pode estar usando armadura pesada."
+            },
+            {
+              "name": "Lobo",
+              "description": "Enquanto estiver em Fúria, pode usar uma ação bônus para derrubar uma criatura Grande ou menor que tenha atingido com um ataque corpo a corpo neste turno."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancestral-guardian",
+      "name": "Caminho do Guardião Ancestral",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Defensor protegido por espíritos ancestrais, especializado em atrair ataques e reduzir o dano sofrido por aliados.",
+      "features": [
+        {
+          "id": "ancestral-guardian-supp-01",
+          "level": 3,
+          "name": "Protetores Ancestrais",
+          "description": "Enquanto estiver em Fúria, a primeira criatura que você acertar com um ataque em cada um dos seus turnos fica marcada pelos espíritos até o início do seu próximo turno. Enquanto marcada, ela tem desvantagem nas jogadas de ataque contra qualquer alvo que não seja você. Se acertar outra criatura, essa criatura tem resistência ao dano causado por aquele ataque. O efeito termina antecipadamente se sua Fúria acabar.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, ao acertar a primeira criatura em cada turno durante Fúria",
+          "duration": "Até o início do seu próximo turno",
+          "condition": "Alvo marcado; desvantagem ao atacar outros; alvo do ataque recebe resistência ao dano",
+          "notes": "A característica incentiva o inimigo marcado a atacar você, protegendo os demais integrantes do grupo."
+        },
+        {
+          "id": "ancestral-guardian-supp-02",
+          "level": 6,
+          "name": "Escudo Espiritual",
+          "description": "Enquanto estiver em Fúria, quando outra criatura que você possa ver a até 9 m sofrer dano, pode usar sua reação para reduzir esse dano em 2d6. A redução aumenta para 3d6 no nível 10 de Bárbaro e 4d6 no nível 14.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando uma criatura visível a até 9 m sofre dano",
+          "range": "9 m",
+          "damage": "Reduz 2d6; 3d6 a partir do nível 10; 4d6 a partir do nível 14",
+          "notes": "Você precisa estar em Fúria. A característica pode ser usada enquanto houver reação disponível; não possui limite diário próprio."
+        },
+        {
+          "id": "ancestral-guardian-supp-03",
+          "level": 10,
+          "name": "Consultar os Espíritos",
+          "description": "Você pode consultar os espíritos ancestrais para conjurar Augúrio ou Clarividência, sem componentes materiais. Depois de conjurar uma dessas magias por esta característica, não pode usá-la novamente até terminar um descanso curto ou longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Conjuração ritual/tempo normal da magia",
+          "uses": "1 consulta por intervalo de descanso",
+          "recovery": "Descanso curto ou longo",
+          "notes": "A magia e seus efeitos seguem as regras normais; a característica elimina a necessidade de componentes materiais."
+        },
+        {
+          "id": "ancestral-guardian-supp-04",
+          "level": 14,
+          "name": "Ancestrais Vingativos",
+          "description": "Quando usa Escudo Espiritual para reduzir o dano de um ataque, o atacante sofre dano de força igual à quantidade de dano que você impediu. Por exemplo, se a reação reduzir 10 pontos de dano, o atacante recebe 10 pontos de dano de força.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Sem ação adicional, junto ao uso de Escudo Espiritual",
+          "damage": "Dano de força igual ao dano reduzido por Escudo Espiritual",
+          "notes": "O dano é causado ao atacante responsável pelo ataque que provocou a reação."
+        }
+      ]
+    },
+    {
+      "id": "storm-herald",
+      "name": "Caminho do Arauto da Tempestade",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "A Fúria manifesta uma aura elemental que muda de acordo com o ambiente escolhido: Deserto, Mar ou Tundra.",
+      "features": [
+        {
+          "id": "storm-herald-supp-01",
+          "level": 3,
+          "name": "Aura da Tempestade",
+          "description": "Enquanto estiver em Fúria, você emana uma aura de 3 m que não atravessa cobertura total. Ao entrar em Fúria, escolha Deserto, Mar ou Tundra. O efeito da aura é ativado quando entra em Fúria e pode ser ativado novamente em cada um dos seus turnos como ação bônus. A CD dos efeitos é 8 + bônus de proficiência + modificador de Constituição. Você pode alterar o ambiente quando ganha um nível de Bárbaro.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao entrar em Fúria e, depois, ação bônus em cada turno",
+          "range": "Aura de 3 m",
+          "save": "CD 8 + proficiência + Constituição, quando exigida",
+          "notes": "As opções de Deserto, Mar e Tundra estão detalhadas na seção de escolhas."
+        },
+        {
+          "id": "storm-herald-supp-02",
+          "level": 6,
+          "name": "Alma da Tempestade",
+          "description": "Você recebe um benefício permanente relacionado ao ambiente escolhido para sua Aura da Tempestade: Deserto concede resistência a fogo e proteção contra calor extremo; Mar concede resistência a eletricidade, capacidade de respirar debaixo d'água e deslocamento de natação de 9 m; Tundra concede resistência a frio e proteção contra frio extremo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "resistance": "Deserto: fogo; Mar: elétrico; Tundra: frio",
+          "notes": "Os efeitos ambientais específicos estão descritos na seção de escolhas da Aura da Tempestade."
+        },
+        {
+          "id": "storm-herald-supp-03",
+          "level": 10,
+          "name": "Tempestade Protetora",
+          "description": "Enquanto estiver em Fúria, aliados à sua escolha que estejam dentro da aura recebem resistência ao tipo de dano concedido por sua Alma da Tempestade: fogo, elétrico ou frio, conforme o ambiente escolhido.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, enquanto em Fúria",
+          "range": "Aura de 3 m",
+          "resistance": "Mesmo tipo concedido por Alma da Tempestade"
+        },
+        {
+          "id": "storm-herald-supp-04",
+          "level": 14,
+          "name": "Tempestade Furiosa",
+          "description": "Sua Aura da Tempestade recebe um efeito ofensivo ou de controle adicional conforme o ambiente escolhido. Deserto: quando uma criatura na aura acerta você, pode usar reação para exigir salvaguarda de Destreza; em falha, ela sofre dano de fogo igual ao seu nível de Bárbaro, ou metade em sucesso. Mar: quando acerta uma criatura na aura com um ataque, pode usar reação para exigir salvaguarda de Força; em falha, ela cai no chão. Tundra: quando ativa o efeito da aura, escolha uma criatura na aura; ela faz salvaguarda de Força ou tem deslocamento 0 até o início do seu próximo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação ou gatilho ao ativar a aura, conforme o ambiente",
+          "save": "Deserto: Destreza; Mar: Força; Tundra: Força; CD baseada em Constituição",
+          "damage": "Deserto: dano de fogo igual ao nível de Bárbaro (metade em sucesso)",
+          "condition": "Tundra: deslocamento 0 até o início do seu próximo turno"
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Ambiente da Aura da Tempestade — escolha 1",
+          "options": [
+            {
+              "name": "Deserto",
+              "description": "Ativação: cada outra criatura na aura sofre dano de fogo. O dano é 2 no nível 3, 3 no nível 5, 4 no nível 10, 5 no nível 15 e 6 no nível 20. Não exige salvaguarda."
+            },
+            {
+              "name": "Mar",
+              "description": "Ao ativar, escolha uma criatura visível na aura. Ela faz salvaguarda de Destreza; sofre 1d6 de dano elétrico em falha ou metade em sucesso. O dano aumenta para 2d6 no nível 10, 3d6 no 15 e 4d6 no 20."
+            },
+            {
+              "name": "Tundra",
+              "description": "Ao ativar, criaturas à sua escolha na aura recebem pontos de vida temporários. São 2 no nível 3, 3 no 5, 4 no 10, 5 no 15 e 6 no 20."
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "title": "Alma da Tempestade — efeito por ambiente",
+          "options": [
+            {
+              "name": "Deserto",
+              "description": "Resistência a dano de fogo. Não sofre os efeitos do calor extremo e pode tocar um objeto inflamável que não esteja sendo usado ou carregado para fazê-lo pegar fogo."
+            },
+            {
+              "name": "Mar",
+              "description": "Resistência a dano elétrico. Pode respirar debaixo d'água e ganha deslocamento de natação de 9 m."
+            },
+            {
+              "name": "Tundra",
+              "description": "Resistência a dano de frio. Não sofre os efeitos do frio extremo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zealot",
+      "name": "Caminho do Zelote",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Guerreiro movido por devoção divina, capaz de ampliar o dano e continuar lutando além dos limites mortais.",
+      "features": [
+        {
+          "id": "zealot-supp-01",
+          "level": 3,
+          "name": "Fúria Divina",
+          "description": "Enquanto estiver em Fúria, a primeira criatura que você acertar com um ataque com arma em cada um dos seus turnos sofre dano adicional de 1d6 + metade do seu nível de Bárbaro (arredondado para baixo). Escolha dano radiante ou necrótico quando recebe esta característica; essa escolha vale para os usos futuros.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, no primeiro acerto com arma de cada turno durante Fúria",
+          "damage": "1d6 + metade do nível de Bárbaro (arredondado para baixo), radiante ou necrótico",
+          "notes": "O dano adicional só ocorre uma vez por turno, mesmo que você acerte vários ataques."
+        },
+        {
+          "id": "zealot-supp-02",
+          "level": 3,
+          "name": "Guerreiro dos Deuses",
+          "description": "Magias que tenham como único efeito restaurar você à vida (sem transformá-lo em morto-vivo), como Revivificar ou Ressurreição, não exigem componentes materiais para serem conjuradas sobre você.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "A característica não elimina componentes materiais de magias que também tenham outros efeitos nem reduz os custos normais de tempo ou recursos."
+        },
+        {
+          "id": "zealot-supp-03",
+          "level": 6,
+          "name": "Foco Fanático",
+          "description": "Uma vez enquanto estiver em Fúria, se falhar em uma salvaguarda, pode rolar novamente essa salvaguarda. Você deve usar o novo resultado.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação imediata ao falhar em salvaguarda durante Fúria",
+          "uses": "1 vez por Fúria",
+          "recovery": "Inicia nova Fúria para recuperar o uso",
+          "notes": "Você precisa aceitar o novo resultado, mesmo que seja pior."
+        },
+        {
+          "id": "zealot-supp-04",
+          "level": 10,
+          "name": "Presença Zelosa",
+          "description": "Como ação, libere um grito de batalha energizador. Escolha até dez outras criaturas à sua escolha a até 18 m; cada uma recebe vantagem em jogadas de ataque e salvaguardas até o início do seu próximo turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "18 m",
+          "uses": "1 ativação",
+          "recovery": "Descanso longo",
+          "duration": "Até o início do seu próximo turno"
+        },
+        {
+          "id": "zealot-supp-05",
+          "level": 14,
+          "name": "Fúria Além da Morte",
+          "description": "Enquanto estiver em Fúria, ter 0 pontos de vida não o deixa inconsciente. Você ainda faz salvaguardas contra a morte e sofre os efeitos normais de receber dano enquanto está com 0 PV. Se morreria por falhar nas salvaguardas contra a morte, não morre até que sua Fúria termine; se ainda estiver com 0 PV quando ela terminar, morre imediatamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, enquanto em Fúria",
+          "notes": "A característica não impede morte instantânea. Quando a Fúria termina, se você ainda estiver com 0 PV, morre conforme a regra da característica."
+        }
+      ]
+    },
+    {
+      "id": "beast",
+      "name": "Caminho da Besta",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "A Fúria desperta aspectos monstruosos: mordida, garras ou cauda, adaptando o corpo ao combate.",
+      "features": [
+        {
+          "id": "beast-supp-01",
+          "level": 3,
+          "name": "Forma da Besta",
+          "description": "Quando entra em Fúria, escolha uma arma natural que se manifesta em seu corpo até a Fúria terminar. Mordida: arma simples corpo a corpo, 1d8 perfurante; uma vez por turno, ao acertar com ela enquanto estiver com metade ou menos dos PV máximos, recupera PV iguais ao seu bônus de proficiência. Garras: 1d6 cortante; quando usa a ação Atacar e faz um ataque com garra, pode fazer um ataque adicional com garra como parte da mesma ação. Cauda: 1d8 perfurante, alcance 3 m; quando uma criatura visível a até 3 m acerta você, pode usar reação para somar 1d8 à sua CA contra aquele ataque, possivelmente fazendo-o errar.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Escolhe ao entrar em Fúria; defesa da cauda usa reação",
+          "damage": "Mordida 1d8 perfurante; Garras 1d6 cortante; Cauda 1d8 perfurante",
+          "range": "Cauda: alcance 3 m; reação contra atacante a até 3 m",
+          "healing": "Mordida: recupera PV iguais ao bônus de proficiência uma vez por turno se estiver com metade ou menos dos PV",
+          "notes": "A arma natural usa Força para ataques e dano. A garra permite um ataque extra por ação Atacar, não por ataque individual."
+        },
+        {
+          "id": "beast-supp-02",
+          "level": 6,
+          "name": "Alma Bestial",
+          "description": "Seus ataques com armas naturais de Forma da Besta contam como mágicos para superar resistência e imunidade a ataques não mágicos. Além disso, ao terminar um descanso curto ou longo, escolha uma adaptação: escalada, natação ou salto. Escalada: deslocamento de escalada igual ao deslocamento de caminhada. Natação: deslocamento de natação igual ao deslocamento de caminhada. Salto: ao saltar, pode fazer um teste de Força (Atletismo) e estender o salto em uma quantidade de metros igual ao resultado do teste.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Escolha adaptação ao terminar descanso",
+          "recovery": "Pode escolher novamente em descanso curto ou longo",
+          "notes": "A adaptação escolhida permanece até você escolher outra por meio de um descanso."
+        },
+        {
+          "id": "beast-supp-03",
+          "level": 10,
+          "name": "Fúria Infecciosa",
+          "description": "Enquanto estiver em Fúria, quando acertar uma criatura com uma arma natural, pode forçá-la a fazer uma salvaguarda de Sabedoria contra CD 8 + bônus de proficiência + modificador de Constituição. Em falha, escolha: ela usa sua reação para realizar um ataque corpo a corpo contra outra criatura à sua escolha que possa ver; ou sofre 2d12 de dano psíquico. Você pode usar esta característica um número de vezes igual ao seu bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao acertar com arma natural durante Fúria; sem ação adicional",
+          "save": "Sabedoria contra CD 8 + proficiência + Constituição",
+          "damage": "2d12 psíquico na segunda opção",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "beast-supp-04",
+          "level": 14,
+          "name": "Chamado da Caçada",
+          "description": "Quando entra em Fúria, escolha criaturas voluntárias que você possa ver a até 9 m, em quantidade máxima igual ao seu modificador de Constituição (mínimo 1). Você recebe 5 PV temporários por criatura que aceitar. Até a Fúria terminar, cada criatura escolhida pode, uma vez em cada um de seus turnos, somar 1d6 ao dano de um ataque que acertar.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao entrar em Fúria",
+          "range": "9 m",
+          "temporaryHP": "5 PV temporários por criatura que aceitar",
+          "uses": "Até modificador de Constituição (mínimo 1) criaturas voluntárias",
+          "duration": "Enquanto a Fúria durar"
+        }
+      ]
+    },
+    {
+      "id": "wild-magic-barbarian",
+      "name": "Caminho da Magia Selvagem",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "A Fúria abre caminho para efeitos mágicos imprevisíveis, enquanto o bárbaro aprende a sentir e redistribuir energia arcana.",
+      "features": [
+        {
+          "id": "wild-magic-barbarian-supp-01",
+          "level": 3,
+          "name": "Surto Selvagem",
+          "description": "Ao entrar em Fúria, role 1d8 na tabela de Surto Selvagem e manifeste o efeito correspondente. Se o efeito exigir salvaguarda, a CD é 8 + bônus de proficiência + modificador de Constituição. O efeito dura até o fim da Fúria, salvo indicação diferente na própria tabela. A tabela completa está abaixo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao entrar em Fúria; role 1d8",
+          "uses": "1 efeito por entrada em Fúria",
+          "duration": "Normalmente até a Fúria terminar",
+          "notes": "No nível 14, Surto Controlado permite rolar duas vezes e escolher o resultado."
+        },
+        {
+          "id": "wild-magic-barbarian-supp-02",
+          "level": 3,
+          "name": "Consciência Mágica",
+          "description": "Como ação, abra sua percepção à magia. Até o fim do seu próximo turno, você sabe a localização de magias e itens mágicos a até 18 m que não estejam atrás de cobertura total. Ao perceber uma magia, também identifica sua escola. Pode usar esta característica um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "range": "18 m",
+          "duration": "Até o fim do seu próximo turno",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "Não revela a localização de magia ou item mágico atrás de cobertura total."
+        },
+        {
+          "id": "wild-magic-barbarian-supp-03",
+          "level": 6,
+          "name": "Magia Fortalecedora",
+          "description": "Como ação, toque uma criatura (incluindo você) e escolha uma das opções. Energia de Apoio: por 10 minutos, a criatura pode rolar 1d3 e somar o resultado a uma jogada de ataque ou teste de atributo que fizer. Restaurar Magia: role 1d3; a criatura recupera um espaço de magia gasto de círculo igual ou inferior ao resultado. Uma criatura não pode recuperar espaço por esta opção novamente até terminar um descanso longo. Você pode usar a característica um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação; toque",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "duration": "Energia de Apoio: 10 minutos",
+          "bonus": "1d3 em uma jogada de ataque ou teste de atributo",
+          "notes": "A restauração de espaço pode recuperar no máximo um espaço de até 3º círculo, pois o resultado é 1d3. A mesma criatura só recebe essa recuperação uma vez por descanso longo."
+        },
+        {
+          "id": "wild-magic-barbarian-supp-04",
+          "level": 10,
+          "name": "Reação Instável",
+          "description": "Enquanto estiver em Fúria, imediatamente depois de sofrer dano ou falhar em uma salvaguarda, pode usar sua reação para rolar novamente na tabela de Surto Selvagem. O novo efeito substitui imediatamente o efeito atual.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação após sofrer dano ou falhar em salvaguarda durante Fúria",
+          "notes": "O novo resultado substitui o surto anterior, em vez de adicionar um segundo efeito."
+        },
+        {
+          "id": "wild-magic-barbarian-supp-05",
+          "level": 14,
+          "name": "Surto Controlado",
+          "description": "Sempre que rolar na tabela de Surto Selvagem, role duas vezes e escolha qual dos dois efeitos manifestar. Se os resultados forem iguais, pode escolher qualquer efeito da tabela.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva, sempre que rolar na tabela de Surto Selvagem",
+          "scaling": "Rola 2d8 e escolhe um resultado; se forem iguais, escolhe livremente qualquer um dos oito"
+        }
+      ],
+      "surgeTable": [
+        {
+          "roll": 1,
+          "name": "Descarga necrótica",
+          "description": "Criaturas à sua escolha que você possa ver a até 9 m fazem salvaguarda de Constituição. Cada criatura que falhar sofre 1d12 de dano necrótico. Você recebe 1d12 PV temporários."
+        },
+        {
+          "roll": 2,
+          "name": "Passo teleportado",
+          "description": "Você se teleporta até 9 m para um espaço desocupado que possa ver. Até o fim da Fúria, pode repetir esse teleporte como ação bônus em cada um dos seus turnos."
+        },
+        {
+          "roll": 3,
+          "name": "Espírito explosivo",
+          "description": "Um espírito intangível aparece próximo de uma criatura que você possa ver a até 9 m. No final do turno atual, ele explode; criaturas a até 1,5 m fazem salvaguarda de Destreza ou sofrem 1d6 de dano de força. Até o fim da Fúria, pode repetir o efeito como ação bônus nos seus turnos."
+        },
+        {
+          "roll": 4,
+          "name": "Arma infundida",
+          "description": "Uma arma que você esteja segurando recebe energia mágica: seu dano passa a ser de força e ela ganha as propriedades Leve e Arremesso, com alcance 6/18 m. Se sair de sua mão, retorna a ela no fim do turno atual. O efeito dura até a Fúria terminar."
+        },
+        {
+          "roll": 5,
+          "name": "Barreira de força",
+          "description": "Até a Fúria terminar, uma criatura que acertar você com um ataque sofre 1d6 de dano de força."
+        },
+        {
+          "roll": 6,
+          "name": "Luzes protetoras",
+          "description": "Até a Fúria terminar, luzes multicoloridas concedem +1 à CA a você e aos aliados a até 3 m."
+        },
+        {
+          "roll": 7,
+          "name": "Raízes e vinhas",
+          "description": "Flores e vinhas crescem ao seu redor. O terreno a até 4,5 m de você é terreno difícil para seus inimigos até a Fúria terminar."
+        },
+        {
+          "roll": 8,
+          "name": "Raio radiante",
+          "description": "Escolha uma criatura a até 9 m. Ela faz salvaguarda de Constituição; em falha sofre 1d6 de dano radiante e fica cega até o início do seu próximo turno. Até a Fúria terminar, pode repetir o efeito como ação bônus nos seus turnos."
+        }
+      ]
+    },
+    {
+      "id": "battlerager",
+      "name": "Caminho do Combatente Espinhoso",
+      "source": "Sword Coast Adventurer's Guide (2015)",
+      "selectionLevel": 3,
+      "style": "Um bárbaro que transforma armadura espinhosa em arma e avança contra os inimigos sem recuar.",
+      "notes": "Na publicação original, este caminho foi apresentado como opção restrita a anões. O Mestre pode suspender essa restrição para outros povos.",
+      "features": [
+        {
+          "id": "battlerager-audit-01",
+          "level": 3,
+          "name": "Restrição de Anões",
+          "description": "Na publicação original do Sword Coast Adventurer's Guide, o Caminho do Combatente Espinhoso é restrito a anões. O Mestre pode decidir retirar essa restrição para permitir que personagens de outros povos escolham o caminho.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Regra de elegibilidade",
+          "notes": "A restrição depende da decisão do Mestre e da versão de campanha utilizada."
+        },
+        {
+          "id": "battlerager-audit-02",
+          "level": 3,
+          "name": "Armadura Espinhosa",
+          "description": "Enquanto estiver usando armadura espinhosa e em Fúria, pode usar uma ação bônus para realizar um ataque corpo a corpo com os espinhos. Em acerto, causa 1d4 de dano perfurante + seu modificador de Força. Além disso, quando usa a ação Atacar para agarrar uma criatura, causa 3 pontos de dano perfurante a ela se o teste de agarrão for bem-sucedido.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação bônus para atacar com os espinhos; dano adicional ao agarrar",
+          "damage": "Ataque dos espinhos: 1d4 + Força perfurante; agarrão bem-sucedido: 3 perfurante",
+          "notes": "Exige armadura espinhosa e, para o ataque com ação bônus, estar em Fúria. O ataque com espinhos usa Força."
+        },
+        {
+          "id": "battlerager-audit-03",
+          "level": 6,
+          "name": "Abandono Imprudente",
+          "description": "Quando usa Ataque Descuidado enquanto está em Fúria, recebe pontos de vida temporários iguais ao seu modificador de Constituição (mínimo 1). Eles desaparecem quando sua Fúria termina.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ao escolher Ataque Descuidado durante Fúria",
+          "temporaryHP": "Modificador de Constituição (mínimo 1)",
+          "duration": "Até a Fúria terminar"
+        },
+        {
+          "id": "battlerager-audit-04",
+          "level": 10,
+          "name": "Investida do Combatente Espinhoso",
+          "description": "Enquanto estiver em Fúria, pode usar sua ação bônus para realizar a ação Disparada.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação bônus",
+          "notes": "Permite avançar com a ação Disparada sem consumir sua ação normal."
+        },
+        {
+          "id": "battlerager-audit-05",
+          "level": 14,
+          "name": "Retribuição Espinhosa",
+          "description": "Enquanto estiver em Fúria, usando armadura espinhosa e não incapacitado, uma criatura a até 1,5 m que acertar você com um ataque corpo a corpo sofre 3 pontos de dano perfurante.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Passiva, quando uma criatura a até 1,5 m acerta você com ataque corpo a corpo",
+          "range": "1,5 m",
+          "damage": "3 dano perfurante"
+        }
+      ]
+    },
+    {
+      "id": "giant",
+      "name": "Caminho do Gigante",
+      "source": "Bigby's Glory of the Giants (2023)",
+      "selectionLevel": 3,
+      "style": "Canaliza a força dos gigantes para crescer, ampliar o alcance e lançar armas e criaturas pelo campo de batalha.",
+      "features": [
+        {
+          "id": "giant-audit-01",
+          "level": 3,
+          "name": "Poder do Gigante",
+          "description": "Você aprende a falar, ler e escrever em Gigante. Se já conhecer esse idioma, aprende outro à sua escolha. Também aprende um truque de Druida à sua escolha; Sabedoria é seu atributo de conjuração para ele.",
+          "source": "Bigby's Glory of the Giants (2023)",
+          "activation": "Passiva; conjuração do truque conforme sua descrição",
+          "notes": "O truque usa Sabedoria como atributo de conjuração e não transforma você em um conjurador de classe."
+        },
+        {
+          "id": "giant-audit-02",
+          "level": 3,
+          "name": "Devastação Gigante",
+          "description": "Enquanto estiver em Fúria, seu alcance aumenta em 1,5 m e, se for menor que Grande e houver espaço suficiente, seu tamanho aumenta para Grande. Além disso, quando acerta uma criatura com um ataque à distância usando uma arma arremessada e Força, pode somar o dano adicional da Fúria à rolagem de dano.",
+          "source": "Bigby's Glory of the Giants (2023)",
+          "activation": "Enquanto em Fúria",
+          "bonus": "Alcance +1,5 m; tamanho Grande se houver espaço; soma dano da Fúria a ataques à distância com arma arremessada usando Força",
+          "notes": "O aumento de tamanho não ocorre se não houver espaço para acomodar a forma Grande."
+        },
+        {
+          "id": "giant-audit-03",
+          "level": 6,
+          "name": "Cutelo Elemental",
+          "description": "Ao entrar em Fúria, escolha uma arma que esteja segurando e infunda-a com um elemento: ácido, frio, fogo, elétrico ou trovejante. Enquanto a Fúria durar, a arma causa dano desse tipo em vez do tipo normal, causa 1d6 adicional desse tipo e ganha Arremesso (6/18 m). Depois de ser arremessada, ela retorna à sua mão imediatamente após acertar ou errar. Enquanto estiver em Fúria, pode usar ação bônus para mudar o tipo elemental.",
+          "source": "Bigby's Glory of the Giants (2023)",
+          "activation": "Escolhe ao entrar em Fúria; ação bônus para mudar o elemento",
+          "damage": "+1d6 do tipo elemental escolhido",
+          "range": "Arremesso 6/18 m",
+          "duration": "Enquanto a Fúria durar",
+          "notes": "A arma é considerada mágica enquanto estiver infundida. Tipos possíveis: ácido, frio, fogo, elétrico ou trovejante."
+        },
+        {
+          "id": "giant-audit-04",
+          "level": 10,
+          "name": "Impulso Poderoso",
+          "description": "Enquanto estiver em Fúria, como ação bônus escolha uma criatura Grande ou menor que você possa ver dentro do seu alcance. Ela faz uma salvaguarda de Força contra CD 8 + bônus de proficiência + modificador de Força. Em falha, você a move magicamente para um espaço desocupado que possa ver a até 9 m de você; o espaço deve estar em uma superfície ou líquido capaz de sustentá-la. A criatura pode escolher falhar. Se for deixada sem suporte, cai normalmente.",
+          "source": "Bigby's Glory of the Giants (2023)",
+          "activation": "Ação bônus durante Fúria",
+          "range": "Alvo dentro do seu alcance; destino a até 9 m",
+          "save": "Força contra CD 8 + proficiência + Força",
+          "notes": "Você escolhe um destino desocupado visível e capaz de sustentar a criatura. A criatura pode optar por falhar na salvaguarda."
+        },
+        {
+          "id": "giant-audit-05",
+          "level": 14,
+          "name": "Colosso Demiúrgico",
+          "description": "Ao entrar em Fúria, pode aumentar seu tamanho para Enorme se houver espaço, em vez de Grande. Seu alcance passa a aumentar em 3 m, e Impulso Poderoso pode mover criaturas Enormes ou menores. O dano adicional de Cutelo Elemental aumenta de 1d6 para 2d6.",
+          "source": "Bigby's Glory of the Giants (2023)",
+          "activation": "Ao entrar em Fúria",
+          "bonus": "Tamanho Enorme; alcance +3 m; Impulso Poderoso afeta criaturas Enormes ou menores",
+          "damage": "Cutelo Elemental: +2d6 do elemento escolhido",
+          "notes": "Se não houver espaço suficiente para o tamanho Enorme, o aumento não acontece. O alcance aumentado substitui o bônus de alcance do nível 3, não se soma a ele."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 3,
+          "title": "Truque de Druida — escolha 1",
+          "options": [
+            {
+              "name": "Truque de Druida",
+              "description": "Escolha um truque da lista de Druida. Sabedoria é seu atributo de conjuração para ele. Se já conhecer Gigante, pode aprender outro idioma à sua escolha em vez de aprender Gigante novamente."
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "title": "Elemento do Cutelo Elemental — escolha 1 ao entrar em Fúria",
+          "options": [
+            {
+              "name": "Ácido",
+              "description": "A arma causa dano ácido."
+            },
+            {
+              "name": "Frio",
+              "description": "A arma causa dano de frio."
+            },
+            {
+              "name": "Fogo",
+              "description": "A arma causa dano de fogo."
+            },
+            {
+              "name": "Elétrico",
+              "description": "A arma causa dano elétrico."
+            },
+            {
+              "name": "Trovejante",
+              "description": "A arma causa dano trovejante."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "As regras desta classe seguem o Livro do Jogador de 2014, não a revisão de 2024.",
+    "A tabela de Fúria mostra usos, bônus de dano, bônus de proficiência e Crítico Brutal por nível.",
+    "No nível 11, Fúria Implacável permite evitar cair a 0 PV mediante salvaguarda de Constituição; a CD aumenta em 5 a cada uso até um descanso curto ou longo.",
+    "No nível 20, Campeão Primal eleva Força e Constituição em 4, até 24.",
+    "Caminhos mantidos conforme o catálogo original: Furioso, Guerreiro Totêmico, Guardião Ancestral, Arauto da Tempestade, Zelote, Besta, Magia Selvagem, Combatente Espinhoso e Gigante."
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "classFeatures": 20,
+    "paths": 9,
+    "pathFeatures": 40,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Sword Coast Adventurer's Guide (2015)",
+      "Tasha's Cauldron of Everything (2020)",
+      "Bigby's Glory of the Giants (2023)"
+    ],
+    "notes": [
+      "Rage uses, Rage Damage, proficiency and Brutal Critical scaling checked against 2014 Barbarian progression.",
+      "All nine Primal Paths retained from the original character-sheet catalog.",
+      "Totemic spirit/aspect/attunement choices and Storm Herald environments are listed separately.",
+      "Wild Magic surge table has all eight outcomes.",
+      "The level 20 Primal Champion exception to the normal ability-score maximum is explicit."
+    ]
+  }
+}
