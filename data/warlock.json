@@ -1654,7 +1654,7 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": "36 m; enxerga normalmente em escuridão mágica e não mágica"
     },
     {
       "id": "dreadful-word",
@@ -1714,7 +1714,7 @@
       ],
       "requiredFeatures": [],
       "damage": null,
-      "range": "Rajada Mística: 90 m"
+      "range": "Rajada Mística passa a ter alcance de 90 m"
     },
     {
       "id": "eyes-of-the-rune-keeper",
@@ -1789,7 +1789,7 @@
       "category": "Pacto da Lâmina",
       "requiresSpell": [],
       "requiredFeatures": [],
-      "damage": null,
+      "damage": "Dano necrótico adicional igual ao modificador de Carisma (mínimo 1)",
       "range": null
     },
     {
@@ -1891,9 +1891,9 @@
       "id": "one-with-shadows",
       "name": "Um com as Sombras",
       "minWarlockLevel": 5,
-      "description": "Quando estiver em penumbra ou escuridão, pode ficar invisível até se mover ou realizar uma ação ou reação.",
+      "description": "Enquanto estiver em penumbra ou escuridão, pode usar sua ação para ficar invisível. A invisibilidade termina imediatamente se você se mover, realizar uma ação ou realizar uma reação.",
       "source": "Player's Handbook 2014",
-      "activation": "Ação · enquanto imóvel em sombra",
+      "activation": "Ação enquanto estiver em penumbra ou escuridão",
       "uses": null,
       "recovery": null,
       "prerequisites": [
@@ -1945,7 +1945,7 @@
       ],
       "requiredFeatures": [],
       "damage": null,
-      "range": "Empurra até 3 m"
+      "range": "Empurra o alvo até 3 m em linha reta para longe de você"
     },
     {
       "id": "sculptor-of-flesh",
@@ -2125,8 +2125,8 @@
       "description": "Com uma ação bônus, cria uma aura de moscas num raio de 1,5 metro ao seu redor. A aura não atravessa cobertura total e dura até você ficar incapacitado ou encerrá-la com uma ação bônus. Você tem vantagem em testes de Carisma (Intimidação) e desvantagem nos demais testes de Carisma. Outra criatura que começar o turno na aura sofre dano de veneno igual ao seu modificador de Carisma (mínimo 0). Recupera o uso após descanso curto ou longo.",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação bônus · dura até incapacitação ou encerramento · 1 uso por descanso curto ou longo",
-      "uses": null,
-      "recovery": null,
+      "uses": "1 uso",
+      "recovery": "Descanso curto ou longo",
       "prerequisites": [
         "Bruxo nível 5 ou superior"
       ],
@@ -2134,8 +2134,8 @@
       "category": "Combate",
       "requiresSpell": [],
       "requiredFeatures": [],
-      "damage": null,
-      "range": null
+      "damage": "Dano venenoso igual ao modificador de Carisma (mínimo 0) para criaturas que começam o turno na aura",
+      "range": "Aura de 1,5 m de raio"
     },
     {
       "id": "eldritch-smite",
@@ -2153,8 +2153,9 @@
       "category": "Pacto da Lâmina",
       "requiresSpell": [],
       "requiredFeatures": [],
-      "damage": "2d8 a 6d8 de força conforme o círculo do espaço gasto",
-      "range": null
+      "damage": "2d8 com espaço de 1º círculo; +1d8 por círculo adicional; máximo de 6d8 com espaço de 5º",
+      "range": null,
+      "notes": "Uma vez por turno, ao acertar com arma do Pacto da Lâmina. Alvo Enorme ou menor pode ser derrubado. Em acerto crítico, dobre todos os dados adicionais. O espaço de Magia de Pacto é gasto mesmo se o alvo resistir ou for imune."
     },
     {
       "id": "ghostly-gaze",
@@ -2173,7 +2174,8 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": "Enxerga através de objetos sólidos em até 9 m",
+      "duration": "Até 1 minuto, concentração"
     },
     {
       "id": "gift-of-the-depths",
@@ -2192,7 +2194,8 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": null,
+      "bonus": "Respiração subaquática e deslocamento de natação igual ao deslocamento de caminhada"
     },
     {
       "id": "gift-of-the-ever-living-ones",
@@ -2211,7 +2214,7 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": "Familiar a até 30 m de você"
     },
     {
       "id": "grasp-of-hadar",
@@ -2233,7 +2236,7 @@
       ],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": "Puxa o alvo até 3 m em linha reta em sua direção"
     },
     {
       "id": "improved-pact-weapon",
@@ -2252,7 +2255,8 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": null,
+      "bonus": "+1 nas jogadas de ataque e dano com a arma do pacto; também serve como foco de conjuração"
     },
     {
       "id": "lance-of-lethargy",
@@ -2274,7 +2278,7 @@
       ],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": "Reduz o deslocamento do alvo em 3 m até o fim do próximo turno dele"
     },
     {
       "id": "maddening-hex",
@@ -2283,7 +2287,7 @@
       "description": "Como ação bônus, escolha uma criatura que você possa ver a até 9 m e que esteja sob a magia Maldição (Hex) ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita. O alvo amaldiçoado e cada criatura à sua escolha que você consiga ver a até 1,5 m dele sofrem dano psíquico igual ao seu modificador de Carisma (mínimo 1).",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
-      "uses": null,
+      "uses": "Ação bônus",
       "recovery": null,
       "prerequisites": [
         "Bruxo nível 5 ou superior",
@@ -2305,7 +2309,7 @@
       "description": "Como ação bônus, teleporte-se magicamente até 9 m para um espaço desocupado que possa ver e que esteja a até 1,5 m da criatura amaldiçoada por sua magia Maldição (Hex) ou por uma característica sua de Bruxo, como a Maldição da Lâmina Maldita. Você precisa conseguir ver a criatura amaldiçoada.",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
-      "uses": null,
+      "uses": "Ação bônus",
       "recovery": null,
       "prerequisites": [
         "Bruxo nível 7 ou superior",
@@ -2337,13 +2341,16 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": null,
+      "temporaryHP": "10 × nível de Bruxo",
+      "duration": "Até o fim do seu próximo turno ou até o gelo derreter",
+      "notes": "O dano que acionou a reação é absorvido primeiro pelos PV temporários. Enquanto estiver envolto no gelo, seu deslocamento é 0, você fica incapacitado e vulnerável a dano de fogo. Efeitos e PV temporários restantes terminam quando o gelo derrete."
     },
     {
       "id": "tricksters-escape",
       "name": "Fuga do Trapaceiro",
       "minWarlockLevel": 7,
-      "description": "Você pode conjurar Liberdade de Movimento sobre si mesmo uma vez sem gastar espaço de magia ou componentes materiais. Recupera o uso após terminar um descanso longo.",
+      "description": "Você pode conjurar Liberdade de Movimento sobre si mesmo uma vez sem gastar espaço de magia nem componentes materiais. Recupera esse uso ao terminar um descanso longo.",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação · conjuração gratuita · 1 vez por descanso longo",
       "uses": "1 uso(s)",
@@ -2490,7 +2497,7 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": "Dano psíquico igual ao bônus de proficiência",
-      "range": null
+      "range": "Atacante visível a até 9 m de você; empurra até 3 m para longe do portador"
     },
     {
       "id": "undying-servitude",
