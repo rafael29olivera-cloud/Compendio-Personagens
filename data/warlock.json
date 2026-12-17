@@ -1024,17 +1024,62 @@
       "source": "Tasha's Cauldron of Everything",
       "selectionLevel": 1,
       "style": "Poder elemental, recipiente extradimensional, voo e desejo limitado",
-      "spells": [],
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Detectar o Bem e o Mal"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Força Fantasmagórica"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Criar Comida e Água"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Assassino Fantasmagórico"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Criação"
+          ]
+        },
+        {
+          "level": 17,
+          "circle": 9,
+          "spells": [
+            "Desejo"
+          ]
+        }
+      ],
       "features": [
         {
           "id": "genie-1",
           "level": 1,
           "name": "Recipiente do Gênio e Ira do Gênio",
-          "description": "Você recebe um recipiente mágico minúsculo escolhido com o Mestre (como lâmpada, urna, anel ou garrafa), ligado à linhagem do seu patrono: dao (contundente), djinni (trovejante), efreeti (fogo) ou marid (frio). O recipiente serve como foco de conjuração. Uma vez em cada um dos seus turnos, quando acerta uma criatura com ataque, causa dano adicional igual ao seu bônus de proficiência do tipo associado à linhagem. Como ação, pode entrar no recipiente e desaparecer em um espaço extradimensional; pode sair como ação bônus. Você permanece dentro por até 2 × seu bônus de proficiência em horas, ou até sair, o recipiente ser destruído ou você morrer.",
+          "description": "Você recebe um recipiente mágico Minúsculo escolhido por você, que pode servir como foco de conjuração para suas magias de Bruxo. Ao tocar o recipiente, pode usar uma ação para desaparecer e entrar em um espaço extradimensional no interior dele, com formato de cilindro de 6 m de raio e 6 m de altura. Você pode ouvir o exterior como se estivesse no espaço onde o recipiente ficou. Permanece dentro por até duas vezes seu bônus de proficiência em horas; pode sair como ação bônus. Também pode sair antes se morrer ou se o recipiente for destruído. Depois de entrar, não pode entrar novamente até terminar um descanso longo. Uma vez em cada um dos seus turnos, quando acerta um ataque, pode causar dano adicional igual ao bônus de proficiência, do tipo da sua linhagem: dao contundente, djinni trovejante, efreeti fogo ou marid frio.",
           "activation": "Ira: automática ao acertar ataque, uma vez por turno. Recipiente: ação para entrar, ação bônus para sair",
           "damage": "Dano adicional = bônus de proficiência; tipo: dao contundente, djinni trovejante, efreeti fogo, marid frio",
           "duration": "Dentro do recipiente: até 2 × bônus de proficiência em horas",
-          "notes": "O recipiente é um foco de conjuração. A partir do nível 10, o uso do recipiente pode levar até cinco criaturas voluntárias junto com você."
+          "notes": "O recipiente tem CA igual à sua CD de magia, PV iguais ao seu nível de Bruxo + bônus de proficiência e imunidade a dano venenoso e psíquico. Se for destruído ou perdido, pode realizar um ritual de 1 hora durante descanso curto ou longo para receber outro. Ao morrer, o recipiente desaparece.",
+          "uses": "Recipiente: 1 entrada por descanso longo. Ira do Gênio: uma vez em cada um dos seus turnos ao acertar um ataque.",
+          "target": "Recipiente: objeto Minúsculo; interior extradimensional de cilindro de 6 m de raio e 6 m de altura"
         },
         {
           "id": "genie-6",
@@ -1052,10 +1097,11 @@
           "id": "genie-10",
           "level": 10,
           "name": "Santuário do Recipiente",
-          "description": "Quando usa Recipiente do Gênio para entrar, pode levar até cinco criaturas voluntárias que estejam a até 1,5 m de você, desde que tenham espaço para entrar. Como parte de um descanso curto dentro do recipiente, cada criatura que descansar ali recupera pontos de vida adicionais ao gastar Dados de Vida: soma seu bônus de proficiência ao total de PV recuperados. O recipiente pode continuar sendo usado conforme as regras de Recipiente do Gênio.",
+          "description": "Quando entra no Recipiente do Gênio usando a característica Refúgio Engarrafado, pode levar até cinco criaturas voluntárias que consiga ver a até 9 m; elas são puxadas para dentro com você. Como ação bônus, pode expulsar qualquer número de criaturas do recipiente. Todos saem se você sair, morrer ou se o recipiente for destruído. Qualquer criatura que permaneça dentro por pelo menos 10 minutos recebe o benefício de terminar um descanso curto. Além disso, cada criatura pode somar seu bônus de proficiência aos PV recuperados para cada Dado de Vida gasto durante esse descanso curto.",
           "activation": "Quando entra no recipiente",
           "target": "Até 5 criaturas voluntárias a até 1,5 m",
-          "notes": "Durante descanso curto dentro do recipiente, cada criatura soma seu bônus de proficiência aos PV recuperados ao gastar Dados de Vida."
+          "notes": "O benefício de descanso curto exige permanecer dentro do recipiente por pelo menos 10 minutos. O bônus de proficiência é somado para cada Dado de Vida gasto, não apenas uma vez ao total.",
+          "range": "Até 5 criaturas voluntárias que você veja a até 9 m"
         },
         {
           "id": "genie-14",
@@ -1075,7 +1121,6 @@
           "Crescer Espinhos",
           "Fundir-se à Pedra",
           "Modelar Rocha",
-          "Pele de Pedra",
           "Muralha de Pedra"
         ],
         "djinni": [
@@ -1083,8 +1128,7 @@
           "Rajada de Vento",
           "Muralha de Vento",
           "Invisibilidade Maior",
-          "Semblante",
-          "Conjurar Elemental"
+          "Semblante"
         ],
         "efreeti": [
           "Mãos Flamejantes",
@@ -1095,7 +1139,7 @@
         ],
         "marid": [
           "Névoa",
-          "Lampejo",
+          "Desfoque",
           "Tempestade de Granizo",
           "Controlar Água",
           "Cone de Frio"
@@ -1138,15 +1182,15 @@
           "circle": 4,
           "spells": [
             "Controlar Água",
-            "Tentáculos Negros de Evard"
+            "Conjurar Elemental (somente água)"
           ]
         },
         {
           "level": 9,
           "circle": 5,
           "spells": [
-            "Cone de Frio",
-            "Mão de Bigby"
+            "Mão de Bigby (aparência de tentáculo)",
+            "Cone de Frio"
           ]
         }
       ],
@@ -1155,10 +1199,10 @@
           "id": "fathomless-1",
           "level": 1,
           "name": "Tentáculo das Profundezas e Dádiva do Mar",
-          "description": "Como ação bônus, crie um tentáculo espectral em um ponto que possa ver a até 18 m. Ele dura 1 minuto. Quando aparece e como ação bônus nos seus turnos, você pode fazer o tentáculo atacar uma criatura a até 3 m dele: faça um ataque mágico à distância usando Carisma; em acerto, causa 1d8 de dano de frio e reduz o deslocamento do alvo em 3 m até o início do seu próximo turno. Pode criar o tentáculo um número de vezes igual ao bônus de proficiência por descanso longo. Você também recebe deslocamento de natação de 12 m e pode respirar debaixo d'água.",
+          "description": "Como ação bônus, crie um tentáculo espectral de 3 m de comprimento em um ponto que possa ver a até 18 m. Ele dura 1 minuto ou até você criar outro. Quando aparece e como ação bônus nos seus turnos, pode mover o tentáculo até 9 m e fazer um ataque mágico corpo a corpo contra uma criatura a até 3 m dele. Em acerto, causa 1d8 de dano de frio e reduz o deslocamento do alvo em 3 m até o início do seu próximo turno. No nível 10 de Bruxo, o dano aumenta para 2d8. Pode criar o tentáculo um número de vezes igual ao bônus de proficiência por descanso longo. Você também recebe deslocamento de natação de 12 m e pode respirar debaixo d'água.",
           "activation": "Ação bônus para criar e ordenar o ataque",
-          "range": "Criação a até 18 m; ataque contra alvo a até 3 m do tentáculo",
-          "damage": "1d8 de frio",
+          "range": "Criação a até 18 m; ataque contra alvo a até 3 m do tentáculo; movimento do tentáculo até 9 m",
+          "damage": "1d8 de frio; 2d8 a partir do nível 10",
           "duration": "1 minuto",
           "uses": "Bônus de proficiência",
           "recovery": "Descanso longo",
@@ -1168,10 +1212,10 @@
           "id": "fathomless-6",
           "level": 6,
           "name": "Alma Oceânica e Guardião da Espiral",
-          "description": "Você pode respirar debaixo d'água, recebe deslocamento de natação de 12 m e resistência a dano de frio. Além disso, quando você ou uma criatura que possa ver a até 3 m do seu Tentáculo das Profundezas sofre dano, pode usar sua reação para reduzir o dano em 1d8.",
+          "description": "Você recebe resistência a dano de frio. Quando estiver totalmente submerso, pode compreender a fala de qualquer criatura também totalmente submersa, e ela pode compreender você. Além disso, quando você ou uma criatura que possa ver sofre dano enquanto estiver a até 3 m do seu Tentáculo das Profundezas, pode usar sua reação para reduzir o dano em 1d8. A redução aumenta para 2d8 quando você alcança o 10º nível de Bruxo.",
           "activation": "Passiva; reação quando você ou aliado próximo do tentáculo sofre dano",
-          "range": "3 m do tentáculo",
-          "damage": "Reduz o dano recebido em 1d8",
+          "range": "3 m do Tentáculo das Profundezas",
+          "damage": "Reduz o dano em 1d8; 2d8 a partir do nível 10",
           "resistance": "Resistência a dano de frio",
           "bonus": "Respiração subaquática e natação 12 m",
           "notes": "A reação reduz o dano em 1d8; o tentáculo não desaparece por usar Guardião da Espiral."
@@ -1180,23 +1224,23 @@
           "id": "fathomless-10",
           "level": 10,
           "name": "Tentáculos Graspadores",
-          "description": "Você aprende Tentáculos Negros de Evard; a magia não conta entre suas magias conhecidas. Pode conjurá-la uma vez sem gastar espaço de magia e recupera o uso após descanso longo. Quando a conjura, recebe PV temporários iguais ao seu nível de Bruxo, não sofre dano dos tentáculos da própria magia e pode mover-se através deles sem gastar deslocamento adicional.",
+          "description": "Você aprende Tentáculos Negros de Evard; a magia conta como magia de Bruxo para você, mas não conta no limite de magias conhecidas. Pode conjurá-la uma vez sem gastar espaço de magia e recupera o uso após descanso longo. Sempre que conjura essa magia, recebe pontos de vida temporários iguais ao seu nível de Bruxo. Além disso, dano não pode quebrar sua concentração nessa magia.",
           "activation": "Ao conjurar Tentáculos Negros de Evard",
           "uses": "1 conjuração gratuita",
           "recovery": "Descanso longo",
-          "temporaryHP": "PV temporários iguais ao nível de Bruxo",
-          "notes": "Você continua sujeito a outras fontes de dano e aos efeitos da magia que não sejam anulados pela característica."
+          "temporaryHP": "Pontos de vida temporários iguais ao nível de Bruxo",
+          "notes": "O Tentáculo das Profundezas e a redução de dano do Guardião da Espiral já aumentam para 2d8 quando você chega ao nível 10."
         },
         {
           "id": "fathomless-14",
           "level": 14,
           "name": "Mergulho Insondável",
-          "description": "Como ação, teleporte-se a você e até cinco criaturas voluntárias que estejam a até 1,5 m de você para um corpo de água que você já tenha visto, a até 1,6 km. Todos aparecem em espaços desocupados a até 1,5 m do ponto de chegada. Depois de usar, recupera a característica após descanso longo.",
+          "description": "Como ação, abra passagens temporárias para destinos aquáticos e teleporte você e até cinco criaturas voluntárias que consiga ver a até 9 m. Todos desaparecem em um redemoinho de tentáculos e reaparecem em um corpo de água que você já tenha visto, a até 1,6 km, ou a até 9 m dele. Cada criatura aparece em um espaço desocupado a até 9 m das outras.",
           "activation": "Ação",
-          "range": "Até 1,6 km para corpo d'água já visto",
+          "range": "Até 5 criaturas voluntárias que você veja a até 9 m; destino aquático a até 1,6 km ou ponto a até 9 m dele",
           "target": "Você e até 5 criaturas voluntárias a até 1,5 m",
           "uses": "1 uso",
-          "recovery": "Descanso longo"
+          "recovery": "Descanso curto ou longo"
         }
       ]
     },
@@ -2244,15 +2288,14 @@
       "id": "maddening-hex",
       "name": "Maldição Enlouquecedora",
       "minWarlockLevel": 5,
-      "description": "Com uma ação bônus, escolha uma criatura que você possa ver a até 9 metros e que esteja sob sua magia Hex ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita. O alvo e cada criatura à sua escolha que você possa ver a até 1,5 metro dele sofrem dano psíquico igual ao seu modificador de Carisma (mínimo 1).",
+      "description": "Como ação bônus, escolha uma criatura que você possa ver a até 9 m e que esteja sob a magia Maldição (Hex) ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita. O alvo amaldiçoado e cada criatura à sua escolha que você consiga ver a até 1,5 m dele sofrem dano psíquico igual ao seu modificador de Carisma (mínimo 1).",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 5 ou superior",
-        "Conhecer uma destas magias: Maldição",
-        "Possuir característica: hexblade-level-1"
+        "Bruxo nível 5 ou superior",
+        "Conhecer a magia Maldição (Hex) OU possuir uma característica de Bruxo que amaldiçoe uma criatura, como a Maldição da Lâmina Maldita."
       ],
       "pactRequirement": null,
       "category": "Maldições (Bruxaria)",
@@ -2260,22 +2303,21 @@
       "requiredFeatures": [
         "hexblade-level-1"
       ],
-      "damage": null,
-      "range": null
+      "damage": "Dano psíquico igual ao modificador de Carisma (mínimo 1) por criatura",
+      "range": "Alvo amaldiçoado a até 9 m; criaturas atingidas podem estar a até 1,5 m dele"
     },
     {
       "id": "relentless-hex",
       "name": "Maldição Implacável",
       "minWarlockLevel": 7,
-      "description": "Com uma ação bônus, teleporta-se magicamente até 9 metros para um espaço desocupado que possa ver a até 1,5 metro de uma criatura sob sua magia Hex ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita.",
+      "description": "Como ação bônus, teleporte-se magicamente até 9 m para um espaço desocupado que possa ver e que esteja a até 1,5 m da criatura amaldiçoada por sua magia Maldição (Hex) ou por uma característica sua de Bruxo, como a Maldição da Lâmina Maldita. Você precisa conseguir ver a criatura amaldiçoada.",
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
       "uses": null,
       "recovery": null,
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior",
-        "Conhecer uma destas magias: Maldição",
-        "Possuir característica: hexblade-level-1"
+        "Bruxo nível 7 ou superior",
+        "Conhecer a magia Maldição (Hex) OU possuir uma característica de Bruxo que amaldiçoe uma criatura, como a Maldição da Lâmina Maldita."
       ],
       "pactRequirement": null,
       "category": "Maldições (Bruxaria)",
@@ -2284,7 +2326,7 @@
         "hexblade-level-1"
       ],
       "damage": null,
-      "range": null
+      "range": "Teleporte de até 9 m para espaço desocupado a até 1,5 m do alvo amaldiçoado"
     },
     {
       "id": "tomb-of-levistus",
@@ -2427,13 +2469,13 @@
       "id": "protection-of-the-talisman",
       "name": "Proteção do Talismã",
       "minWarlockLevel": 7,
-      "description": "Quando o portador do seu talismã falha em um teste de habilidade, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. A invocação tem usos iguais ao seu bônus de proficiência e recupera todos após descanso longo.",
+      "description": "Quando o portador do seu talismã falha em um teste de resistência, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. A invocação tem usos iguais ao seu bônus de proficiência e recupera todos após descanso longo.",
       "source": "Tasha's Cauldron of Everything",
       "activation": "Reação quando o portador falha em teste de resistência",
-      "uses": "Usos iguais ao bônus de proficiência",
-      "recovery": "long-rest",
+      "uses": "Bônus de proficiência",
+      "recovery": "Descanso longo",
       "prerequisites": [
-        "Mago/Bruxo nível 7 ou superior",
+        "Bruxo nível 7 ou superior",
         "Pacto do Talismã"
       ],
       "pactRequirement": "Pacto do Talismã",
@@ -2441,7 +2483,8 @@
       "requiresSpell": [],
       "requiredFeatures": [],
       "damage": null,
-      "range": null
+      "range": null,
+      "bonus": "+1d4 em teste de resistência do portador"
     },
     {
       "id": "rebuke-of-the-talisman",
