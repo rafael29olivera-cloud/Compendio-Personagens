@@ -653,7 +653,7 @@
             },
             {
               "name": "Águia",
-              "description": "Enquanto estiver em Fúria, pode voar com deslocamento igual ao seu deslocamento de caminhada. Deve terminar cada turno no chão e não pode estar usando armadura pesada."
+              "description": "Enquanto estiver em Fúria, você recebe deslocamento de voo igual ao seu deslocamento de caminhada. A vantagem funciona em breves impulsos: você cai se terminar seu turno no ar e nada mais estiver mantendo você suspenso. Esta opção não exige que você esteja sem armadura pesada."
             },
             {
               "name": "Lobo",
@@ -780,7 +780,7 @@
             },
             {
               "name": "Tundra",
-              "description": "Ao ativar, criaturas à sua escolha na aura recebem pontos de vida temporários. São 2 no nível 3, 3 no 5, 4 no 10, 5 no 15 e 6 no 20."
+              "description": "Ao ativar, escolha criaturas na aura (inclusive você, se desejar); elas recebem pontos de vida temporários. São 2 no nível 3, 3 no nível 5, 4 no nível 10, 5 no nível 15 e 6 no nível 20."
             }
           ]
         },
@@ -836,10 +836,10 @@
           "name": "Foco Fanático",
           "description": "Uma vez enquanto estiver em Fúria, se falhar em uma salvaguarda, pode rolar novamente essa salvaguarda. Você deve usar o novo resultado.",
           "source": "Xanathar's Guide to Everything (2017)",
-          "activation": "Reação imediata ao falhar em salvaguarda durante Fúria",
+          "activation": "Sem ação adicional, imediatamente após falhar em uma salvaguarda durante Fúria",
           "uses": "1 vez por Fúria",
           "recovery": "Inicia nova Fúria para recuperar o uso",
-          "notes": "Você precisa aceitar o novo resultado, mesmo que seja pior."
+          "notes": "Não consome sua reação. Você precisa aceitar o novo resultado, mesmo que seja pior."
         },
         {
           "id": "zealot-supp-04",
@@ -887,7 +887,7 @@
           "id": "beast-supp-02",
           "level": 6,
           "name": "Alma Bestial",
-          "description": "Seus ataques com armas naturais de Forma da Besta contam como mágicos para superar resistência e imunidade a ataques não mágicos. Além disso, ao terminar um descanso curto ou longo, escolha uma adaptação: escalada, natação ou salto. Escalada: deslocamento de escalada igual ao deslocamento de caminhada. Natação: deslocamento de natação igual ao deslocamento de caminhada. Salto: ao saltar, pode fazer um teste de Força (Atletismo) e estender o salto em uma quantidade de metros igual ao resultado do teste.",
+          "description": "Seus ataques com armas naturais de Forma da Besta contam como mágicos para superar resistência e imunidade a ataques não mágicos. Além disso, ao terminar um descanso curto ou longo, escolha uma adaptação: escalada, natação ou salto. Escalada: deslocamento de escalada igual ao deslocamento de caminhada. Natação: deslocamento de natação igual ao deslocamento de caminhada. Salto: ao fazer um teste de Força (Atletismo) como parte de um salto, estenda a distância do salto em 0,3 m por ponto do resultado do teste; a distância ainda precisa caber no movimento disponível.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Escolha adaptação ao terminar descanso",
           "recovery": "Pode escolher novamente em descanso curto ou longo",
@@ -897,7 +897,7 @@
           "id": "beast-supp-03",
           "level": 10,
           "name": "Fúria Infecciosa",
-          "description": "Enquanto estiver em Fúria, quando acertar uma criatura com uma arma natural, pode forçá-la a fazer uma salvaguarda de Sabedoria contra CD 8 + bônus de proficiência + modificador de Constituição. Em falha, escolha: ela usa sua reação para realizar um ataque corpo a corpo contra outra criatura à sua escolha que possa ver; ou sofre 2d12 de dano psíquico. Você pode usar esta característica um número de vezes igual ao seu bônus de proficiência por descanso longo.",
+          "description": "Enquanto estiver em Fúria, quando acertar uma criatura com uma arma natural, pode forçá-la a fazer uma salvaguarda de Sabedoria contra CD 8 + bônus de proficiência + modificador de Constituição. Em falha, escolha: o alvo usa sua reação para realizar um ataque corpo a corpo contra outra criatura à sua escolha que ele possa ver a até 1,5 m dele; ou sofre 2d12 de dano psíquico. Você pode usar esta característica um número de vezes igual ao seu bônus de proficiência por descanso longo.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ao acertar com arma natural durante Fúria; sem ação adicional",
           "save": "Sabedoria contra CD 8 + proficiência + Constituição",
@@ -1094,7 +1094,7 @@
           "id": "giant-audit-01",
           "level": 3,
           "name": "Poder do Gigante",
-          "description": "Você aprende a falar, ler e escrever em Gigante. Se já conhecer esse idioma, aprende outro à sua escolha. Também aprende um truque de Druida à sua escolha; Sabedoria é seu atributo de conjuração para ele.",
+          "description": "Você aprende a falar, ler e escrever em Gigante. Se já conhecer esse idioma, aprende outro à sua escolha. Também aprende o truque Arte Druídica ou Zombaria (Thaumaturgy, no nome original em inglês); Sabedoria é seu atributo de conjuração para esse truque.",
           "source": "Bigby's Glory of the Giants (2023)",
           "activation": "Passiva; conjuração do truque conforme sua descrição",
           "notes": "O truque usa Sabedoria como atributo de conjuração e não transforma você em um conjurador de classe."
@@ -1125,23 +1125,23 @@
           "id": "giant-audit-04",
           "level": 10,
           "name": "Impulso Poderoso",
-          "description": "Enquanto estiver em Fúria, como ação bônus escolha uma criatura Grande ou menor que você possa ver dentro do seu alcance. Ela faz uma salvaguarda de Força contra CD 8 + bônus de proficiência + modificador de Força. Em falha, você a move magicamente para um espaço desocupado que possa ver a até 9 m de você; o espaço deve estar em uma superfície ou líquido capaz de sustentá-la. A criatura pode escolher falhar. Se for deixada sem suporte, cai normalmente.",
+          "description": "Enquanto estiver em Fúria, como ação bônus escolha uma criatura Média ou menor que você possa ver dentro do seu alcance. Ela faz uma salvaguarda de Força contra CD 8 + bônus de proficiência + modificador de Força. Em falha, você a move magicamente para um espaço desocupado que possa ver a até 9 m de você; o espaço deve estar em uma superfície ou líquido capaz de sustentá-la. A criatura pode escolher falhar. Se for deixada sem suporte, cai normalmente e fica caída.",
           "source": "Bigby's Glory of the Giants (2023)",
           "activation": "Ação bônus durante Fúria",
           "range": "Alvo dentro do seu alcance; destino a até 9 m",
           "save": "Força contra CD 8 + proficiência + Força",
-          "notes": "Você escolhe um destino desocupado visível e capaz de sustentar a criatura. A criatura pode optar por falhar na salvaguarda."
+          "notes": "A escolha do destino deve respeitar o limite de 9 m e ser um espaço desocupado que você veja. O alvo pode falhar voluntariamente; se não for sustentado, sofre os efeitos normais da queda e termina caído."
         },
         {
           "id": "giant-audit-05",
           "level": 14,
           "name": "Colosso Demiúrgico",
-          "description": "Ao entrar em Fúria, pode aumentar seu tamanho para Enorme se houver espaço, em vez de Grande. Seu alcance passa a aumentar em 3 m, e Impulso Poderoso pode mover criaturas Enormes ou menores. O dano adicional de Cutelo Elemental aumenta de 1d6 para 2d6.",
+          "description": "Ao entrar em Fúria, pode escolher aumentar seu tamanho para Grande ou Enorme, se houver espaço para isso. Seu alcance aumenta em 3 m (em vez dos 1,5 m do nível 3), e Impulso Poderoso pode mover criaturas Grandes ou menores. O dano adicional de Cutelo Elemental aumenta de 1d6 para 2d6.",
           "source": "Bigby's Glory of the Giants (2023)",
           "activation": "Ao entrar em Fúria",
-          "bonus": "Tamanho Enorme; alcance +3 m; Impulso Poderoso afeta criaturas Enormes ou menores",
+          "bonus": "Tamanho Grande ou Enorme; alcance +3 m; Impulso Poderoso afeta criaturas Grandes ou menores",
           "damage": "Cutelo Elemental: +2d6 do elemento escolhido",
-          "notes": "Se não houver espaço suficiente para o tamanho Enorme, o aumento não acontece. O alcance aumentado substitui o bônus de alcance do nível 3, não se soma a ele."
+          "notes": "Se não houver espaço suficiente para o tamanho escolhido, o aumento não acontece. O alcance de +3 m substitui o bônus de +1,5 m do nível 3, não se soma a ele."
         }
       ],
       "choiceGroups": [
@@ -1151,7 +1151,7 @@
           "options": [
             {
               "name": "Truque de Druida",
-              "description": "Escolha um truque da lista de Druida. Sabedoria é seu atributo de conjuração para ele. Se já conhecer Gigante, pode aprender outro idioma à sua escolha em vez de aprender Gigante novamente."
+              "description": "Escolha o truque Arte Druídica ou Zombaria (Thaumaturgy, no nome original em inglês). Sabedoria é seu atributo de conjuração. Se já conhecer Gigante, aprende outro idioma à sua escolha."
             }
           ]
         },
