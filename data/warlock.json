@@ -1,0 +1,2555 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "warlock",
+  "name": "Bruxo",
+  "source": "Player's Handbook (2014)",
+  "summary": "Conjurador de pactos que recebe poder de uma entidade sobrenatural. Combina Magia de Pacto, Invocações Místicas, uma Dádiva do Pacto e as características do Patrono Sobrenatural.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Bruxo após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves"
+  ],
+  "weaponProficiencies": [
+    "Armas simples"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Sabedoria",
+    "Carisma"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcanismo",
+      "Enganação",
+      "História",
+      "Intimidação",
+      "Investigação",
+      "Natureza",
+      "Religião"
+    ]
+  },
+  "startingEquipment": [
+    "Uma besta leve e 20 virotes ou qualquer arma simples.",
+    "Uma bolsa de componentes ou um foco arcano.",
+    "Um pacote de estudioso ou um pacote de explorador.",
+    "Armadura de couro, uma arma simples e duas adagas."
+  ],
+  "spellcasting": {
+    "ability": "Carisma",
+    "saveDc": "8 + bônus de proficiência + modificador de Carisma",
+    "attackBonus": "bônus de proficiência + modificador de Carisma",
+    "prepared": "O Bruxo não prepara uma lista diária como Clérigo ou Mago. Conhece uma quantidade limitada de magias de Bruxo, conforme a tabela de progressão. Magias expandidas do patrono passam a integrar as opções que pode escolher, mas não são automaticamente conhecidas.",
+    "known": "2 magias conhecidas no nível 1, aumentando até 15 no nível 20; veja a coluna Magias Conhecidas na progressão.",
+    "cantrips": "2 truques no nível 1; 3 a partir do nível 4; 4 a partir do nível 10.",
+    "recovery": "Todos os espaços de Magia de Pacto são recuperados ao terminar um descanso curto ou longo.",
+    "ritual": "A classe não concede conjuração ritual por padrão. Invocações específicas, como Livro dos Segredos Antigos, podem conceder regras de ritual.",
+    "focus": "Pode usar um foco arcano como foco de conjuração para suas magias de Bruxo.",
+    "notes": "Todos os espaços de Magia de Pacto são do mesmo círculo, conforme a progressão, e magias de círculo inferior são conjuradas usando esse círculo. Arcano Místico é separado e recupera após descanso longo."
+  },
+  "subclassSelectionLevel": 1,
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 2,
+      "pactSlots": {
+        "1": 1
+      },
+      "slotCircle": 1,
+      "invocationsKnown": 0,
+      "mysticArcanum": null,
+      "features": [
+        "Patrono Sobrenatural e Magia de Pacto"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 3,
+      "pactSlots": {
+        "1": 2
+      },
+      "slotCircle": 1,
+      "invocationsKnown": 2,
+      "mysticArcanum": null,
+      "features": [
+        "2 Invocações Místicas"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 2,
+      "spellsKnown": 4,
+      "pactSlots": {
+        "2": 2
+      },
+      "slotCircle": 2,
+      "invocationsKnown": 2,
+      "mysticArcanum": null,
+      "features": [
+        "Dádiva do Pacto"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 3,
+      "spellsKnown": 5,
+      "pactSlots": {
+        "2": 2
+      },
+      "slotCircle": 2,
+      "invocationsKnown": 2,
+      "mysticArcanum": null,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 6,
+      "pactSlots": {
+        "3": 2
+      },
+      "slotCircle": 3,
+      "invocationsKnown": 3,
+      "mysticArcanum": null,
+      "features": [
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 7,
+      "pactSlots": {
+        "3": 2
+      },
+      "slotCircle": 3,
+      "invocationsKnown": 3,
+      "mysticArcanum": null,
+      "features": [
+        "Característica do Patrono"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 8,
+      "pactSlots": {
+        "4": 2
+      },
+      "slotCircle": 4,
+      "invocationsKnown": 4,
+      "mysticArcanum": null,
+      "features": [
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 3,
+      "spellsKnown": 9,
+      "pactSlots": {
+        "4": 2
+      },
+      "slotCircle": 4,
+      "invocationsKnown": 4,
+      "mysticArcanum": null,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 3,
+      "spellsKnown": 10,
+      "pactSlots": {
+        "5": 2
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 5,
+      "mysticArcanum": null,
+      "features": [
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 10,
+      "pactSlots": {
+        "5": 2
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 5,
+      "mysticArcanum": null,
+      "features": [
+        "Característica do Patrono"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 11,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 5,
+      "mysticArcanum": 6,
+      "features": [
+        "Arcano Místico de 6º círculo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 4,
+      "spellsKnown": 11,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 6,
+      "mysticArcanum": null,
+      "features": [
+        "Aumento de Atributo ou Talento",
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 12,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 6,
+      "mysticArcanum": 7,
+      "features": [
+        "Arcano Místico de 7º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 12,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 6,
+      "mysticArcanum": null,
+      "features": [
+        "Característica do Patrono"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 13,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 7,
+      "mysticArcanum": 8,
+      "features": [
+        "Arcano Místico de 8º círculo",
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 4,
+      "spellsKnown": 13,
+      "pactSlots": {
+        "5": 3
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 7,
+      "mysticArcanum": null,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 14,
+      "pactSlots": {
+        "5": 4
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 7,
+      "mysticArcanum": 9,
+      "features": [
+        "Arcano Místico de 9º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 14,
+      "pactSlots": {
+        "5": 4
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 8,
+      "mysticArcanum": null,
+      "features": [
+        "Nova Invocação Mística"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 15,
+      "pactSlots": {
+        "5": 4
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 8,
+      "mysticArcanum": null,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 4,
+      "spellsKnown": 15,
+      "pactSlots": {
+        "5": 4
+      },
+      "slotCircle": 5,
+      "invocationsKnown": 8,
+      "mysticArcanum": null,
+      "features": [
+        "Mestre Místico"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "warlock-pact-magic",
+      "level": 1,
+      "name": "Magia de Pacto",
+      "description": "Você aprende magias de Bruxo e usa Carisma como atributo de conjuração. Conhece uma quantidade limitada de magias de Bruxo, indicada na progressão. Ao conjurar uma magia de 1º círculo ou superior com Magia de Pacto, gasta um espaço de pacto; todos os seus espaços de pacto são do mesmo círculo, que aumenta conforme seu nível. Recupera todos os espaços gastos ao terminar um descanso curto ou longo.",
+      "activation": "Conforme o tempo da magia",
+      "uses": "Espaços de Pacto conforme a tabela de progressão",
+      "recovery": "Descanso curto ou longo",
+      "notes": "CD = 8 + bônus de proficiência + modificador de Carisma. Ataque mágico = bônus de proficiência + modificador de Carisma. Truques não gastam espaços. Magias de patrono são acrescentadas à lista de opções de magia, mas não são automaticamente conhecidas."
+    },
+    {
+      "id": "warlock-patron",
+      "level": 1,
+      "name": "Patrono Sobrenatural",
+      "description": "No 1º nível, escolha um patrono sobrenatural. Ele concede características nos níveis 1, 6, 10 e 14, além de magias expandidas que passam a integrar as opções disponíveis para você aprender. Magias expandidas não são automaticamente conhecidas; elas precisam ser escolhidas normalmente como magias conhecidas.",
+      "activation": "Escolha no 1º nível",
+      "notes": "O Bruxo escolhe seu patrono já no nível 1, não no nível 3."
+    },
+    {
+      "id": "warlock-invocations",
+      "level": 2,
+      "name": "Invocações Místicas",
+      "description": "No 2º nível, aprenda duas Invocações Místicas à sua escolha, desde que cumpra todos os pré-requisitos. Aprende invocações adicionais conforme a progressão. Sempre que ganhar um nível de Bruxo, pode substituir uma invocação conhecida por outra para a qual cumpra os requisitos.",
+      "activation": "Escolha ao adquirir nível de Bruxo",
+      "uses": "2 no nível 2; até 8 no nível 18",
+      "notes": "Algumas invocações exigem nível mínimo, Rajada Mística ou uma Dádiva do Pacto. O catálogo abaixo identifica cada requisito."
+    },
+    {
+      "id": "warlock-pact-boon",
+      "level": 3,
+      "name": "Dádiva do Pacto",
+      "description": "No 3º nível, seu patrono lhe concede uma dádiva: Pacto da Corrente, Pacto da Lâmina ou Pacto do Tomo. O Pacto do Talismã é uma opção adicional de Tasha e depende da autorização do Mestre.",
+      "activation": "Escolha no 3º nível",
+      "notes": "A dádiva pode habilitar invocações que exigem um pacto específico. A seleção não é trocada automaticamente ao subir de nível."
+    },
+    {
+      "id": "warlock-asi-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 ou dois atributos em 1; alternativamente, escolha um talento se a campanha utilizar essa regra.",
+      "activation": "Escolha ao alcançar o nível 4",
+      "notes": "O máximo normal de atributo é 20."
+    },
+    {
+      "id": "warlock-asi-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 ou dois atributos em 1; alternativamente, escolha um talento se a campanha utilizar essa regra.",
+      "activation": "Escolha ao alcançar o nível 8",
+      "notes": "O máximo normal de atributo é 20."
+    },
+    {
+      "id": "warlock-asi-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 ou dois atributos em 1; alternativamente, escolha um talento se a campanha utilizar essa regra.",
+      "activation": "Escolha ao alcançar o nível 12",
+      "notes": "O máximo normal de atributo é 20."
+    },
+    {
+      "id": "warlock-asi-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 ou dois atributos em 1; alternativamente, escolha um talento se a campanha utilizar essa regra.",
+      "activation": "Escolha ao alcançar o nível 16",
+      "notes": "O máximo normal de atributo é 20."
+    },
+    {
+      "id": "warlock-asi-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2 ou dois atributos em 1; alternativamente, escolha um talento se a campanha utilizar essa regra.",
+      "activation": "Escolha ao alcançar o nível 19",
+      "notes": "O máximo normal de atributo é 20."
+    },
+    {
+      "id": "warlock-arcanum-6",
+      "level": 11,
+      "name": "Arcano Místico (6º círculo)",
+      "description": "Escolha uma magia de Bruxo de 6º círculo como seu Arcano Místico. Você pode conjurá-la uma vez sem gastar espaço de Magia de Pacto. Recupera esse uso ao terminar um descanso longo.",
+      "activation": "Conjuração normal da magia",
+      "uses": "1 conjuração gratuita da magia escolhida",
+      "recovery": "Descanso longo",
+      "notes": "Arcano Místico não consome e não é recuperado pelos espaços de Magia de Pacto."
+    },
+    {
+      "id": "warlock-arcanum-7",
+      "level": 13,
+      "name": "Arcano Místico (7º círculo)",
+      "description": "Escolha uma magia de Bruxo de 7º círculo como seu Arcano Místico. Você pode conjurá-la uma vez sem gastar espaço de Magia de Pacto. Recupera esse uso ao terminar um descanso longo.",
+      "activation": "Conjuração normal da magia",
+      "uses": "1 conjuração gratuita da magia escolhida",
+      "recovery": "Descanso longo"
+    },
+    {
+      "id": "warlock-arcanum-8",
+      "level": 15,
+      "name": "Arcano Místico (8º círculo)",
+      "description": "Escolha uma magia de Bruxo de 8º círculo como seu Arcano Místico. Você pode conjurá-la uma vez sem gastar espaço de Magia de Pacto. Recupera esse uso ao terminar um descanso longo.",
+      "activation": "Conjuração normal da magia",
+      "uses": "1 conjuração gratuita da magia escolhida",
+      "recovery": "Descanso longo"
+    },
+    {
+      "id": "warlock-arcanum-9",
+      "level": 17,
+      "name": "Arcano Místico (9º círculo)",
+      "description": "Escolha uma magia de Bruxo de 9º círculo como seu Arcano Místico. Você pode conjurá-la uma vez sem gastar espaço de Magia de Pacto. Recupera esse uso ao terminar um descanso longo.",
+      "activation": "Conjuração normal da magia",
+      "uses": "1 conjuração gratuita da magia escolhida",
+      "recovery": "Descanso longo"
+    },
+    {
+      "id": "warlock-eldritch-master",
+      "level": 20,
+      "name": "Mestre Místico",
+      "description": "Como ação, passe 1 minuto invocando seu patrono para recuperar todos os espaços de Magia de Pacto gastos. Depois de usar esta característica, precisa terminar um descanso longo para usá-la novamente.",
+      "activation": "Ação; invocação de 1 minuto",
+      "uses": "1 uso",
+      "recovery": "Descanso longo",
+      "notes": "Recupera apenas espaços de Magia de Pacto; não recupera usos de Arcano Místico ou outras características com recuperação própria."
+    }
+  ],
+  "patrons": [
+    {
+      "id": "archfey",
+      "name": "A Arquifada",
+      "source": "Player's Handbook 2014",
+      "selectionLevel": 1,
+      "style": "Encantamento feérico, ilusões, mobilidade e influência emocional",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Fogo das Fadas",
+            "Sono"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Acalmar Emoções",
+            "Força Fantasmagórica"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Lampejo",
+            "Crescimento de Plantas"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Dominar Besta",
+            "Invisibilidade Maior"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Dominar Pessoa",
+            "Semblante"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "archfey-1",
+          "level": 1,
+          "name": "Presença Feérica",
+          "description": "Como ação, faça cada criatura em um cubo de 3 m originado de você realizar um teste de resistência de Sabedoria contra sua CD de magia. Cada criatura que falhar fica enfeitiçada ou amedrontada por você (à sua escolha) até o fim do seu próximo turno.",
+          "activation": "Ação",
+          "area": "Cubo de 3 m originado de você",
+          "save": "Sabedoria contra sua CD de magia",
+          "duration": "Até o fim do seu próximo turno",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "archfey-6",
+          "level": 6,
+          "name": "Fuga Nebulosa",
+          "description": "Quando sofrer dano, você pode usar sua reação para ficar invisível e se teleportar até 18 m para um espaço desocupado que possa ver. Você permanece invisível até o início do seu próximo turno ou até atacar ou conjurar uma magia.",
+          "activation": "Reação, quando sofre dano",
+          "range": "Teleporte de até 18 m",
+          "duration": "Até o início do próximo turno; termina antes se atacar ou conjurar magia",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "archfey-10",
+          "level": 10,
+          "name": "Defesas Sedutoras",
+          "description": "Você fica imune à condição enfeitiçado. Quando outra criatura tenta enfeitiçá-lo, pode usar sua reação para tentar devolver o encantamento. A criatura que tentou enfeitiçá-lo faz um teste de resistência de Sabedoria contra sua CD de magia; se falhar, fica enfeitiçada por você por 1 minuto ou até sofrer dano.",
+          "activation": "Passiva; reação quando outra criatura tenta enfeitiçá-lo",
+          "save": "Sabedoria contra sua CD de magia",
+          "duration": "1 minuto ou até o alvo sofrer dano",
+          "resistance": "Imunidade à condição enfeitiçado"
+        },
+        {
+          "id": "archfey-14",
+          "level": 14,
+          "name": "Delírio Sombrio",
+          "description": "Como ação, escolha uma criatura que possa ver a até 18 m. Ela faz resistência de Sabedoria contra sua CD de magia. Em falha, fica enfeitiçada ou amedrontada por você (à sua escolha) por até 1 minuto, enquanto você mantiver concentração como se estivesse concentrado em uma magia. Enquanto o efeito durar, ela acredita estar perdida em um reino enevoado: só consegue ver e ouvir a si mesma e você, e vocês dois não percebem o mundo exterior. O efeito termina antes se a criatura sofrer dano.",
+          "activation": "Ação",
+          "range": "18 m",
+          "save": "Sabedoria contra sua CD de magia",
+          "duration": "Até 1 minuto, concentração; termina se o alvo sofrer dano",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        }
+      ]
+    },
+    {
+      "id": "fiend",
+      "name": "O Corruptor",
+      "source": "Player's Handbook 2014",
+      "selectionLevel": 1,
+      "style": "Poder infernal, sobrevivência, resistência e dano explosivo",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Mãos Flamejantes",
+            "Comando"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Cegueira/Surdez",
+            "Raio Ardente"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Bola de Fogo",
+            "Nuvem Fétida"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Escudo de Fogo",
+            "Muralha de Fogo"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Coluna de Chamas",
+            "Santificar"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "fiend-1",
+          "level": 1,
+          "name": "Bênção do Sombrio",
+          "description": "Quando reduz uma criatura hostil a 0 pontos de vida, recebe pontos de vida temporários iguais ao seu nível de Bruxo + seu modificador de Carisma (mínimo de 1).",
+          "activation": "Automática quando reduz criatura hostil a 0 PV",
+          "temporaryHP": "Nível de Bruxo + modificador de Carisma (mínimo 1)",
+          "notes": "Não exige ação e não depende de ter causado o dano final com magia."
+        },
+        {
+          "id": "fiend-6",
+          "level": 6,
+          "name": "Sorte do Próprio Sombrio",
+          "description": "Quando fizer um teste de habilidade ou teste de resistência, pode adicionar 1d10 ao resultado. Pode decidir usar essa característica depois de rolar o d20, mas antes de os efeitos da rolagem serem aplicados.",
+          "activation": "Sem ação, ao fazer teste de habilidade ou resistência",
+          "bonus": "+1d10 ao resultado",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "fiend-10",
+          "level": 10,
+          "name": "Resiliência Demoníaca",
+          "description": "Ao terminar um descanso curto ou longo, escolha um tipo de dano. Você recebe resistência a esse tipo até escolher outro com esta característica. Não pode escolher dano contundente, perfurante ou cortante de armas mágicas.",
+          "activation": "Escolha ao terminar descanso curto ou longo",
+          "recovery": "Pode alterar o tipo escolhido no próximo descanso curto ou longo",
+          "resistance": "Resistência a um tipo de dano escolhido; não pode escolher dano físico de armas mágicas"
+        },
+        {
+          "id": "fiend-14",
+          "level": 14,
+          "name": "Arremessar pelo Inferno",
+          "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com um ataque, pode transportá-la instantaneamente pelos planos inferiores. O alvo desaparece e retorna ao espaço que ocupava ou ao espaço desocupado mais próximo no fim do seu próximo turno. Se não for um ínfero, sofre 10d10 de dano psíquico quando retorna.",
+          "activation": "Ao acertar criatura com ataque",
+          "damage": "10d10 psíquico se o alvo não for ínfero",
+          "duration": "Até o fim do seu próximo turno",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "notes": "Ínferos não sofrem o dano psíquico adicional."
+        }
+      ]
+    },
+    {
+      "id": "great-old-one",
+      "name": "O Grande Antigo",
+      "source": "Player's Handbook 2014",
+      "selectionLevel": 1,
+      "style": "Telepatia, manipulação mental, proteção psíquica e servidão",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Sussurros Dissonantes",
+            "Riso Histérico de Tasha"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Detectar Pensamentos",
+            "Força Fantasmagórica"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Clariaudiência/Clarividência",
+            "Enviar Mensagem"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Dominar Besta",
+            "Tentáculos Negros de Evard"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Dominar Pessoa",
+            "Telecinésia"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "great-old-one-1",
+          "level": 1,
+          "name": "Mente Desperta",
+          "description": "Você pode se comunicar telepaticamente com uma criatura que possa ver a até 9 m. Não precisa compartilhar um idioma com ela, mas a criatura precisa compreender pelo menos um idioma. A comunicação funciona enquanto ambos permanecerem a até 9 m um do outro.",
+          "activation": "Passiva; comunicação telepática",
+          "range": "9 m",
+          "notes": "A telepatia não permite que uma criatura sem compreensão de qualquer idioma compreenda suas mensagens."
+        },
+        {
+          "id": "great-old-one-6",
+          "level": 6,
+          "name": "Proteção Entrópica",
+          "description": "Quando uma criatura faz uma jogada de ataque contra você, pode usar sua reação para impor desvantagem à jogada. Se o ataque errar, sua próxima jogada de ataque contra essa criatura tem vantagem, desde que seja feita antes do fim do seu próximo turno.",
+          "activation": "Reação, quando criatura faz ataque contra você",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "notes": "A vantagem no seu próximo ataque só ocorre se o ataque inimigo errar."
+        },
+        {
+          "id": "great-old-one-10",
+          "level": 10,
+          "name": "Escudo de Pensamentos",
+          "description": "Seus pensamentos não podem ser lidos por telepatia ou outros meios, a menos que você permita. Você também recebe resistência a dano psíquico. Sempre que uma criatura causar dano psíquico a você, ela sofre a mesma quantidade de dano psíquico.",
+          "activation": "Passiva",
+          "resistance": "Resistência a dano psíquico",
+          "damage": "Reflete a mesma quantidade de dano psíquico recebida de uma criatura",
+          "notes": "A proteção contra leitura mental pode ser suspensa voluntariamente."
+        },
+        {
+          "id": "great-old-one-14",
+          "level": 14,
+          "name": "Criar Servo",
+          "description": "Como ação, toque um humanoide incapacitado. Ele fica enfeitiçado por você até que Remover Maldição seja conjurada sobre ele, a condição enfeitiçado seja removida ou você use esta característica novamente. Você pode se comunicar telepaticamente com ele enquanto ambos estiverem no mesmo plano de existência.",
+          "activation": "Ação; toque em humanoide incapacitado",
+          "target": "Um humanoide incapacitado",
+          "duration": "Até Remover Maldição, remoção da condição enfeitiçado ou novo uso da característica",
+          "notes": "A comunicação telepática funciona em qualquer distância, desde que ambos estejam no mesmo plano."
+        }
+      ]
+    },
+    {
+      "id": "celestial",
+      "name": "O Celestial",
+      "source": "Xanathar's Guide to Everything",
+      "selectionLevel": 1,
+      "style": "Cura, luz radiante, proteção e retaliação sagrada",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Curar Ferimentos",
+            "Raio Guia"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Esfera Flamejante",
+            "Restauração Menor"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Luz do Dia",
+            "Reviver"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Guardião da Fé",
+            "Muralha de Fogo"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Coluna de Chamas",
+            "Restauração Maior"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "celestial-1",
+          "level": 1,
+          "name": "Luz Curativa e Truques Bônus",
+          "description": "Você aprende os truques Luz e Chama Sagrada; eles não contam no limite de truques conhecidos. Também recebe uma reserva de dados d6 igual a 1 + seu nível de Bruxo. Como ação bônus, escolha uma criatura que possa ver a até 18 m e gaste até um número de dados igual ao seu modificador de Carisma (mínimo 1). Role os dados gastos e restaure PV iguais à soma.",
+          "activation": "Ação bônus",
+          "range": "18 m",
+          "healing": "Reserva total de 1 + nível de Bruxo dados d6; por uso gasta até modificador de Carisma (mínimo 1) dados",
+          "uses": "Reserva de dados d6 igual a 1 + nível de Bruxo",
+          "recovery": "Descanso longo",
+          "notes": "Não gasta espaço de magia. A reserva é recuperada inteira após descanso longo."
+        },
+        {
+          "id": "celestial-6",
+          "level": 6,
+          "name": "Alma Radiante",
+          "description": "Você recebe resistência a dano radiante. Além disso, quando conjura uma magia que causa dano radiante ou de fogo, pode adicionar seu modificador de Carisma a uma rolagem de dano dessa magia contra um dos alvos.",
+          "activation": "Passiva; ao causar dano com magia radiante ou de fogo",
+          "damage": "Modificador de Carisma adicional em uma rolagem de dano contra um alvo",
+          "resistance": "Resistência a dano radiante"
+        },
+        {
+          "id": "celestial-10",
+          "level": 10,
+          "name": "Resistência Celestial",
+          "description": "Ao terminar um descanso curto ou longo, você recebe pontos de vida temporários iguais ao seu nível de Bruxo + modificador de Carisma. Além disso, escolha até cinco criaturas que possa ver; cada uma recebe PV temporários iguais à metade do seu nível de Bruxo + modificador de Carisma (mínimo 1).",
+          "activation": "Ao terminar descanso curto ou longo",
+          "temporaryHP": "Você: nível de Bruxo + Carisma. Até 5 aliados: metade do nível de Bruxo + Carisma (mínimo 1)",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "celestial-14",
+          "level": 14,
+          "name": "Vingança Ardente",
+          "description": "Quando é reduzido a 0 PV sem morrer instantaneamente, pode usar sua reação para recuperar PV iguais à metade do seu máximo e se levantar, se estiver caído. Cada criatura à sua escolha que esteja a até 9 m de você sofre 2d8 + seu modificador de Carisma de dano radiante e fica cega até o fim do seu próximo turno.",
+          "activation": "Reação, quando seria reduzido a 0 PV sem morrer instantaneamente",
+          "healing": "Metade dos seus PV máximos",
+          "range": "9 m",
+          "damage": "2d8 + modificador de Carisma, radiante",
+          "duration": "Cegueira até o fim do seu próximo turno",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        }
+      ]
+    },
+    {
+      "id": "hexblade",
+      "name": "A Lâmina Maldita",
+      "source": "Xanathar's Guide to Everything",
+      "selectionLevel": 1,
+      "style": "Maldições, armas, combate e domínio do alvo marcado",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Escudo",
+            "Golpe Colérico"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Marca Estonteante",
+            "Visão no Escuro"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Lampejo",
+            "Arma Elemental"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Assassino Fantasmagórico",
+            "Golpe Atordoante"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Golpe Banidor",
+            "Cone de Frio"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "hexblade-1a",
+          "level": 1,
+          "name": "Maldição da Lâmina Maldita",
+          "description": "Como ação bônus, escolha uma criatura que possa ver a até 9 m. Por 1 minuto, você recebe bônus nas jogadas de dano contra ela igual ao seu bônus de proficiência; seus ataques contra ela são acertos críticos com resultado natural 19 ou 20 no d20. Se o alvo morrer, você recupera PV iguais ao seu nível de Bruxo + modificador de Carisma (mínimo 1). A maldição termina antes se o alvo morrer, você morrer ou ficar incapacitado.",
+          "activation": "Ação bônus",
+          "range": "9 m",
+          "duration": "1 minuto",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "damage": "Bônus de dano = bônus de proficiência; crítico com 19–20 natural",
+          "healing": "Ao morrer o alvo amaldiçoado: nível de Bruxo + modificador de Carisma (mínimo 1)"
+        },
+        {
+          "id": "hexblade-1b",
+          "level": 1,
+          "name": "Guerreiro Hex",
+          "description": "Você recebe proficiência com armaduras médias, escudos e armas marciais. Ao terminar um descanso longo, toque uma arma com a qual seja proficiente e que não tenha a propriedade Duas Mãos. Até o próximo descanso longo, pode usar Carisma em vez de Força ou Destreza nas jogadas de ataque e dano com essa arma. Quando recebe Pacto da Lâmina, esse benefício se estende a toda arma de pacto que conjurar, inclusive armas de duas mãos.",
+          "activation": "Passiva; escolha de arma ao terminar descanso longo",
+          "recovery": "Descanso longo para escolher outra arma",
+          "notes": "A arma escolhida inicialmente não pode ter a propriedade Duas Mãos. Armas do Pacto da Lâmina são exceção após obter o pacto."
+        },
+        {
+          "id": "hexblade-6",
+          "level": 6,
+          "name": "Espectro Amaldiçoado",
+          "description": "Quando derrota um humanoide, pode fazer seu espírito se erguer como espectro sob seu comando. O espectro usa o bloco de estatísticas de Espectro, com PV temporários iguais à metade do seu nível de Bruxo. Ele age na sua iniciativa, imediatamente depois de você, e obedece a comandos verbais. Permanece até o fim do seu próximo descanso longo; depois disso, desaparece. Se o espectro for destruído, não pode invocar outro até terminar descanso longo.",
+          "activation": "Quando derrota um humanoide",
+          "uses": "1 espectro",
+          "recovery": "Descanso longo",
+          "duration": "Até o fim do próximo descanso longo",
+          "temporaryHP": "Metade do nível de Bruxo",
+          "notes": "O espectro é adicional ao morto-vivo normal e não é uma criatura invocada por magia."
+        },
+        {
+          "id": "hexblade-10",
+          "level": 10,
+          "name": "Armadura de Hexes",
+          "description": "Quando a criatura amaldiçoada pela sua Maldição da Lâmina Maldita acerta você com uma jogada de ataque, pode usar sua reação para rolar 1d6. Com resultado 4, 5 ou 6, o ataque erra você, independentemente do resultado da jogada.",
+          "activation": "Reação, quando alvo amaldiçoado acerta você",
+          "uses": "Requer sua reação; sem limite de usos próprio",
+          "damage": "Em resultado 4–6 no d6, o ataque se torna erro",
+          "notes": "Só funciona contra a criatura sob sua Maldição da Lâmina Maldita."
+        },
+        {
+          "id": "hexblade-14",
+          "level": 14,
+          "name": "Mestre dos Hexes",
+          "description": "Quando a criatura afetada pela sua Maldição da Lâmina Maldita morre, pode transferir a maldição para outra criatura que consiga ver a até 9 m, desde que não esteja incapacitado. A transferência não gasta outro uso da maldição, mas você não recupera PV pela morte do alvo anterior.",
+          "activation": "Quando alvo amaldiçoado morre",
+          "range": "9 m",
+          "uses": "Não consome outro uso da Maldição da Lâmina Maldita",
+          "notes": "A transferência mantém a maldição e sua duração remanescente; não concede cura pelo alvo anterior."
+        }
+      ]
+    },
+    {
+      "id": "genie",
+      "name": "O Gênio",
+      "source": "Tasha's Cauldron of Everything",
+      "selectionLevel": 1,
+      "style": "Poder elemental, recipiente extradimensional, voo e desejo limitado",
+      "spells": [],
+      "features": [
+        {
+          "id": "genie-1",
+          "level": 1,
+          "name": "Recipiente do Gênio e Ira do Gênio",
+          "description": "Você recebe um recipiente mágico minúsculo escolhido com o Mestre (como lâmpada, urna, anel ou garrafa), ligado à linhagem do seu patrono: dao (contundente), djinni (trovejante), efreeti (fogo) ou marid (frio). O recipiente serve como foco de conjuração. Uma vez em cada um dos seus turnos, quando acerta uma criatura com ataque, causa dano adicional igual ao seu bônus de proficiência do tipo associado à linhagem. Como ação, pode entrar no recipiente e desaparecer em um espaço extradimensional; pode sair como ação bônus. Você permanece dentro por até 2 × seu bônus de proficiência em horas, ou até sair, o recipiente ser destruído ou você morrer.",
+          "activation": "Ira: automática ao acertar ataque, uma vez por turno. Recipiente: ação para entrar, ação bônus para sair",
+          "damage": "Dano adicional = bônus de proficiência; tipo: dao contundente, djinni trovejante, efreeti fogo, marid frio",
+          "duration": "Dentro do recipiente: até 2 × bônus de proficiência em horas",
+          "notes": "O recipiente é um foco de conjuração. A partir do nível 10, o uso do recipiente pode levar até cinco criaturas voluntárias junto com você."
+        },
+        {
+          "id": "genie-6",
+          "level": 6,
+          "name": "Dádiva Elemental",
+          "description": "Você recebe resistência ao tipo de dano associado à sua linhagem do Gênio. Além disso, como ação bônus, pode obter deslocamento de voo de 9 m e pairar por 10 minutos. Pode usar o voo um número de vezes igual ao seu bônus de proficiência e recupera todos os usos ao terminar descanso longo.",
+          "activation": "Ação bônus para ativar voo",
+          "uses": "Bônus de proficiência",
+          "recovery": "Descanso longo",
+          "duration": "10 minutos",
+          "range": "Voo 9 m; pode pairar",
+          "resistance": "Resistência ao tipo de dano da linhagem"
+        },
+        {
+          "id": "genie-10",
+          "level": 10,
+          "name": "Santuário do Recipiente",
+          "description": "Quando usa Recipiente do Gênio para entrar, pode levar até cinco criaturas voluntárias que estejam a até 1,5 m de você, desde que tenham espaço para entrar. Como parte de um descanso curto dentro do recipiente, cada criatura que descansar ali recupera pontos de vida adicionais ao gastar Dados de Vida: soma seu bônus de proficiência ao total de PV recuperados. O recipiente pode continuar sendo usado conforme as regras de Recipiente do Gênio.",
+          "activation": "Quando entra no recipiente",
+          "target": "Até 5 criaturas voluntárias a até 1,5 m",
+          "notes": "Durante descanso curto dentro do recipiente, cada criatura soma seu bônus de proficiência aos PV recuperados ao gastar Dados de Vida."
+        },
+        {
+          "id": "genie-14",
+          "level": 14,
+          "name": "Desejo Limitado",
+          "description": "Como ação, formule um desejo ao seu patrono e produza o efeito de uma magia de 6º círculo ou inferior com tempo de conjuração de 1 ação. Você não precisa cumprir os requisitos da magia, incluindo componentes caros. Depois de usar esta característica, precisa terminar 1d4 descansos longos antes de poder usá-la novamente.",
+          "activation": "Ação",
+          "uses": "1 uso",
+          "recovery": "Após 1d4 descansos longos",
+          "damage": "O efeito e os dados dependem da magia escolhida, até 6º círculo",
+          "notes": "A magia escolhida precisa ter tempo de conjuração de 1 ação. O Mestre determina a adequação do desejo dentro dos limites da característica."
+        }
+      ]
+    },
+    {
+      "id": "fathomless",
+      "name": "O Insondável",
+      "source": "Tasha's Cauldron of Everything",
+      "selectionLevel": 1,
+      "style": "Tentáculos espectrais, adaptação marinha e controle aquático",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Criar ou Destruir Água",
+            "Onda Trovejante"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Rajada de Vento",
+            "Silêncio"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Relâmpago",
+            "Tempestade de Granizo"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Controlar Água",
+            "Tentáculos Negros de Evard"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Cone de Frio",
+            "Mão de Bigby"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "fathomless-1",
+          "level": 1,
+          "name": "Tentáculo das Profundezas e Dádiva do Mar",
+          "description": "Como ação bônus, crie um tentáculo espectral em um ponto que possa ver a até 18 m. Ele dura 1 minuto. Quando aparece e como ação bônus nos seus turnos, você pode fazer o tentáculo atacar uma criatura a até 3 m dele: faça um ataque mágico à distância usando Carisma; em acerto, causa 1d8 de dano de frio e reduz o deslocamento do alvo em 3 m até o início do seu próximo turno. Pode criar o tentáculo um número de vezes igual ao bônus de proficiência por descanso longo. Você também recebe deslocamento de natação de 12 m e pode respirar debaixo d'água.",
+          "activation": "Ação bônus para criar e ordenar o ataque",
+          "range": "Criação a até 18 m; ataque contra alvo a até 3 m do tentáculo",
+          "damage": "1d8 de frio",
+          "duration": "1 minuto",
+          "uses": "Bônus de proficiência",
+          "recovery": "Descanso longo",
+          "bonus": "Deslocamento de natação 12 m e respiração subaquática"
+        },
+        {
+          "id": "fathomless-6",
+          "level": 6,
+          "name": "Alma Oceânica e Guardião da Espiral",
+          "description": "Você pode respirar debaixo d'água, recebe deslocamento de natação de 12 m e resistência a dano de frio. Além disso, quando você ou uma criatura que possa ver a até 3 m do seu Tentáculo das Profundezas sofre dano, pode usar sua reação para reduzir o dano em 1d8. O tentáculo desaparece depois de absorver o golpe?",
+          "activation": "Passiva; reação quando você ou aliado próximo do tentáculo sofre dano",
+          "range": "3 m do tentáculo",
+          "damage": "Reduz o dano recebido em 1d8",
+          "resistance": "Resistência a dano de frio",
+          "bonus": "Respiração subaquática e natação 12 m",
+          "notes": "A reação reduz o dano em 1d8; o tentáculo não desaparece por usar Guardião da Espiral."
+        },
+        {
+          "id": "fathomless-10",
+          "level": 10,
+          "name": "Tentáculos Graspadores",
+          "description": "Você aprende Tentáculos Negros de Evard; a magia não conta entre suas magias conhecidas. Pode conjurá-la uma vez sem gastar espaço de magia e recupera o uso após descanso longo. Quando a conjura, recebe PV temporários iguais ao seu nível de Bruxo, não sofre dano dos tentáculos da própria magia e pode mover-se através deles sem gastar deslocamento adicional.",
+          "activation": "Ao conjurar Tentáculos Negros de Evard",
+          "uses": "1 conjuração gratuita",
+          "recovery": "Descanso longo",
+          "temporaryHP": "PV temporários iguais ao nível de Bruxo",
+          "notes": "Você continua sujeito a outras fontes de dano e aos efeitos da magia que não sejam anulados pela característica."
+        },
+        {
+          "id": "fathomless-14",
+          "level": 14,
+          "name": "Mergulho Insondável",
+          "description": "Como ação, teleporte-se a você e até cinco criaturas voluntárias que estejam a até 1,5 m de você para um corpo de água que você já tenha visto, a até 1,6 km. Todos aparecem em espaços desocupados a até 1,5 m do ponto de chegada. Depois de usar, recupera a característica após descanso longo.",
+          "activation": "Ação",
+          "range": "Até 1,6 km para corpo d'água já visto",
+          "target": "Você e até 5 criaturas voluntárias a até 1,5 m",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        }
+      ]
+    },
+    {
+      "id": "undead",
+      "name": "O Morto-Vivo",
+      "source": "Van Richten's Guide to Ravenloft",
+      "selectionLevel": 1,
+      "style": "Medo sobrenatural, energia necrótica e projeção espiritual",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Perdição",
+            "Vida Falsa"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Cegueira/Surdez",
+            "Força Fantasmagórica"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Montaria Fantasmagórica",
+            "Falar com os Mortos"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Proteção contra a Morte",
+            "Invisibilidade Maior"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Barreira Antivida",
+            "Nuvem Mortal"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "undead-1",
+          "level": 1,
+          "name": "Forma do Pavor",
+          "description": "Como ação bônus, transforme-se por 1 minuto. Ao se transformar, recebe PV temporários iguais a 1d10 + seu nível de Bruxo. Uma vez em cada um dos seus turnos, quando acerta uma criatura com um ataque, pode obrigá-la a fazer resistência de Sabedoria contra sua CD de magia; em falha, fica amedrontada por você até o fim do seu próximo turno. Enquanto a forma durar, você fica imune à condição amedrontado. Pode se transformar um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "activation": "Ação bônus",
+          "duration": "1 minuto",
+          "uses": "Bônus de proficiência",
+          "recovery": "Descanso longo",
+          "temporaryHP": "1d10 + nível de Bruxo",
+          "save": "Sabedoria contra sua CD de magia",
+          "notes": "O efeito de medo pode ser tentado uma vez em cada um dos seus turnos, ao acertar um ataque."
+        },
+        {
+          "id": "undead-6",
+          "level": 6,
+          "name": "Toque do Túmulo",
+          "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com um ataque e causa dano, pode substituir o tipo de dano por necrótico. Enquanto sua Forma do Pavor estiver ativa, você pode rolar um dado de dano adicional quando determinar o dano necrótico causado.",
+          "activation": "Uma vez em cada turno ao causar dano com ataque",
+          "damage": "Muda o tipo de dano para necrótico; na Forma do Pavor, adiciona 1 dado de dano",
+          "notes": "Só pode alterar uma instância de dano por turno. O dado adicional aplica-se ao dano necrótico causado enquanto a Forma do Pavor está ativa."
+        },
+        {
+          "id": "undead-10",
+          "level": 10,
+          "name": "Carapaça Necrótica",
+          "description": "Você recebe resistência a dano necrótico. Enquanto sua Forma do Pavor estiver ativa, recebe imunidade a dano necrótico. Quando seria reduzido a 0 PV, pode usar sua reação para cair a 1 PV em vez disso e liberar uma explosão de energia necrótica. Cada criatura à sua escolha a até 9 m sofre dano necrótico igual a 2d10 + seu nível de Bruxo. Depois de usar a reação, ganha 1 nível de exaustão. Recupera o uso após descanso longo.",
+          "activation": "Passiva; reação ao ser reduzido a 0 PV",
+          "resistance": "Resistência necrótica; imunidade necrótica durante Forma do Pavor",
+          "damage": "2d10 + nível de Bruxo, necrótico",
+          "range": "9 m",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "notes": "Evita ser reduzido a 0 PV, mas não funciona se o efeito o matar instantaneamente. Após usar, recebe 1 nível de exaustão."
+        },
+        {
+          "id": "undead-14",
+          "level": 14,
+          "name": "Projeção Espiritual",
+          "description": "Como ação, projete seu espírito para fora do corpo por até 1 hora, ou até encerrar o efeito com uma ação. O corpo fica inconsciente. Seu espírito recebe deslocamento de voo de 12 m e pode pairar, atravessar criaturas e objetos como terreno difícil (se terminar o turno dentro de um objeto, sofre 1d10 de dano de força). Você recebe resistência a dano contundente, perfurante e cortante; pode conjurar magias de Conjuração e Necromancia sem componentes verbais, somáticos ou materiais que não sejam consumidos; e pode conjurar magias de toque como se estivesse no espaço do corpo espiritual. Uma vez por descanso longo.",
+          "activation": "Ação",
+          "duration": "Até 1 hora ou até encerrar com ação",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "range": "Voo 12 m; atravessa criaturas e objetos como terreno difícil",
+          "damage": "1d10 de força se terminar turno dentro de objeto",
+          "resistance": "Resistência a dano contundente, perfurante e cortante",
+          "notes": "Componentes materiais consumidos continuam sendo necessários. O corpo físico permanece inconsciente."
+        }
+      ]
+    },
+    {
+      "id": "undying",
+      "name": "O Imortal",
+      "source": "Sword Coast Adventurer's Guide",
+      "selectionLevel": 1,
+      "style": "Resistência à morte, persistência e vínculo com a não vida",
+      "spells": [
+        {
+          "level": 1,
+          "circle": 1,
+          "spells": [
+            "Vida Falsa",
+            "Raio da Doença"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Cegueira/Surdez",
+            "Silêncio"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Fingir a Morte",
+            "Falar com os Mortos"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Aura de Vida",
+            "Proteção contra a Morte"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Contágio",
+            "Conhecimento Lendário"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "undying-1",
+          "level": 1,
+          "name": "Entre os Mortos",
+          "description": "Você aprende o truque Poupar os Moribundos; ele conta como magia de Bruxo para você e não conta no limite de truques conhecidos. Você também tem vantagem em testes de resistência contra qualquer doença. Além disso, quando um morto-vivo faz uma jogada de ataque contra você ou conjura uma magia prejudicial que tenha você como alvo, ele deve fazer um teste de resistência de Sabedoria contra sua CD de magia. Em falha, precisa escolher outro alvo ou perder o ataque ou magia. Em sucesso, fica imune a esta característica até você terminar um descanso longo.",
+          "activation": "Passiva",
+          "save": "Sabedoria contra sua CD de magia",
+          "notes": "Poupar os Moribundos é aprendido sem consumir um dos truques conhecidos. A proteção contra mortos-vivos não afeta criaturas que não sejam mortos-vivos."
+        },
+        {
+          "id": "undying-6",
+          "level": 6,
+          "name": "Desafiar a Morte",
+          "description": "Quando obtém sucesso em um teste contra a morte ou estabiliza uma criatura com Poupar os Moribundos, pode recuperar PV iguais a 1d8 + seu modificador de Constituição (mínimo 1). Depois de usar, precisa terminar um descanso longo para reutilizar.",
+          "activation": "Quando tem sucesso em teste contra a morte ou estabiliza criatura com Poupar os Moribundos",
+          "healing": "1d8 + modificador de Constituição (mínimo 1)",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "undying-10",
+          "level": 10,
+          "name": "Natureza Imortal",
+          "description": "Você pode prender a respiração indefinidamente e não precisa de comida, água ou sono, embora ainda precise descansar para reduzir exaustão e obter benefícios de descansos curtos e longos. Você envelhece muito lentamente: a cada 10 anos que passam, seu corpo envelhece apenas 1 ano. Você também fica imune a efeitos mágicos de envelhecimento.",
+          "activation": "Passiva",
+          "resistance": "Imunidade a envelhecimento mágico; não precisa de comida, água ou sono",
+          "notes": "Ainda precisa terminar descansos para recuperar recursos e reduzir exaustão."
+        },
+        {
+          "id": "undying-14",
+          "level": 14,
+          "name": "Vida Indestrutível",
+          "description": "Como ação bônus, recupere PV iguais a 1d8 + seu nível de Bruxo. Além disso, se uma parte do seu corpo tiver sido cortada, pode recolocá-la ao usar esta característica. Depois de usar, precisa terminar um descanso curto ou longo para reutilizá-la.",
+          "activation": "Ação bônus",
+          "healing": "1d8 + nível de Bruxo",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "notes": "Permite recolocar uma parte do corpo separada; não regenera partes destruídas de outro modo."
+        }
+      ]
+    }
+  ],
+  "pactBoons": [
+    {
+      "id": "pact-of-chain",
+      "name": "Pacto da Corrente",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "description": "Você aprende a magia Encontrar Familiar e pode conjurá-la como ritual; ela não conta entre suas magias conhecidas. Ao conjurá-la, pode escolher uma forma normal ou uma forma especial: diabrete, pseudodragão, quasit ou sprite. Além disso, quando realiza a ação Atacar, pode abrir mão de um dos seus ataques para permitir que o familiar realize um ataque próprio usando a reação dele.",
+      "activation": "Passiva; substitui um ataque seu ao usar a ação Atacar",
+      "notes": "O familiar usa as formas especiais permitidas pelo pacto. A invocação Investimento do Mestre da Corrente e outras invocações específicas podem aprimorá-lo."
+    },
+    {
+      "id": "pact-of-blade",
+      "name": "Pacto da Lâmina",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "description": "Como ação, crie uma arma de pacto em sua mão vazia. Você escolhe a forma da arma corpo a corpo; é proficiente com ela enquanto a empunhar e ela conta como mágica para superar resistência e imunidade a ataques e dano não mágicos. A arma desaparece se ficar a mais de 1,5 m de você por 1 minuto ou se você dispensá-la. Também pode transformar uma arma mágica em sua arma de pacto por um ritual de 1 hora, desde que não seja um artefato nem uma arma senciente. A arma fica guardada em um espaço extradimensional quando não está em uso e reaparece quando você cria a arma de pacto.",
+      "activation": "Ação para criar; ritual de 1 hora para vincular arma mágica",
+      "range": "A arma desaparece se ficar a mais de 1,5 m de você por 1 minuto",
+      "notes": "A arma vinculada precisa ser mágica, não pode ser artefato nem senciente. Se o vínculo se romper, a arma aparece aos seus pés."
+    },
+    {
+      "id": "pact-of-tome",
+      "name": "Pacto do Tomo",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "description": "Seu patrono lhe entrega um grimório chamado Livro das Sombras. Quando recebe esta característica, escolha três truques de listas de magia de quaisquer classes; eles não precisam vir da mesma lista. Enquanto o livro estiver com você, pode conjurar esses truques à vontade. Eles não contam no limite de truques conhecidos e, se não estiverem na lista de Bruxo, ainda assim contam como magias de Bruxo para você. Se perder o livro, pode realizar um ritual de 1 hora para receber outro do patrono; o ritual pode ocorrer durante descanso curto ou longo e destrói o livro anterior. O livro vira cinzas quando você morre.",
+      "activation": "Passiva; ritual de 1 hora para substituir o livro",
+      "uses": "3 truques adicionais de qualquer lista",
+      "recovery": "Substituição após ritual de 1 hora",
+      "notes": "O Livro das Sombras é requisito de invocações como Livro dos Segredos Antigos, Escriba Distante e Dádiva dos Protetores."
+    },
+    {
+      "id": "pact-of-talisman",
+      "name": "Pacto do Talismã",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "optional": true,
+      "description": "Seu patrono lhe dá um amuleto que pode ajudar seu portador. Quando o portador falha em um teste de habilidade, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. O benefício tem número de usos igual ao seu bônus de proficiência e todos os usos são recuperados ao terminar um descanso longo. Se perder o talismã, pode realizar um ritual de 1 hora para receber um substituto do patrono; o ritual pode ocorrer durante descanso curto ou longo e destrói o talismã anterior.",
+      "activation": "Sem ação adicional, quando o portador falha em teste de habilidade",
+      "bonus": "+1d4 em teste de habilidade",
+      "uses": "Bônus de proficiência",
+      "recovery": "Descanso longo; ritual de 1 hora para substituir",
+      "notes": "Opção de Tasha, opcional e sujeita à autorização do Mestre. Invocações do Talismã exigem esta dádiva."
+    }
+  ],
+  "invocations": [
+    {
+      "id": "agonizing-blast",
+      "name": "Explosão Agonizante",
+      "minWarlockLevel": 2,
+      "description": "Quando um raio da sua Rajada Mística acerta, adicione seu modificador de Carisma à rolagem de dano daquele raio. O bônus se aplica separadamente a cada raio que acertar; por exemplo, com Carisma +4 e dois raios acertados, soma +4 a cada raio. Não se aplica a raios que errarem.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ao acertar com Rajada Mística",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Conhecer: Rajada Mística"
+      ],
+      "pactRequirement": null,
+      "category": "Rajada Mística",
+      "requiresSpell": [
+        "Rajada Mística"
+      ],
+      "requiredFeatures": [],
+      "damage": "Modificador de Carisma por raio de Rajada Mística que acertar",
+      "range": null
+    },
+    {
+      "id": "armor-of-shadows",
+      "name": "Armadura de Sombras",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Armadura Arcana sobre si mesmo à vontade, sem gastar espaço de magia ou componentes materiais.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Defesa e resistência",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "ascendant-step",
+      "name": "Passo Ascendente",
+      "minWarlockLevel": 9,
+      "description": "Pode conjurar Levitação sobre si mesmo à vontade, sem gastar espaço de magia ou componentes materiais.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 9 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "beast-speech",
+      "name": "Voz da Fera",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Falar com Animais à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "beguiling-influence",
+      "name": "Influência Sedutora",
+      "minWarlockLevel": 2,
+      "description": "Recebe proficiência em Enganação e Persuasão.",
+      "source": "Player's Handbook 2014",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "bewitching-whispers",
+      "name": "Sussurros Enfeitiçadores",
+      "minWarlockLevel": 7,
+      "description": "Pode conjurar Compulsão uma vez usando um espaço de magia de Bruxo. Não precisa conhecer Compulsão separadamente; recupera o uso após concluir um descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "book-of-ancient-secrets",
+      "name": "Livro dos Segredos Antigos",
+      "minWarlockLevel": 2,
+      "description": "Seu Livro das Sombras permite registrar dois rituais de 1º círculo escolhidos de listas de magia de quaisquer classes; eles não contam entre suas magias conhecidas e só podem ser conjurados como rituais enquanto você segura o livro. Você também pode conjurar como ritual uma magia de Bruxo que conheça e tenha a propriedade ritual. Durante aventuras, pode copiar outros rituais encontrados no livro se o círculo da magia não exceder metade do seu nível de Bruxo, arredondada para cima; cada cópia exige 2 horas e 50 PO por círculo da magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Transcrição e conjuração ritual",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto do Tomo"
+      ],
+      "pactRequirement": "Pacto do Tomo",
+      "category": "Pacto do Tomo",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "chains-of-carceri",
+      "name": "Correntes de Cárceri",
+      "minWarlockLevel": 15,
+      "description": "Pode conjurar Imobilizar Monstro à vontade, sem gastar espaço de magia ou componentes materiais, mas apenas contra celestiais, ínferos e elementais. Depois de afetar uma criatura com esta invocação, não pode afetá-la novamente até concluir um descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 15 ou superior",
+        "Pacto da Corrente"
+      ],
+      "pactRequirement": "Pacto da Corrente",
+      "category": "Pacto da Corrente",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "devils-sight",
+      "name": "Visão do Diabo",
+      "minWarlockLevel": 2,
+      "description": "Enxerga normalmente na escuridão, inclusive mágica, a até 36 metros.",
+      "source": "Player's Handbook 2014",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "dreadful-word",
+      "name": "Palavra Terrível",
+      "minWarlockLevel": 7,
+      "description": "Pode conjurar Confusão uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "eldritch-sight",
+      "name": "Visão Mística",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Detectar Magia à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "eldritch-spear",
+      "name": "Lança Mística",
+      "minWarlockLevel": 2,
+      "description": "Quando conjura Rajada Mística, o alcance da magia passa a ser 90 metros.",
+      "source": "Player's Handbook 2014",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Conhecer: Rajada Mística"
+      ],
+      "pactRequirement": null,
+      "category": "Rajada Mística",
+      "requiresSpell": [
+        "Rajada Mística"
+      ],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": "Rajada Mística: 90 m"
+    },
+    {
+      "id": "eyes-of-the-rune-keeper",
+      "name": "Olhos do Guardião das Runas",
+      "minWarlockLevel": 2,
+      "description": "Consegue ler qualquer escrita.",
+      "source": "Player's Handbook 2014",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "fiendish-vigor",
+      "name": "Vigor Infernal",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Falsa Vida sobre si mesmo à vontade como uma magia de 1º círculo, sem gastar espaço de magia ou componentes materiais.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Defesa e resistência",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "gaze-of-two-minds",
+      "name": "Olhar de Duas Mentes",
+      "minWarlockLevel": 2,
+      "description": "Com uma ação, toca um humanoide voluntário e percebe pelos sentidos dele até o fim do seu próximo turno. Enquanto estiver no mesmo plano, pode usar sua ação em turnos seguintes para manter a conexão. Enquanto usa os sentidos do alvo, recebe também os sentidos especiais dele e fica cego e surdo em relação aos próprios sentidos.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · vínculo sensorial",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "lifedrinker",
+      "name": "Bebedor de Vida",
+      "minWarlockLevel": 12,
+      "description": "Sempre que acerta uma criatura com a arma do pacto, causa dano necrótico adicional igual ao seu modificador de Carisma, com mínimo de 1 ponto de dano.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ao acertar com arma do pacto",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 12 ou superior",
+        "Pacto da Lâmina"
+      ],
+      "pactRequirement": "Pacto da Lâmina",
+      "category": "Pacto da Lâmina",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "mask-of-many-faces",
+      "name": "Máscara das Muitas Faces",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Disfarçar-se à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "master-of-myriad-forms",
+      "name": "Mestre das Mil Formas",
+      "minWarlockLevel": 15,
+      "description": "Pode conjurar Alterar-se à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 15 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "minions-of-chaos",
+      "name": "Lacaios do Caos",
+      "minWarlockLevel": 9,
+      "description": "Pode conjurar Conjurar Elementais uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 9 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "mire-the-mind",
+      "name": "Atolar a Mente",
+      "minWarlockLevel": 5,
+      "description": "Pode conjurar Lentidão uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "misty-visions",
+      "name": "Visões Nebulosas",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Imagem Silenciosa à vontade, sem gastar espaço de magia ou componentes materiais.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "one-with-shadows",
+      "name": "Um com as Sombras",
+      "minWarlockLevel": 5,
+      "description": "Quando estiver em penumbra ou escuridão, pode ficar invisível até se mover ou realizar uma ação ou reação.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · enquanto imóvel em sombra",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Furtividade e disfarce",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "otherworldly-leap",
+      "name": "Salto Sobrenatural",
+      "minWarlockLevel": 9,
+      "description": "Pode conjurar Salto sobre si mesmo à vontade, sem gastar espaço de magia ou componentes materiais.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 9 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "repelling-blast",
+      "name": "Explosão Repulsiva",
+      "minWarlockLevel": 2,
+      "description": "Quando acerta uma criatura com Rajada Mística, pode empurrá-la até 3 metros diretamente para longe de você.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ao acertar com Rajada Mística",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Conhecer: Rajada Mística"
+      ],
+      "pactRequirement": null,
+      "category": "Rajada Mística",
+      "requiresSpell": [
+        "Rajada Mística"
+      ],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": "Empurra até 3 m"
+    },
+    {
+      "id": "sculptor-of-flesh",
+      "name": "Escultor da Carne",
+      "minWarlockLevel": 7,
+      "description": "Pode conjurar Metamorfose uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "sign-of-ill-omen",
+      "name": "Sinal de Mau Presságio",
+      "minWarlockLevel": 5,
+      "description": "Pode conjurar Rogar Maldição uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "thief-of-five-fates",
+      "name": "Ladrão dos Cinco Destinos",
+      "minWarlockLevel": 2,
+      "description": "Pode conjurar Perdição uma vez usando um espaço de magia de Bruxo. Recupera a possibilidade de usar esta invocação após descanso longo.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · gasta espaço de magia de Bruxo · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "thirsting-blade",
+      "name": "Lâmina Sedenta",
+      "minWarlockLevel": 5,
+      "description": "Ao realizar a ação Atacar com a arma do pacto, pode atacar duas vezes em vez de uma.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação Atacar",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior",
+        "Pacto da Lâmina"
+      ],
+      "pactRequirement": "Pacto da Lâmina",
+      "category": "Pacto da Lâmina",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "visions-of-distant-realms",
+      "name": "Visões de Reinos Distantes",
+      "minWarlockLevel": 15,
+      "description": "Pode conjurar Olho Arcano à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Ação · conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 15 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "voice-of-the-chain-master",
+      "name": "Voz do Mestre da Corrente",
+      "minWarlockLevel": 2,
+      "description": "Enquanto seu familiar estiver no mesmo plano de existência, você pode comunicar-se telepaticamente com ele e perceber através dos sentidos dele. Enquanto estiver percebendo por esses sentidos, também pode falar através do familiar com sua própria voz, mesmo que ele normalmente não consiga falar.",
+      "source": "Player's Handbook 2014",
+      "activation": "Vínculo com familiar",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto da Corrente"
+      ],
+      "pactRequirement": "Pacto da Corrente",
+      "category": "Pacto da Corrente",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "whispers-of-the-grave",
+      "name": "Sussurros do Túmulo",
+      "minWarlockLevel": 9,
+      "description": "Pode conjurar Falar com os Mortos à vontade, sem gastar espaço de magia.",
+      "source": "Player's Handbook 2014",
+      "activation": "Conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 9 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "witch-sight",
+      "name": "Visão da Bruxa",
+      "minWarlockLevel": 15,
+      "description": "Você pode enxergar a verdadeira forma de qualquer metamorfo ou criatura escondida por magia de ilusão ou transmutação, desde que esteja a até 9 metros de você e dentro da sua linha de visão.",
+      "source": "Player's Handbook 2014",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 15 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "aspect-of-the-moon",
+      "name": "Aspecto da Lua",
+      "minWarlockLevel": 2,
+      "description": "Você não precisa dormir e não pode ser forçado a dormir por nenhum meio. Para receber os benefícios de um descanso longo, pode passar as 8 horas fazendo atividade leve, como ler seu Livro das Sombras ou manter vigília.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Benefício contínuo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto do Tomo"
+      ],
+      "pactRequirement": "Pacto do Tomo",
+      "category": "Pacto do Tomo",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "cloak-of-flies",
+      "name": "Manto de Moscas",
+      "minWarlockLevel": 5,
+      "description": "Com uma ação bônus, cria uma aura de moscas num raio de 1,5 metro ao seu redor. A aura não atravessa cobertura total e dura até você ficar incapacitado ou encerrá-la com uma ação bônus. Você tem vantagem em testes de Carisma (Intimidação) e desvantagem nos demais testes de Carisma. Outra criatura que começar o turno na aura sofre dano de veneno igual ao seu modificador de Carisma (mínimo 0). Recupera o uso após descanso curto ou longo.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação bônus · dura até incapacitação ou encerramento · 1 uso por descanso curto ou longo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Combate",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "eldritch-smite",
+      "name": "Golpe Místico",
+      "minWarlockLevel": 5,
+      "description": "Golpe Místico: uma vez em cada um dos seus turnos, quando acertar uma criatura com sua arma do Pacto da Lâmina, você pode gastar um espaço de magia de Bruxo para causar dano de força adicional: 1d8 base + 1d8 por nível de círculo do espaço (2d8 com espaço de 1º círculo, 3d8 com 2º, 4d8 com 3º, 5d8 com 4º ou 6d8 com 5º). Contra um alvo Enorme ou menor, você também pode derrubá-lo. Em acerto crítico, dobre todos os dados deste dano adicional. O espaço é gasto mesmo se o alvo for imune ou resistir ao dano.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ao acertar com arma do pacto; gasta espaço de Bruxo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior",
+        "Pacto da Lâmina"
+      ],
+      "pactRequirement": "Pacto da Lâmina",
+      "category": "Pacto da Lâmina",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": "2d8 a 6d8 de força conforme o círculo do espaço gasto",
+      "range": null
+    },
+    {
+      "id": "ghostly-gaze",
+      "name": "Olhar Fantasmagórico",
+      "minWarlockLevel": 7,
+      "description": "Com uma ação, pode enxergar através de objetos sólidos num raio de até 9 metros por até 1 minuto ou até perder a concentração. Os objetos parecem transparentes para você; se ainda não tiver visão no escuro, também a recebe nesse alcance durante o efeito. Recupera o uso após descanso curto ou longo.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação · concentração até 1 minuto · 1 uso por descanso curto ou longo",
+      "uses": "1 uso(s)",
+      "recovery": "short-or-long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Visão e percepção",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "gift-of-the-depths",
+      "name": "Dádiva das Profundezas",
+      "minWarlockLevel": 5,
+      "description": "Você consegue respirar debaixo d'água e recebe deslocamento de natação igual ao seu deslocamento de caminhada. Também pode conjurar Respirar na Água uma vez sem gastar espaço de magia; recupera esse uso após um descanso longo.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Benefício contínuo; magia gratuita 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "gift-of-the-ever-living-ones",
+      "name": "Dádiva dos Eternos",
+      "minWarlockLevel": 2,
+      "description": "Quando você recupera PV enquanto seu familiar está a até 30 metros, os dados de cura usados têm seus resultados tratados como máximos.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Enquanto familiar está próximo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto da Corrente"
+      ],
+      "pactRequirement": "Pacto da Corrente",
+      "category": "Pacto da Corrente",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "grasp-of-hadar",
+      "name": "Agarrão de Hadar",
+      "minWarlockLevel": 2,
+      "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com Rajada Mística, pode movê-la até 3 metros em linha reta na sua direção.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ao acertar com Rajada Mística",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Conhecer: Rajada Mística"
+      ],
+      "pactRequirement": null,
+      "category": "Rajada Mística",
+      "requiresSpell": [
+        "Rajada Mística"
+      ],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "improved-pact-weapon",
+      "name": "Arma de Pacto Aprimorada",
+      "minWarlockLevel": 2,
+      "description": "Sua arma do pacto recebe +1 nas jogadas de ataque e dano, a menos que já seja uma arma mágica com bônus nessas jogadas. Ela também pode servir como foco de conjuração. Ao criar sua arma do pacto, você pode escolher também um arco curto, arco longo, besta leve ou besta pesada.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Enquanto usar arma do pacto",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto da Lâmina"
+      ],
+      "pactRequirement": "Pacto da Lâmina",
+      "category": "Pacto da Lâmina",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "lance-of-lethargy",
+      "name": "Lança da Letargia",
+      "minWarlockLevel": 2,
+      "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com Rajada Mística, pode reduzir o deslocamento dela em 3 metros até o fim do próximo turno dela.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ao acertar com Rajada Mística",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Conhecer: Rajada Mística"
+      ],
+      "pactRequirement": null,
+      "category": "Rajada Mística",
+      "requiresSpell": [
+        "Rajada Mística"
+      ],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "maddening-hex",
+      "name": "Maldição Enlouquecedora",
+      "minWarlockLevel": 5,
+      "description": "Com uma ação bônus, escolha uma criatura que você possa ver a até 9 metros e que esteja sob sua magia Hex ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita. O alvo e cada criatura à sua escolha que você possa ver a até 1,5 metro dele sofrem dano psíquico igual ao seu modificador de Carisma (mínimo 1).",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior",
+        "Conhecer uma destas magias: Maldição",
+        "Possuir característica: hexblade-level-1"
+      ],
+      "pactRequirement": null,
+      "category": "Maldições (Bruxaria)",
+      "requiresSpell": [],
+      "requiredFeatures": [
+        "hexblade-level-1"
+      ],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "relentless-hex",
+      "name": "Maldição Implacável",
+      "minWarlockLevel": 7,
+      "description": "Com uma ação bônus, teleporta-se magicamente até 9 metros para um espaço desocupado que possa ver a até 1,5 metro de uma criatura sob sua magia Hex ou sob uma característica sua de Bruxo que a amaldiçoe, como a Maldição da Lâmina Maldita.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação bônus · exige Hex ou Maldição da Lâmina Maldita",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior",
+        "Conhecer uma destas magias: Maldição",
+        "Possuir característica: hexblade-level-1"
+      ],
+      "pactRequirement": null,
+      "category": "Maldições (Bruxaria)",
+      "requiresSpell": [],
+      "requiredFeatures": [
+        "hexblade-level-1"
+      ],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "tomb-of-levistus",
+      "name": "Túmulo de Levistus",
+      "minWarlockLevel": 5,
+      "description": "Quando sofre dano, pode usar sua reação para ficar envolto em gelo até o fim do próximo turno. Recebe 10 pontos de vida temporários por nível de Bruxo, e esses pontos absorvem o máximo possível do dano que acionou a reação. Enquanto estiver no gelo, fica vulnerável a dano de fogo, seu deslocamento é 0 e você fica incapacitado. Todos esses efeitos terminam quando o gelo derrete; quaisquer pontos de vida temporários restantes também desaparecem. Recupera o uso após descanso curto ou longo.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Reação · 1 uso por descanso curto ou longo",
+      "uses": "1 uso(s)",
+      "recovery": "short-or-long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Defesa e resistência",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "tricksters-escape",
+      "name": "Fuga do Trapaceiro",
+      "minWarlockLevel": 7,
+      "description": "Você pode conjurar Liberdade de Movimento sobre si mesmo uma vez sem gastar espaço de magia ou componentes materiais. Recupera o uso após terminar um descanso longo.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação · conjuração gratuita · 1 vez por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "bond-of-the-talisman",
+      "name": "Elo do Talismã",
+      "minWarlockLevel": 12,
+      "description": "Enquanto outra criatura estiver usando seu talismã, você pode usar uma ação para se teleportar ao espaço desocupado mais próximo dela, desde que estejam no mesmo plano. O portador também pode fazer isso para se teleportar até você. A invocação tem usos iguais ao seu bônus de proficiência e recupera todos após um descanso longo.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Ação · teleporte entre portadores",
+      "uses": "Usos iguais ao bônus de proficiência",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 12 ou superior",
+        "Pacto do Talismã"
+      ],
+      "pactRequirement": "Pacto do Talismã",
+      "category": "Pacto do Talismã",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "eldritch-mind",
+      "name": "Mente Mística",
+      "minWarlockLevel": 2,
+      "description": "Recebe vantagem nos testes de Constituição para manter concentração em uma magia.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Enquanto concentrado",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Defesa e resistência",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "far-scribe",
+      "name": "Escriba Distante",
+      "minWarlockLevel": 5,
+      "description": "Seu Livro das Sombras pode registrar nomes de até um número de criaturas igual ao seu bônus de proficiência. Você pode conjurar Enviar Mensagem (Sending) sem gastar espaço ou componentes para uma criatura cujo nome esteja no livro, desde que esteja no mesmo plano; ela pode responder, e a resposta aparece na página. A mensagem escrita desaparece após 1 minuto. Com uma ação, pode apagar um nome do livro.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Registro e comunicação pelo Livro das Sombras",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior",
+        "Pacto do Tomo"
+      ],
+      "pactRequirement": "Pacto do Tomo",
+      "category": "Pacto do Tomo",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "gift-of-the-protectors",
+      "name": "Dádiva dos Protetores",
+      "minWarlockLevel": 9,
+      "description": "Seu Livro das Sombras pode registrar nomes de até um número de criaturas igual ao seu bônus de proficiência; uma criatura voluntária pode inscrever o próprio nome usando uma ação. Quando uma criatura registrada cairia a 0 PV sem ser morta instantaneamente, ela cai para 1 PV em vez disso. Depois que esse efeito é acionado, ninguém mais pode receber esse benefício até você concluir um descanso longo. Com uma ação, pode apagar um nome do livro.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Uma proteção por descanso longo",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 9 ou superior",
+        "Pacto do Tomo"
+      ],
+      "pactRequirement": "Pacto do Tomo",
+      "category": "Pacto do Tomo",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "investment-of-the-chain-master",
+      "name": "Investimento do Mestre da Corrente",
+      "minWarlockLevel": 2,
+      "description": "Seu familiar recebe deslocamento de voo ou natação de 12 metros (à sua escolha). Você pode usar uma ação bônus para ordenar que ele realize a ação Atacar. Os ataques dele contam como mágicos para superar resistências e imunidades a ataques não mágicos. Se ele exigir um teste de resistência de uma criatura, usa a sua CD para evitar suas magias. Quando o familiar sofre dano, você pode usar sua reação para conceder resistência a esse dano.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Enquanto familiar está ativo",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto da Corrente"
+      ],
+      "pactRequirement": "Pacto da Corrente",
+      "category": "Pacto da Corrente",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "protection-of-the-talisman",
+      "name": "Proteção do Talismã",
+      "minWarlockLevel": 7,
+      "description": "Quando o portador do seu talismã falha em um teste de habilidade, pode adicionar 1d4 ao resultado, potencialmente transformando a falha em sucesso. A invocação tem usos iguais ao seu bônus de proficiência e recupera todos após descanso longo.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Reação quando o portador falha em teste de resistência",
+      "uses": "Usos iguais ao bônus de proficiência",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 7 ou superior",
+        "Pacto do Talismã"
+      ],
+      "pactRequirement": "Pacto do Talismã",
+      "category": "Pacto do Talismã",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "rebuke-of-the-talisman",
+      "name": "Repreensão do Talismã",
+      "minWarlockLevel": 2,
+      "description": "Quando o portador do talismã é atingido por um atacante que você possa ver a até 9 metros de você, pode usar sua reação para causar dano psíquico ao atacante igual ao seu bônus de proficiência e empurrá-lo até 3 metros para longe do portador.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Reação quando o portador é atingido",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 2 ou superior",
+        "Pacto do Talismã"
+      ],
+      "pactRequirement": "Pacto do Talismã",
+      "category": "Pacto do Talismã",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": "Dano psíquico igual ao bônus de proficiência",
+      "range": null
+    },
+    {
+      "id": "undying-servitude",
+      "name": "Servidão Imortal",
+      "minWarlockLevel": 5,
+      "description": "Pode conjurar Animar Mortos uma vez sem gastar espaço de magia; recupera o uso após descanso longo.",
+      "source": "Tasha's Cauldron of Everything",
+      "activation": "Ação · 1 uso",
+      "uses": "1 uso(s)",
+      "recovery": "long-rest",
+      "prerequisites": [
+        "Mago/Bruxo nível 5 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    },
+    {
+      "id": "shroud-of-shadow",
+      "name": "Manto das Sombras",
+      "minWarlockLevel": 15,
+      "description": "Pode conjurar Invisibilidade à vontade, sem gastar espaços de magia.",
+      "source": "Xanathar's Guide to Everything",
+      "activation": "Ação · conjuração à vontade",
+      "uses": null,
+      "recovery": null,
+      "prerequisites": [
+        "Mago/Bruxo nível 15 ou superior"
+      ],
+      "pactRequirement": null,
+      "category": "Utilidade e exploração",
+      "requiresSpell": [],
+      "requiredFeatures": [],
+      "damage": null,
+      "range": null
+    }
+  ],
+  "pactMagic": {
+    "summary": "Todos os espaços de Magia de Pacto são do mesmo círculo. Você recupera todos após descanso curto ou longo.",
+    "slotsProgression": [
+      {
+        "level": 1,
+        "slotCount": 1,
+        "slotCircle": 1
+      },
+      {
+        "level": 2,
+        "slotCount": 2,
+        "slotCircle": 1
+      },
+      {
+        "level": 3,
+        "slotCount": 2,
+        "slotCircle": 2
+      },
+      {
+        "level": 4,
+        "slotCount": 2,
+        "slotCircle": 2
+      },
+      {
+        "level": 5,
+        "slotCount": 2,
+        "slotCircle": 3
+      },
+      {
+        "level": 6,
+        "slotCount": 2,
+        "slotCircle": 3
+      },
+      {
+        "level": 7,
+        "slotCount": 2,
+        "slotCircle": 4
+      },
+      {
+        "level": 8,
+        "slotCount": 2,
+        "slotCircle": 4
+      },
+      {
+        "level": 9,
+        "slotCount": 2,
+        "slotCircle": 5
+      },
+      {
+        "level": 10,
+        "slotCount": 2,
+        "slotCircle": 5
+      },
+      {
+        "level": 11,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 12,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 13,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 14,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 15,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 16,
+        "slotCount": 3,
+        "slotCircle": 5
+      },
+      {
+        "level": 17,
+        "slotCount": 4,
+        "slotCircle": 5
+      },
+      {
+        "level": 18,
+        "slotCount": 4,
+        "slotCircle": 5
+      },
+      {
+        "level": 19,
+        "slotCount": 4,
+        "slotCircle": 5
+      },
+      {
+        "level": 20,
+        "slotCount": 4,
+        "slotCircle": 5
+      }
+    ],
+    "mysticArcanum": [
+      {
+        "level": 11,
+        "circle": 6,
+        "uses": 1,
+        "recovery": "Descanso longo"
+      },
+      {
+        "level": 13,
+        "circle": 7,
+        "uses": 1,
+        "recovery": "Descanso longo"
+      },
+      {
+        "level": 15,
+        "circle": 8,
+        "uses": 1,
+        "recovery": "Descanso longo"
+      },
+      {
+        "level": 17,
+        "circle": 9,
+        "uses": 1,
+        "recovery": "Descanso longo"
+      }
+    ]
+  },
+  "audit": {
+    "status": "cadastro de classe e opções da ficha",
+    "ruleset": "D&D 5e 2014",
+    "patronCount": 9,
+    "invocationCount": 54,
+    "pactBoonCount": 4,
+    "progressionLevels": 20,
+    "notes": [
+      "Inclui os nove Patronos Sobrenaturais encontrados no catálogo da ficha atual.",
+      "Inclui as 54 Invocações Místicas presentes no catálogo atual da ficha, preservando seus pré-requisitos.",
+      "Pacto do Talismã é uma opção opcional de Tasha e está identificado como dependente da autorização do Mestre.",
+      "Não mistura as alterações do Bruxo de 2024: patrono no nível 1, Dádiva do Pacto no nível 3 e Magia de Pacto com recuperação em descanso curto ou longo são regras de 2014.",
+      "Magias expandidas do patrono entram na lista de opções do Bruxo; não se tornam automaticamente magias conhecidas."
+    ]
+  }
+}
