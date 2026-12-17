@@ -71,11 +71,11 @@
         "1": 2
       },
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
-      "wildShapeUses": "2",
-      "wildShapeCR": "1/4",
-      "wildShapeLimits": "Sem natação ou voo",
-      "wildShapeDuration": "1 hora(s)",
-      "moonWildShapeCR": "1",
+      "wildShapeUses": "Não disponível",
+      "wildShapeCR": "—",
+      "wildShapeLimits": "Forma Selvagem ainda não desbloqueada",
+      "wildShapeDuration": "—",
+      "moonWildShapeCR": "—",
       "features": [
         "Druídico e Conjuração"
       ]
@@ -90,7 +90,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/4",
-      "wildShapeLimits": "Sem natação ou voo",
+      "wildShapeLimits": "Sem deslocamento de natação ou voo",
       "wildShapeDuration": "1 hora(s)",
       "moonWildShapeCR": "1",
       "features": [
@@ -108,7 +108,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/4",
-      "wildShapeLimits": "Sem natação ou voo",
+      "wildShapeLimits": "Sem deslocamento de natação ou voo",
       "wildShapeDuration": "1 hora(s)",
       "moonWildShapeCR": "1",
       "features": [
@@ -126,7 +126,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/2",
-      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeLimits": "Pode ter natação; não pode voar",
       "wildShapeDuration": "2 hora(s)",
       "moonWildShapeCR": "1",
       "features": [
@@ -146,7 +146,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/2",
-      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeLimits": "Pode ter natação; não pode voar",
       "wildShapeDuration": "2 hora(s)",
       "moonWildShapeCR": "1",
       "features": [
@@ -165,7 +165,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/2",
-      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeLimits": "Pode ter natação; não pode voar",
       "wildShapeDuration": "3 hora(s)",
       "moonWildShapeCR": "2",
       "features": [
@@ -185,7 +185,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1/2",
-      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeLimits": "Pode ter natação; não pode voar",
       "wildShapeDuration": "3 hora(s)",
       "moonWildShapeCR": "2",
       "features": [
@@ -205,7 +205,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "4 hora(s)",
       "moonWildShapeCR": "2",
       "features": [
@@ -227,7 +227,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "4 hora(s)",
       "moonWildShapeCR": "3",
       "features": [
@@ -248,7 +248,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "5 hora(s)",
       "moonWildShapeCR": "3",
       "features": [
@@ -270,7 +270,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "5 hora(s)",
       "moonWildShapeCR": "3",
       "features": [
@@ -292,7 +292,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "6 hora(s)",
       "moonWildShapeCR": "4",
       "features": [
@@ -315,7 +315,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "6 hora(s)",
       "moonWildShapeCR": "4",
       "features": [
@@ -338,7 +338,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "7 hora(s)",
       "moonWildShapeCR": "4",
       "features": [
@@ -362,7 +362,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "7 hora(s)",
       "moonWildShapeCR": "5",
       "features": [
@@ -386,7 +386,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "8 hora(s)",
       "moonWildShapeCR": "5",
       "features": [
@@ -411,7 +411,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "8 hora(s)",
       "moonWildShapeCR": "5",
       "features": [
@@ -436,7 +436,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "9 hora(s)",
       "moonWildShapeCR": "6",
       "features": [
@@ -461,7 +461,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "2",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "9 hora(s)",
       "moonWildShapeCR": "6",
       "features": [
@@ -486,7 +486,7 @@
       "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
       "wildShapeUses": "Ilimitado",
       "wildShapeCR": "1",
-      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeLimits": "Pode ter natação e voo",
       "wildShapeDuration": "10 hora(s)",
       "moonWildShapeCR": "6",
       "features": [
@@ -499,7 +499,7 @@
       "id": "druid-level-1",
       "level": 1,
       "name": "Druídico e Conjuração",
-      "description": "Druídico: você conhece a língua secreta dos druidas e pode usá-la para deixar mensagens ocultas. Quem conhece Druídico identifica automaticamente essas mensagens; outras criaturas podem percebê-las com um teste de Inteligência (Investigação) CD 15, mas não conseguem decifrá-las sem magia. Conjuração: usa Sabedoria como atributo de conjuração e prepara, após um descanso longo, uma quantidade de magias de Druida igual ao seu nível de Druida + modificador de Sabedoria (mínimo de uma magia). Só pode preparar magias de círculos para os quais tenha espaços. Pode conjurar como ritual uma magia com a etiqueta Ritual se ela estiver preparada.",
+      "description": "Druídico: você conhece a língua secreta dos druidas e pode usá-la para deixar mensagens ocultas. Quem conhece Druídico identifica automaticamente essas mensagens; outras criaturas podem perceber a presença de uma mensagem com um teste de Sabedoria (Percepção) CD 15, mas não conseguem decifrá-la sem magia. Conjuração: usa Sabedoria como atributo de conjuração e prepara, após um descanso longo, uma quantidade de magias de Druida igual ao seu nível de Druida + modificador de Sabedoria (mínimo de uma magia). Só pode preparar magias de círculos para os quais tenha espaços. Pode conjurar como ritual uma magia com a etiqueta Ritual se ela estiver preparada.",
       "source": "Player's Handbook (2014)",
       "notes": "CD de magia = 8 + bônus de proficiência + modificador de Sabedoria. Ataque mágico = bônus de proficiência + modificador de Sabedoria. Truques não gastam espaços. Os espaços são recuperados após descanso longo. Pode usar foco druídico: ramo de visco, totem, bastão de madeira ou foco semelhante aprovado pelo Mestre."
     },
@@ -675,7 +675,7 @@
           "id": "land-level-10",
           "level": 10,
           "name": "Proteção da Natureza",
-          "description": "Você não pode ser enfeitiçado nem amedrontado por elementais ou fadas. Também é imune a dano de veneno? Não: a característica concede imunidade à condição envenenado e a doenças.",
+          "description": "Você não pode ser enfeitiçado nem amedrontado por elementais ou fadas. Também é imune à condição envenenado e a doenças.",
           "source": "Player's Handbook 2014",
           "resistance": "Imune à condição envenenado e a doenças; não pode ser enfeitiçado ou amedrontado por elementais ou fadas"
         },
@@ -772,7 +772,7 @@
           "id": "moon-level-10",
           "level": 10,
           "name": "Forma Selvagem Elemental",
-          "description": "Pode gastar dois usos de Forma Selvagem ao mesmo tempo para se transformar em um elemental do ar, da terra, do fogo ou da água, respeitando as regras da Forma Selvagem.",
+          "description": "Pode gastar dois usos de Forma Selvagem ao mesmo tempo para se transformar em um elemental do ar, da terra, do fogo ou da água. Esta característica permite assumir essas formas elementais mesmo que seu ND exceda o limite normal de Forma Selvagem; a transformação ainda segue a duração e as demais regras aplicáveis.",
           "source": "Player's Handbook 2014",
           "activation": "Ação bônus, devido à Forma Selvagem de Combate",
           "uses": "2 usos de Forma Selvagem"
@@ -800,13 +800,13 @@
           "id": "dreams-supp-01",
           "level": 2,
           "name": "Bálsamo da Corte do Verão",
-          "description": "Possui uma reserva de energia feérica representada por d6 em quantidade igual ao seu nível de Druida. Como ação bônus, escolha uma criatura que possa ver a até 36 m e gaste até metade do seu nível de Druida (arredondada para cima) desses dados. A criatura recupera PV iguais à soma dos dados e recebe 1 PV temporário por dado gasto. Todos os dados gastos retornam ao terminar um descanso longo.",
+          "description": "Possui uma reserva de energia feérica representada por d6 em quantidade igual ao seu nível de Druida. Como ação bônus, escolha uma criatura que possa ver a até 36 m e gaste até metade do seu nível de Druida, arredondada para baixo, desses dados. A criatura recupera PV iguais à soma dos dados e recebe 1 PV temporário por dado gasto. Todos os dados gastos retornam ao terminar um descanso longo.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação bônus",
           "range": "36 m",
           "healing": "Soma dos d6 gastos",
           "temporaryHP": "1 por dado gasto",
-          "uses": "Reserva de d6 igual ao nível de Druida; máximo de dados por uso = metade do nível, arredondada para cima",
+          "uses": "Reserva de d6 igual ao nível de Druida; máximo de dados por uso = metade do nível, arredondada para baixo",
           "recovery": "Descanso longo"
         },
         {
@@ -895,7 +895,7 @@
           "id": "shepherd-supp-05",
           "level": 14,
           "name": "Invocações Fiéis",
-          "description": "Quando for reduzido a 0 PV ou ficar incapacitado contra sua vontade, pode invocar espíritos protetores. Você recebe os benefícios de Conjurar Animais como se a magia tivesse sido conjurada com um espaço de 9º círculo, mas as criaturas invocadas aparecem em até 6 m de você e protegem você. A magia não exige concentração e dura 1 hora. Depois de usar a característica, precisa terminar um descanso longo para usá-la novamente.",
+          "description": "Quando for reduzido a 0 PV ou ficar incapacitado contra sua vontade, pode invocar espíritos protetores. Você recebe os benefícios de Conjurar Animais como se a magia tivesse sido conjurada com um espaço de 9º círculo: surgem quatro bestas de ND 2 ou inferior, em espaços desocupados a até 6 m de você, para protegê-lo. A magia não exige concentração e dura 1 hora. Depois de usar a característica, precisa terminar um descanso longo para usá-la novamente.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Automática ao chegar a 0 PV ou ficar incapacitado contra sua vontade",
           "range": "Criaturas surgem a até 6 m de você",
@@ -1105,17 +1105,16 @@
           "id": "wildfire-supp-02",
           "level": 2,
           "name": "Invocar Espírito do Fogo Selvagem",
-          "description": "Como ação, gaste um uso de Forma Selvagem para invocar um espírito do fogo em espaço desocupado que possa ver a até 9 m. Ele permanece por 1 hora, até chegar a 0 PV, até você invocar outro espírito ou até você morrer. Tem CA 13 + bônus de proficiência, PV iguais a 5 + 5 × seu nível de Druida, deslocamento 9 m e voo 9 m com pairar; é imune a fogo. Ele age logo após seu turno e só usa Esquivar, a menos que você gaste ação bônus para comandá-lo a realizar outra ação. Semente de Chama: ataque mágico à distância a até 18 m, causando 1d6 + bônus de proficiência de dano de fogo. Teleporte Flamejante: o espírito e criaturas voluntárias escolhidas a até 1,5 m teleportam até 4,5 m para espaços desocupados que você veja; depois, criaturas a até 1,5 m do espaço que ele deixou fazem resistência de Destreza contra sua CD de magia ou sofrem 1d6 + bônus de proficiência de dano de fogo.",
+          "description": "Como ação, gaste um uso de Forma Selvagem para invocar um espírito do fogo em espaço desocupado que possa ver a até 9 m. Ele permanece por 1 hora, até chegar a 0 PV, até você invocar outro espírito ou até você morrer. Tem CA 13, PV iguais a 5 + 5 × seu nível de Druida, deslocamento 9 m e voo 9 m com pairar; é imune a fogo. Ele age logo após seu turno e só usa Esquivar, a menos que você gaste ação bônus para comandá-lo a realizar outra ação. Semente de Chama: ataque mágico à distância a até 18 m, causando 1d6 + bônus de proficiência de dano de fogo. Teleporte Flamejante: o espírito e criaturas voluntárias escolhidas a até 1,5 m teleportam até 4,5 m para espaços desocupados que você veja; depois, criaturas a até 1,5 m do espaço que ele deixou fazem resistência de Destreza contra sua CD de magia ou sofrem 1d6 + bônus de proficiência de dano de fogo.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação para invocar; ação bônus para comandar",
           "range": "Invocação 9 m; Semente de Chama 18 m; teleporte 4,5 m",
           "save": "Destreza contra sua CD de magia",
           "damage": "Semente de Chama: 1d6 + bônus de proficiência de fogo; Teleporte: 1d6 + bônus de proficiência de fogo",
-          "temporaryHP": "Espírito: 5 + 5 × nível de Druida PV",
           "uses": "1 uso de Forma Selvagem",
           "recovery": "Descanso curto ou longo",
           "duration": "1 hora",
-          "notes": "CA do espírito = 13 + bônus de proficiência. Deslocamento 9 m e voo 9 m (pairar). Imune a fogo. Quando não recebe comando, usa Esquivar."
+          "notes": "CA 13. PV = 5 + 5 × nível de Druida. Deslocamento 9 m e voo 9 m (pairar). Imune a fogo. Quando não recebe comando, usa Esquivar."
         },
         {
           "id": "wildfire-supp-03",
