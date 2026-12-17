@@ -63,7 +63,10 @@
       "mysticArcanum": null,
       "features": [
         "Patrono Sobrenatural e Magia de Pacto"
-      ]
+      ],
+      "slots": {
+        "1": 1
+      }
     },
     {
       "level": 2,
@@ -78,7 +81,10 @@
       "mysticArcanum": null,
       "features": [
         "2 Invocações Místicas"
-      ]
+      ],
+      "slots": {
+        "1": 2
+      }
     },
     {
       "level": 3,
@@ -93,7 +99,10 @@
       "mysticArcanum": null,
       "features": [
         "Dádiva do Pacto"
-      ]
+      ],
+      "slots": {
+        "2": 2
+      }
     },
     {
       "level": 4,
@@ -108,7 +117,10 @@
       "mysticArcanum": null,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "slots": {
+        "2": 2
+      }
     },
     {
       "level": 5,
@@ -123,7 +135,10 @@
       "mysticArcanum": null,
       "features": [
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "3": 2
+      }
     },
     {
       "level": 6,
@@ -138,7 +153,10 @@
       "mysticArcanum": null,
       "features": [
         "Característica do Patrono"
-      ]
+      ],
+      "slots": {
+        "3": 2
+      }
     },
     {
       "level": 7,
@@ -153,7 +171,10 @@
       "mysticArcanum": null,
       "features": [
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "4": 2
+      }
     },
     {
       "level": 8,
@@ -168,7 +189,10 @@
       "mysticArcanum": null,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "slots": {
+        "4": 2
+      }
     },
     {
       "level": 9,
@@ -183,7 +207,10 @@
       "mysticArcanum": null,
       "features": [
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "5": 2
+      }
     },
     {
       "level": 10,
@@ -198,7 +225,10 @@
       "mysticArcanum": null,
       "features": [
         "Característica do Patrono"
-      ]
+      ],
+      "slots": {
+        "5": 2
+      }
     },
     {
       "level": 11,
@@ -213,7 +243,10 @@
       "mysticArcanum": 6,
       "features": [
         "Arcano Místico de 6º círculo"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 12,
@@ -229,7 +262,10 @@
       "features": [
         "Aumento de Atributo ou Talento",
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 13,
@@ -244,7 +280,10 @@
       "mysticArcanum": 7,
       "features": [
         "Arcano Místico de 7º círculo"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 14,
@@ -259,7 +298,10 @@
       "mysticArcanum": null,
       "features": [
         "Característica do Patrono"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 15,
@@ -275,7 +317,10 @@
       "features": [
         "Arcano Místico de 8º círculo",
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 16,
@@ -290,7 +335,10 @@
       "mysticArcanum": null,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "slots": {
+        "5": 3
+      }
     },
     {
       "level": 17,
@@ -305,7 +353,10 @@
       "mysticArcanum": 9,
       "features": [
         "Arcano Místico de 9º círculo"
-      ]
+      ],
+      "slots": {
+        "5": 4
+      }
     },
     {
       "level": 18,
@@ -320,7 +371,10 @@
       "mysticArcanum": null,
       "features": [
         "Nova Invocação Mística"
-      ]
+      ],
+      "slots": {
+        "5": 4
+      }
     },
     {
       "level": 19,
@@ -335,7 +389,10 @@
       "mysticArcanum": null,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "slots": {
+        "5": 4
+      }
     },
     {
       "level": 20,
@@ -350,7 +407,10 @@
       "mysticArcanum": null,
       "features": [
         "Mestre Místico"
-      ]
+      ],
+      "slots": {
+        "5": 4
+      }
     }
   ],
   "coreFeatures": [
@@ -847,6 +907,10 @@
           "uses": "1 uso",
           "recovery": "Descanso longo"
         }
+      ],
+      "bonusCantrips": [
+        "Luz",
+        "Chama Sagrada"
       ]
     },
     {
@@ -869,7 +933,7 @@
           "circle": 2,
           "spells": [
             "Marca Estonteante",
-            "Visão no Escuro"
+            "Lampejo"
           ]
         },
         {
@@ -1004,7 +1068,39 @@
           "damage": "O efeito e os dados dependem da magia escolhida, até 6º círculo",
           "notes": "A magia escolhida precisa ter tempo de conjuração de 1 ação. O Mestre determina a adequação do desejo dentro dos limites da característica."
         }
-      ]
+      ],
+      "spellListsByChoice": {
+        "dao": [
+          "Santuário",
+          "Crescer Espinhos",
+          "Fundir-se à Pedra",
+          "Modelar Rocha",
+          "Pele de Pedra",
+          "Muralha de Pedra"
+        ],
+        "djinni": [
+          "Onda Trovejante",
+          "Rajada de Vento",
+          "Muralha de Vento",
+          "Invisibilidade Maior",
+          "Semblante",
+          "Conjurar Elemental"
+        ],
+        "efreeti": [
+          "Mãos Flamejantes",
+          "Raio Ardente",
+          "Bola de Fogo",
+          "Escudo de Fogo",
+          "Coluna de Chamas"
+        ],
+        "marid": [
+          "Névoa",
+          "Lampejo",
+          "Tempestade de Granizo",
+          "Controlar Água",
+          "Cone de Frio"
+        ]
+      }
     },
     {
       "id": "fathomless",
@@ -1072,7 +1168,7 @@
           "id": "fathomless-6",
           "level": 6,
           "name": "Alma Oceânica e Guardião da Espiral",
-          "description": "Você pode respirar debaixo d'água, recebe deslocamento de natação de 12 m e resistência a dano de frio. Além disso, quando você ou uma criatura que possa ver a até 3 m do seu Tentáculo das Profundezas sofre dano, pode usar sua reação para reduzir o dano em 1d8. O tentáculo desaparece depois de absorver o golpe?",
+          "description": "Você pode respirar debaixo d'água, recebe deslocamento de natação de 12 m e resistência a dano de frio. Além disso, quando você ou uma criatura que possa ver a até 3 m do seu Tentáculo das Profundezas sofre dano, pode usar sua reação para reduzir o dano em 1d8.",
           "activation": "Passiva; reação quando você ou aliado próximo do tentáculo sofre dano",
           "range": "3 m do tentáculo",
           "damage": "Reduz o dano recebido em 1d8",
@@ -1199,8 +1295,8 @@
           "recovery": "Descanso longo",
           "range": "Voo 12 m; atravessa criaturas e objetos como terreno difícil",
           "damage": "1d10 de força se terminar turno dentro de objeto",
-          "resistance": "Resistência a dano contundente, perfurante e cortante",
-          "notes": "Componentes materiais consumidos continuam sendo necessários. O corpo físico permanece inconsciente."
+          "resistance": "Resistência a dano contundente, perfurante e cortante de ataques não mágicos",
+          "notes": "A resistência a dano físico vale contra ataques não mágicos. Componentes materiais consumidos continuam sendo necessários. O corpo físico permanece inconsciente."
         }
       ]
     },
@@ -2217,7 +2313,7 @@
       "source": "Xanathar's Guide to Everything",
       "activation": "Ação · conjuração gratuita · 1 vez por descanso longo",
       "uses": "1 uso(s)",
-      "recovery": "long-rest",
+      "recovery": "Descanso longo",
       "prerequisites": [
         "Mago/Bruxo nível 7 ou superior"
       ],
@@ -2549,7 +2645,8 @@
       "Inclui as 54 Invocações Místicas presentes no catálogo atual da ficha, preservando seus pré-requisitos.",
       "Pacto do Talismã é uma opção opcional de Tasha e está identificado como dependente da autorização do Mestre.",
       "Não mistura as alterações do Bruxo de 2024: patrono no nível 1, Dádiva do Pacto no nível 3 e Magia de Pacto com recuperação em descanso curto ou longo são regras de 2014.",
-      "Magias expandidas do patrono entram na lista de opções do Bruxo; não se tornam automaticamente magias conhecidas."
+      "Magias expandidas do patrono entram na lista de opções do Bruxo; não se tornam automaticamente magias conhecidas.",
+      "A lista de magias expandidas do patrono é uma lista de opções de magia; ela não é uma lista de magias automaticamente conhecidas."
     ]
   }
 }
