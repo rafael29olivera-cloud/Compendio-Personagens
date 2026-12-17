@@ -706,7 +706,7 @@
           "uses": "4 dados de superioridade d8; aprende 3 manobras",
           "recovery": "Descanso curto ou longo",
           "save": "CD 8 + proficiência + Força ou Destreza",
-          "notes": "Aprende mais duas manobras nos níveis 7, 10 e 15. No nível 7, recebe também outra proficiência em ferramenta de artesão."
+          "notes": "Aprende mais duas manobras nos níveis 7, 10 e 15. A proficiência em ferramenta de artesão de Estudante da Guerra é concedida no nível 3; Conheça seu Inimigo, no nível 7, não concede outra ferramenta."
         },
         {
           "id": "battle-master-level-7",
@@ -794,7 +794,7 @@
         },
         {
           "id": "maneuver-9",
-          "name": "Ataque Ameaçador (Goading)",
+          "name": "Ataque Provocador (Goading Attack)",
           "description": "Ao acertar criatura com ataque com arma, soma o dado ao dano e exige salvaguarda de Sabedoria. Em falha, o alvo tem desvantagem nas jogadas de ataque contra criaturas que não sejam você até o fim do seu próximo turno.",
           "source": "Player's Handbook (2014)"
         },
@@ -895,7 +895,7 @@
           "id": "eldritch-knight-level-3",
           "level": 3,
           "name": "Conjuração e Vínculo com Arma",
-          "description": "Aprende dois truques da lista de mago e três magias de 1º círculo, duas das quais devem ser de Abjuração ou Evocação. A terceira pode ser de qualquer escola. Inteligência é seu atributo de conjuração. Ao subir de nível nesta classe, aprende uma magia adicional de mago, em geral de Abjuração ou Evocação; nos níveis 8, 14 e 20, pode escolher uma magia de qualquer escola. Pode substituir uma magia conhecida ao subir de nível, respeitando as regras do arquétipo. Vínculo com Arma: realiza um ritual de 1 hora com uma arma para vinculá-la; pode manter vínculo com até duas armas. Não pode ser desarmado delas, a menos que esteja incapacitado, e pode invocar uma delas para sua mão vazia como ação bônus, desde que esteja no mesmo plano de existência.",
+          "description": "Aprende dois truques da lista de mago e três magias de 1º círculo: duas devem ser de Abjuração ou Evocação; a terceira pode ser de qualquer escola. A tabela de Conjuração do Cavaleiro Arcano informa em quais níveis de Guerreiro você aprende novas magias e quantas conhece. Em regra, as novas magias devem ser de Abjuração ou Evocação e de um círculo para o qual tenha espaços; as magias aprendidas nos níveis de Guerreiro 8, 14 e 20 podem ser de qualquer escola. Sempre que ganha um nível de Guerreiro, pode substituir uma magia conhecida por outra válida da lista de mago, respeitando o círculo e as restrições de escola. Inteligência é seu atributo de conjuração. Vínculo com Arma: realiza um ritual de 1 hora com uma arma para vinculá-la; pode manter vínculo com até duas armas. Não pode ser desarmado delas, a menos que esteja incapacitado, e pode invocar uma delas para sua mão vazia como ação bônus, desde que esteja no mesmo plano de existência.",
           "source": "Player's Handbook (2014)",
           "activation": "Truques e magias conforme suas conjurações; vínculo ritual de 1 hora",
           "uses": "Espaços conforme a tabela do Cavaleiro Arcano",
@@ -945,7 +945,7 @@
         "ability": "Inteligência",
         "abilityLabel": "Inteligência",
         "recovery": "long",
-        "description": "Você aprende magia de mago com foco em Abjuração e Evocação. No 3º nível, conhece dois truques e três magias de 1º círculo. Duas das três magias iniciais devem pertencer às escolas de Abjuração ou Evocação; a terceira pode ser de qualquer escola. A cada novo nível de Guerreiro, aprende mais uma magia, respeitando as restrições de escola; nos níveis 8, 14 e 20 pode escolher magia de qualquer escola. Pode substituir uma magia conhecida por outra válida ao subir de nível.",
+        "description": "Você aprende magia de mago, com foco nas escolas de Abjuração e Evocação. No 3º nível, conhece dois truques e três magias de 1º círculo (duas de Abjuração ou Evocação e uma de qualquer escola). A tabela mostra quando o total de magias conhecidas aumenta; não se aprende uma nova magia em todo nível. As magias novas normalmente devem ser de Abjuração ou Evocação, mas as magias aprendidas nos níveis de Guerreiro 8, 14 e 20 podem ser de qualquer escola. Ao subir de nível nesta classe, pode substituir uma magia conhecida por outra válida da lista de mago, respeitando as mesmas restrições.",
         "rules": "CD para resistir às suas magias = 8 + bônus de proficiência + modificador de Inteligência. Ataque mágico = bônus de proficiência + modificador de Inteligência. Recupera todos os espaços ao terminar descanso longo. Usa a tabela de espaços abaixo; é um conjurador de um terço.",
         "cantripsByLevel": {
           "1": 0,
@@ -1424,7 +1424,7 @@
           "id": "psi-warrior-supp-01",
           "level": 3,
           "name": "Poder Psiônico",
-          "description": "Recebe dados de Energia Psiônica d6 em quantidade igual a duas vezes seu bônus de proficiência. Recupera todos ao terminar descanso longo; também pode recuperar um dado gasto como ação bônus uma vez por descanso curto ou longo. Campo Protetor: como reação, quando você ou outra criatura que possa ver a até 9 m sofre dano, gasta um dado e reduz o dano pelo resultado + modificador de Inteligência (redução mínima de 1). Golpe Psiônico: uma vez por turno, imediatamente após acertar uma criatura a até 9 m com ataque usando arma, pode gastar dado para causar dano de força adicional igual ao resultado + Inteligência. Movimento Telecinético: como ação, move um objeto solto Grande ou menor ou uma criatura voluntária (que não seja você) a até 9 m para um espaço desocupado visível a até 9 m. Pode mover um objeto Miúdo de/para sua mão. Usa sem gastar dado uma vez por descanso curto ou longo; para usar novamente antes do próximo descanso, gasta um dado psiônico.",
+          "description": "Você recebe dados de Energia Psiônica em quantidade igual a duas vezes seu bônus de proficiência. O dado é d6 no nível 3, d8 no 5, d10 no 11 e d12 no 17. Recupera todos os dados ao terminar um descanso longo; também pode recuperar um dado gasto como ação bônus uma vez por descanso curto ou longo. Campo Protetor: como reação, quando você ou outra criatura que possa ver a até 9 m sofre dano, gasta um dado e reduz o dano pelo resultado + modificador de Inteligência (redução mínima de 1). Golpe Psiônico: uma vez por turno, imediatamente após acertar uma criatura a até 9 m com ataque usando arma, pode gastar dado para causar dano de força adicional igual ao resultado + Inteligência. Movimento Telecinético: como ação, move um objeto Grande ou menor que não esteja sendo usado ou carregado, ou uma criatura voluntária (que não seja você), até 9 m para um espaço desocupado que possa ver a até 9 m do alvo. Se estiver segurando um objeto Miúdo, pode movê-lo de sua mão para um espaço desocupado visível ou trazê-lo de volta à mão. Pode usar sem gastar dado uma vez por descanso curto ou longo; para usar novamente antes do próximo descanso, gasta um dado psiônico.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Campo Protetor: reação; Golpe Psiônico: após acertar; Movimento Telecinético: ação",
           "range": "9 m",
@@ -1466,7 +1466,7 @@
           "range": "9 m",
           "uses": "1 uso gratuito por descanso longo; usos adicionais gastam dados psiônicos",
           "duration": "1 minuto",
-          "bonus": "Meia cobertura para até bônus de proficiência criaturas"
+          "bonus": "Meia cobertura para até um número de criaturas igual ao modificador de Inteligência (mínimo 1), incluindo você"
         },
         {
           "id": "psi-warrior-supp-05",
@@ -1534,10 +1534,9 @@
           "id": "rune-knight-supp-05",
           "level": 10,
           "name": "Grande Estatura",
-          "description": "Quando recebe esta característica, cresce 3d4 polegadas (aproximadamente 7,5 a 30 cm). Além disso, o dano adicional de Poder do Gigante aumenta para 1d8. Esta característica não aumenta sua categoria de tamanho nem seu alcance.",
+          "description": "A magia de suas runas altera permanentemente seu corpo. Ao receber esta característica, role 3d4 e aumente sua altura por esse número de polegadas (aproximadamente 7,5 a 30 cm). Além disso, o dano adicional de Poder do Gigante aumenta de 1d6 para 1d8.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Passiva quando Poder do Gigante está ativo",
-          "bonus": "Alcance +1,5 m enquanto Grande ou maior",
           "damage": "Poder do Gigante: +1d8"
         },
         {
@@ -1754,10 +1753,13 @@
       "Explorer's Guide to Wildemount (2020)"
     ],
     "notes": [
-      "Progression of prof bonus, Extra Attack, Action Surge, Indomitable and ASIs checked against 2014 Fighter table.",
-      "Included fighting styles from PHB and additional options from Tasha's.",
-      "Included ten archetypes from the original class catalog.",
-      "Subclass selection at levels 3, 7, 10, 15 and 18, according to catalog."
+      "Progressão de proficiência, Estilo de Luta, Segundo Fôlego, Surto de Ação, Indomável, Ataque Extra e Aumentos de Atributo conferida com a tabela do Guerreiro de 2014.",
+      "O Guerreiro recebe Aumentos de Atributo nos níveis 4, 6, 8, 12, 14, 16 e 19.",
+      "Todos os dez Arquétipos Marciais do catálogo original estão presentes, sem subclasses extras.",
+      "A conjuração do Cavaleiro Arcano usa a tabela de magias conhecidas e espaços de um terço de conjurador; as magias novas fora dos níveis 8, 14 e 20 são restritas a Abjuração ou Evocação.",
+      "O Mestre de Batalha aprende 3, 5, 7 e 9 manobras nos níveis 3, 7, 10 e 15; os dados de superioridade são d8, d10 e d12 conforme a progressão.",
+      "O Cavaleiro Rúnico recebe duas runas no nível 3 e uma adicional nos níveis 7, 10 e 15; Colina e Tempestade exigem nível 7.",
+      "As opções adicionais de Estilo de Luta e Versatilidade Marcial de Tasha estão identificadas como opcionais."
     ]
   },
   "optionalFeatures": [
