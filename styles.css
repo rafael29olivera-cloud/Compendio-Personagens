@@ -23,3 +23,11 @@ details ul{margin:8px 0;padding-left:23px;color:var(--muted)}
 .threshold-table th,.threshold-table td{padding:7px 9px;border-bottom:1px solid var(--line)}
 .threshold-table th{font-size:.82rem;color:var(--muted)}
 .threshold-table tr:last-child td{border-bottom:0}
+
+.class-picker h2{margin:15px 0 5px;font:clamp(1.8rem,5vw,2.7rem) Georgia,serif}
+.class-source{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:10px 13px;background:#151b28;border:1px solid var(--line);border-radius:10px;color:var(--muted)}
+.class-source b{font-size:.82rem;color:var(--gold)}
+.class-source span{font-size:.92rem}
+#class-select{min-height:46px}
+.domain-card small{display:block;margin-top:5px}
+.domain-card.active{box-shadow:inset 0 0 0 1px var(--gold)}
