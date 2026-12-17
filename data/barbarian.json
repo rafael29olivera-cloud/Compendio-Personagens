@@ -1094,7 +1094,7 @@
           "id": "giant-audit-01",
           "level": 3,
           "name": "Poder do Gigante",
-          "description": "Você aprende a falar, ler e escrever em Gigante. Se já conhecer esse idioma, aprende outro à sua escolha. Também aprende o truque Arte Druídica ou Zombaria (Thaumaturgy, no nome original em inglês); Sabedoria é seu atributo de conjuração para esse truque.",
+          "description": "Você aprende a falar, ler e escrever em Gigante. Se já conhecer esse idioma, aprende outro à sua escolha. Também aprende o truque Arte Druídica ou Taumaturgia (Thaumaturgy, no nome original em inglês); Sabedoria é seu atributo de conjuração para esse truque.",
           "source": "Bigby's Glory of the Giants (2023)",
           "activation": "Passiva; conjuração do truque conforme sua descrição",
           "notes": "O truque usa Sabedoria como atributo de conjuração e não transforma você em um conjurador de classe."
@@ -1151,7 +1151,7 @@
           "options": [
             {
               "name": "Truque de Druida",
-              "description": "Escolha o truque Arte Druídica ou Zombaria (Thaumaturgy, no nome original em inglês). Sabedoria é seu atributo de conjuração. Se já conhecer Gigante, aprende outro idioma à sua escolha."
+              "description": "Escolha o truque Arte Druídica ou Taumaturgia (Thaumaturgy, no nome original em inglês). Sabedoria é seu atributo de conjuração. Se já conhecer Gigante, aprende outro idioma à sua escolha."
             }
           ]
         },
