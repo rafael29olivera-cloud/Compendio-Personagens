@@ -7,9 +7,10 @@ const CLASS_FILES = {
   druid: "./data/druid.json",
   bard: "./data/bard.json",
   barbarian: "./data/barbarian.json",
-  fighter: "./data/fighter.json"
+  fighter: "./data/fighter.json",
+  monk: "./data/monk.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -123,7 +124,7 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? "Escolha um Caminho Primitivo" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? (data.id==="monk" ? "Escolha a Tradição Monástica" : "Escolha um Caminho Primitivo") : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
@@ -135,7 +136,7 @@ function classView() {
               : data.colleges
                 ? "O Bardo escolhe seu Colégio no 3º nível. Cada colégio concede características próprias nos níveis 3, 6 e 14."
                 : data.paths
-                  ? "O Bárbaro escolhe seu Caminho Primitivo no 3º nível. O caminho concede características nos níveis 3, 6, 10 e 14."
+                  ? (data.id==="monk" ? "O Monge escolhe sua Tradição Monástica no 3º nível. Ela concede características nos níveis 3, 6, 11 e 17." : "O Bárbaro escolhe seu Caminho Primitivo no 3º nível. O caminho concede características nos níveis 3, 6, 10 e 14.")
                   : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
@@ -269,6 +270,7 @@ function drawDetails() {
   const isBard=data.id==="bard";
   const isBarbarian=data.id==="barbarian";
   const isFighter=data.id==="fighter";
+  const isMonk=data.id==="monk";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -279,7 +281,7 @@ function drawDetails() {
   if(isRogue){
     stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
       '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
-  }else if(!isBarbarian&&!isFighter){
+  }else if(!isBarbarian&&!isFighter&&!isMonk){
     stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
@@ -295,6 +297,13 @@ function drawDetails() {
       '<div class="stat"><b>Usos de Surto de Ação</b><span>'+(progression.actionSurgeUses?esc(progression.actionSurgeUses):'Ainda não disponível')+'</span></div>'+
       '<div class="stat"><b>Usos de Indomável</b><span>'+(progression.indomitableUses?esc(progression.indomitableUses):'Ainda não disponível')+'</span></div>'+
       '<div class="stat"><b>Segundo Fôlego</b><span>1 uso · descanso curto ou longo</span></div>';
+  }
+  if(isMonk){
+    stats+='<div class="stat"><b>Pontos de Ki</b><span>'+esc(progression.kiPoints)+'</span></div>'+
+      '<div class="stat"><b>CD das técnicas</b><span>'+esc(progression.kiSaveDc)+'</span></div>'+
+      '<div class="stat"><b>Dado de Artes Marciais</b><span>'+esc(progression.martialArtsDie)+'</span></div>'+
+      '<div class="stat"><b>Movimento sem Armadura</b><span>'+esc(progression.unarmoredMovement)+'</span></div>'+
+      '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>';
   }
   if(isWizard)stats+='<div class="stat"><b>Magias no grimório conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>';
   if(isBard){
@@ -383,6 +392,27 @@ function drawDetails() {
   if(data.optionalFeatures?.length){
     const available=data.optionalFeatures.filter(f=>f.level<=level);
     if(available.length)content+='<section class="panel"><h3>Características opcionais da classe</h3>'+available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
+  }
+
+  if(isMonk && progression.kiPoints){
+    content+='<section class="panel"><h3>Técnicas de Ki do Monge</h3><p>O Ki máximo é igual ao nível de Monge. Recupera todos os pontos gastos ao terminar descanso curto ou longo, após meditar pelo menos 30 minutos. CD das técnicas: 8 + bônus de proficiência + Sabedoria.</p>'+[
+      ["Rajada de Golpes","Após usar a ação Atacar, gasta 1 Ki como ação bônus para fazer dois ataques desarmados."],
+      ["Defesa Paciente","Gasta 1 Ki para usar a ação Esquivar como ação bônus."],
+      ["Passo do Vento","Gasta 1 Ki para usar Disparada ou Desengajar como ação bônus; seu salto também tem distância dobrada até o fim do turno."],
+      ["Golpe Atordoante",level>=5?"Ao acertar ataque corpo a corpo com arma, gasta 1 Ki e exige salvaguarda de Constituição contra CD de Ki; em falha, o alvo fica atordoado até o fim do próximo turno.":"Disponível a partir do 5º nível."]
+    ].map(x=>'<article class="feature"><h4>'+x[0]+'</h4><p>'+x[1]+'</p></article>').join('')+'</section>';
+  }
+
+  if(specialization.shadowArts?.length && level>=3){
+    content+='<section class="panel"><h3>Artes das Sombras</h3><p>As magias custam 2 pontos de Ki cada; Ilusão Menor é aprendida gratuitamente. As magias são conjuradas sem componentes materiais.</p>'+specialization.shadowArts.map(x=>'<article class="feature"><div class="meta">'+esc(x.cost)+'</div><h4>'+esc(x.name)+'</h4><p>'+esc(x.description)+'</p></article>').join('')+'</section>';
+  }
+
+  if(specialization.elementalDisciplines?.length && level>=3){
+    content+='<section class="panel"><h3>Disciplinas Elementais</h3><p>O Monge aprende Elemental Attunement e uma disciplina adicional no 3º nível; aprende mais uma disciplina nos níveis 6, 11 e 17. Os custos abaixo são pagos em Ki, não em espaços de magia. Confira os requisitos de nível de cada disciplina antes de escolhê-la.</p>'+specialization.elementalDisciplines.map(x=>'<article class="feature"><div class="meta">'+esc(x.cost)+'</div><h4>'+esc(x.name)+'</h4><p>'+esc(x.description)+'</p></article>').join('')+'</section>';
+  }
+
+  if(specialization.weaponChoices?.length && level>=3){
+    content+='<section class="panel"><h3>Armas Kensei — escolhas</h3>'+specialization.weaponChoices.map(group=>'<div class="spellgroup"><b>'+esc(group.name)+'</b><p>'+list(group.options)+'</p></div>').join('')+'</section>';
   }
 
   if(specialization.choiceGroups?.length){
