@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "druid",
+  "name": "Druida",
+  "source": "Player's Handbook (2014)",
+  "summary": "Conjurador da natureza que prepara magias usando Sabedoria, assume formas de bestas com Forma Selvagem e escolhe um Círculo Druídico para definir sua especialidade.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Druida após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves",
+    "Armaduras médias não metálicas",
+    "Escudos não metálicos"
+  ],
+  "weaponProficiencies": [
+    "Clavas",
+    "Adagas",
+    "Dardos",
+    "Azagaias",
+    "Maças",
+    "Bordões",
+    "Cimitarras",
+    "Foices",
+    "Fundas",
+    "Lanças"
+  ],
+  "toolProficiencies": [
+    "Kit de herbalismo"
+  ],
+  "savingThrows": [
+    "Inteligência",
+    "Sabedoria"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcanismo",
+      "Adestrar Animais",
+      "Intuição",
+      "Medicina",
+      "Natureza",
+      "Percepção",
+      "Religião",
+      "Sobrevivência"
+    ]
+  },
+  "startingEquipment": [
+    "Um escudo de madeira ou qualquer arma simples.",
+    "Uma cimitarra ou qualquer arma simples corpo a corpo.",
+    "Armadura de couro, um pacote de explorador e um foco druídico."
+  ],
+  "spellcasting": {
+    "ability": "Sabedoria",
+    "saveDc": "8 + bônus de proficiência + modificador de Sabedoria",
+    "attackBonus": "bônus de proficiência + modificador de Sabedoria",
+    "prepared": "Após cada descanso longo, prepara uma quantidade de magias de Druida igual ao nível de Druida + modificador de Sabedoria (mínimo de uma). Só pode preparar magias de círculos para os quais tenha espaços. Pode trocar as magias preparadas ao terminar um descanso longo.",
+    "known": "O Druida não usa uma lista fixa de magias conhecidas: escolhe quais magias da lista de Druida deixa preparadas após cada descanso longo.",
+    "cantrips": "2 truques no nível 1; 3 a partir do nível 4; 4 a partir do nível 10.",
+    "recovery": "Todos os espaços de magia são recuperados ao terminar um descanso longo. O Círculo da Terra tem Recuperação Natural adicional em descanso curto.",
+    "ritual": "Pode conjurar como ritual uma magia com a etiqueta Ritual se ela estiver preparada.",
+    "focus": "Pode usar um foco druídico: ramo de visco, totem, bastão de madeira ou objeto semelhante aprovado pelo Mestre.",
+    "notes": "Conjurador completo: recebe espaços até 9º círculo no nível 17. As magias de círculo de algumas subclasses ficam sempre preparadas e não contam no limite diário."
+  },
+  "subclassSelectionLevel": 2,
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 2
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/4",
+      "wildShapeLimits": "Sem natação ou voo",
+      "wildShapeDuration": "1 hora(s)",
+      "moonWildShapeCR": "1",
+      "features": [
+        "Druídico e Conjuração"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 3
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/4",
+      "wildShapeLimits": "Sem natação ou voo",
+      "wildShapeDuration": "1 hora(s)",
+      "moonWildShapeCR": "1",
+      "features": [
+        "Forma Selvagem e Círculo Druídico"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/4",
+      "wildShapeLimits": "Sem natação ou voo",
+      "wildShapeDuration": "1 hora(s)",
+      "moonWildShapeCR": "1",
+      "features": [
+        "Magias de 2º círculo"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/2",
+      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeDuration": "2 hora(s)",
+      "moonWildShapeCR": "1",
+      "features": [
+        "Aumento de Atributo ou Talento",
+        "Forma Selvagem aprimorada"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/2",
+      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeDuration": "2 hora(s)",
+      "moonWildShapeCR": "1",
+      "features": [
+        "Magias de 3º círculo"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/2",
+      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeDuration": "3 hora(s)",
+      "moonWildShapeCR": "2",
+      "features": [
+        "Característica do Círculo Druídico"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1/2",
+      "wildShapeLimits": "Pode nadar; não pode voar",
+      "wildShapeDuration": "3 hora(s)",
+      "moonWildShapeCR": "2",
+      "features": [
+        "Magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "4 hora(s)",
+      "moonWildShapeCR": "2",
+      "features": [
+        "Aumento de Atributo ou Talento",
+        "Forma Selvagem aprimorada"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "4 hora(s)",
+      "moonWildShapeCR": "3",
+      "features": [
+        "Magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "5 hora(s)",
+      "moonWildShapeCR": "3",
+      "features": [
+        "Característica do Círculo Druídico"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "5 hora(s)",
+      "moonWildShapeCR": "3",
+      "features": [
+        "Magias de 6º círculo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "6 hora(s)",
+      "moonWildShapeCR": "4",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "6 hora(s)",
+      "moonWildShapeCR": "4",
+      "features": [
+        "Magias de 7º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "7 hora(s)",
+      "moonWildShapeCR": "4",
+      "features": [
+        "Característica do Círculo Druídico"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "7 hora(s)",
+      "moonWildShapeCR": "5",
+      "features": [
+        "Magias de 8º círculo"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "8 hora(s)",
+      "moonWildShapeCR": "5",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "8 hora(s)",
+      "moonWildShapeCR": "5",
+      "features": [
+        "Magias de 9º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "9 hora(s)",
+      "moonWildShapeCR": "6",
+      "features": [
+        "Corpo Atemporal e Magias da Besta"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "2",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "9 hora(s)",
+      "moonWildShapeCR": "6",
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "preparedSpells": "Nível de Druida + modificador de Sabedoria (mínimo 1)",
+      "wildShapeUses": "Ilimitado",
+      "wildShapeCR": "1",
+      "wildShapeLimits": "Pode nadar e voar",
+      "wildShapeDuration": "10 hora(s)",
+      "moonWildShapeCR": "6",
+      "features": [
+        "Arquidruida"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "druid-level-1",
+      "level": 1,
+      "name": "Druídico e Conjuração",
+      "description": "Druídico: você conhece a língua secreta dos druidas e pode usá-la para deixar mensagens ocultas. Quem conhece Druídico identifica automaticamente essas mensagens; outras criaturas podem percebê-las com um teste de Inteligência (Investigação) CD 15, mas não conseguem decifrá-las sem magia. Conjuração: usa Sabedoria como atributo de conjuração e prepara, após um descanso longo, uma quantidade de magias de Druida igual ao seu nível de Druida + modificador de Sabedoria (mínimo de uma magia). Só pode preparar magias de círculos para os quais tenha espaços. Pode conjurar como ritual uma magia com a etiqueta Ritual se ela estiver preparada.",
+      "source": "Player's Handbook (2014)",
+      "notes": "CD de magia = 8 + bônus de proficiência + modificador de Sabedoria. Ataque mágico = bônus de proficiência + modificador de Sabedoria. Truques não gastam espaços. Os espaços são recuperados após descanso longo. Pode usar foco druídico: ramo de visco, totem, bastão de madeira ou foco semelhante aprovado pelo Mestre."
+    },
+    {
+      "id": "druid-level-2",
+      "level": 2,
+      "name": "Forma Selvagem e Círculo Druídico",
+      "description": "Forma Selvagem: como ação, transforma-se magicamente em uma besta que já tenha visto. Pode usar duas vezes e recupera os usos ao terminar um descanso curto ou longo. A forma dura um número de horas igual à metade do nível de Druida (mínimo 1 hora); pode voltar à forma normal como ação bônus, e reverte se ficar inconsciente, chegar a 0 PV ou morrer. Usa os PV e atributos físicos da besta, mas mantém Inteligência, Sabedoria, Carisma, personalidade e proficiências próprias; não pode conjurar magias nessa forma. Círculo Druídico: escolhe um círculo, que concede características nos níveis 2, 6, 10 e 14.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Forma Selvagem: ação; reverter: ação bônus",
+      "uses": "2 usos",
+      "recovery": "Descanso curto ou longo",
+      "duration": "Metade do nível de Druida em horas (mínimo 1 hora)",
+      "notes": "Nível 2: ND máximo 1/4, sem deslocamento de natação ou voo. Nível 4: ND máximo 1/2 e pode ter natação, mas não voo. Nível 8: ND máximo 1 e pode ter deslocamento de voo. A criatura deve ser uma besta que você já tenha visto."
+    },
+    {
+      "id": "druid-level-3",
+      "level": 3,
+      "name": "Magias de 2º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 2º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento; Forma Selvagem aprimorada",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre. Forma Selvagem melhora: pode assumir formas de besta com ND até 1/2 e criaturas com deslocamento de natação, mas ainda não pode escolher formas com deslocamento de voo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-5",
+      "level": 5,
+      "name": "Magias de 3º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 3º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-6",
+      "level": 6,
+      "name": "Característica do Círculo Druídico",
+      "description": "Seu Círculo Druídico concede uma característica de 6º nível. Consulte a seção do círculo escolhido para ver ativação, efeitos, usos e recuperação.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-7",
+      "level": 7,
+      "name": "Magias de 4º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 4º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento; Forma Selvagem aprimorada",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre. Forma Selvagem melhora: pode assumir formas de besta com ND até 1 e criaturas com deslocamento de voo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-9",
+      "level": 9,
+      "name": "Magias de 5º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 5º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-10",
+      "level": 10,
+      "name": "Característica do Círculo Druídico",
+      "description": "Seu Círculo Druídico concede uma característica de 10º nível. Consulte a seção do círculo escolhido.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-11",
+      "level": 11,
+      "name": "Magias de 6º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 6º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-13",
+      "level": 13,
+      "name": "Magias de 7º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 7º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-14",
+      "level": 14,
+      "name": "Característica do Círculo Druídico",
+      "description": "Seu Círculo Druídico concede uma característica de 14º nível. Consulte a seção do círculo escolhido.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-15",
+      "level": 15,
+      "name": "Magias de 8º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 8º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-17",
+      "level": 17,
+      "name": "Magias de 9º círculo",
+      "description": "Você passa a poder preparar e conjurar magias de Druida de 9º círculo, conforme sua tabela de espaços de magia.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-18",
+      "level": 18,
+      "name": "Corpo Atemporal e Magias da Besta",
+      "description": "Corpo Atemporal: a magia primordial que você carrega faz seu corpo envelhecer apenas 1 ano para cada 10 anos que passam. Magias da Besta: pode conjurar muitas de suas magias de Druida enquanto está em Forma Selvagem. Consegue realizar componentes verbais e somáticos na forma de besta, mas não pode fornecer componentes materiais; portanto, magias que exijam componente material continuam indisponíveis, salvo se outra característica resolver essa exigência.",
+      "source": "Player's Handbook (2014)",
+      "notes": "A característica não impede que você morra de velhice; apenas desacelera o envelhecimento."
+    },
+    {
+      "id": "druid-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Escolha aumentar um atributo em 2, dois atributos em 1 cada ou adquirir um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "druid-level-20",
+      "level": 20,
+      "name": "Arquidruida",
+      "description": "Pode usar Forma Selvagem um número ilimitado de vezes. Além disso, pode ignorar os componentes verbais e somáticos de suas magias de Druida, bem como os componentes materiais que não tenham custo indicado e não sejam consumidos pela magia.",
+      "source": "Player's Handbook (2014)",
+      "notes": "Componentes materiais com custo indicado ou que são consumidos continuam necessários. A característica não elimina requisitos específicos de uma magia."
+    }
+  ],
+  "circles": [
+    {
+      "id": "land",
+      "name": "Círculo da Terra",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Conjurador ligado a uma região natural específica, com magia adicional e recuperação parcial de espaços.",
+      "features": [
+        {
+          "id": "land-level-2",
+          "level": 2,
+          "name": "Truque Bônus e Recuperação Natural",
+          "description": "Truque Bônus: aprende um truque adicional da lista de Druida. Recuperação Natural: ao terminar um descanso curto, escolha espaços de magia gastos cuja soma dos círculos seja igual ou menor que metade do seu nível de Druida, arredondada para cima. Nenhum espaço recuperado pode ser de 6º círculo ou superior. Pode usar uma vez por descanso longo.",
+          "source": "Player's Handbook 2014",
+          "activation": "Ao terminar um descanso curto",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "notes": "Exemplo: Druida nível 4 recupera um espaço de 2º círculo ou dois espaços de 1º círculo."
+        },
+        {
+          "id": "land-level-6",
+          "level": 6,
+          "name": "Passo da Terra",
+          "description": "Mover-se por terreno difícil não mágico não custa deslocamento adicional. Pode atravessar plantas não mágicas sem ser retardado e sem sofrer dano de espinhos ou riscos semelhantes. Também tem vantagem em testes de resistência contra plantas criadas ou manipuladas magicamente para impedir movimento, como as criadas por Emaranhar.",
+          "source": "Player's Handbook 2014",
+          "activation": "Passiva"
+        },
+        {
+          "id": "land-level-10",
+          "level": 10,
+          "name": "Proteção da Natureza",
+          "description": "Você não pode ser enfeitiçado nem amedrontado por elementais ou fadas. Também é imune a dano de veneno? Não: a característica concede imunidade à condição envenenado e a doenças.",
+          "source": "Player's Handbook 2014",
+          "resistance": "Imune à condição envenenado e a doenças; não pode ser enfeitiçado ou amedrontado por elementais ou fadas"
+        },
+        {
+          "id": "land-level-14",
+          "level": 14,
+          "name": "Santuário da Natureza",
+          "description": "Quando uma besta ou criatura do tipo planta ataca você, ela deve fazer um teste de resistência de Sabedoria contra sua CD de magia. Em falha, deve escolher outro alvo ou o ataque erra automaticamente. Em sucesso, fica imune a este efeito por 24 horas. A criatura percebe a influência sobrenatural antes de decidir atacar.",
+          "source": "PHB 2014",
+          "activation": "Quando uma besta ou planta ataca você",
+          "save": "Sabedoria contra sua CD de magia",
+          "duration": "Imunidade do alvo por 24 horas após sucesso"
+        }
+      ],
+      "spellListsByChoice": {
+        "Ártico": [
+          "3º nível: Imobilizar Pessoa, Crescer Espinhos",
+          "5º nível: Tempestade de Granizo, Lentidão",
+          "7º nível: Liberdade de Movimento, Tempestade de Gelo",
+          "9º nível: Comunhão com a Natureza, Cone de Frio"
+        ],
+        "Costa": [
+          "3º nível: Reflexos, Passo Nebuloso",
+          "5º nível: Respiração na Água, Caminhar na Água",
+          "7º nível: Controlar Água, Liberdade de Movimento",
+          "9º nível: Conjurar Elemental, Vidência"
+        ],
+        "Deserto": [
+          "3º nível: Desfoque, Silêncio",
+          "5º nível: Criar Alimentos e Água, Proteção contra Energia",
+          "7º nível: Praga, Terreno Alucinatório",
+          "9º nível: Praga de Insetos, Muralha de Pedra"
+        ],
+        "Floresta": [
+          "3º nível: Pele de Árvore, Escalar como Aranha",
+          "5º nível: Convocar Relâmpagos, Crescimento de Plantas",
+          "7º nível: Adivinhação, Liberdade de Movimento",
+          "9º nível: Comunhão com a Natureza, Caminhar nas Árvores"
+        ],
+        "Pradaria": [
+          "3º nível: Invisibilidade, Passos sem Pegadas",
+          "5º nível: Luz do Dia, Acelerar",
+          "7º nível: Adivinhação, Liberdade de Movimento",
+          "9º nível: Sonho, Praga de Insetos"
+        ],
+        "Montanha": [
+          "3º nível: Escalar como Aranha, Crescer Espinhos",
+          "5º nível: Relâmpago, Fundir-se à Pedra",
+          "7º nível: Modelar Pedra, Pele de Pedra",
+          "9º nível: Passagem, Muralha de Pedra"
+        ],
+        "Pântano": [
+          "3º nível: Escuridão, Flecha Ácida de Melf",
+          "5º nível: Caminhar na Água, Nuvem Fétida",
+          "7º nível: Liberdade de Movimento, Localizar Criatura",
+          "9º nível: Praga de Insetos, Vidência"
+        ],
+        "Subterrâneo": [
+          "3º nível: Escalar como Aranha, Teia",
+          "5º nível: Forma Gasosa, Nuvem Fétida",
+          "7º nível: Invisibilidade Maior, Modelar Pedra",
+          "9º nível: Nuvem Mortal, Praga de Insetos"
+        ]
+      },
+      "choiceLabel": "Terreno de iniciação do Círculo da Terra"
+    },
+    {
+      "id": "moon",
+      "name": "Círculo da Lua",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 2,
+      "style": "Metamorfo de combate que assume formas bestiais mais perigosas e pode se transformar em elementais.",
+      "features": [
+        {
+          "id": "moon-level-2",
+          "level": 2,
+          "name": "Forma Selvagem de Combate e Formas do Círculo",
+          "description": "Forma Selvagem de Combate: pode usar Forma Selvagem como ação bônus, em vez de ação. Enquanto estiver transformado, também pode gastar um espaço de magia como ação bônus para recuperar 1d8 PV por círculo do espaço gasto. Formas do Círculo: no nível 2, pode assumir formas de besta com ND até 1, ignorando o limite normal de ND, mas respeitando as demais restrições de Forma Selvagem e precisando ter visto a besta antes.",
+          "source": "Player's Handbook 2014",
+          "activation": "Transformar: ação bônus; cura durante a forma: ação bônus",
+          "healing": "1d8 PV por círculo do espaço de magia gasto",
+          "uses": "Usos de Forma Selvagem; cura consome espaço de magia",
+          "notes": "As restrições normais de natação e voo ainda se aplicam até os níveis em que a classe-base libera esses deslocamentos."
+        },
+        {
+          "id": "moon-level-6",
+          "level": 6,
+          "name": "Golpe Primordial",
+          "description": "Seus ataques na forma de besta contam como mágicos para superar resistência e imunidade a ataques e dano não mágicos. Além disso, Formas do Círculo permite assumir bestas com ND máximo igual a um terço do seu nível de Druida, arredondado para baixo.",
+          "source": "Player's Handbook 2014",
+          "bonus": "Ataques de besta contam como mágicos; ND máximo de besta = nível de Druida ÷ 3, arredondado para baixo"
+        },
+        {
+          "id": "moon-level-10",
+          "level": 10,
+          "name": "Forma Selvagem Elemental",
+          "description": "Pode gastar dois usos de Forma Selvagem ao mesmo tempo para se transformar em um elemental do ar, da terra, do fogo ou da água, respeitando as regras da Forma Selvagem.",
+          "source": "Player's Handbook 2014",
+          "activation": "Ação bônus, devido à Forma Selvagem de Combate",
+          "uses": "2 usos de Forma Selvagem"
+        },
+        {
+          "id": "moon-level-14",
+          "level": 14,
+          "name": "Mil Formas",
+          "description": "Pode conjurar Alterar-se à vontade, sem gastar espaços de magia.",
+          "source": "PHB 2014",
+          "activation": "Conforme a magia Alterar-se",
+          "uses": "Ilimitado",
+          "recovery": "Não se aplica"
+        }
+      ]
+    },
+    {
+      "id": "dreams",
+      "name": "Círculo dos Sonhos",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 2,
+      "style": "Guardião feérico que cura aliados, protege descansos e percorre caminhos mágicos.",
+      "features": [
+        {
+          "id": "dreams-supp-01",
+          "level": 2,
+          "name": "Bálsamo da Corte do Verão",
+          "description": "Possui uma reserva de energia feérica representada por d6 em quantidade igual ao seu nível de Druida. Como ação bônus, escolha uma criatura que possa ver a até 36 m e gaste até metade do seu nível de Druida (arredondada para cima) desses dados. A criatura recupera PV iguais à soma dos dados e recebe 1 PV temporário por dado gasto. Todos os dados gastos retornam ao terminar um descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "36 m",
+          "healing": "Soma dos d6 gastos",
+          "temporaryHP": "1 por dado gasto",
+          "uses": "Reserva de d6 igual ao nível de Druida; máximo de dados por uso = metade do nível, arredondada para cima",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "dreams-supp-02",
+          "level": 6,
+          "name": "Lareira do Luar e das Sombras",
+          "description": "No início de um descanso curto ou longo, toque um ponto para criar uma esfera mágica invisível de raio 9 m centrada nele. Cobertura total bloqueia a esfera. Enquanto estiverem dentro dela, você e seus aliados recebem +5 em testes de Destreza (Furtividade) e Sabedoria (Percepção); a luz de chamas abertas dentro da esfera não pode ser vista do lado de fora. A esfera desaparece quando o descanso termina ou quando você sai dela.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "No início de um descanso curto ou longo",
+          "area": "Esfera invisível de raio 9 m",
+          "bonus": "+5 em Furtividade e Percepção para você e aliados dentro da esfera",
+          "duration": "Até o fim do descanso ou até você sair da esfera"
+        },
+        {
+          "id": "dreams-supp-03",
+          "level": 10,
+          "name": "Caminhos Ocultos",
+          "description": "Como ação bônus no seu turno, teleporte-se até 18 m para um espaço desocupado que possa ver. Alternativamente, como ação, toque uma criatura voluntária e teleporte-a até 9 m para um espaço desocupado que possa ver. O número de usos é igual ao seu modificador de Sabedoria (mínimo 1), recuperados após descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus para si; ação para teletransportar criatura voluntária tocada",
+          "range": "18 m para você; 9 m para criatura tocada",
+          "uses": "Modificador de Sabedoria (mínimo 1)",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "dreams-supp-04",
+          "level": 14,
+          "name": "Andarilho dos Sonhos",
+          "description": "Ao terminar um descanso curto, pode conjurar uma das seguintes magias sem gastar espaço nem componentes materiais: Sonho (você como mensageiro), Vidência ou Círculo de Teletransporte. Quando conjura Círculo de Teletransporte desta forma, o portal leva ao último local em que terminou um descanso longo no plano atual. Se ainda não terminou descanso longo nesse plano, a magia falha sem ser gasta. Depois de usar esta característica, só pode usá-la novamente após um descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ao terminar um descanso curto",
+          "uses": "1 conjuração",
+          "recovery": "Descanso longo",
+          "notes": "Apesar de ser ativada ao terminar um descanso curto, a característica só é recuperada com descanso longo."
+        }
+      ]
+    },
+    {
+      "id": "shepherd",
+      "name": "Círculo do Pastor",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 2,
+      "style": "Protetor de animais e espíritos feéricos que fortalece criaturas conjuradas e sustenta os aliados com auras espirituais.",
+      "features": [
+        {
+          "id": "shepherd-supp-01",
+          "level": 2,
+          "name": "Fala da Floresta",
+          "description": "Você aprende Silvestre. Além disso, bestas podem compreender sua fala e você consegue interpretar ruídos e movimentos que elas usam para se comunicar. Bestas continuam limitadas pela inteligência delas, mas podem transmitir informações simples sobre criaturas e lugares próximos.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "shepherd-supp-02",
+          "level": 2,
+          "name": "Totem Espiritual",
+          "description": "Como ação bônus, invoca um espírito incorpóreo em um espaço desocupado que possa ver a até 18 m. Ele cria uma aura de raio 9 m e dura 1 minuto. Como ação bônus, pode mover o espírito até 18 m para um ponto que veja. Pode usar uma vez por descanso curto ou longo. Escolha a aura ao invocá-lo: Urso — você e aliados escolhidos na aura ao surgir recebem PV temporários iguais a 5 + seu nível de Druida e todos na aura têm vantagem em testes e salvaguardas de Força; Falcão — quando uma criatura fizer uma jogada de ataque contra um alvo na aura, pode usar reação para conceder vantagem nessa jogada; você e aliados na aura têm vantagem em Percepção; Unicórnio — você e aliados na aura têm vantagem em testes de atributo para detectar criaturas e, quando conjura uma magia com espaço que restaura PV, cada criatura escolhida na aura recupera PV iguais ao seu nível de Druida.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "Invocar a até 18 m; mover até 18 m",
+          "area": "Aura de raio 9 m",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto",
+          "notes": "Urso: PV temporários = 5 + nível de Druida. Falcão: usa sua reação para conceder vantagem a um ataque contra alvo na aura. Unicórnio: cura adicional por magia que restaura PV."
+        },
+        {
+          "id": "shepherd-supp-03",
+          "level": 6,
+          "name": "Invocador Poderoso",
+          "description": "Qualquer besta ou fada que você conjure ou crie com magia recebe 2 PV adicionais por Dado de Vida que possua. Além disso, os ataques dessas criaturas contam como mágicos para superar resistência e imunidade a ataques e dano não mágicos.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "bonus": "+2 PV por Dado de Vida; ataques contam como mágicos"
+        },
+        {
+          "id": "shepherd-supp-04",
+          "level": 10,
+          "name": "Espírito Guardião",
+          "description": "Quando uma besta ou fada que você conjurou ou criou com magia termina seu turno dentro da aura do seu Totem Espiritual, ela recupera PV iguais à metade do seu nível de Druida, arredondada para cima.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "No fim do turno de uma besta ou fada conjurada na aura",
+          "healing": "Metade do nível de Druida, arredondada para cima"
+        },
+        {
+          "id": "shepherd-supp-05",
+          "level": 14,
+          "name": "Invocações Fiéis",
+          "description": "Quando for reduzido a 0 PV ou ficar incapacitado contra sua vontade, pode invocar espíritos protetores. Você recebe os benefícios de Conjurar Animais como se a magia tivesse sido conjurada com um espaço de 9º círculo, mas as criaturas invocadas aparecem em até 6 m de você e protegem você. A magia não exige concentração e dura 1 hora. Depois de usar a característica, precisa terminar um descanso longo para usá-la novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Automática ao chegar a 0 PV ou ficar incapacitado contra sua vontade",
+          "range": "Criaturas surgem a até 6 m de você",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 hora",
+          "notes": "O efeito não exige concentração. A forma das criaturas convocadas segue a magia Conjurar Animais e a decisão do Mestre."
+        }
+      ]
+    },
+    {
+      "id": "spores",
+      "name": "Círculo dos Esporos",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 2,
+      "style": "Druida fúngico que transforma decomposição e esporos em proteção, dano necrótico e servos temporários.",
+      "features": [
+        {
+          "id": "spores-supp-01",
+          "level": 2,
+          "name": "Magias do Círculo",
+          "description": "Você aprende o truque Toque Necrótico. Também mantém certas magias sempre preparadas conforme seu nível de Druida; elas não contam no limite diário de magias preparadas. A lista é apresentada abaixo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "spores-supp-02",
+          "level": 2,
+          "name": "Halo de Esporos",
+          "description": "Quando uma criatura que você possa ver se mover para um espaço a até 3 m de você ou começar o turno nessa distância, pode usar sua reação para fazê-la realizar um teste de resistência de Constituição contra sua CD de magia. Em falha, sofre dano necrótico; em sucesso, não sofre dano. O dano é 1d4 no nível 2, 1d6 no nível 6, 1d8 no nível 10 e 1d10 no nível 14.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação, quando a criatura entra a até 3 m ou começa o turno nessa distância",
+          "range": "3 m",
+          "save": "Constituição contra sua CD de magia",
+          "damage": "1d4; 1d6 no nível 6, 1d8 no 10 e 1d10 no 14"
+        },
+        {
+          "id": "spores-supp-03",
+          "level": 2,
+          "name": "Entidade Simbiótica",
+          "description": "Como ação, gaste um uso de Forma Selvagem para despertar seus esporos em vez de se transformar. Recebe PV temporários iguais a 4 × seu nível de Druida. Por 10 minutos, enquanto esses PV temporários durarem, quando causar dano com Halo de Esporos role o dado de dano uma segunda vez e some os resultados; seus ataques corpo a corpo com arma também causam +1d6 de dano necrótico.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "damage": "+1d6 necrótico nos ataques corpo a corpo com arma; Halo rola o dado duas vezes e soma",
+          "temporaryHP": "4 × nível de Druida",
+          "uses": "1 uso de Forma Selvagem",
+          "recovery": "Descanso curto ou longo (recupera o uso de Forma Selvagem)",
+          "duration": "10 minutos ou até perder todos os PV temporários ou usar Forma Selvagem novamente"
+        },
+        {
+          "id": "spores-supp-04",
+          "level": 6,
+          "name": "Infestação Fúngica",
+          "description": "Quando uma besta ou humanoide Pequeno ou Médio morrer a até 3 m de você, pode usar sua reação para animar o cadáver com 1 PV. Ele usa o bloco de estatísticas de Zumbi, permanece animado por 1 hora e desaba depois. Em combate, age imediatamente após seu turno, obedece aos seus comandos mentais e sua única ação é Atacar, realizando um ataque corpo a corpo. Pode usar um número de vezes igual ao modificador de Sabedoria (mínimo 1), recuperando todos os usos após descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação, quando besta ou humanoide Pequeno/Médio morre a até 3 m",
+          "range": "3 m",
+          "uses": "Modificador de Sabedoria (mínimo 1)",
+          "recovery": "Descanso longo",
+          "duration": "1 hora"
+        },
+        {
+          "id": "spores-supp-05",
+          "level": 10,
+          "name": "Esporos Disseminados",
+          "description": "Enquanto Entidade Simbiótica estiver ativa, como ação bônus lance esporos até 9 m de distância, formando um cubo de 3 m por 1 minuto. A área desaparece se a característica for usada novamente, se você a encerrar com ação bônus ou quando Entidade Simbiótica terminar. Uma criatura que entre no cubo ou comece o turno nele sofre o dano de Halo de Esporos, a menos que passe em resistência de Constituição contra sua CD de magia. Uma criatura só pode sofrer esse dano uma vez por turno. Enquanto o cubo existir, você não pode usar a reação do Halo de Esporos.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus, enquanto Entidade Simbiótica estiver ativa",
+          "range": "Até 9 m",
+          "area": "Cubo de 3 m",
+          "save": "Constituição contra sua CD de magia",
+          "damage": "Dano atual de Halo de Esporos",
+          "duration": "1 minuto ou até a condição de término"
+        },
+        {
+          "id": "spores-supp-06",
+          "level": 14,
+          "name": "Corpo Fúngico",
+          "description": "Você não pode ficar cego, surdo, amedrontado ou envenenado. Além disso, qualquer acerto crítico contra você conta como um acerto normal, a menos que esteja incapacitado.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "resistance": "Imunidade às condições cego, surdo, amedrontado e envenenado; acertos críticos contra você viram acertos normais enquanto não estiver incapacitado"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Cegueira/Surdez",
+            "Repouso Tranquilo"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Animar Mortos",
+            "Forma Gasosa"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Murchar",
+            "Confusão"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Nuvem Mortal",
+            "Contágio"
+          ]
+        }
+      ],
+      "bonusCantrips": [
+        "Toque Necrótico"
+      ]
+    },
+    {
+      "id": "stars",
+      "name": "Círculo das Estrelas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 2,
+      "style": "Druida astral que lê presságios e assume constelações de cura, ataque ou concentração.",
+      "features": [
+        {
+          "id": "stars-supp-01",
+          "level": 2,
+          "name": "Mapa Estelar",
+          "description": "Ao terminar um descanso longo, cria um mapa estelar em forma de objeto minúsculo. Pode usá-lo como foco druídico e, enquanto o segura, aprende Orientação (se ainda não conhecer). Também pode conjurar Raio Guiador sem gastar espaço de magia um número de vezes igual ao seu bônus de proficiência por descanso longo. Se perder o mapa, pode realizar uma cerimônia de 1 hora para criar outro.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Mapa: ao terminar descanso longo; Raio Guiador: conforme a magia",
+          "uses": "Raio Guiador sem espaço: bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "O mapa estelar é um foco druídico."
+        },
+        {
+          "id": "stars-supp-02",
+          "level": 2,
+          "name": "Forma Estrelada",
+          "description": "Como ação bônus, gaste um uso de Forma Selvagem para assumir uma forma estelar em vez de uma forma de besta, por 10 minutos. Ela emite luz plena em 3 m e penumbra por mais 3 m. Escolha uma constelação: Arqueiro — ao ativar a forma e como ação bônus em seus turnos seguintes, faça um ataque mágico à distância contra criatura a até 18 m, causando 1d8 + modificador de Sabedoria de dano radiante; Cálice — quando conjurar magia usando espaço que restaure PV a uma criatura, você ou outra criatura a até 9 m recupera 1d8 + modificador de Sabedoria PV; Dragão — quando fizer teste de Inteligência ou Sabedoria, ou teste de Constituição para manter concentração, pode tratar resultado 9 ou menor no d20 como 10.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "range": "Arqueiro: 18 m; Cálice: 9 m",
+          "damage": "Arqueiro: 1d8 + Sabedoria radiante",
+          "healing": "Cálice: 1d8 + Sabedoria adicional",
+          "uses": "1 uso de Forma Selvagem",
+          "recovery": "Descanso curto ou longo",
+          "duration": "10 minutos",
+          "notes": "A forma termina se você ficar incapacitado. A luz pode ser ocultada ou bloqueada conforme a regra da magia e do ambiente."
+        },
+        {
+          "id": "stars-supp-03",
+          "level": 6,
+          "name": "Presságio Cósmico",
+          "description": "Ao terminar um descanso longo, consulte seu mapa e role um dado. Resultado par concede Presságio Favorável; ímpar concede Presságio Desfavorável. Até o próximo descanso longo, quando uma criatura que você possa ver a até 9 m estiver prestes a fazer uma jogada de ataque, teste de resistência ou teste de atributo, pode usar reação e rolar 1d6, somando o resultado (Favorável) ou subtraindo-o (Desfavorável) da jogada. Pode usar um número de vezes igual ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação, antes da jogada de criatura visível",
+          "range": "9 m",
+          "damage": "Modificador de 1d6 somado ou subtraído",
+          "uses": "Bônus de proficiência",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "stars-supp-04",
+          "level": 10,
+          "name": "Constelações Cintilantes",
+          "description": "O dado de Arqueiro e o dado de cura de Cálice aumentam de 1d8 para 2d8. Enquanto Dragão estiver ativo, você recebe deslocamento de voo de 6 m e pode pairar. No início de cada um dos seus turnos, enquanto Forma Estrelada estiver ativa, pode mudar a constelação com uma ação bônus.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva; mudar constelação: ação bônus",
+          "bonus": "Arqueiro e Cálice: 2d8; Dragão: voo 6 m e pairar"
+        },
+        {
+          "id": "stars-supp-05",
+          "level": 14,
+          "name": "Cheio de Estrelas",
+          "description": "Enquanto estiver em Forma Estrelada, torna-se parcialmente incorpóreo e recebe resistência a dano contundente, cortante e perfurante.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva enquanto Forma Estrelada estiver ativa",
+          "resistance": "Resistência a dano contundente, cortante e perfurante"
+        }
+      ],
+      "bonusCantrips": [
+        "Orientação"
+      ]
+    },
+    {
+      "id": "wildfire",
+      "name": "Círculo do Fogo Selvagem",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 2,
+      "style": "Druida de renovação e destruição que invoca um espírito flamejante para curar, atacar e teleportar aliados.",
+      "features": [
+        {
+          "id": "wildfire-supp-01",
+          "level": 2,
+          "name": "Magias do Fogo Selvagem",
+          "description": "Você sempre tem certas magias preparadas conforme seu nível de Druida. Elas não contam no limite diário de magias preparadas. A lista aparece abaixo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "wildfire-supp-02",
+          "level": 2,
+          "name": "Invocar Espírito do Fogo Selvagem",
+          "description": "Como ação, gaste um uso de Forma Selvagem para invocar um espírito do fogo em espaço desocupado que possa ver a até 9 m. Ele permanece por 1 hora, até chegar a 0 PV, até você invocar outro espírito ou até você morrer. Tem CA 13 + bônus de proficiência, PV iguais a 5 + 5 × seu nível de Druida, deslocamento 9 m e voo 9 m com pairar; é imune a fogo. Ele age logo após seu turno e só usa Esquivar, a menos que você gaste ação bônus para comandá-lo a realizar outra ação. Semente de Chama: ataque mágico à distância a até 18 m, causando 1d6 + bônus de proficiência de dano de fogo. Teleporte Flamejante: o espírito e criaturas voluntárias escolhidas a até 1,5 m teleportam até 4,5 m para espaços desocupados que você veja; depois, criaturas a até 1,5 m do espaço que ele deixou fazem resistência de Destreza contra sua CD de magia ou sofrem 1d6 + bônus de proficiência de dano de fogo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação para invocar; ação bônus para comandar",
+          "range": "Invocação 9 m; Semente de Chama 18 m; teleporte 4,5 m",
+          "save": "Destreza contra sua CD de magia",
+          "damage": "Semente de Chama: 1d6 + bônus de proficiência de fogo; Teleporte: 1d6 + bônus de proficiência de fogo",
+          "temporaryHP": "Espírito: 5 + 5 × nível de Druida PV",
+          "uses": "1 uso de Forma Selvagem",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "notes": "CA do espírito = 13 + bônus de proficiência. Deslocamento 9 m e voo 9 m (pairar). Imune a fogo. Quando não recebe comando, usa Esquivar."
+        },
+        {
+          "id": "wildfire-supp-03",
+          "level": 6,
+          "name": "Vínculo Aprimorado",
+          "description": "Enquanto seu Espírito do Fogo Selvagem estiver invocado, sempre que conjurar magia que cause dano de fogo ou restaure PV, role 1d8 e some o resultado a uma rolagem de dano ou cura da magia. Além disso, quando conjurar magia com alcance diferente de Pessoal, pode escolher que a magia se origine de você ou do espaço ocupado pelo espírito.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva enquanto o espírito estiver invocado",
+          "range": "A magia também pode se originar do espaço do espírito",
+          "bonus": "+1d8 a uma rolagem de dano de fogo ou cura da magia"
+        },
+        {
+          "id": "wildfire-supp-04",
+          "level": 10,
+          "name": "Chamas Cauterizantes",
+          "description": "Quando uma criatura Pequena ou maior morre a até 9 m de você ou do seu Espírito do Fogo Selvagem, uma chama espectral inofensiva surge no espaço dela por 1 minuto. Quando uma criatura que você possa ver entra nesse espaço, pode usar reação para extinguir a chama e escolher curá-la ou causar dano de fogo: 2d10 + modificador de Sabedoria. Pode usar a reação um número de vezes igual ao bônus de proficiência, recuperando todos os usos no descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação, quando uma criatura visível entra no espaço da chama",
+          "range": "Morte a até 9 m de você ou do espírito",
+          "damage": "2d10 + modificador de Sabedoria, fogo",
+          "healing": "2d10 + modificador de Sabedoria",
+          "uses": "Bônus de proficiência",
+          "recovery": "Descanso longo",
+          "duration": "Chama permanece por 1 minuto"
+        },
+        {
+          "id": "wildfire-supp-05",
+          "level": 14,
+          "name": "Renascimento Flamejante",
+          "description": "Se seu Espírito do Fogo Selvagem estiver a até 36 m de você quando for reduzido a 0 PV e cair inconsciente, pode fazer o espírito chegar a 0 PV. Em troca, recupera metade dos seus PV máximos e se levanta imediatamente. Depois de usar esta característica, precisa terminar um descanso longo para usá-la novamente.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação no momento em que chega a 0 PV e fica inconsciente",
+          "range": "Espírito a até 36 m",
+          "healing": "Recupera metade dos PV máximos",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        }
+      ],
+      "spells": [
+        {
+          "level": 2,
+          "circle": 1,
+          "spells": [
+            "Mãos Flamejantes",
+            "Curar Ferimentos"
+          ]
+        },
+        {
+          "level": 3,
+          "circle": 2,
+          "spells": [
+            "Esfera Flamejante",
+            "Raio Ardente"
+          ]
+        },
+        {
+          "level": 5,
+          "circle": 3,
+          "spells": [
+            "Crescimento de Plantas",
+            "Reviver"
+          ]
+        },
+        {
+          "level": 7,
+          "circle": 4,
+          "spells": [
+            "Aura de Vida",
+            "Escudo de Fogo"
+          ]
+        },
+        {
+          "level": 9,
+          "circle": 5,
+          "spells": [
+            "Coluna de Chamas",
+            "Curar Ferimentos em Massa"
+          ]
+        }
+      ]
+    }
+  ],
+  "wildShape": {
+    "uses": "2 por descanso curto ou longo; ilimitado no nível 20",
+    "duration": "Metade do nível de Druida em horas (mínimo 1 hora)",
+    "normalLimits": [
+      "Nível 2: ND máximo 1/4; sem natação nem voo.",
+      "Nível 4: ND máximo 1/2; pode nadar, mas não voar.",
+      "Nível 8: ND máximo 1; pode nadar e voar.",
+      "Só pode assumir forma de besta que já tenha visto."
+    ],
+    "moonLimits": "Círculo da Lua: ND máximo 1 no nível 2; a partir do nível 6, ND máximo igual a um terço do nível de Druida, arredondado para baixo. Continua sujeito às restrições de deslocamento da classe-base."
+  },
+  "resourcePools": [
+    {
+      "id": "wild-shape",
+      "name": "Forma Selvagem",
+      "availableAt": 2,
+      "maximum": {
+        "byLevel": [
+          {
+            "from": 2,
+            "to": 19,
+            "value": 2
+          },
+          {
+            "from": 20,
+            "value": "ilimitado"
+          }
+        ]
+      },
+      "recovery": "short-or-long-rest",
+      "duration": "Metade do nível de Druida em horas (mínimo 1 hora)",
+      "activation": "Ação (ou ação bônus para o Círculo da Lua)"
+    }
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "circles": 7,
+    "classFeatures": 20,
+    "circleFeatures": 33,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Tasha's Cauldron of Everything (2020)"
+    ],
+    "notes": [
+      "Progressão de espaços usa a tabela de conjurador completo de Druida 2014.",
+      "Círculos disponíveis preservados conforme o catálogo da ficha original.",
+      "Forma Selvagem tem duas utilizações por descanso curto ou longo e se torna ilimitada no nível 20.",
+      "O Círculo da Lua amplia o ND máximo e permite formas elementais a partir do nível 10.",
+      "Círculo da Terra tem oito terrenos possíveis e listas de magias sempre preparadas específicas.",
+      "Círculo do Pastor: Totem Espiritual recupera após descanso curto ou longo; Infestações e usos de outras características têm seus próprios limites."
+    ]
+  }
+}
