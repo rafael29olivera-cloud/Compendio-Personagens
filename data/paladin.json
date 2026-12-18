@@ -1230,14 +1230,15 @@
         {
           "id": "redemption-supp-02",
           "level": 3,
-          "name": "Emissário da Paz",
-          "description": "Como ação bônus, recebe +5 em testes de Carisma (Persuasão) pelos próximos 10 minutos.",
+          "name": "Canalizar Divindade: Emissário da Paz",
+          "description": "Como ação bônus, use Canalizar Divindade para ampliar sua presença com poder sagrado. Durante os próximos 10 minutos, recebe +5 em testes de Carisma (Persuasão). Esta opção compartilha o uso de Canalizar Divindade com Repreender os Violentos.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação bônus",
-          "uses": "1 uso",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
           "recovery": "Descanso curto ou longo",
           "duration": "10 minutos",
-          "bonus": "+5 em testes de Carisma (Persuasão)"
+          "bonus": "+5 em testes de Carisma (Persuasão)",
+          "notes": "O bônus se aplica a testes de Carisma (Persuasão) durante 10 minutos; não é um bônus para todos os testes de Carisma."
         },
         {
           "id": "redemption-supp-03",
@@ -1371,7 +1372,7 @@
           "name": "Aura da Alacridade",
           "description": "Seu deslocamento de caminhada aumenta em 3 m. Além disso, enquanto você não estiver incapacitado, quando uma criatura amigável começar seu turno a até 3 m de você, o deslocamento de caminhada dela também aumenta em 3 m até o fim desse turno. No 18º nível, o alcance da aura aumenta para 9 m.",
           "source": "Tasha's Cauldron of Everything (2020)",
-          "activation": "Passiva",
+          "activation": "Passiva; benefício de aliados enquanto você não estiver incapacitado",
           "range": "3 m; 9 m no nível 18",
           "bonus": "Seu deslocamento +3 m; aliados recebem +3 m até o fim do próprio turno"
         },
@@ -1507,7 +1508,7 @@
           "id": "watchers-supp-06",
           "level": 20,
           "name": "Baluarte Mortal",
-          "description": "Como ação bônus, assume uma forma de vigilância suprema por 1 minuto. Você recebe visão verdadeira em 36 m e vantagem em jogadas de ataque contra aberrações, celestiais, elementais, fadas e corruptores. Quando acerta uma criatura de um desses tipos com um ataque, pode forçá-la a fazer salvaguarda de Carisma contra a CD de suas magias de Paladino; em falha, é banida para seu plano natal, se não estiver nele. Uma vez usada, recupera após descanso longo.",
+          "description": "Como ação bônus, assume uma forma de vigilância suprema por 1 minuto. Você recebe visão verdadeira em 36 m e vantagem em jogadas de ataque contra aberrações, celestiais, elementais, fadas e corruptores. Uma vez em cada um dos seus turnos, quando acerta uma criatura de um desses tipos com um ataque, pode forçá-la a fazer salvaguarda de Carisma contra a CD de suas magias de Paladino; em falha, é banida para seu plano natal, se não estiver nele. Uma vez usada, recupera após descanso longo.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Ação bônus",
           "range": "Visão verdadeira 36 m",
@@ -1599,14 +1600,15 @@
           "id": "crown-audit-03",
           "level": 3,
           "name": "Canalizar Divindade: Virar a Maré",
-          "description": "Como ação bônus, escolha criaturas feridas a até 9 m que possam ouvir você. Cada alvo recupera 1d6 + seu modificador de Carisma em PV, desde que esteja com no máximo metade dos PV máximos.",
+          "description": "Como ação bônus, escolha criaturas não hostis a você que possam ouvir você a até 9 m. Cada criatura escolhida que esteja com no máximo metade de seus PV máximos recupera 1d6 + seu modificador de Carisma em PV.",
           "source": "Sword Coast Adventurer's Guide (2015)",
           "activation": "Ação bônus",
           "range": "9 m",
           "healing": "1d6 + modificador de Carisma",
           "uses": "Compartilha 1 uso de Canalizar Divindade",
           "recovery": "Descanso curto ou longo",
-          "condition": "Alvo com metade ou menos dos PV máximos"
+          "condition": "Alvo com metade ou menos dos PV máximos",
+          "notes": "Apenas criaturas não hostis a você e que tenham metade ou menos dos PV máximos recebem a cura."
         },
         {
           "id": "crown-audit-04",
@@ -1739,7 +1741,7 @@
           "id": "oathbreaker-audit-05",
           "level": 20,
           "name": "Senhor do Terror",
-          "description": "Como ação, cria uma aura de penumbra em um raio de 9 m por 1 minuto. A área é obscurecida por penumbra, e luz plena nela se torna penumbra. Inimigos amedrontados por você que comecem o turno na aura sofrem 4d10 de dano psíquico. Além disso, como ação bônus, pode fazer um ataque mágico corpo a corpo contra uma criatura na aura; em acerto, ela sofre 3d10 + seu modificador de Carisma de dano necrótico. Uma vez usada, recupera após descanso longo.",
+          "description": "Como ação, cria uma aura de penumbra em um raio de 9 m por 1 minuto. A aura extingue luz plena e transforma penumbra em escuridão. Inimigos amedrontados por você que comecem o turno na aura sofrem 4d10 de dano psíquico. Além disso, como ação bônus, pode fazer um ataque mágico corpo a corpo contra uma criatura na aura; em acerto, ela sofre 3d10 + seu modificador de Carisma de dano necrótico. Uma vez usada, recupera após descanso longo.",
           "source": "Dungeon Master's Guide (2014)",
           "activation": "Ação para criar a aura; ação bônus para ataque mágico",
           "range": "Aura de 9 m; ataque contra criatura na aura",
@@ -1747,7 +1749,7 @@
           "recovery": "Descanso longo",
           "duration": "1 minuto",
           "damage": "4d10 psíquico a inimigos amedrontados por você que iniciem turno na aura; ataque mágico causa 3d10 + Carisma necrótico",
-          "notes": "O ataque mágico corpo a corpo usa Carisma para a jogada de ataque e causa dano necrótico em acerto."
+          "notes": "O ataque mágico corpo a corpo usa Carisma para a jogada de ataque e causa dano necrótico em acerto. O efeito de escuridão da aura não é uma magia."
         }
       ],
       "spells": [
@@ -1819,7 +1821,8 @@
       "Aura of Protection and Aura of Courage expand to 9 m at Paladin level 18.",
       "Channel Divinity's options share one use per short or long rest.",
       "Oathbreaker is flagged as a DMG option requiring DM approval.",
-      "A Aura de Aliança Divina do Juramento da Coroa mantém seu alcance próprio de 1,5 m; não é ampliada automaticamente pelo recurso Auras Aprimoradas."
+      "A Aura de Aliança Divina do Juramento da Coroa mantém seu alcance próprio de 1,5 m; não é ampliada automaticamente pelo recurso Auras Aprimoradas.",
+      "Emissário da Paz também gasta o uso compartilhado de Canalizar Divindade no Juramento da Redenção."
     ]
   }
 }
