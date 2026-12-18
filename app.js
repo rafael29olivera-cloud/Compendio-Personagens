@@ -8,9 +8,10 @@ const CLASS_FILES = {
   bard: "./data/bard.json",
   barbarian: "./data/barbarian.json",
   fighter: "./data/fighter.json",
-  monk: "./data/monk.json"
+  monk: "./data/monk.json",
+  paladin: "./data/paladin.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -24,7 +25,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || data.oaths || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -124,7 +125,7 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? (data.id==="monk" ? "Escolha a Tradição Monástica" : "Escolha um Caminho Primitivo") : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? (data.id==="monk" ? "Escolha a Tradição Monástica" : "Escolha um Caminho Primitivo") : data.oaths ? "Escolha um Juramento Sagrado" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
@@ -137,7 +138,9 @@ function classView() {
                 ? "O Bardo escolhe seu Colégio no 3º nível. Cada colégio concede características próprias nos níveis 3, 6 e 14."
                 : data.paths
                   ? (data.id==="monk" ? "O Monge escolhe sua Tradição Monástica no 3º nível. Ela concede características nos níveis 3, 6, 11 e 17." : "O Bárbaro escolhe seu Caminho Primitivo no 3º nível. O caminho concede características nos níveis 3, 6, 10 e 14.")
-                  : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+                  : data.oaths
+                    ? "O Paladino escolhe seu Juramento Sagrado no 3º nível. O juramento concede magias sempre preparadas e características nos níveis 3, 7, 15 e 20."
+                    : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -271,6 +274,7 @@ function drawDetails() {
   const isBarbarian=data.id==="barbarian";
   const isFighter=data.id==="fighter";
   const isMonk=data.id==="monk";
+  const isPaladin=data.id==="paladin";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -281,7 +285,7 @@ function drawDetails() {
   if(isRogue){
     stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
       '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
-  }else if(!isBarbarian&&!isFighter&&!isMonk){
+  }else if(!isBarbarian&&!isFighter&&!isMonk&&!isPaladin){
     stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
@@ -297,6 +301,15 @@ function drawDetails() {
       '<div class="stat"><b>Usos de Surto de Ação</b><span>'+(progression.actionSurgeUses?esc(progression.actionSurgeUses):'Ainda não disponível')+'</span></div>'+
       '<div class="stat"><b>Usos de Indomável</b><span>'+(progression.indomitableUses?esc(progression.indomitableUses):'Ainda não disponível')+'</span></div>'+
       '<div class="stat"><b>Segundo Fôlego</b><span>1 uso · descanso curto ou longo</span></div>';
+  }
+  if(isPaladin){
+    stats+='<div class="stat"><b>Magias preparadas</b><span>'+esc(progression.preparedSpells)+'</span></div>'+
+      '<div class="stat"><b>Reserva de Imposição das Mãos</b><span>'+esc(progression.layOnHandsPool)+' PV</span></div>'+
+      '<div class="stat"><b>Usos de Sentido Divino</b><span>'+esc(progression.divineSenseUses)+'</span></div>'+
+      '<div class="stat"><b>Canalizar Divindade</b><span>'+(progression.channelDivinityUses?esc(progression.channelDivinityUses)+' uso':'Ainda não disponível')+'</span></div>'+
+      '<div class="stat"><b>Destruição Divina</b><span>'+(level>=2?'Gasta espaços de magia ao acertar':'Disponível no nível 2')+'</span></div>'+
+      '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
+      '<div class="stat"><b>Toque Purificador</b><span>'+esc(progression.cleansingTouchUses)+'</span></div>';
   }
   if(isMonk){
     stats+='<div class="stat"><b>Pontos de Ki</b><span>'+esc(progression.kiPoints)+'</span></div>'+
@@ -449,7 +462,7 @@ function drawDetails() {
   }
 
   if(spellRows.length){
-    content+='<section class="panel"><h3>'+(data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
+    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
       '<p>'+(isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
       spellRows.map(entry=>'<div class="spellgroup"><b>Nível '+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
       '</section>';
