@@ -353,7 +353,7 @@ function drawDetails() {
     '<h2>'+esc(specialization.name)+'</h2><p>'+esc(specialization.style||"")+'</p>'+(specialization.notes?'<p class="muted">'+esc(specialization.notes)+'</p>':'')+
     '<div class="summary">'+stats+'</div>'+
     (progression.features?.length?'<div class="progress-features"><b>Marcos deste nível:</b><p>'+list(progression.features)+'</p></div>':'')+
-    (specialization.optional?'<p class="notice">Esta é uma opção adicional de Tasha. Confirme se o Mestre permite o Pacto do Talismã nesta campanha.</p>':'')+
+    (specialization.optional?'<p class="notice">'+esc(specialization.optionalNotice||"Esta é uma opção opcional; confirme sua utilização com o Mestre.")+'</p>':'')+
     '</section>'+
     '<section class="panel"><h3>Características da classe '+esc(data.name)+'</h3>'+
     (classFeatures.length?classFeatures.map(featureCard).join(""):'<p class="muted">Nenhuma característica nova da classe-base é adquirida exatamente neste nível; consulte os marcos de progressão acima.</p>')+
@@ -381,7 +381,7 @@ function drawDetails() {
   }
 
   if(data.fightingStyles?.length){
-    content+='<section class="panel"><h3>Estilos de Luta</h3><p>No 1º nível, escolha um estilo. O Campeão recebe um segundo estilo no 10º nível. As opções adicionais de Tasha são opcionais e dependem do Mestre.</p><details><summary>Consultar '+data.fightingStyles.length+' estilos disponíveis</summary>'+data.fightingStyles.map(style=>'<article class="feature"><div class="meta">'+esc(style.source)+(style.optional?' · Opção adicional':'')+'</div><h4>'+esc(style.name)+'</h4><p>'+esc(style.description)+'</p></article>').join('')+'</details></section>';
+    content+='<section class="panel"><h3>Estilos de Luta</h3><p>'+(isPaladin?'No 2º nível, escolha um estilo. As opções adicionais de Tasha são opcionais e dependem do Mestre.':'No 1º nível, escolha um estilo. O Campeão recebe um segundo estilo no 10º nível. As opções adicionais de Tasha são opcionais e dependem do Mestre.')+'</p><details><summary>Consultar '+data.fightingStyles.length+' estilos disponíveis</summary>'+data.fightingStyles.map(style=>'<article class="feature"><div class="meta">'+esc(style.source)+(style.optional?' · Opção adicional':'')+'</div><h4>'+esc(style.name)+'</h4><p>'+esc(style.description)+'</p></article>').join('')+'</details></section>';
   }
 
   if(specialization.maneuvers?.length && level>=3){
