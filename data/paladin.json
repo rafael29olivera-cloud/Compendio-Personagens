@@ -760,7 +760,7 @@
       "id": "paladin-level-18",
       "level": 18,
       "name": "Auras Aprimoradas",
-      "description": "O alcance de sua Aura de Proteção e de sua Aura de Coragem aumenta para 9 m. Você precisa estar consciente para que as auras funcionem.",
+      "description": "O alcance de todas as suas auras de Paladino aumenta para 9 m. Isso inclui Aura de Proteção, Aura de Coragem e características de juramento que sejam explicitamente descritas como auras. Você precisa estar consciente para que as auras que exigem consciência funcionem.",
       "source": "Player's Handbook (2014)",
       "range": "9 m para Aura de Proteção e Aura de Coragem",
       "notes": "Este aumento também se aplica às auras de juramento que indiquem explicitamente que usam o alcance da Aura de Proteção."
@@ -1369,7 +1369,7 @@
           "id": "glory-supp-04",
           "level": 7,
           "name": "Aura da Alacridade",
-          "description": "Seu deslocamento de caminhada aumenta em 3 m. Além disso, quando uma criatura amigável começa seu turno a até 3 m de você, o deslocamento de caminhada dela também aumenta em 3 m até o fim desse turno. No 18º nível, o alcance da aura aumenta para 9 m.",
+          "description": "Seu deslocamento de caminhada aumenta em 3 m. Além disso, enquanto você não estiver incapacitado, quando uma criatura amigável começar seu turno a até 3 m de você, o deslocamento de caminhada dela também aumenta em 3 m até o fim desse turno. No 18º nível, o alcance da aura aumenta para 9 m.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Passiva",
           "range": "3 m; 9 m no nível 18",
@@ -1612,11 +1612,10 @@
           "id": "crown-audit-04",
           "level": 7,
           "name": "Aliança Divina",
-          "description": "Quando uma criatura a até 1,5 m sofre dano, pode usar sua reação para receber esse dano em seu lugar. O dano transferido não pode ser reduzido nem prevenido de forma alguma. No 18º nível, a característica pode proteger criaturas a até 9 m.",
+          "description": "Quando uma criatura a até 1,5 m sofre dano, pode usar sua reação para receber esse dano em seu lugar. O dano transferido não pode ser reduzido ou prevenido de forma alguma.",
           "source": "Sword Coast Adventurer's Guide (2015)",
           "activation": "Reação quando criatura próxima sofre dano",
-          "range": "1,5 m; 9 m no nível 18",
-          "notes": "Você recebe o dano integral; ele não pode ser reduzido nem prevenido."
+          "range": "1,5 m; 9 m no nível 18"
         },
         {
           "id": "crown-audit-05",
@@ -1789,7 +1788,8 @@
         }
       ],
       "optional": true,
-      "notes": "O Quebrador de Juramento é uma opção especial do Guia do Mestre, normalmente reservada a personagens vilanescos ou campanhas sombrias e sujeita à aprovação do Mestre."
+      "notes": "O Quebrador de Juramento é uma opção especial do Guia do Mestre, geralmente destinada a personagens vilanescos ou campanhas sombrias. Sua utilização depende da aprovação do Mestre.",
+      "optionalNotice": "O Quebrador de Juramento é uma opção especial do Guia do Mestre, geralmente destinada a personagens vilanescos ou campanhas sombrias. Sua utilização depende da aprovação do Mestre."
     }
   ],
   "notes": [
@@ -1818,7 +1818,8 @@
       "Oath spell pairs unlock at Paladin levels 3, 5, 9, 13 and 17.",
       "Aura of Protection and Aura of Courage expand to 9 m at Paladin level 18.",
       "Channel Divinity's options share one use per short or long rest.",
-      "Oathbreaker is flagged as a DMG option requiring DM approval."
+      "Oathbreaker is flagged as a DMG option requiring DM approval.",
+      "A Aura de Aliança Divina do Juramento da Coroa mantém seu alcance próprio de 1,5 m; não é ampliada automaticamente pelo recurso Auras Aprimoradas."
     ]
   }
 }
