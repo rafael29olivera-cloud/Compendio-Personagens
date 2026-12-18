@@ -1,0 +1,1824 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e 2014",
+  "id": "paladin",
+  "name": "Paladino",
+  "source": "Player's Handbook (2014)",
+  "summary": "Guerreiro sagrado que combina combate marcial, magia divina, cura e proteção. Seus juramentos definem sua causa e concedem poderes especiais conforme avança.",
+  "hitDie": "d10",
+  "hitPoints": "1º nível: 10 + modificador de Constituição. Níveis seguintes: 1d10 (ou 6) + modificador de Constituição por nível de Paladino após o 1º.",
+  "armorProficiencies": [
+    "Todas as armaduras",
+    "Escudos"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Armas marciais"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Sabedoria",
+    "Carisma"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Atletismo",
+      "Intuição",
+      "Intimidação",
+      "Medicina",
+      "Persuasão",
+      "Religião"
+    ]
+  },
+  "startingEquipment": [
+    "Uma arma marcial e um escudo ou duas armas marciais.",
+    "Cinco azagaias ou qualquer arma simples corpo a corpo.",
+    "Um pacote de sacerdote ou um pacote de explorador.",
+    "Cota de malha e um símbolo sagrado."
+  ],
+  "startingWealth": "5d4 × 10 PO (alternativa de riqueza inicial, conforme decisão do Mestre).",
+  "spellcasting": {
+    "ability": "Carisma",
+    "abilityLabel": "Carisma",
+    "saveDc": "8 + bônus de proficiência + modificador de Carisma",
+    "attackBonus": "bônus de proficiência + modificador de Carisma",
+    "prepared": "Metade do nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1). Magias de Juramento sempre preparadas não contam nesse limite.",
+    "known": "O Paladino prepara magias da lista de Paladino; pode mudar a lista após descanso longo.",
+    "recovery": "Todos os espaços de magia gastos são recuperados após descanso longo.",
+    "ritual": "A classe não concede conjuração ritual como característica básica.",
+    "focus": "Símbolo sagrado pode servir como foco de conjuração para magias de Paladino.",
+    "notes": "É um conjurador de meio nível: começa a conjurar no 2º nível e alcança magias de 5º círculo no 17º. Não conhece truques pela classe básica. A magia preparada precisa ser de um círculo para o qual tenha espaços disponíveis.",
+    "preparationTime": "Após descanso longo, preparar nova lista exige pelo menos 1 minuto de oração por círculo de cada magia preparada.",
+    "slotsByCharacterLevel": {
+      "1": {},
+      "2": {
+        "1": 2
+      },
+      "3": {
+        "1": 3
+      },
+      "4": {
+        "1": 3
+      },
+      "5": {
+        "1": 4,
+        "2": 2
+      },
+      "6": {
+        "1": 4,
+        "2": 2
+      },
+      "7": {
+        "1": 4,
+        "2": 3
+      },
+      "8": {
+        "1": 4,
+        "2": 3
+      },
+      "9": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "10": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "11": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "12": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "13": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "14": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "15": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "16": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "17": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "18": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "19": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "20": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      }
+    }
+  },
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "resourcePools": [
+    {
+      "id": "divine-sense",
+      "name": "Sentido Divino",
+      "availableAt": 1,
+      "maximum": "1 + modificador de Carisma (mínimo 1)",
+      "recovery": "long-rest",
+      "activation": "Ação",
+      "duration": "Até o fim do próximo turno",
+      "notes": "Detecta celestiais, corruptores e mortos-vivos a até 18 m, sem atravessar cobertura total."
+    },
+    {
+      "id": "lay-on-hands",
+      "name": "Imposição das Mãos",
+      "availableAt": 1,
+      "maximum": "5 × nível de Paladino em PV",
+      "recovery": "long-rest",
+      "activation": "Ação e toque",
+      "notes": "Gasta 1 ponto por PV restaurado ou 5 pontos para curar uma doença ou neutralizar um veneno."
+    },
+    {
+      "id": "channel-divinity",
+      "name": "Canalizar Divindade",
+      "availableAt": 3,
+      "maximum": 1,
+      "recovery": "short-or-long-rest",
+      "activation": "Conforme a opção do juramento",
+      "notes": "Todas as opções de Canalizar Divindade do Juramento compartilham o mesmo uso."
+    },
+    {
+      "id": "cleansing-touch",
+      "name": "Toque Purificador",
+      "availableAt": 14,
+      "maximum": "Modificador de Carisma (mínimo 1)",
+      "recovery": "long-rest",
+      "activation": "Ação e toque",
+      "notes": "Encerra uma magia que esteja afetando você ou uma criatura voluntária."
+    }
+  ],
+  "fightingStyles": [
+    {
+      "name": "Defesa",
+      "source": "Player's Handbook (2014)",
+      "description": "Enquanto estiver usando armadura, recebe +1 na CA."
+    },
+    {
+      "name": "Duelismo",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando empunha uma arma corpo a corpo em uma mão e nenhuma outra arma, recebe +2 nas jogadas de dano com essa arma. Pode empunhar escudo na outra mão."
+    },
+    {
+      "name": "Combate com Armas Grandes",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando rolar 1 ou 2 em um dado de dano de um ataque com arma corpo a corpo empunhada com duas mãos, pode rolar novamente o dado e deve usar o novo resultado. O estilo se aplica aos dados da arma, não aos dados extras de outras fontes."
+    },
+    {
+      "name": "Proteção",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando uma criatura que você possa ver ataca um alvo diferente de você a até 1,5 m, pode usar sua reação para impor desvantagem à jogada de ataque. Precisa estar empunhando um escudo."
+    },
+    {
+      "name": "Luta às Cegas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Você tem percepção às cegas em um raio de 3 m. Dentro desse alcance, percebe qualquer coisa que não esteja atrás de cobertura total, mesmo se estiver cego ou na escuridão; ainda não pode ver uma criatura totalmente escondida."
+    },
+    {
+      "name": "Intercepção",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Quando uma criatura que você possa ver acerta um alvo a até 1,5 m de você com um ataque, pode usar sua reação para reduzir o dano em 1d10 + seu bônus de proficiência (mínimo 0). Precisa estar empunhando um escudo ou uma arma simples ou marcial."
+    },
+    {
+      "name": "Guerreiro Abençoado",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Aprende dois truques da lista de Clérigo. Carisma é seu atributo de conjuração para eles. Sempre que ganha um nível de Paladino, pode substituir um desses truques por outro truque da lista de Clérigo."
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "slots": {},
+      "preparedSpells": "—",
+      "layOnHandsPool": 5,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 0,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 1,
+      "features": [
+        "Sentido Divino",
+        "Imposição das Mãos"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "slots": {
+        "1": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 10,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 0,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 1,
+      "features": [
+        "Estilo de Luta",
+        "Conjuração",
+        "Destruição Divina"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "slots": {
+        "1": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 15,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 1,
+      "features": [
+        "Saúde Divina",
+        "Juramento Sagrado",
+        "Canalizar Divindade"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "slots": {
+        "1": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 20,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 1,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 25,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Ataque Extra"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 30,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Aura de Proteção"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 35,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Juramento Sagrado"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 40,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 45,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 3º círculo"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 50,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Aura de Coragem"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 55,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Destruição Divina Aprimorada"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 60,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 65,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "—",
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 70,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Toque Purificador"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 75,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Juramento Sagrado"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 80,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 85,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 90,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Auras Aprimoradas"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 95,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "preparedSpells": "½ nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1)",
+      "layOnHandsPool": 100,
+      "divineSenseUses": "1 + modificador de Carisma (mínimo 1)",
+      "channelDivinityUses": 1,
+      "cleansingTouchUses": "Modificador de Carisma (mínimo 1)",
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Juramento Sagrado"
+      ]
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "paladin-level-1",
+      "level": 1,
+      "name": "Sentido Divino e Imposição das Mãos",
+      "description": "Sentido Divino: como ação, até o fim do seu próximo turno, você sabe a localização de qualquer celestial, corruptor ou morto-vivo a até 18 m de você que não esteja atrás de cobertura total. Você sabe o tipo de criatura, mas não sua identidade. Dentro do mesmo alcance, também detecta qualquer lugar ou objeto que tenha sido consagrado ou profanado, como pela magia Consagrar. Usos por descanso longo iguais a 1 + seu modificador de Carisma (mínimo 1). Imposição das Mãos: possui uma reserva de cura de 5 × seu nível de Paladino, recuperada após descanso longo. Como ação, toque uma criatura e gaste qualquer quantidade de pontos da reserva para restaurar a mesma quantidade de PV. Alternativamente, gaste 5 pontos para curar uma doença ou neutralizar um veneno que esteja afetando o alvo; pode curar várias doenças e neutralizar vários venenos com usos separados de 5 pontos. Não afeta mortos-vivos nem constructos.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Sentido Divino: ação; Imposição das Mãos: ação e toque",
+      "range": "Sentido Divino: 18 m; Imposição das Mãos: toque",
+      "uses": "Sentido Divino: 1 + modificador de Carisma (mínimo 1) por descanso longo; Imposição das Mãos: reserva de 5 × nível de Paladino",
+      "recovery": "Descanso longo",
+      "duration": "Sentido Divino: até o fim do próximo turno",
+      "healing": "1 PV por ponto gasto da reserva",
+      "notes": "Sentido Divino não atravessa cobertura total. Imposição das Mãos não restaura PV de mortos-vivos nem constructos. Gastar 5 pontos remove uma doença ou neutraliza um veneno; isso não restaura PV adicionais."
+    },
+    {
+      "id": "paladin-level-2",
+      "level": 2,
+      "name": "Estilo de Luta, Conjuração e Destruição Divina",
+      "description": "Estilo de Luta: escolha um estilo de combate entre as opções disponíveis para Paladino. Não pode escolher o mesmo estilo mais de uma vez, mesmo que receba outra oportunidade de escolher um estilo. Conjuração: aprende a conjurar magias de Paladino usando Carisma. Pode preparar uma quantidade de magias igual a metade do seu nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1). Escolhe magias da lista de Paladino; pode mudar a lista preparada após um descanso longo, gastando pelo menos 1 minuto de oração por círculo de cada magia. Destruição Divina: quando acerta uma criatura com um ataque corpo a corpo usando arma, pode gastar um espaço de magia para causar dano radiante adicional: 2d8 com espaço de 1º círculo, mais 1d8 por círculo acima do 1º, até o máximo de 5d8. Contra mortos-vivos ou corruptores, causa 1d8 adicional, até o máximo de 6d8. Decide gastar o espaço depois de saber que o ataque acertou.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Estilo: escolha permanente; conjuração: conforme o tempo da magia; Destruição Divina: após acertar ataque corpo a corpo com arma, sem ação adicional",
+      "uses": "Destruição Divina gasta 1 espaço de magia por acerto escolhido",
+      "recovery": "Espaços de magia: descanso longo",
+      "damage": "2d8 radiante com espaço de 1º círculo, +1d8 por círculo acima; máximo 5d8, ou 6d8 contra mortos-vivos e corruptores",
+      "notes": "Destruição Divina não é uma magia e não exige concentração. Pode ser usada no mesmo turno em que conjura magia, desde que tenha espaço. O limite de dano é o máximo indicado; espaços de 5º círculo ou superior não aumentam o dano."
+    },
+    {
+      "id": "paladin-level-3",
+      "level": 3,
+      "name": "Saúde Divina e Juramento Sagrado",
+      "description": "Saúde Divina: você fica imune a doenças. Juramento Sagrado: escolha um Juramento Sagrado, que concede magias de juramento sempre preparadas, opções de Canalizar Divindade e características nos níveis 3, 7, 15 e 20. Canalizar Divindade: você recebe uma opção ou mais opções especiais do juramento. Quando usa uma delas, precisa terminar um descanso curto ou longo para usar Canalizar Divindade novamente; se o juramento oferece várias opções, todas compartilham o mesmo uso.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Saúde Divina: passiva; Juramento: escolha no nível 3",
+      "uses": "Canalizar Divindade: 1 uso",
+      "recovery": "Descanso curto ou longo",
+      "notes": "Magias do juramento ficam sempre preparadas e não contam no limite de magias que você pode preparar normalmente."
+    },
+    {
+      "id": "paladin-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre, caso a campanha utilize talentos. Um atributo não pode ultrapassar 20 por meio deste aumento.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-5",
+      "level": 5,
+      "name": "Ataque Extra",
+      "description": "Sempre que usar a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+      "source": "Player's Handbook (2014)",
+      "bonus": "2 ataques sempre que usa a ação Atacar"
+    },
+    {
+      "id": "paladin-level-6",
+      "level": 6,
+      "name": "Aura de Proteção",
+      "description": "Sempre que você ou uma criatura amigável a até 3 m de você fizer um teste de resistência, essa criatura recebe um bônus igual ao seu modificador de Carisma (mínimo +0). Você precisa estar consciente para conceder este bônus. No 18º nível de Paladino, o alcance da aura aumenta para 9 m.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Passiva, enquanto consciente",
+      "range": "3 m; aumenta para 9 m no nível 18",
+      "bonus": "Modificador de Carisma (mínimo +0) em todos os testes de resistência",
+      "notes": "A aura beneficia você e criaturas amigáveis dentro do alcance. Estar inconsciente suprime seus benefícios."
+    },
+    {
+      "id": "paladin-level-7",
+      "level": 7,
+      "name": "Característica do Juramento Sagrado",
+      "description": "Seu Juramento Sagrado concede uma característica adicional neste nível. O efeito depende do juramento escolhido; alguns aprimoram sua aura, enquanto outros oferecem proteção, mobilidade ou controle.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o juramento escolhido"
+    },
+    {
+      "id": "paladin-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O limite normal de 20 continua valendo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-9",
+      "level": 9,
+      "name": "Acesso a Magias de 3º Círculo",
+      "description": "Seu nível de Paladino permite preparar e conjurar magias de até 3º círculo. A quantidade de espaços de cada círculo é indicada na tabela de progressão. O total de magias preparadas continua sendo metade do seu nível de Paladino (arredondado para baixo) + modificador de Carisma, mínimo 1, sem contar magias de juramento.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-10",
+      "level": 10,
+      "name": "Aura de Coragem",
+      "description": "Você e criaturas amigáveis a até 3 m de você não podem ficar amedrontadas enquanto você estiver consciente. Se uma criatura já estiver amedrontada quando entrar na aura, o efeito da condição fica suspenso enquanto permanecer dentro dela. No 18º nível de Paladino, o alcance aumenta para 9 m.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Passiva, enquanto consciente",
+      "range": "3 m; aumenta para 9 m no nível 18",
+      "condition": "Imunidade à condição amedrontado enquanto estiver na aura",
+      "notes": "A condição amedrontado já existente fica suspensa dentro da aura; volta a afetar normalmente se a criatura sair dela antes de a duração terminar."
+    },
+    {
+      "id": "paladin-level-11",
+      "level": 11,
+      "name": "Destruição Divina Aprimorada",
+      "description": "Você fica tão imbuído de poder sagrado que todos os seus ataques corpo a corpo com arma causam 1d8 de dano radiante adicional. Esse dano é somado ao dano normal do ataque e não gasta espaço de magia. Se também usar Destruição Divina no mesmo acerto, os danos se acumulam.",
+      "source": "Player's Handbook (2014)",
+      "damage": "+1d8 radiante em cada ataque corpo a corpo com arma",
+      "notes": "Aplica-se a cada acerto corpo a corpo com arma, não apenas uma vez por turno. É separado do dano adicional que você pode comprar gastando espaços com Destruição Divina."
+    },
+    {
+      "id": "paladin-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre, respeitando o limite normal de 20.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-13",
+      "level": 13,
+      "name": "Acesso a Magias de 4º Círculo",
+      "description": "Você passa a poder preparar e conjurar magias de até 4º círculo. Consulte a progressão de espaços e mantenha a regra de preparação baseada em metade do nível de Paladino + modificador de Carisma.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-14",
+      "level": 14,
+      "name": "Toque Purificador",
+      "description": "Você pode usar sua ação para encerrar uma magia que esteja afetando você ou uma criatura voluntária que tocar. Pode usar esta característica um número de vezes igual ao seu modificador de Carisma (mínimo 1). Recupera todos os usos ao terminar um descanso longo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação e toque",
+      "uses": "Modificador de Carisma (mínimo 1) por descanso longo",
+      "recovery": "Descanso longo",
+      "notes": "Encerra uma magia que afete o alvo. Não encerra uma condição por si só, a menos que a condição seja causada por uma magia encerrada por este efeito."
+    },
+    {
+      "id": "paladin-level-15",
+      "level": 15,
+      "name": "Característica do Juramento Sagrado",
+      "description": "Seu Juramento Sagrado concede uma característica adicional neste nível, aprimorando sua defesa, retaliação ou poder sobrenatural.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o juramento escolhido"
+    },
+    {
+      "id": "paladin-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre, respeitando o limite normal de 20.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-17",
+      "level": 17,
+      "name": "Acesso a Magias de 5º Círculo",
+      "description": "Você passa a poder preparar e conjurar magias de até 5º círculo. Os espaços de magia seguem a progressão da classe e são recuperados após descanso longo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-18",
+      "level": 18,
+      "name": "Auras Aprimoradas",
+      "description": "O alcance de sua Aura de Proteção e de sua Aura de Coragem aumenta para 9 m. Você precisa estar consciente para que as auras funcionem.",
+      "source": "Player's Handbook (2014)",
+      "range": "9 m para Aura de Proteção e Aura de Coragem",
+      "notes": "Este aumento também se aplica às auras de juramento que indiquem explicitamente que usam o alcance da Aura de Proteção."
+    },
+    {
+      "id": "paladin-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos diferentes em 1 cada ou escolha um talento permitido pelo Mestre. O limite normal de 20 continua valendo.",
+      "source": "Player's Handbook (2014)"
+    },
+    {
+      "id": "paladin-level-20",
+      "level": 20,
+      "name": "Característica Suprema do Juramento",
+      "description": "Seu Juramento Sagrado concede sua característica definitiva de 20º nível. Cada juramento transforma o Paladino de maneira própria; consulte a descrição do juramento escolhido para conhecer a duração, os benefícios, a ativação e a recuperação.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o juramento escolhido",
+      "notes": "A maioria dos juramentos permite uma ativação por descanso longo. Algumas características oferecem formas adicionais de recuperação descritas individualmente."
+    }
+  ],
+  "oaths": [
+    {
+      "id": "devotion",
+      "name": "Juramento de Devoção",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Defende justiça, honestidade, coragem, compaixão, honra e dever. É o juramento clássico do cavaleiro sagrado.",
+      "features": [
+        {
+          "id": "devotion-oath-spells",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias de Devoção indicadas na tabela do juramento. Elas não contam no limite de magias de Paladino que pode preparar.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "notes": "As magias são sempre preparadas e usam Carisma como atributo de conjuração."
+        },
+        {
+          "id": "devotion-level-3",
+          "level": 3,
+          "name": "Canalizar Divindade: Arma Sagrada e Expulsar o Profano",
+          "description": "Arma Sagrada: como ação, escolha uma arma que esteja segurando. Durante 1 minuto, você soma seu modificador de Carisma (mínimo +1) às jogadas de ataque feitas com essa arma. Ela emite luz plena em 6 m e penumbra por mais 6 m, e conta como mágica para superar resistência e imunidade a ataques não mágicos se já não for mágica. Expulsar o Profano: como ação, apresente seu símbolo sagrado e escolha cada corruptor ou morto-vivo a até 9 m que possa ver ou ouvir você. Cada alvo faz uma salvaguarda de Sabedoria; em falha, fica expulso por 1 minuto ou até sofrer dano. Uma criatura expulsa deve usar o turno para se afastar de você e não pode voluntariamente terminar o movimento em espaço a até 9 m de você; não pode realizar reações.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Arma Sagrada: ação; Expulsar o Profano: ação",
+          "range": "Expulsar o Profano: 9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Ambas as opções compartilham 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Arma Sagrada: 1 minuto; Expulsar o Profano: 1 minuto ou até sofrer dano",
+          "bonus": "Arma Sagrada: modificador de Carisma (mínimo +1) nas jogadas de ataque",
+          "notes": "Expulsar o Profano afeta corruptores e mortos-vivos; não afeta outras categorias de criatura."
+        },
+        {
+          "id": "devotion-level-7",
+          "level": 7,
+          "name": "Aura de Devoção",
+          "description": "Você e criaturas amigáveis a até 3 m não podem ficar enfeitiçadas enquanto você estiver consciente. No 18º nível, o alcance da aura aumenta para 9 m.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, enquanto consciente",
+          "range": "3 m; 9 m no nível 18",
+          "condition": "Imunidade à condição enfeitiçado",
+          "notes": "A condição enfeitiçado já existente fica suspensa dentro da aura; volta a afetar normalmente se a criatura sair dela antes de a duração terminar."
+        },
+        {
+          "id": "devotion-level-15",
+          "level": 15,
+          "name": "Pureza de Espírito",
+          "description": "Você fica permanentemente sob o efeito da magia Proteção contra o Bem e o Mal. Não é necessário conjurar a magia nem gastar espaço de magia ou componentes; o efeito não exige concentração.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "duration": "Permanente",
+          "notes": "O efeito segue os alvos e proteções da magia Proteção contra o Bem e o Mal: aberrações, celestiais, elementais, fadas, corruptores e mortos-vivos têm desvantagem em ataques contra você; você não pode ser enfeitiçado, amedrontado ou possuído por eles, e eles têm desvantagem para atacar você."
+        },
+        {
+          "id": "devotion-level-20",
+          "level": 20,
+          "name": "Santo Nimbus",
+          "description": "Como ação, você emana uma aura de luz sagrada por 1 minuto. Emite luz plena em 9 m e penumbra por mais 9 m. Sempre que um inimigo entrar na aura pela primeira vez em um turno ou começar seu turno nela, sofre 10 pontos de dano radiante. Além disso, ataques feitos contra você por corruptores e mortos-vivos têm desvantagem. Uma vez usada, recupera após descanso longo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "Aura de 9 m; luz plena 9 m e penumbra por mais 9 m",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "damage": "10 radiante quando inimigo entra na aura pela primeira vez em um turno ou começa o turno nela",
+          "notes": "A desvantagem nos ataques contra você se aplica a corruptores e mortos-vivos."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Proteção contra o Bem e o Mal",
+            "Santuário"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Restauração Menor",
+            "Zona da Verdade"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Farol de Esperança",
+            "Dissipar Magia"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Movimentação Livre",
+            "Guardião da Fé"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Comunhão",
+            "Coluna de Chamas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancients",
+      "name": "Juramento dos Anciões",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Protege a luz, a beleza, a vida e as maravilhas do mundo natural, mantendo a esperança contra a escuridão.",
+      "features": [
+        {
+          "id": "ancients-oath-spells",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias dos Anciões indicadas na tabela. Elas não contam no limite de magias que pode preparar.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "ancients-level-3",
+          "level": 3,
+          "name": "Canalizar Divindade: Ira da Natureza e Expulsar os Infiéis",
+          "description": "Ira da Natureza: como ação, faça vinhas espectrais brotarem e escolha uma criatura a até 3 m de você. Ela faz salvaguarda de Força ou Destreza (à escolha dela); em falha, fica impedida. Enquanto estiver impedida pelas vinhas, repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso. Expulsar os Infiéis: como ação, apresente seu símbolo sagrado e escolha cada fada ou corruptor a até 9 m que possa ver ou ouvir você. Cada alvo faz salvaguarda de Sabedoria; em falha, fica expulso por 1 minuto ou até sofrer dano. Uma criatura expulsa deve usar o turno para se afastar e não pode voluntariamente terminar o movimento a até 9 m de você; não pode realizar reações.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "Ira da Natureza: criatura a até 3 m; Expulsar os Infiéis: 9 m",
+          "save": "Ira da Natureza: Força ou Destreza, escolhida pelo alvo; Expulsar: Sabedoria",
+          "uses": "As duas opções compartilham 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Impedido: até passar na salvaguarda; Expulsar: 1 minuto ou até sofrer dano",
+          "condition": "Impedido ou expulso",
+          "notes": "Expulsar os Infiéis afeta fadas e corruptores."
+        },
+        {
+          "id": "ancients-level-7",
+          "level": 7,
+          "name": "Aura de Proteção contra Magia",
+          "description": "Você e criaturas amigáveis a até 3 m têm resistência ao dano causado por magias enquanto você estiver consciente. No 18º nível, o alcance aumenta para 9 m.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, enquanto consciente",
+          "range": "3 m; 9 m no nível 18",
+          "resistance": "Dano causado por magias",
+          "notes": "A resistência vale para dano de magias, não para todo dano sobrenatural ou de habilidades mágicas."
+        },
+        {
+          "id": "ancients-level-15",
+          "level": 15,
+          "name": "Sentinela Imortal",
+          "description": "Quando seus pontos de vida são reduzidos a 0 e você não morre instantaneamente, pode escolher ficar com 1 PV em vez disso. Depois de usar esta característica, precisa terminar um descanso longo para usá-la novamente. Além disso, você não sofre os efeitos negativos de envelhecimento e não pode ser envelhecido magicamente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Quando seria reduzido a 0 PV sem morte instantânea",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "healing": "Fica com 1 PV em vez de 0",
+          "notes": "Não impede morte instantânea. A imunidade a envelhecimento não impede que você morra de velhice."
+        },
+        {
+          "id": "ancients-level-20",
+          "level": 20,
+          "name": "Campeão Ancião",
+          "description": "Como ação bônus, assume uma forma de força natural por 1 minuto. No início de cada um dos seus turnos, recupera 10 PV se tiver pelo menos 1 PV. As magias de Paladino que você conjurar com tempo de conjuração de 1 ação podem ser conjuradas como ação bônus. Criaturas inimigas a até 3 m têm desvantagem em salvaguardas contra suas magias de Paladino e opções de Canalizar Divindade. Uma vez usada, recupera após descanso longo ou quando gastar um espaço de magia de 5º círculo para usá-la novamente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "range": "3 m para impor desvantagem em salvaguardas",
+          "uses": "1 uso",
+          "recovery": "Descanso longo; ou gastar um espaço de magia de 5º círculo",
+          "duration": "1 minuto",
+          "healing": "10 PV no início de cada turno se tiver pelo menos 1 PV",
+          "bonus": "Magias de Paladino com tempo de 1 ação passam a poder ser conjuradas como ação bônus",
+          "notes": "A redução do tempo de conjuração vale para magias de Paladino, não para magias obtidas de outras classes."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Golpe Enredador",
+            "Falar com Animais"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Raio Lunar",
+            "Passo Nebuloso"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Crescimento de Plantas",
+            "Proteção contra Energia"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Tempestade de Gelo",
+            "Pele de Pedra"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Comunhão com a Natureza",
+            "Caminhar em Árvores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vengeance",
+      "name": "Juramento de Vingança",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Caça e pune quem comete atrocidades, dedicando-se a derrotar inimigos cuja crueldade não pode ser tolerada.",
+      "features": [
+        {
+          "id": "vengeance-oath-spells",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias de Vingança indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "vengeance-level-3",
+          "level": 3,
+          "name": "Canalizar Divindade: Abjurar Inimigo e Voto de Inimizade",
+          "description": "Abjurar Inimigo: como ação, escolha uma criatura que possa ver a até 18 m. Ela faz salvaguarda de Sabedoria; corruptores e mortos-vivos fazem com desvantagem. Em falha, fica amedrontada por 1 minuto ou até sofrer dano. Enquanto estiver amedrontada por este efeito, seu deslocamento é 0 e não pode receber bônus de deslocamento. Em sucesso, seu deslocamento fica reduzido à metade por 1 minuto ou até sofrer dano. Voto de Inimizade: como ação bônus, escolha uma criatura que possa ver a até 3 m. Durante 1 minuto, tem vantagem nas jogadas de ataque contra ela. O voto termina antecipadamente se a criatura cair a 0 PV ou ficar inconsciente.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Abjurar Inimigo: ação; Voto de Inimizade: ação bônus",
+          "range": "Abjurar Inimigo: 18 m; Voto: 3 m",
+          "save": "Sabedoria; corruptores e mortos-vivos fazem com desvantagem",
+          "uses": "As duas opções compartilham 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Até 1 minuto",
+          "condition": "Amedrontado e deslocamento 0 em falha no Abjurar Inimigo; vantagem em ataques contra alvo do Voto",
+          "notes": "Abjurar Inimigo não exige concentração. Voto de Inimizade concede vantagem em todas as jogadas de ataque contra o alvo, não apenas ataques corpo a corpo."
+        },
+        {
+          "id": "vengeance-level-7",
+          "level": 7,
+          "name": "Vingador Implacável",
+          "description": "Quando acerta uma criatura com um ataque de oportunidade, pode se mover imediatamente até metade do seu deslocamento como parte da mesma reação. Esse movimento não provoca ataques de oportunidade.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Quando acerta ataque de oportunidade",
+          "bonus": "Move até metade do deslocamento",
+          "notes": "O movimento ocorre como parte da reação e não provoca ataques de oportunidade."
+        },
+        {
+          "id": "vengeance-level-15",
+          "level": 15,
+          "name": "Alma de Vingança",
+          "description": "Quando uma criatura sob efeito do seu Voto de Inimizade faz um ataque, você pode usar sua reação para realizar um ataque corpo a corpo com arma contra ela, se estiver ao alcance.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação quando o alvo do Voto faz um ataque",
+          "range": "Alcance da sua arma corpo a corpo",
+          "notes": "Não precisa esperar o ataque acertar; o gatilho é a criatura fazer a jogada de ataque."
+        },
+        {
+          "id": "vengeance-level-20",
+          "level": 20,
+          "name": "Anjo Vingador",
+          "description": "Como ação, assume uma forma angelical por 1 hora, recebendo deslocamento de voo de 18 m. Além disso, emana uma aura de ameaça em um raio de 9 m. Quando uma criatura inimiga entra na aura pela primeira vez em um turno ou começa o turno nela, deve fazer salvaguarda de Sabedoria; em falha, fica amedrontada por 1 minuto ou até sofrer dano. Uma criatura que passe fica imune à aura por 24 horas. Uma vez usada, recupera após descanso longo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "Voo 18 m; aura de 9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 hora",
+          "condition": "Amedrontado por 1 minuto ou até sofrer dano",
+          "notes": "Uma criatura que tenha sucesso na salvaguarda fica imune à aura por 24 horas."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Perdição",
+            "Marca do Caçador"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Imobilizar Pessoa",
+            "Passo Nebuloso"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Aceleração",
+            "Proteção contra Energia"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Banimento",
+            "Porta Dimensional"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Imobilizar Monstro",
+            "Vidência"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conquest",
+      "name": "Juramento da Conquista",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Busca subjugar adversários, impor ordem pela força e transformar o medo em instrumento de domínio.",
+      "features": [
+        {
+          "id": "conquest-supp-01",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias da Conquista indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "conquest-supp-02",
+          "level": 3,
+          "name": "Canalizar Divindade: Presença Conquistadora",
+          "description": "Como ação, força cada criatura à sua escolha que possa ver a até 9 m a fazer salvaguarda de Sabedoria. Em falha, fica amedrontada por 1 minuto. Uma criatura amedrontada por este efeito pode repetir a salvaguarda no final de cada um dos seus turnos, encerrando o efeito em sucesso.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto",
+          "condition": "Amedrontado"
+        },
+        {
+          "id": "conquest-supp-03",
+          "level": 3,
+          "name": "Canalizar Divindade: Golpe Guiado",
+          "description": "Quando faz uma jogada de ataque, pode usar Canalizar Divindade para receber +10 nessa jogada. Pode decidir usar a característica depois de ver o resultado do d20, mas antes de o Mestre dizer se o ataque acerta ou erra.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Quando faz jogada de ataque, depois de ver o d20 e antes de saber o resultado",
+          "bonus": "+10 na jogada de ataque",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "conquest-supp-04",
+          "level": 7,
+          "name": "Aura de Conquista",
+          "description": "Criaturas amedrontadas por você que comecem seu turno a até 3 m têm deslocamento reduzido a 0 e sofrem dano psíquico igual à metade do seu nível de Paladino (arredondado para baixo). No 18º nível, o alcance da aura aumenta para 9 m.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "range": "3 m; 9 m no nível 18",
+          "damage": "Metade do nível de Paladino (arredondado para baixo), dano psíquico",
+          "condition": "Alvos amedrontados por você têm deslocamento 0",
+          "notes": "A criatura precisa estar amedrontada por você e começar o turno dentro da aura para sofrer o dano."
+        },
+        {
+          "id": "conquest-supp-05",
+          "level": 15,
+          "name": "Repreensão Desdenhosa",
+          "description": "Sempre que uma criatura acertar você com um ataque, ela sofre dano psíquico igual ao seu modificador de Carisma (mínimo 1), desde que você não esteja incapacitado. Não exige reação.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva, quando uma criatura acerta você com ataque",
+          "damage": "Modificador de Carisma (mínimo 1), dano psíquico"
+        },
+        {
+          "id": "conquest-supp-06",
+          "level": 20,
+          "name": "Conquistador Invencível",
+          "description": "Como ação bônus, você assume uma forma conquistadora por 1 minuto. Durante esse período, recebe resistência a todo dano, pode realizar um ataque adicional com arma corpo a corpo em cada um dos seus turnos quando usa a ação Atacar e seus ataques corpo a corpo com arma conseguem acerto crítico com 19 ou 20 no d20. Uma vez usada, recupera após descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "resistance": "Todo dano",
+          "bonus": "Um ataque corpo a corpo adicional por turno ao usar ação Atacar; acerto crítico com 19–20"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Armadura de Agathys",
+            "Comando"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Imobilizar Pessoa",
+            "Arma Espiritual"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Rogar Maldição",
+            "Medo"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Dominar Besta",
+            "Pele de Pedra"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Nuvem Mortal",
+            "Praga de Insetos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redemption",
+      "name": "Juramento da Redenção",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Procura redimir os perversos, resolver conflitos sem violência e proteger inocentes mesmo ao custo pessoal.",
+      "features": [
+        {
+          "id": "redemption-supp-01",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias da Redenção indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "redemption-supp-02",
+          "level": 3,
+          "name": "Emissário da Paz",
+          "description": "Como ação bônus, recebe +5 em testes de Carisma (Persuasão) pelos próximos 10 minutos.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "10 minutos",
+          "bonus": "+5 em testes de Carisma (Persuasão)"
+        },
+        {
+          "id": "redemption-supp-03",
+          "level": 3,
+          "name": "Canalizar Divindade: Repreender os Violentos",
+          "description": "Quando uma criatura que você possa ver a até 9 m causa dano a outra criatura que não seja você, pode usar sua reação e Canalizar Divindade para forçar o agressor a fazer salvaguarda de Sabedoria. Em falha, sofre dano radiante ou necrótico (à sua escolha) igual ao dano que acabou de causar; em sucesso, sofre metade desse dano.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando criatura visível a até 9 m causa dano a outra criatura",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "damage": "Dano radiante ou necrótico igual ao dano causado (metade em sucesso)",
+          "uses": "Gasta Canalizar Divindade",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "redemption-supp-04",
+          "level": 7,
+          "name": "Aura do Guardião",
+          "description": "Quando uma criatura diferente de você a até 3 m sofre dano, pode usar sua reação para receber esse dano em seu lugar. Este dano não pode ser reduzido ou prevenido de forma alguma. No 18º nível, o alcance da aura aumenta para 9 m.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando aliado próximo sofre dano",
+          "range": "3 m; 9 m no nível 18",
+          "notes": "Você recebe todo o dano que seria causado ao aliado; esse dano não pode ser reduzido ou prevenido."
+        },
+        {
+          "id": "redemption-supp-05",
+          "level": 15,
+          "name": "Espírito Protetor",
+          "description": "No fim do seu turno em combate, se tiver menos da metade dos seus pontos de vida máximos e não estiver incapacitado, recupera PV iguais a 1d6 + metade do seu nível de Paladino (arredondado para baixo).",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "No fim do seu turno em combate",
+          "healing": "1d6 + metade do nível de Paladino (arredondado para baixo)",
+          "condition": "PV abaixo da metade do máximo e não incapacitado"
+        },
+        {
+          "id": "redemption-supp-06",
+          "level": 20,
+          "name": "Emissário da Redenção",
+          "description": "Como ação, você se torna um avatar da paz por 1 minuto. Durante esse período, tem resistência a todo dano causado por outras criaturas. Sempre que uma criatura acertar você com um ataque, ela sofre dano radiante igual à metade do dano que você recebeu desse ataque. Se atacar uma criatura, conjurar uma magia sobre uma criatura hostil ou causar dano a outra criatura, os benefícios terminam imediatamente. Uma vez usada, recupera após descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto ou até quebrar a condição",
+          "resistance": "Todo dano causado por outras criaturas",
+          "damage": "Dano radiante ao atacante igual à metade do dano recebido do ataque",
+          "notes": "Os benefícios terminam quando você atacar, conjurar uma magia sobre uma criatura hostil ou causar dano a outra criatura."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Santuário",
+            "Sono"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Acalmar Emoções",
+            "Imobilizar Pessoa"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Contramágica",
+            "Padrão Hipnótico"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Esfera Resiliente de Otiluke",
+            "Pele de Pedra"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Imobilizar Monstro",
+            "Muralha de Força"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glory",
+      "name": "Juramento da Glória",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Busca feitos heroicos, excelência física e inspiração por meio de ações dignas de lendas.",
+      "features": [
+        {
+          "id": "glory-supp-01",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias da Glória indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "glory-supp-02",
+          "level": 3,
+          "name": "Canalizar Divindade: Atleta Incomparável",
+          "description": "Como ação bônus, use Canalizar Divindade para ampliar seu potencial físico por 10 minutos. Tem vantagem em testes de Força (Atletismo) e Destreza (Acrobacia), pode carregar, empurrar, arrastar e erguer o dobro do peso normal e, ao fazer saltos em distância ou altura, pode aumentar a distância saltada em 3 m.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "10 minutos",
+          "bonus": "Vantagem em Atletismo e Acrobacia; capacidade de carga dobrada; +3 m em saltos"
+        },
+        {
+          "id": "glory-supp-03",
+          "level": 3,
+          "name": "Canalizar Divindade: Golpe Inspirador",
+          "description": "Imediatamente depois de causar dano com Destruição Divina, pode usar Canalizar Divindade como ação bônus para distribuir pontos de vida temporários entre criaturas à sua escolha a até 9 m, incluindo você. O total de PV temporários distribuídos é igual a 2d8 + seu nível de Paladino; você pode dividir esse total como quiser entre os alvos.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus imediatamente depois de usar Destruição Divina",
+          "range": "9 m",
+          "temporaryHP": "Total de 2d8 + nível de Paladino, dividido entre os alvos",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "notes": "Pontos de vida temporários não se acumulam; cada alvo mantém apenas o maior valor que possui."
+        },
+        {
+          "id": "glory-supp-04",
+          "level": 7,
+          "name": "Aura da Alacridade",
+          "description": "Seu deslocamento de caminhada aumenta em 3 m. Além disso, quando uma criatura amigável começa seu turno a até 3 m de você, o deslocamento de caminhada dela também aumenta em 3 m até o fim desse turno. No 18º nível, o alcance da aura aumenta para 9 m.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "range": "3 m; 9 m no nível 18",
+          "bonus": "Seu deslocamento +3 m; aliados recebem +3 m até o fim do próprio turno"
+        },
+        {
+          "id": "glory-supp-05",
+          "level": 15,
+          "name": "Defesa Gloriosa",
+          "description": "Quando você ou outra criatura que possa ver a até 3 m é atingida por uma jogada de ataque, pode usar sua reação para somar seu modificador de Carisma (mínimo +1) à CA do alvo contra aquele ataque, possivelmente fazendo-o errar. Se o ataque errar, você pode realizar um ataque com arma contra o atacante se ele estiver ao alcance. Usos por descanso longo iguais ao seu modificador de Carisma (mínimo 1).",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação quando você ou aliado a até 3 m é atingido",
+          "range": "3 m para aliado; alcance da arma para contra-ataque",
+          "bonus": "Modificador de Carisma (mínimo +1) à CA contra o ataque",
+          "uses": "Modificador de Carisma (mínimo 1) por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "O contra-ataque só é possível se o ataque original errar após o bônus de CA e o atacante estiver ao alcance."
+        },
+        {
+          "id": "glory-supp-06",
+          "level": 20,
+          "name": "Lenda Viva",
+          "description": "Como ação bônus, assume uma forma heroica por 1 minuto. Durante esse período, tem vantagem em todos os testes de Carisma. Uma vez em cada um dos seus turnos, quando erra uma jogada de ataque com arma, pode transformá-la em acerto. Além disso, quando falha em um teste de resistência, pode usar sua reação para repeti-lo e deve usar o novo resultado. Uma vez usada, recupera após descanso longo; também pode recuperar o uso ao gastar um espaço de magia de 5º círculo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus; reação para repetir salvaguarda falha",
+          "uses": "1 uso",
+          "recovery": "Descanso longo ou gasto de espaço de magia de 5º círculo",
+          "duration": "1 minuto",
+          "bonus": "Vantagem em testes de Carisma; pode transformar 1 erro de ataque com arma por turno em acerto",
+          "notes": "Ao repetir a salvaguarda, deve usar o novo resultado."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Raio Guiador",
+            "Heroísmo"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Aprimorar Habilidade",
+            "Arma Mágica"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Aceleração",
+            "Proteção contra Energia"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Compulsão",
+            "Movimentação Livre"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Comunhão",
+            "Coluna de Chamas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watchers",
+      "name": "Juramento dos Sentinelas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Vigia contra ameaças extraplanares, protegendo o mundo contra aberrações, celestiais corrompidos, elementais, fadas e corruptores.",
+      "features": [
+        {
+          "id": "watchers-supp-01",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias dos Sentinelas indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "watchers-supp-02",
+          "level": 3,
+          "name": "Canalizar Divindade: Vontade do Sentinela",
+          "description": "Como ação, escolha criaturas à sua escolha a até 9 m que possam ouvir você, incluindo você mesmo. Durante 1 minuto, cada criatura escolhida tem vantagem em testes de resistência de Inteligência, Sabedoria e Carisma.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "range": "9 m",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto",
+          "bonus": "Vantagem em testes de resistência de Inteligência, Sabedoria e Carisma"
+        },
+        {
+          "id": "watchers-supp-03",
+          "level": 3,
+          "name": "Canalizar Divindade: Abjurar o Extraplanar",
+          "description": "Como ação, apresente seu símbolo sagrado e escolha cada aberração, celestial, elemental, fada ou corruptor a até 9 m que possa ouvir você. Cada alvo faz salvaguarda de Sabedoria; em falha, fica expulso por 1 minuto ou até sofrer dano. Uma criatura expulsa deve usar o turno para se afastar de você e não pode voluntariamente terminar o movimento a até 9 m; também não pode realizar reações.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto ou até sofrer dano",
+          "condition": "Expulso"
+        },
+        {
+          "id": "watchers-supp-04",
+          "level": 7,
+          "name": "Aura do Sentinela",
+          "description": "Você emana uma aura de prontidão que aumenta seu bônus de iniciativa e o de criaturas amigáveis a até 3 m em uma quantidade igual ao seu bônus de proficiência, desde que você não esteja incapacitado. No 18º nível, o alcance aumenta para 9 m.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva, enquanto não incapacitado",
+          "range": "3 m; 9 m no nível 18",
+          "bonus": "Bônus de proficiência às jogadas de iniciativa"
+        },
+        {
+          "id": "watchers-supp-05",
+          "level": 15,
+          "name": "Repreensão Vigilante",
+          "description": "Quando você ou uma criatura que possa ver a até 9 m obtém sucesso em um teste de resistência contra uma magia, pode usar sua reação para causar 2d8 + seu modificador de Carisma de dano de força ao conjurador da magia.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação quando você ou aliado a até 9 m passa em salvaguarda contra magia",
+          "range": "9 m",
+          "damage": "2d8 + modificador de Carisma, dano de força",
+          "notes": "O alvo do dano é o conjurador da magia que provocou a salvaguarda."
+        },
+        {
+          "id": "watchers-supp-06",
+          "level": 20,
+          "name": "Baluarte Mortal",
+          "description": "Como ação bônus, assume uma forma de vigilância suprema por 1 minuto. Você recebe visão verdadeira em 36 m e vantagem em jogadas de ataque contra aberrações, celestiais, elementais, fadas e corruptores. Quando acerta uma criatura de um desses tipos com um ataque, pode forçá-la a fazer salvaguarda de Carisma contra a CD de suas magias de Paladino; em falha, é banida para seu plano natal, se não estiver nele. Uma vez usada, recupera após descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "range": "Visão verdadeira 36 m",
+          "save": "Carisma contra CD de suas magias de Paladino",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "bonus": "Vantagem em ataques contra aberrações, celestiais, elementais, fadas e corruptores",
+          "notes": "O banimento só ocorre se o alvo não estiver em seu plano natal."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Alarme",
+            "Detectar Magia"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Raio Lunar",
+            "Ver o Invisível"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Contramágica",
+            "Não Detecção"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Aura de Pureza",
+            "Banimento"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Imobilizar Monstro",
+            "Muralha de Força"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crown",
+      "name": "Juramento da Coroa",
+      "source": "Sword Coast Adventurer's Guide (2015)",
+      "selectionLevel": 3,
+      "style": "É devotado a uma autoridade legítima, reino ou causa civil, servindo como protetor da lei, da lealdade e da comunidade.",
+      "features": [
+        {
+          "id": "crown-audit-01",
+          "level": 3,
+          "name": "Preceitos da Coroa",
+          "description": "Seu juramento se orienta por Lei, Lealdade, Coragem e Responsabilidade. Preserve a ordem e a estabilidade, seja leal à autoridade legítima, enfrente ameaças e responda pelas consequências de suas ações.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Princípios do juramento",
+          "notes": "Os preceitos guiam a interpretação do juramento e suas obrigações narrativas."
+        },
+        {
+          "id": "crown-oath-spells",
+          "level": 3,
+          "name": "Magias do Juramento",
+          "description": "Você tem sempre preparadas as magias da Coroa indicadas na tabela. Elas não contam no limite de magias preparadas.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Passiva"
+        },
+        {
+          "id": "crown-audit-02",
+          "level": 3,
+          "name": "Canalizar Divindade: Desafio do Campeão",
+          "description": "Como ação bônus, desafie criaturas à sua escolha que possa ver a até 9 m. Cada alvo faz salvaguarda de Sabedoria; em falha, não pode se afastar voluntariamente mais de 9 m de você por 1 minuto. O efeito termina se você ficar incapacitado ou morrer, ou se a criatura terminar o turno a mais de 9 m de você.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação bônus",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto",
+          "condition": "O alvo não pode se afastar voluntariamente mais de 9 m de você"
+        },
+        {
+          "id": "crown-audit-03",
+          "level": 3,
+          "name": "Canalizar Divindade: Virar a Maré",
+          "description": "Como ação bônus, escolha criaturas feridas a até 9 m que possam ouvir você. Cada alvo recupera 1d6 + seu modificador de Carisma em PV, desde que esteja com no máximo metade dos PV máximos.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação bônus",
+          "range": "9 m",
+          "healing": "1d6 + modificador de Carisma",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "condition": "Alvo com metade ou menos dos PV máximos"
+        },
+        {
+          "id": "crown-audit-04",
+          "level": 7,
+          "name": "Aliança Divina",
+          "description": "Quando uma criatura a até 1,5 m sofre dano, pode usar sua reação para receber esse dano em seu lugar. O dano transferido não pode ser reduzido nem prevenido de forma alguma. No 18º nível, a característica pode proteger criaturas a até 9 m.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Reação quando criatura próxima sofre dano",
+          "range": "1,5 m; 9 m no nível 18",
+          "notes": "Você recebe o dano integral; ele não pode ser reduzido nem prevenido."
+        },
+        {
+          "id": "crown-audit-05",
+          "level": 15,
+          "name": "Espírito Inabalável",
+          "description": "Você tem vantagem em testes de resistência para evitar ou encerrar as condições paralisado e atordoado.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Passiva",
+          "bonus": "Vantagem em testes de resistência contra paralisia e atordoamento"
+        },
+        {
+          "id": "crown-audit-06",
+          "level": 20,
+          "name": "Campeão Exaltado",
+          "description": "Como ação, assume uma forma de campeão por 1 hora. Você recebe resistência a dano contundente, cortante e perfurante de armas não mágicas. Criaturas amigáveis a até 9 m têm vantagem em testes contra a morte e em testes de resistência de Sabedoria. Uma vez usada, recupera após descanso longo.",
+          "source": "Sword Coast Adventurer's Guide (2015)",
+          "activation": "Ação",
+          "range": "9 m para os benefícios dos aliados",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 hora",
+          "resistance": "Dano contundente, cortante e perfurante de armas não mágicas",
+          "bonus": "Aliados têm vantagem em testes contra a morte e salvaguardas de Sabedoria"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Comando",
+            "Duelo Compelido"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Vínculo Protetor",
+            "Zona da Verdade"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Aura de Vitalidade",
+            "Guardiões Espirituais"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Banimento",
+            "Guardião da Fé"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Círculo de Poder",
+            "Missão"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oathbreaker",
+      "name": "Quebrador de Juramento",
+      "source": "Dungeon Master's Guide (2014)",
+      "selectionLevel": 3,
+      "style": "Paladino que rompeu seu juramento sagrado e abraçou ambição sombria, crueldade ou forças profanas. É uma opção especial do Guia do Mestre.",
+      "features": [
+        {
+          "id": "oathbreaker-audit-01",
+          "level": 3,
+          "name": "Canalizar Divindade: Controlar Mortos-Vivos",
+          "description": "Como ação, escolha um morto-vivo que possa ver a até 9 m. Ele faz salvaguarda de Sabedoria; em falha, fica sob seu controle por 24 horas ou até você usar esta opção novamente. Mortos-vivos com nível de desafio igual ou superior ao seu nível de Paladino são imunes.",
+          "source": "Dungeon Master's Guide (2014)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "24 horas ou até você usar esta opção novamente",
+          "condition": "Morto-vivo sob seu controle",
+          "notes": "O morto-vivo obedece a comandos verbais. Mortos-vivos com ND igual ou superior ao seu nível de Paladino são imunes."
+        },
+        {
+          "id": "oathbreaker-audit-02",
+          "level": 3,
+          "name": "Canalizar Divindade: Aspecto Aterrador",
+          "description": "Como ação, libera uma onda de ameaça sombria. Cada criatura à sua escolha a até 9 m que possa ver você faz salvaguarda de Sabedoria; em falha, fica amedrontada por 1 minuto. Uma criatura amedrontada por esse efeito pode repetir a salvaguarda no fim de cada turno se terminar esse turno a mais de 9 m de você.",
+          "source": "Dungeon Master's Guide (2014)",
+          "activation": "Ação",
+          "range": "9 m",
+          "save": "Sabedoria contra CD de suas magias de Paladino",
+          "uses": "Compartilha 1 uso de Canalizar Divindade",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 minuto",
+          "condition": "Amedrontado"
+        },
+        {
+          "id": "oathbreaker-audit-03",
+          "level": 7,
+          "name": "Aura de Ódio",
+          "description": "Você, corruptores e mortos-vivos amigáveis a até 3 m somam seu modificador de Carisma (mínimo +1) às jogadas de dano de ataques corpo a corpo com arma. No 18º nível, o alcance aumenta para 9 m. A aura também beneficia criaturas hostis que se enquadrem nesses tipos, caso estejam na área.",
+          "source": "Dungeon Master's Guide (2014)",
+          "activation": "Passiva, enquanto consciente",
+          "range": "3 m; 9 m no nível 18",
+          "bonus": "Modificador de Carisma (mínimo +1) no dano corpo a corpo com arma",
+          "notes": "O benefício também pode beneficiar corruptores e mortos-vivos hostis na aura; a característica não distingue aliados de inimigos por tipo."
+        },
+        {
+          "id": "oathbreaker-audit-04",
+          "level": 15,
+          "name": "Resistência Sobrenatural",
+          "description": "Você recebe resistência a dano contundente, cortante e perfurante causado por armas não mágicas.",
+          "source": "Dungeon Master's Guide (2014)",
+          "activation": "Passiva",
+          "resistance": "Dano contundente, cortante e perfurante de armas não mágicas"
+        },
+        {
+          "id": "oathbreaker-audit-05",
+          "level": 20,
+          "name": "Senhor do Terror",
+          "description": "Como ação, cria uma aura de penumbra em um raio de 9 m por 1 minuto. A área é obscurecida por penumbra, e luz plena nela se torna penumbra. Inimigos amedrontados por você que comecem o turno na aura sofrem 4d10 de dano psíquico. Além disso, como ação bônus, pode fazer um ataque mágico corpo a corpo contra uma criatura na aura; em acerto, ela sofre 3d10 + seu modificador de Carisma de dano necrótico. Uma vez usada, recupera após descanso longo.",
+          "source": "Dungeon Master's Guide (2014)",
+          "activation": "Ação para criar a aura; ação bônus para ataque mágico",
+          "range": "Aura de 9 m; ataque contra criatura na aura",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "damage": "4d10 psíquico a inimigos amedrontados por você que iniciem turno na aura; ataque mágico causa 3d10 + Carisma necrótico",
+          "notes": "O ataque mágico corpo a corpo usa Carisma para a jogada de ataque e causa dano necrótico em acerto."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Repreensão Infernal",
+            "Infligir Ferimentos"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Coroa da Loucura",
+            "Escuridão"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Animar Mortos",
+            "Rogar Maldição"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Murchar",
+            "Confusão"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Contágio",
+            "Dominar Pessoa"
+          ]
+        }
+      ],
+      "optional": true,
+      "notes": "O Quebrador de Juramento é uma opção especial do Guia do Mestre, normalmente reservada a personagens vilanescos ou campanhas sombrias e sujeita à aprovação do Mestre."
+    }
+  ],
+  "notes": [
+    "Regras baseadas na classe Paladino de 2014, não na revisão de 2024.",
+    "A classe começa a conjurar no nível 2; usa Carisma e prepara metade do nível de Paladino (arredondado para baixo) + modificador de Carisma (mínimo 1).",
+    "Magias de Juramento ficam sempre preparadas e não contam no limite de preparação.",
+    "Destruição Divina gasta espaço apenas depois de acertar um ataque corpo a corpo com arma; Destruição Divina Aprimorada adiciona 1d8 radiante a cada acerto corpo a corpo com arma no nível 11.",
+    "Canalizar Divindade é 1 uso por descanso curto ou longo, compartilhado entre as opções de cada juramento.",
+    "Quebrador de Juramento é opção especial do Guia do Mestre e requer autorização do Mestre."
+  ],
+  "audit": {
+    "ruleset": "2014",
+    "classLevels": 20,
+    "classFeatures": 20,
+    "oaths": 9,
+    "oathFeatures": 51,
+    "sources": [
+      "Player's Handbook (2014)",
+      "Xanathar's Guide to Everything (2017)",
+      "Tasha's Cauldron of Everything (2020)",
+      "Sword Coast Adventurer's Guide (2015)",
+      "Dungeon Master's Guide (2014)"
+    ],
+    "notes": [
+      "Spell slot progression is the 2014 Paladin half-caster progression from levels 1-20.",
+      "Oath spell pairs unlock at Paladin levels 3, 5, 9, 13 and 17.",
+      "Aura of Protection and Aura of Courage expand to 9 m at Paladin level 18.",
+      "Channel Divinity's options share one use per short or long rest.",
+      "Oathbreaker is flagged as a DMG option requiring DM approval."
+    ]
+  }
+}
