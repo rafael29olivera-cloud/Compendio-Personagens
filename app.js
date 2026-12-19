@@ -11,9 +11,10 @@ const CLASS_FILES = {
   monk: "./data/monk.json",
   paladin: "./data/paladin.json",
   ranger: "./data/ranger.json",
-  sorcerer: "./data/sorcerer.json"
+  sorcerer: "./data/sorcerer.json",
+  artificer: "./data/artificer.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro", sorcerer: "Feiticeiro" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro", sorcerer: "Feiticeiro", artificer: "Artífice" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -27,7 +28,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || data.oaths || data.origins || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || data.oaths || data.origins || data.specialists || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -127,7 +128,7 @@ function classView() {
     '</section>' +
 
     '<section class="panel">' +
-      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? (data.id==="monk" ? "Escolha a Tradição Monástica" : "Escolha um Caminho Primitivo") : data.oaths ? "Escolha um Juramento Sagrado" : "Escolha a Tradição Arcana") + '</h3>' +
+      '<h3>' + (data.domains ? "Escolha o Domínio Divino" : data.patrons ? "Escolha o Patrono Sobrenatural" : data.archetypes ? (data.id==="fighter" ? "Escolha um Arquétipo Marcial" : "Escolha um Arquétipo Ladino") : data.circles ? "Escolha o Círculo Druídico" : data.colleges ? "Escolha um Colégio de Bardo" : data.paths ? (data.id==="monk" ? "Escolha a Tradição Monástica" : "Escolha um Caminho Primitivo") : data.oaths ? "Escolha um Juramento Sagrado" : data.specialists ? "Escolha uma Especialização de Artífice" : "Escolha a Tradição Arcana") + '</h3>' +
       '<p>' + (data.domains
         ? "O Clérigo escolhe seu Domínio no 1º nível. Cada domínio concede magias sempre preparadas e características próprias."
         : data.patrons
@@ -142,7 +143,9 @@ function classView() {
                   ? (data.id==="monk" ? "O Monge escolhe sua Tradição Monástica no 3º nível. Ela concede características nos níveis 3, 6, 11 e 17." : "O Bárbaro escolhe seu Caminho Primitivo no 3º nível. O caminho concede características nos níveis 3, 6, 10 e 14.")
                   : data.oaths
                     ? "O Paladino escolhe seu Juramento Sagrado no 3º nível. O juramento concede magias sempre preparadas e características nos níveis 3, 7, 15 e 20."
-                    : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
+                    : data.specialists
+                      ? "O Artífice escolhe sua Especialização no 3º nível. Alquimista, Armeiro, Artilheiro e Ferreiro de Batalha recebem características nos níveis 3, 5, 9 e 15, além de magias sempre preparadas."
+                      : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
       '<div class="domain-grid" id="specializations">' +
         specializations.map((entry) =>
           '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
@@ -279,6 +282,7 @@ function drawDetails() {
   const isPaladin=data.id==="paladin";
   const isRanger=data.id==="ranger";
   const isSorcerer=data.id==="sorcerer";
+  const isArtificer=data.id==="artificer";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -320,6 +324,14 @@ function drawDetails() {
       '<div class="stat"><b>Pontos de Feitiçaria</b><span>'+esc(progression.sorceryPoints)+'</span></div>'+
       '<div class="stat"><b>Metamagias conhecidas</b><span>'+(level>=17?4:level>=10?3:level>=3?2:0)+'</span></div>'+
       '<div class="stat"><b>CD para resistir às magias</b><span>8 + proficiência + Carisma</span></div>';
+  }
+  if(isArtificer){
+    stats+='<div class="stat"><b>Magias preparadas</b><span>'+esc(progression.preparedSpells)+'</span></div>'+
+      '<div class="stat"><b>Infusões conhecidas</b><span>'+esc(progression.infusionsKnown)+'</span></div>'+
+      '<div class="stat"><b>Itens infundidos simultaneamente</b><span>'+esc(progression.infusedItems)+'</span></div>'+
+      '<div class="stat"><b>Limite de itens sintonizados</b><span>'+esc(progression.magicItemAttunement)+'</span></div>'+
+      '<div class="stat"><b>Usos de Clarão de Genialidade</b><span>'+(level>=7?esc(progression.flashOfGeniusUses):"Disponível no nível 7")+'</span></div>'+
+      '<div class="stat"><b>Cargas do Item Armazenador</b><span>'+(level>=11?esc(progression.spellStoringCharges):"Disponível no nível 11")+'</span></div>';
   }
   if(isRanger){
     stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
@@ -500,9 +512,9 @@ function drawDetails() {
   }
 
   if(spellRows.length){
-    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':isRanger?'Magias adicionais do arquétipo':isSorcerer?'Magias adicionais conhecidas da origem':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
-      '<p>'+(isSorcerer?'Estas magias são aprendidas nos níveis de Feiticeiro indicados e não contam no limite de magias conhecidas.':isRanger?'Estas magias são aprendidas como magias conhecidas adicionais do Patrulheiro. Não contam contra o limite de magias conhecidas, mas usam os espaços normais da classe.':isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
-      spellRows.map(entry=>'<div class="spellgroup"><b>'+(isSorcerer?'Nível de Feiticeiro ':'Nível ')+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
+    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':isRanger?'Magias adicionais do arquétipo':isSorcerer?'Magias adicionais conhecidas da origem':isArtificer?'Magias do especialista sempre preparadas':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
+      '<p>'+(isSorcerer?'Estas magias são aprendidas nos níveis de Feiticeiro indicados e não contam no limite de magias conhecidas.':isRanger?'Estas magias são aprendidas como magias conhecidas adicionais do Patrulheiro. Não contam contra o limite de magias conhecidas, mas usam os espaços normais da classe.':isArtificer?'Estas magias ficam sempre preparadas a partir do nível de Artífice indicado e não contam no limite de magias preparadas.':isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
+      spellRows.map(entry=>'<div class="spellgroup"><b>'+(isSorcerer?'Nível de Feiticeiro ':isArtificer?'Nível de Artífice ':'Nível ')+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
       '</section>';
   }
   if(isWarlock && specialization.expandedSpellList?.length){
@@ -517,6 +529,38 @@ function drawDetails() {
   if(specialization.bonusCantrips?.length){
     content+='<section class="panel"><h3>Truques adicionais</h3><p>'+list(specialization.bonusCantrips)+'</p></section>';
   }
+
+  if(isArtificer && specialization.elixirTable?.length && level>=3){
+    content+='<section class="panel"><h3>Elixir Experimental — tabela de efeitos</h3>'+
+      '<p>O elixir gratuito criado ao concluir um descanso longo usa 1d6. Ao gastar um espaço de magia para criar elixir adicional, você escolhe o efeito.</p>'+
+      specialization.elixirTable.map(item=>'<article class="feature"><div class="meta">Resultado '+esc(item.roll)+'</div><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+'</section>';
+  }
+  if(isArtificer && specialization.armorModels?.length && level>=3){
+    content+='<section class="panel"><h3>Modelos da Armadura Arcana</h3><p>Escolha Guardião ou Infiltrador no 3º nível. Pode mudar de modelo ao terminar um descanso curto ou longo.</p>'+
+      specialization.armorModels.map(item=>'<article class="feature"><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+'</section>';
+  }
+  if(isArtificer && specialization.cannonModes?.length && level>=3){
+    content+='<section class="panel"><h3>Modos do Canhão Místico</h3><p>Escolha um modo quando cria o canhão. Você pode comandá-lo com sua ação bônus.</p>'+
+      specialization.cannonModes.map(item=>'<article class="feature"><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+'</section>';
+  }
+  if(isArtificer && data.infusions?.length){
+    const availableInfusions=data.infusions.filter(item=>item.minLevel<=level);
+    const itemGroups=(data.replicableItems||[]).filter(group=>group.level<=level);
+    if(availableInfusions.length){
+      content+='<section class="panel"><h3>Infusões disponíveis no nível '+level+'</h3>'+
+        '<p>Você conhece até '+esc(progression.infusionsKnown)+' receitas e pode manter '+esc(progression.infusedItems)+' itens infundidos simultaneamente. A lista abaixo mostra as receitas cujo nível mínimo já foi alcançado. Cada infusão só pode estar ativa em um objeto por vez, salvo regra que diga o contrário.</p>'+
+        '<details open><summary>Consultar '+availableInfusions.length+' infusões disponíveis</summary>'+
+        availableInfusions.map(item=>'<article class="feature"><div class="meta">Nível mínimo '+esc(item.minLevel)+' · '+esc(item.source)+(item.repeatable?' · Pode ser aprendida várias vezes':'')+'</div><h4>'+esc(item.name)+'</h4><p><b>Objeto:</b> '+esc(item.item)+'</p><p>'+esc(item.description)+'</p></article>').join('')+
+        '</details></section>';
+    }
+    if(itemGroups.length){
+      content+='<section class="panel"><h3>Replicar Item Mágico — opções por nível</h3>'+
+        '<p>Quando aprende esta infusão, escolha um item permitido; cada aprendizado de Replicar Item Mágico permite replicar um item diferente. As opções abaixo são as tabelas de referência de Tasha. Também existem opções para itens mágicos comuns de outros livros, como indicado nas regras e sujeito à aprovação do Mestre.</p>'+
+        itemGroups.map(group=>'<div class="spellgroup"><b>Artífice nível '+esc(group.level)+'</b><p>'+group.items.map(item=>esc(item.name)+(item.attunement?' (requer sintonização)':' (não requer sintonização)')).join(' · ')+'</p></div>').join('')+
+        '</section>';
+    }
+  }
+
   content+='<p class="muted">Descrições explicativas em linguagem própria, baseadas nas regras de D&D 5e 2014. As magias serão detalhadas no Grimório. Fontes e opções de cenário estão identificadas em cada característica.</p>';
   $("#details").innerHTML=content;
 }
