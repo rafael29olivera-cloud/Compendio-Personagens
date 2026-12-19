@@ -1,0 +1,1610 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e — regras de 2014",
+  "id": "artificer",
+  "name": "Artífice",
+  "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+  "summary": "Inventor arcano que transforma ferramentas e objetos em focos mágicos, cria infusões e constrói soluções para exploração, suporte e combate.",
+  "hitDie": "d8",
+  "hitPoints": "1º nível: 8 + modificador de Constituição. Níveis seguintes: 1d8 (ou 5) + modificador de Constituição por nível de Artífice.",
+  "armorProficiencies": [
+    "Armaduras leves",
+    "Armaduras médias",
+    "Escudos"
+  ],
+  "weaponProficiencies": [
+    "Armas simples"
+  ],
+  "toolProficiencies": [
+    "Ferramentas de ladrão",
+    "Ferramentas de funileiro",
+    "Um tipo de ferramentas de artesão à escolha"
+  ],
+  "savingThrows": [
+    "Constituição",
+    "Inteligência"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcanismo",
+      "História",
+      "Investigação",
+      "Medicina",
+      "Natureza",
+      "Percepção",
+      "Prestidigitação"
+    ]
+  },
+  "startingEquipment": [
+    "Duas armas simples à sua escolha",
+    "Uma besta leve e 20 virotes",
+    "Armadura de escamas ou armadura de couro batido",
+    "Ferramentas de ladrão e um pacote de explorador",
+    "Ferramentas de funileiro e um tipo de ferramentas de artesão à escolha"
+  ],
+  "startingWealth": "5d4 × 10 PO",
+  "spellcasting": {
+    "type": "half-caster",
+    "ability": "intelligence",
+    "abilityLabel": "Inteligência",
+    "saveDc": "8 + bônus de proficiência + modificador de Inteligência",
+    "attackBonus": "bônus de proficiência + modificador de Inteligência",
+    "prepared": "Após um descanso longo, prepara modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). Magias de especialista ficam sempre preparadas e não contam nesse limite.",
+    "recovery": "Todos os espaços de magia gastos são recuperados ao terminar um descanso longo.",
+    "ritual": "Pode conjurar como ritual apenas magias da lista de Artífice que tenham a etiqueta Ritual e estejam preparadas.",
+    "focus": "Ferramentas com as quais seja proficiente servem como foco para magias de Artífice; a partir do nível 2, qualquer item que receba uma de suas infusões também pode ser foco.",
+    "notes": "O Artífice começa a conjurar no nível 1, usa Inteligência e é um conjurador de meio nível que arredonda a progressão para cima: alcança magias de 5º círculo no nível 17. Conhece 2 truques até o nível 9 e 3 a partir do nível 10. Não tem limite de magias conhecidas; prepara uma seleção após descanso longo.",
+    "cantripsByLevel": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "slotsByCharacterLevel": {
+      "1": {
+        "1": 2
+      },
+      "2": {
+        "1": 2
+      },
+      "3": {
+        "1": 3
+      },
+      "4": {
+        "1": 3
+      },
+      "5": {
+        "1": 4,
+        "2": 2
+      },
+      "6": {
+        "1": 4,
+        "2": 2
+      },
+      "7": {
+        "1": 4,
+        "2": 3
+      },
+      "8": {
+        "1": 4,
+        "2": 3
+      },
+      "9": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "10": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "11": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "12": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "13": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "14": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "15": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "16": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "17": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "18": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "19": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "20": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      }
+    }
+  },
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 1: INT + 0 (mínimo 1).",
+      "infusionsKnown": 0,
+      "infusedItems": 0,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Conjuração",
+        "Bugiganga Mágica"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 2: INT + 1 (mínimo 1).",
+      "infusionsKnown": 4,
+      "infusedItems": 2,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Infundir Item"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 3: INT + 1 (mínimo 1).",
+      "infusionsKnown": 4,
+      "infusedItems": 2,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Especialista Artífice",
+        "Ferramenta Certa para o Trabalho"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 2,
+      "slots": {
+        "1": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 4: INT + 2 (mínimo 1).",
+      "infusionsKnown": 4,
+      "infusedItems": 2,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 5: INT + 2 (mínimo 1).",
+      "infusionsKnown": 4,
+      "infusedItems": 2,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Característica do Especialista"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 6: INT + 3 (mínimo 1).",
+      "infusionsKnown": 6,
+      "infusedItems": 3,
+      "flashOfGeniusUses": 0,
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Especialização em Ferramentas",
+        "Novas infusões"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 7: INT + 3 (mínimo 1).",
+      "infusionsKnown": 6,
+      "infusedItems": 3,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Clarão de Genialidade"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 8: INT + 4 (mínimo 1).",
+      "infusionsKnown": 6,
+      "infusedItems": 3,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 2,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 9: INT + 4 (mínimo 1).",
+      "infusionsKnown": 6,
+      "infusedItems": 3,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 3,
+      "features": [
+        "Característica do Especialista"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 10: INT + 5 (mínimo 1).",
+      "infusionsKnown": 8,
+      "infusedItems": 4,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": 0,
+      "magicItemAttunement": 4,
+      "features": [
+        "Adepto de Itens Mágicos"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 11: INT + 5 (mínimo 1).",
+      "infusionsKnown": 8,
+      "infusedItems": 4,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 4,
+      "features": [
+        "Item Armazenador de Magia"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 12: INT + 6 (mínimo 1).",
+      "infusionsKnown": 8,
+      "infusedItems": 4,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 13: INT + 6 (mínimo 1).",
+      "infusionsKnown": 8,
+      "infusedItems": 4,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 4,
+      "features": [
+        "Acesso a magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 14: INT + 7 (mínimo 1).",
+      "infusionsKnown": 10,
+      "infusedItems": 5,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 5,
+      "features": [
+        "Especialista em Itens Mágicos"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 15: INT + 7 (mínimo 1).",
+      "infusionsKnown": 10,
+      "infusedItems": 5,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 5,
+      "features": [
+        "Característica do Especialista"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 16: INT + 8 (mínimo 1).",
+      "infusionsKnown": 10,
+      "infusedItems": 5,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 5,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 17: INT + 8 (mínimo 1).",
+      "infusionsKnown": 10,
+      "infusedItems": 5,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 5,
+      "features": [
+        "Acesso a magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 18: INT + 9 (mínimo 1).",
+      "infusionsKnown": 12,
+      "infusedItems": 6,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 6,
+      "features": [
+        "Mestre em Itens Mágicos"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 19: INT + 9 (mínimo 1).",
+      "infusionsKnown": 12,
+      "infusedItems": 6,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 6,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 3,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "preparedSpells": "Modificador de Inteligência + metade do nível de Artífice (arredondado para baixo; mínimo 1). No nível 20: INT + 10 (mínimo 1).",
+      "infusionsKnown": 12,
+      "infusedItems": 6,
+      "flashOfGeniusUses": "Modificador de Inteligência (mínimo 1)",
+      "spellStoringCharges": "2 × modificador de Inteligência (mínimo 2)",
+      "magicItemAttunement": 6,
+      "features": [
+        "Alma do Artifício"
+      ]
+    }
+  ],
+  "resourcePools": [
+    {
+      "id": "infusions-active",
+      "name": "Itens Infundidos",
+      "availableAt": 2,
+      "maximum": "2 a 5º nível; 3 do 6º ao 9º; 4 do 10º ao 13º; 5 do 14º ao 17º; 6 do 18º ao 20º",
+      "recovery": "Descanso longo",
+      "notes": "O limite de itens ativos não é a mesma coisa que o número de infusões conhecidas."
+    },
+    {
+      "id": "flash-of-genius",
+      "name": "Clarão de Genialidade",
+      "availableAt": 7,
+      "maximum": "Modificador de Inteligência (mínimo 1)",
+      "recovery": "Descanso longo",
+      "activation": "Reação"
+    },
+    {
+      "id": "spell-storing-item",
+      "name": "Item Armazenador de Magia",
+      "availableAt": 11,
+      "maximum": "2 × modificador de Inteligência (mínimo 2 cargas)",
+      "recovery": "Recarrega ao armazenar novamente após descanso longo",
+      "activation": "Ação para ativar"
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "artificer-level-1",
+      "level": 1,
+      "name": "Conjuração",
+      "description": "Você canaliza magia por meio de ferramentas e engenhos. Inteligência é seu atributo de conjuração. Você conhece truques conforme a progressão e prepara, após um descanso longo, uma quantidade de magias de Artífice igual ao seu modificador de Inteligência + metade do seu nível de Artífice, arredondada para baixo (mínimo 1). Só pode conjurar magias preparadas, respeitando os espaços da tabela. Quando sobe um nível de Artífice, pode substituir uma magia preparada por outra da lista de Artífice para a qual tenha espaços. Você recupera todos os espaços ao concluir um descanso longo. Pode conjurar como ritual uma magia da lista de Artífice que tenha a etiqueta Ritual e esteja preparada. Para conjurar uma magia com componente material por esta característica, deve ter em mãos ferramentas com as quais seja proficiente; a partir do nível 2, também pode usar qualquer item que esteja recebendo uma de suas infusões como foco.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Conforme o tempo de conjuração da magia",
+      "recovery": "Espaços e preparação: descanso longo",
+      "notes": "CD = 8 + bônus de proficiência + modificador de Inteligência. Ataque mágico = bônus de proficiência + modificador de Inteligência. Truques conhecidos: 2 do nível 1 ao 9; 3 do nível 10 ao 20."
+    },
+    {
+      "id": "artificer-level-1",
+      "level": 1,
+      "name": "Bugiganga Mágica",
+      "description": "Ao terminar um descanso longo, você pode tocar um objeto Minúsculo não mágico e conceder a ele uma propriedade mágica simples. Escolha um efeito: emitir luz plena em um raio de 1,5 m e penumbra por mais 1,5 m; reproduzir uma mensagem gravada de até 6 segundos audível a até 3 m; emitir continuamente um som não verbal ou um odor escolhido; ou exibir uma imagem estática, texto ou padrão visual. O efeito escolhido permanece indefinidamente, até você usar esta característica novamente. Você pode manter até uma quantidade de objetos com efeitos ativos igual ao seu modificador de Inteligência (mínimo 1); se exceder o limite, o efeito mais antigo termina.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao concluir um descanso longo",
+      "uses": "Até seu modificador de Inteligência (mínimo 1) objetos ativos",
+      "recovery": "Ao concluir outro descanso longo, pode substituir os efeitos"
+    },
+    {
+      "id": "artificer-level-2",
+      "level": 2,
+      "name": "Infundir Item",
+      "description": "Você aprende receitas de infusão que transformam objetos não mágicos em itens mágicos. No 2º nível conhece 4 infusões e pode manter 2 itens infundidos simultaneamente. Ao concluir um descanso longo, toca um objeto não mágico e aplica uma infusão conhecida que seja válida para aquele objeto; cada infusão só pode estar em um objeto por vez e cada objeto só pode receber uma infusão. O limite de itens simultâneos sobe para 3 no nível 6, 4 no 10, 5 no 14 e 6 no 18. Você aprende mais infusões conforme a tabela e, sempre que sobe um nível nesta classe, pode substituir uma infusão conhecida por outra para a qual tenha nível suficiente. Se exceder o limite de objetos infundidos, a infusão mais antiga deixa de funcionar.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Durante um descanso longo; toque no objeto",
+      "uses": "Infusões conhecidas e itens ativos conforme a progressão",
+      "recovery": "Ao concluir um descanso longo, pode redistribuir suas infusões",
+      "notes": "Um item que recebe uma infusão conta como mágico. Não é permitido aplicar uma infusão a um objeto mágico, salvo exceção expressa."
+    },
+    {
+      "id": "artificer-level-3",
+      "level": 3,
+      "name": "Especialista Artífice",
+      "description": "Escolha uma especialização: Alquimista, Armeiro, Artilheiro ou Ferreiro de Batalha. Ela concede características nos níveis 3, 5, 9 e 15. Você também recebe as proficiências e magias adicionais indicadas pela especialização.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Escolha permanente, salvo regra do Mestre",
+      "notes": "A especialização é escolhida no 3º nível. As magias de especialização ficam sempre preparadas e não contam no limite de magias preparadas."
+    },
+    {
+      "id": "artificer-level-3",
+      "level": 3,
+      "name": "Ferramenta Certa para o Trabalho",
+      "description": "Com ferramentas de ladrão ou ferramentas de artesão em mãos, você pode gastar 1 hora de trabalho ininterrupto para criar magicamente um conjunto de ferramentas de artesão em um espaço desocupado a até 1,5 m. O conjunto criado é não mágico e desaparece quando você usa esta característica novamente.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "1 hora de trabalho ininterrupto",
+      "range": "1,5 m",
+      "recovery": "O conjunto anterior desaparece quando você cria outro",
+      "notes": "O trabalho pode coincidir com um descanso curto ou longo."
+    },
+    {
+      "id": "artificer-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos em 1, ou escolha um talento para o qual cumpra os pré-requisitos. Como de costume, não pode elevar um atributo acima de 20 por esta característica.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao alcançar o 4º nível",
+      "notes": "A característica volta nos níveis 8, 12, 16 e 19."
+    },
+    {
+      "id": "artificer-level-5",
+      "level": 5,
+      "name": "Característica do Especialista",
+      "description": "Sua especialização concede uma característica no 5º nível. Consulte a seção da especialização escolhida; algumas concedem Ataque Extra e outras aprimoram suas magias ou equipamentos.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva ou conforme a especialização",
+      "notes": "A característica é definida pela especialização: Sábio Alquímico, Ataque Extra, Arma de Fogo Arcana ou Ataque Extra."
+    },
+    {
+      "id": "artificer-level-6",
+      "level": 6,
+      "name": "Especialização em Ferramentas",
+      "description": "Seu bônus de proficiência é dobrado em qualquer teste de habilidade que você faça usando uma proficiência com ferramenta. Esse benefício não se aplica automaticamente a testes de perícia que não utilizem uma ferramenta.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "bonus": "Dobra o bônus de proficiência em testes de habilidade que usem proficiência com ferramenta"
+    },
+    {
+      "id": "artificer-level-6",
+      "level": 6,
+      "name": "Novas Infusões",
+      "description": "Você aprende duas infusões adicionais, totalizando 6 infusões conhecidas, e pode manter 3 itens infundidos simultaneamente.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "uses": "6 infusões conhecidas; 3 itens ativos"
+    },
+    {
+      "id": "artificer-level-7",
+      "level": 7,
+      "name": "Clarão de Genialidade",
+      "description": "Quando você ou outra criatura que possa ver a até 9 m fizer um teste de habilidade ou teste de resistência, você pode usar sua reação para adicionar seu modificador de Inteligência ao resultado. Pode decidir depois de ver o d20, mas antes de o Mestre declarar o resultado. Você pode usar esta característica um número de vezes igual ao seu modificador de Inteligência (mínimo 1) e recupera todos os usos ao concluir um descanso longo.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Reação",
+      "range": "9 m",
+      "uses": "Modificador de Inteligência (mínimo 1)",
+      "recovery": "Descanso longo",
+      "bonus": "Adiciona o modificador de Inteligência a um teste de habilidade ou resistência"
+    },
+    {
+      "id": "artificer-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos em 1, ou escolha um talento para o qual cumpra os pré-requisitos. Não pode elevar um atributo acima de 20 por esta característica.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao alcançar o 8º nível"
+    },
+    {
+      "id": "artificer-level-9",
+      "level": 9,
+      "name": "Característica do Especialista",
+      "description": "Sua especialização concede uma característica no 9º nível. Consulte a seção da especialização escolhida para os efeitos completos.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Conforme a especialização"
+    },
+    {
+      "id": "artificer-level-10",
+      "level": 10,
+      "name": "Adepto de Itens Mágicos",
+      "description": "Você pode sintonizar até 4 itens mágicos simultaneamente, em vez do limite normal de 3. Além disso, criar um item mágico comum ou incomum leva um quarto do tempo normal e custa metade do ouro normalmente exigido.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "bonus": "Limite de 4 itens sintonizados; cria itens comuns/incomuns em 1/4 do tempo e por metade do custo"
+    },
+    {
+      "id": "artificer-level-11",
+      "level": 11,
+      "name": "Item Armazenador de Magia",
+      "description": "Ao terminar um descanso longo, toque uma arma simples ou marcial, ou um item que possa usar como foco de conjuração, e armazene nele uma magia de 1º ou 2º círculo da lista de Artífice que tenha tempo de conjuração de 1 ação. A magia não precisa estar preparada e o item só pode armazenar uma magia por vez; armazenar outra substitui a anterior. Enquanto segura o item, uma criatura pode usar uma ação para produzir o efeito da magia, usando seu modificador de Inteligência. O item tem um número de cargas igual a 2 × seu modificador de Inteligência (mínimo 2); cada conjuração consome uma carga e não gasta espaço de magia. Se a magia exigir concentração, quem ativou o item mantém a concentração.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao terminar um descanso longo para armazenar; ação para ativar",
+      "uses": "2 × modificador de Inteligência (mínimo 2) cargas",
+      "recovery": "Reescolha a magia e recarregue ao concluir um descanso longo",
+      "notes": "Uma única magia de 1º ou 2º círculo, da lista de Artífice, com tempo de conjuração de 1 ação. Quem ativa o item é o conjurador para fins de concentração."
+    },
+    {
+      "id": "artificer-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos em 1, ou escolha um talento para o qual cumpra os pré-requisitos. Não pode elevar um atributo acima de 20 por esta característica.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao alcançar o 12º nível"
+    },
+    {
+      "id": "artificer-level-13",
+      "level": 13,
+      "name": "Magias de 4º Círculo",
+      "description": "A progressão de espaços do Artífice passa a conceder espaços de 4º círculo. Você pode preparar magias de Artífice de até 4º círculo, desde que possua espaços suficientes.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "notes": "Acesso a espaços de 4º círculo a partir do nível 13."
+    },
+    {
+      "id": "artificer-level-14",
+      "level": 14,
+      "name": "Especialista em Itens Mágicos",
+      "description": "Você pode sintonizar até 5 itens mágicos simultaneamente. Além disso, ignora todos os requisitos de classe, raça, nível e magia para sintonizar ou usar um item mágico.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "bonus": "Limite de 5 itens sintonizados; ignora requisitos de classe, raça, nível e magia"
+    },
+    {
+      "id": "artificer-level-15",
+      "level": 15,
+      "name": "Característica do Especialista",
+      "description": "Sua especialização concede sua característica de 15º nível. Consulte a respectiva especialização para os efeitos completos.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Conforme a especialização"
+    },
+    {
+      "id": "artificer-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos em 1, ou escolha um talento para o qual cumpra os pré-requisitos. Não pode elevar um atributo acima de 20 por esta característica.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao alcançar o 16º nível"
+    },
+    {
+      "id": "artificer-level-17",
+      "level": 17,
+      "name": "Magias de 5º Círculo",
+      "description": "A progressão de espaços do Artífice passa a conceder espaços de 5º círculo. Você pode preparar magias de Artífice de até 5º círculo.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "notes": "O Artífice é um conjurador de meio nível e alcança magias de 5º círculo no nível 17."
+    },
+    {
+      "id": "artificer-level-18",
+      "level": 18,
+      "name": "Mestre em Itens Mágicos",
+      "description": "Você pode sintonizar até 6 itens mágicos simultaneamente.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva",
+      "bonus": "Limite de 6 itens sintonizados"
+    },
+    {
+      "id": "artificer-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, aumente dois atributos em 1, ou escolha um talento para o qual cumpra os pré-requisitos. Não pode elevar um atributo acima de 20 por esta característica.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Ao alcançar o 19º nível"
+    },
+    {
+      "id": "artificer-level-20",
+      "level": 20,
+      "name": "Alma do Artifício",
+      "description": "Você desenvolve uma ligação extraordinária com seus itens mágicos. Recebe +1 em todos os testes de resistência para cada item mágico ao qual esteja sintonizado. Quando seria reduzido a 0 pontos de vida, mas não morto instantaneamente, pode usar sua reação para encerrar uma infusão em um objeto a até 1,5 m; em vez disso, fica com 1 ponto de vida.",
+      "source": "Eberron: Rising from the Last War (2019) / Tasha's Cauldron of Everything (2020)",
+      "activation": "Passiva; reação quando seria reduzido a 0 PV",
+      "bonus": "+1 em todos os testes de resistência por item mágico sintonizado",
+      "uses": "Uma reação para evitar cair a 0 PV",
+      "range": "1,5 m",
+      "notes": "A infusão encerrada deixa de funcionar imediatamente."
+    }
+  ],
+  "specialists": [
+    {
+      "id": "alchemist",
+      "name": "Alquimista",
+      "source": "Tasha's Cauldron of Everything",
+      "selectionLevel": 3,
+      "style": "Mestre de reagentes, poções e transformações. O Alquimista combina cura, suporte e dano elemental ou químico.",
+      "features": [
+        {
+          "id": "alchemist-level-3",
+          "level": 3,
+          "name": "Proficiência com Ferramentas e Elixir Experimental",
+          "description": "Você ganha proficiência com suprimentos de alquimista; se já for proficiente, escolhe outro conjunto de ferramentas de artesão. Ao terminar um descanso longo, usando suprimentos de alquimista, cria um elixir em um frasco vazio. Role 1d6 na tabela de Elixir Experimental para determinar seu efeito. Ao gastar um espaço de magia de 1º círculo ou superior para criar elixires adicionais, cria um elixir extra por espaço e escolhe o efeito em vez de rolar. Uma criatura pode beber o elixir ou usar uma ação para administrá-lo a uma criatura incapacitada.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ao concluir descanso longo; ação para beber ou administrar",
+          "uses": "1 elixir gratuito por descanso longo; elixires extras custam espaços de magia",
+          "recovery": "Elixir gratuito: descanso longo; elixires adicionais: espaço de magia",
+          "notes": "Cada elixir mantém o efeito até ser usado ou até o próximo descanso longo."
+        },
+        {
+          "id": "alchemist-level-5",
+          "level": 5,
+          "name": "Sábio Alquímico",
+          "description": "Quando conjura uma magia usando suprimentos de alquimista como foco, você recebe um bônus em uma rolagem da magia. A rolagem deve ser de dano ácido, de fogo, necrótico ou venenoso, ou uma rolagem que restaure pontos de vida. O bônus é igual ao seu modificador de Inteligência (mínimo +1).",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ao conjurar magia usando suprimentos de alquimista como foco",
+          "bonus": "Modificador de Inteligência (mínimo +1) em uma rolagem válida de dano ou cura"
+        },
+        {
+          "id": "alchemist-level-9",
+          "level": 9,
+          "name": "Reagentes Restauradores",
+          "description": "Sempre que uma criatura beber um Elixir Experimental criado por você, ela recebe pontos de vida temporários iguais a 2d6 + seu modificador de Inteligência. Você também pode conjurar Restauração Menor sem gastar espaço de magia e sem preparar a magia, usando suprimentos de alquimista como foco. Pode fazer isso um número de vezes igual ao seu modificador de Inteligência (mínimo 1), recuperando todos os usos ao concluir um descanso longo.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Passiva ao beber elixir; magia conforme tempo de conjuração",
+          "healing": "2d6 + modificador de Inteligência em PV temporários por elixir",
+          "uses": "Restauração Menor: modificador de Inteligência (mínimo 1)",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "alchemist-level-15",
+          "level": 15,
+          "name": "Maestria Química",
+          "description": "Você recebe resistência a dano ácido e venenoso e imunidade à condição envenenado. Além disso, pode conjurar Restauração Maior e Curar sem gastar espaços de magia, sem preparar essas magias e sem componentes materiais, desde que use suprimentos de alquimista como foco. Cada magia pode ser conjurada uma vez por descanso longo.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Passiva; conjuração conforme tempo de cada magia",
+          "resistance": "Resistência a dano ácido e venenoso; imunidade à condição envenenado",
+          "uses": "Restauração Maior: 1; Curar: 1",
+          "recovery": "Cada uso retorna em descanso longo"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Palavra Curativa",
+            "Raio da Doença"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Esfera Flamejante",
+            "Flecha Ácida de Melf"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Forma Gasosa",
+            "Palavra Curativa em Massa"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Praga",
+            "Guardiões da Morte"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Nuvem Mortal",
+            "Reviver os Mortos"
+          ]
+        }
+      ],
+      "elixirTable": [
+        {
+          "roll": "1",
+          "name": "Cura",
+          "description": "A criatura que bebe recupera pontos de vida iguais a 2d4 + seu modificador de Inteligência."
+        },
+        {
+          "roll": "2",
+          "name": "Rapidez",
+          "description": "O deslocamento de caminhada da criatura aumenta em 3 m por 1 hora."
+        },
+        {
+          "roll": "3",
+          "name": "Resiliência",
+          "description": "A criatura recebe +1 de bônus na CA por 10 minutos."
+        },
+        {
+          "roll": "4",
+          "name": "Ousadia",
+          "description": "Por 1 minuto, a criatura pode rolar 1d4 e somar o resultado a cada jogada de ataque e teste de resistência que fizer."
+        },
+        {
+          "roll": "5",
+          "name": "Voo",
+          "description": "A criatura ganha deslocamento de voo de 3 m por 10 minutos."
+        },
+        {
+          "roll": "6",
+          "name": "Transformação",
+          "description": "O corpo da criatura é transformado como pelo efeito da magia Alterar-se por 10 minutos; a criatura escolhe o efeito permitido pela magia."
+        }
+      ]
+    },
+    {
+      "id": "armorer",
+      "name": "Armeiro",
+      "source": "Tasha's Cauldron of Everything",
+      "selectionLevel": 3,
+      "style": "Transforma uma armadura em uma segunda pele arcana, combinando defesa, controle ou infiltração.",
+      "features": [
+        {
+          "id": "armorer-level-3",
+          "level": 3,
+          "name": "Proficiência com Armaduras Pesadas, Armadura Arcana e Modelo",
+          "description": "Você ganha proficiência com armaduras pesadas. Usando ferramentas de ferreiro, pode transformar uma armadura que esteja vestindo em Armadura Arcana. A armadura funciona como foco para suas magias de Artífice, não exige requisito de Força, cobre o corpo inteiro e não pode ser removida contra sua vontade. Se partes estiverem faltando, você pode substituí-las durante um descanso curto ou longo. Escolha o modelo Guardião ou Infiltrador; pode trocar o modelo ao terminar um descanso curto ou longo.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação para vestir/ativar a armadura conforme a regra; troca de modelo em descanso",
+          "notes": "A Armadura Arcana não conta como várias peças de armadura para a sintonização normal; a característica de nível 9 altera como suas partes recebem infusões."
+        },
+        {
+          "id": "armorer-level-5",
+          "level": 5,
+          "name": "Ataque Extra",
+          "description": "Quando usa a ação Atacar, pode realizar dois ataques, em vez de um.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação Atacar",
+          "uses": "2 ataques por ação Atacar"
+        },
+        {
+          "id": "armorer-level-9",
+          "level": 9,
+          "name": "Modificações na Armadura",
+          "description": "Você aprende a infundir partes específicas da Armadura Arcana. Ela agora conta como quatro itens separados para sua característica Infundir Item: armadura (peitoral), botas, capacete e arma especial da armadura. Cada uma dessas partes pode receber uma infusão, e o número máximo de itens infundidos simultaneamente aumenta em 2, desde que as infusões extras sejam aplicadas a essas partes.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Passiva",
+          "bonus": "Até 2 infusões adicionais na Armadura Arcana; quatro componentes contam como itens separados",
+          "notes": "As infusões aplicadas às partes da armadura não podem ser movidas para outro objeto."
+        },
+        {
+          "id": "armorer-level-15",
+          "level": 15,
+          "name": "Armadura Perfeita",
+          "description": "O modelo Guardião recebe uma reação especial: quando uma criatura Enorme ou menor que você possa ver termina o turno a até 9 m de você, pode forçá-la a fazer um teste de resistência de Força contra sua CD de magia; em falha, é puxada até 9 m para um espaço desocupado a até 1,5 m de você. O modelo Infiltrador pode, uma vez por turno quando acerta uma criatura com o Lançador de Relâmpagos, conceder meia cobertura a você ou a uma criatura à sua escolha a até 9 m de você até o início do seu próximo turno.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Guardião: reação quando inimigo termina turno; Infiltrador: ao acertar com Lançador de Relâmpagos",
+          "range": "9 m",
+          "save": "Força contra CD de magia do Artífice (Guardião)",
+          "condition": "Falha: alvo Guardião é puxado; Infiltrador concede meia cobertura"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Mísseis Mágicos",
+            "Onda Trovejante"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Imagem Espelhada",
+            "Despedaçar"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Padrão Hipnótico",
+            "Relâmpago"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Escudo de Fogo",
+            "Invisibilidade Maior"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Transpassar",
+            "Muralha de Força"
+          ]
+        }
+      ],
+      "armorModels": [
+        {
+          "name": "Guardião — Manoplas Trovejantes",
+          "description": "Cada manopla conta como arma simples corpo a corpo enquanto você não segura nada nela. Acertar causa 1d8 de dano trovejante. Uma criatura atingida tem desvantagem nas jogadas de ataque contra qualquer alvo que não seja você até o início do seu próximo turno. Você pode usar uma ação bônus para ganhar pontos de vida temporários iguais ao seu nível de Artífice; pode usar isso um número de vezes igual ao seu bônus de proficiência por descanso longo."
+        },
+        {
+          "name": "Infiltrador — Lançador de Relâmpagos",
+          "description": "Uma arma mágica integrada à armadura, que pode estar no peito ou em uma mão livre. É uma arma simples à distância com alcance normal de 27 m e longo de 90 m; causa 1d6 de dano elétrico. Uma vez em cada um dos seus turnos, quando acerta uma criatura com ela, causa 1d6 de dano elétrico adicional. Você recebe +1,5 m de deslocamento e vantagem em testes de Destreza (Furtividade)."
+        }
+      ]
+    },
+    {
+      "id": "artillerist",
+      "name": "Artilheiro",
+      "source": "Eberron: Rising from the Last War",
+      "selectionLevel": 3,
+      "style": "Especialista em canalizar magia ofensiva e defensiva por meio de um canhão arcano portátil.",
+      "features": [
+        {
+          "id": "artillerist-level-3",
+          "level": 3,
+          "name": "Proficiência com Ferramentas e Canhão Místico",
+          "description": "Você ganha proficiência com ferramentas de entalhador; se já tiver, escolhe outro conjunto de ferramentas de artesão. Usando ferramentas de entalhador ou ferreiro, cria um Canhão Místico Pequeno ou Minúsculo em um espaço desocupado a até 1,5 m. Escolhe a forma: Flamífero, Balista de Força ou Protetor. Pode criar um canhão gratuitamente ao terminar um descanso longo; depois disso, cada canhão adicional exige um espaço de magia de 1º círculo ou superior. O canhão dura 1 hora, até ser destruído ou até você criar outro. Como ação bônus, comanda-o a se mover até 4,5 m e usar seu modo. Só pode ter um canhão ativo até o nível 15.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação para criar; ação bônus para comandar",
+          "range": "Criação a 1,5 m; movimento do canhão 4,5 m por comando",
+          "uses": "1 criação gratuita por descanso longo; criações extras gastam espaço de magia",
+          "recovery": "Descanso longo ou espaço de magia",
+          "duration": "1 hora",
+          "notes": "O canhão tem CA 18, pontos de vida iguais a 5 × seu nível de Artífice e imunidade a dano psíquico e venenoso; é objeto mágico."
+        },
+        {
+          "id": "artillerist-level-5",
+          "level": 5,
+          "name": "Arma de Fogo Arcana",
+          "description": "Você sabe transformar uma varinha, cajado ou bastão em uma arma de fogo arcana gravando símbolos especiais nele. Ao terminar um descanso longo, usando ferramentas de entalhador, grava o foco. Enquanto segura essa arma, ela funciona como foco para suas magias de Artífice. Quando conjura uma magia de Artífice por meio dela, role 1d8 e some o resultado a uma das rolagens de dano da magia.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ao terminar descanso longo para gravar; passiva ao conjurar",
+          "bonus": "+1d8 em uma rolagem de dano da magia",
+          "notes": "O foco é uma varinha, cajado ou bastão."
+        },
+        {
+          "id": "artillerist-level-9",
+          "level": 9,
+          "name": "Canhão Explosivo",
+          "description": "Os danos do Canhão Místico aumentam em 1d8. Além disso, quando o canhão está a até 36 m de você, pode usar uma ação para ordenar que ele detone. Cada criatura em uma esfera de 6 m de raio centrada nele faz um teste de resistência de Destreza contra sua CD de magia. Sofre 3d8 de dano de força em falha ou metade em sucesso; o canhão é destruído.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação para detonar",
+          "range": "36 m entre você e o canhão; explosão de raio 6 m",
+          "save": "Destreza contra CD de magia do Artífice",
+          "damage": "3d8 de força (metade no sucesso)",
+          "notes": "O dano normal dos modos do canhão também aumenta em 1d8."
+        },
+        {
+          "id": "artillerist-level-15",
+          "level": 15,
+          "name": "Posição Fortificada",
+          "description": "Você e seus aliados recebem meia cobertura enquanto estiverem a até 3 m de um Canhão Místico criado por você. Agora pode ter dois canhões ativos ao mesmo tempo. Pode criá-los com a mesma ação ou em ações diferentes; pode comandar ambos com a mesma ação bônus.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Passiva; comando com ação bônus",
+          "range": "3 m do canhão",
+          "bonus": "Meia cobertura; até 2 canhões ativos"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Escudo",
+            "Onda Trovejante"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Raio Ardente",
+            "Despedaçar"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Bola de Fogo",
+            "Muralha de Vento"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Tempestade de Gelo",
+            "Muralha de Fogo"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Cone de Frio",
+            "Muralha de Força"
+          ]
+        }
+      ],
+      "cannonModes": [
+        {
+          "name": "Flamífero",
+          "description": "O canhão expele fogo em um cone de 4,5 m. Cada criatura na área faz resistência de Destreza contra sua CD de magia; sofre 2d8 de dano de fogo em falha ou metade em sucesso."
+        },
+        {
+          "name": "Balista de Força",
+          "description": "Faça um ataque mágico à distância contra uma criatura a até 36 m. Em um acerto, o alvo sofre 2d8 de dano de força e é empurrado até 1,5 m para longe do canhão."
+        },
+        {
+          "name": "Protetor",
+          "description": "O canhão emite energia protetora. Você e cada criatura à sua escolha a até 3 m dele recebem pontos de vida temporários iguais a 1d8 + seu modificador de Inteligência."
+        }
+      ]
+    },
+    {
+      "id": "battle-smith",
+      "name": "Ferreiro de Batalha",
+      "source": "Eberron: Rising from the Last War",
+      "selectionLevel": 3,
+      "style": "Construtor de companheiros mecânicos e combatente que une armas mágicas à Inteligência.",
+      "features": [
+        {
+          "id": "battle-smith-level-3",
+          "level": 3,
+          "name": "Proficiência com Ferramentas, Pronto para a Batalha e Defensor de Aço",
+          "description": "Você ganha proficiência com ferramentas de ferreiro; se já for proficiente, escolhe outro conjunto de ferramentas de artesão. Ganha proficiência com armas marciais. Quando ataca com uma arma mágica, pode usar Inteligência em vez de Força ou Destreza nas jogadas de ataque e dano. Você constrói um Defensor de Aço que é seu aliado. Ele age logo depois de você, pode mover-se e usar sua reação sozinho, mas só realiza a ação Esquivar a menos que você use uma ação bônus para comandá-lo. Se você estiver incapacitado, ele pode agir livremente. O Defensor usa seu bônus de proficiência; CA 15, PV 2 + seu modificador de Inteligência + 5 × seu nível de Artífice, deslocamento 12 m e deslocamento de escalada 12 m. Imune a dano venenoso e às condições envenenado, exaustão e enfeitiçado. Seu ataque é Rasgar Potencializado por Energia: ataque corpo a corpo usando seu modificador de ataque mágico; alcance 1,5 m; acerto causa 1d8 + seu bônus de proficiência de dano de força. Pode usar Reparar (Mending) nele para recuperar 2d6 PV. Se morrer, você pode usar ação e espaço de magia de 1º círculo ou superior para restaurá-lo após 1 minuto com todos os PV, desde que esteja a até 1,5 m; ou reconstruí-lo durante um descanso longo com ferramentas de ferreiro.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação bônus para comandar; reação própria do defensor; ação + espaço de magia para reviver",
+          "range": "Ataque 1,5 m; reviver 1,5 m",
+          "uses": "1 Defensor de Aço",
+          "recovery": "Reconstrução em descanso longo; Mending restaura 2d6 PV",
+          "damage": "1d8 + bônus de proficiência de dano de força",
+          "notes": "Se você morrer, o defensor desaparece. Se já tiver um defensor, criar outro faz o anterior desaparecer."
+        },
+        {
+          "id": "battle-smith-level-5",
+          "level": 5,
+          "name": "Ataque Extra",
+          "description": "Quando usa a ação Atacar, pode realizar dois ataques, em vez de um.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Ação Atacar",
+          "uses": "2 ataques por ação Atacar"
+        },
+        {
+          "id": "battle-smith-level-9",
+          "level": 9,
+          "name": "Abalo Arcano",
+          "description": "Uma vez por turno, imediatamente depois de você ou seu Defensor de Aço acertar uma criatura com um ataque usando arma mágica, você pode canalizar energia pelo golpe. Escolha causar 2d6 de dano de força adicional ao alvo ou restaurar 2d6 pontos de vida a uma criatura ou objeto que você possa ver a até 9 m do alvo. Pode usar esta característica um número de vezes igual ao seu modificador de Inteligência (mínimo 1), recuperando todos os usos ao terminar um descanso longo.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Após acerto de você ou do Defensor de Aço com ataque de arma mágica",
+          "range": "Cura a até 9 m do alvo atingido",
+          "damage": "2d6 de força",
+          "healing": "2d6 PV",
+          "uses": "Modificador de Inteligência (mínimo 1)",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "battle-smith-level-15",
+          "level": 15,
+          "name": "Defensor Aprimorado",
+          "description": "Seu Abalo Arcano causa ou restaura 4d6 em vez de 2d6. Seu Defensor de Aço recebe +2 de bônus na CA. Além disso, quando o Defensor usa sua reação para impor desvantagem em uma jogada de ataque contra outra criatura, o atacante sofre dano de força igual a 1d4 + seu modificador de Inteligência.",
+          "source": "Tasha's Cauldron of Everything",
+          "activation": "Passiva; dano reativo ao usar Defletir Ataque",
+          "bonus": "+2 CA ao Defensor; atacante sofre 1d4 + INT mod",
+          "damage": "Abalo Arcano: 4d6 de força",
+          "healing": "Abalo Arcano: 4d6 PV"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Heroísmo",
+            "Escudo"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Golpe Marcador",
+            "Vínculo Protetor"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Aura de Vitalidade",
+            "Conjurar Rajada"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Aura de Pureza",
+            "Escudo de Fogo"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Golpe Banidor",
+            "Curar Ferimentos em Massa"
+          ]
+        }
+      ]
+    }
+  ],
+  "infusions": [
+    {
+      "id": "armor-magical-strength",
+      "name": "Armadura de Força Mágica",
+      "minLevel": 2,
+      "item": "Uma armadura (requer sintonização)",
+      "description": "A armadura tem 6 cargas. Quando o usuário faz um teste de Força ou resistência de Força, pode gastar 1 carga para adicionar o modificador de Inteligência à jogada. Se fosse ser derrubado, pode usar reação e gastar 1 carga para evitar ficar caído. Recupera 1d6 cargas diariamente ao amanhecer.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "enhanced-arcane-focus",
+      "name": "Foco Arcano Aprimorado",
+      "minLevel": 2,
+      "item": "Bastão, cajado ou varinha (requer sintonização)",
+      "description": "Enquanto segura o foco, o usuário recebe +1 nas jogadas de ataque mágico e ignora meia cobertura ao fazer um ataque mágico. O bônus aumenta para +2 quando o Artífice chega ao nível 10.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "enhanced-defense",
+      "name": "Defesa Aprimorada",
+      "minLevel": 2,
+      "item": "Uma armadura ou escudo",
+      "description": "O usuário recebe +1 na CA enquanto veste a armadura ou empunha o escudo. O bônus aumenta para +2 quando o Artífice chega ao nível 10.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "enhanced-weapon",
+      "name": "Arma Aprimorada",
+      "minLevel": 2,
+      "item": "Uma arma simples ou marcial",
+      "description": "A arma mágica concede +1 nas jogadas de ataque e dano feitas com ela. O bônus aumenta para +2 quando o Artífice chega ao nível 10.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "homunculus-servant",
+      "name": "Servo Homúnculo",
+      "minLevel": 2,
+      "item": "Uma gema ou cristal que valha pelo menos 100 PO",
+      "description": "A gema se torna o coração de um homúnculo constructo Pequeno, amigável e obediente. CA 13; PV 1 + modificador de Inteligência + nível de Artífice; deslocamento 6 m e voo 9 m; imune a dano venenoso e às condições exaustão e envenenado; visão no escuro 18 m. Age logo após você e, sem comando, Esquiva. Com ação bônus, pode comandá-lo a agir. Golpe de Força: ataque à distância usando seu bônus de ataque mágico, alcance 9 m, dano 1d4 + bônus de proficiência de força. Pode entregar magia com alcance de toque se estiver a até 36 m de você. Mending recupera 2d6 PV.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "mind-sharpener",
+      "name": "Afiador Mental",
+      "minLevel": 2,
+      "item": "Uma armadura ou vestes (requer sintonização)",
+      "description": "O item possui 4 cargas. Quando o usuário falha em um teste de resistência de Constituição para manter concentração em uma magia, pode usar reação e gastar 1 carga para obter sucesso no teste. Recupera 1d4 cargas diariamente ao amanhecer.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "repeating-shot",
+      "name": "Disparo Repetidor",
+      "minLevel": 2,
+      "item": "Uma arma simples ou marcial com propriedade munição (requer sintonização)",
+      "description": "A arma concede +1 nas jogadas de ataque e dano feitas com ela em ataques à distância e ignora a propriedade recarga. Se não tiver munição carregada, produz magicamente uma munição ao realizar o ataque; a munição desaparece imediatamente após acertar ou errar.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "replicate-magic-item",
+      "name": "Replicar Item Mágico",
+      "minLevel": 2,
+      "item": "Escolha um item da lista de itens replicáveis para o nível exigido",
+      "description": "Aprende esta infusão várias vezes, escolhendo um item mágico diferente a cada vez. Cada escolha cria uma receita própria; o objeto replicado é criado ao infundir um objeto não mágico adequado. Pode escolher itens das listas por nível ou, conforme os livros disponíveis, um item mágico comum que não seja poção nem pergaminho. Consulte a tabela de itens replicáveis abaixo.",
+      "source": "Tasha's Cauldron of Everything",
+      "repeatable": true
+    },
+    {
+      "id": "returning-weapon",
+      "name": "Arma Retornante",
+      "minLevel": 2,
+      "item": "Uma arma simples ou marcial com propriedade arremesso",
+      "description": "A arma concede +1 nas jogadas de ataque e dano e retorna imediatamente à mão do usuário depois de ser usada em um ataque à distância.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "boots-winding-path",
+      "name": "Botas do Caminho Sinuoso",
+      "minLevel": 6,
+      "item": "Um par de botas (requer sintonização)",
+      "description": "Como ação bônus, o usuário pode se teleportar até 4,5 m para um espaço desocupado que possa ver e que tenha ocupado em algum momento durante o turno atual.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "radiant-weapon",
+      "name": "Arma Radiante",
+      "minLevel": 6,
+      "item": "Uma arma simples ou marcial (requer sintonização)",
+      "description": "A arma concede +1 nas jogadas de ataque e dano. Como ação bônus, pode emitir luz plena em raio de 9 m e penumbra por mais 9 m ou apagar a luz. Possui 4 cargas; imediatamente após ser atingido por um ataque, o usuário pode usar reação e gastar 1 carga para cegar o atacante até o fim do próximo turno dele, a menos que passe em resistência de Constituição contra a CD de magia do Artífice. Recupera 1d4 cargas ao amanhecer.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "repulsion-shield",
+      "name": "Escudo de Repulsão",
+      "minLevel": 6,
+      "item": "Um escudo (requer sintonização)",
+      "description": "Concede +1 na CA. Possui 4 cargas; imediatamente após ser atingido por um ataque corpo a corpo, o usuário pode usar reação e gastar 1 carga para empurrar o atacante até 4,5 m. Recupera 1d4 cargas ao amanhecer.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "resistant-armor",
+      "name": "Armadura Resistente",
+      "minLevel": 6,
+      "item": "Uma armadura (requer sintonização)",
+      "description": "Ao aplicar a infusão, escolha um tipo de dano: ácido, frio, fogo, força, elétrico, necrótico, venenoso, psíquico, radiante ou trovejante. O usuário tem resistência ao tipo escolhido enquanto veste a armadura.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "spell-refueling-ring",
+      "name": "Anel de Reabastecimento de Magia",
+      "minLevel": 6,
+      "item": "Um anel (requer sintonização)",
+      "description": "Uma vez por dia, o usuário pode usar uma ação para recuperar um espaço de magia gasto de até 3º círculo. O anel recupera o uso ao amanhecer.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "helm-awareness",
+      "name": "Elmo da Consciência",
+      "minLevel": 10,
+      "item": "Um elmo (requer sintonização)",
+      "description": "O usuário tem vantagem nas jogadas de iniciativa e não pode ser surpreendido enquanto não estiver incapacitado.",
+      "source": "Tasha's Cauldron of Everything"
+    },
+    {
+      "id": "arcane-propulsion-armor",
+      "name": "Armadura de Propulsão Arcana",
+      "minLevel": 14,
+      "item": "Uma armadura (requer sintonização)",
+      "description": "Aumenta o deslocamento de caminhada em 1,5 m. A armadura possui manoplas que são armas mágicas corpo a corpo (1d8 de dano de força), que podem ser arremessadas (alcance 6/18 m) e retornam imediatamente. A armadura não pode ser removida contra a vontade do usuário e substitui membros ausentes.",
+      "source": "Eberron: Rising from the Last War / Tasha's Cauldron of Everything"
+    }
+  ],
+  "replicableItems": [
+    {
+      "level": 2,
+      "items": [
+        {
+          "name": "Jarro de Alquimia",
+          "attunement": false
+        },
+        {
+          "name": "Bolsa de Carga",
+          "attunement": false
+        },
+        {
+          "name": "Elmo de Respirar na Água",
+          "attunement": false
+        },
+        {
+          "name": "Óculos da Noite",
+          "attunement": false
+        },
+        {
+          "name": "Corda de Escalada",
+          "attunement": false
+        },
+        {
+          "name": "Pedras de Mensagem",
+          "attunement": false
+        },
+        {
+          "name": "Varinha de Detectar Magia",
+          "attunement": false
+        },
+        {
+          "name": "Varinha de Segredos",
+          "attunement": false
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "items": [
+        {
+          "name": "Botas Élficas",
+          "attunement": false
+        },
+        {
+          "name": "Manto Élfico",
+          "attunement": true
+        },
+        {
+          "name": "Manto da Raia Manta",
+          "attunement": false
+        },
+        {
+          "name": "Olhos do Encantamento",
+          "attunement": true
+        },
+        {
+          "name": "Luvas de Ladinagem",
+          "attunement": false
+        },
+        {
+          "name": "Lanterna da Revelação",
+          "attunement": false
+        },
+        {
+          "name": "Flautas Assombradoras",
+          "attunement": false
+        },
+        {
+          "name": "Anel de Caminhar sobre a Água",
+          "attunement": false
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "items": [
+        {
+          "name": "Botas de Passos e Saltos",
+          "attunement": true
+        },
+        {
+          "name": "Botas do Inverno",
+          "attunement": true
+        },
+        {
+          "name": "Braçadeiras de Arquearia",
+          "attunement": true
+        },
+        {
+          "name": "Broche de Proteção",
+          "attunement": true
+        },
+        {
+          "name": "Manto de Proteção",
+          "attunement": true
+        },
+        {
+          "name": "Olhos da Águia",
+          "attunement": true
+        },
+        {
+          "name": "Manoplas de Força do Ogro",
+          "attunement": true
+        },
+        {
+          "name": "Luvas de Aparar Projéteis",
+          "attunement": true
+        },
+        {
+          "name": "Luvas de Natação e Escalada",
+          "attunement": true
+        },
+        {
+          "name": "Chapéu de Disfarce",
+          "attunement": true
+        },
+        {
+          "name": "Tiara do Intelecto",
+          "attunement": true
+        },
+        {
+          "name": "Elmo de Telepatia",
+          "attunement": true
+        },
+        {
+          "name": "Medalhão de Pensamentos",
+          "attunement": true
+        },
+        {
+          "name": "Colar de Adaptação",
+          "attunement": true
+        },
+        {
+          "name": "Periapto de Fechamento de Feridas",
+          "attunement": true
+        },
+        {
+          "name": "Flautas dos Ratos",
+          "attunement": true
+        },
+        {
+          "name": "Aljava de Ehlonna",
+          "attunement": false
+        },
+        {
+          "name": "Anel de Saltos",
+          "attunement": true
+        },
+        {
+          "name": "Anel de Proteção Mental",
+          "attunement": true
+        },
+        {
+          "name": "Pantufas de Escalada de Aranha",
+          "attunement": true
+        },
+        {
+          "name": "Pulmões Ventiladores",
+          "attunement": true
+        },
+        {
+          "name": "Botas Aladas",
+          "attunement": true
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "items": [
+        {
+          "name": "Amuleto de Saúde",
+          "attunement": true
+        },
+        {
+          "name": "Braço de Propulsão Arcana",
+          "attunement": true
+        },
+        {
+          "name": "Cinto de Força do Gigante das Colinas",
+          "attunement": true
+        },
+        {
+          "name": "Botas de Levitação",
+          "attunement": true
+        },
+        {
+          "name": "Botas da Velocidade",
+          "attunement": true
+        },
+        {
+          "name": "Braçadeiras de Defesa",
+          "attunement": true
+        },
+        {
+          "name": "Manto do Morcego",
+          "attunement": true
+        },
+        {
+          "name": "Algemas Dimensionais",
+          "attunement": false
+        },
+        {
+          "name": "Gema da Visão",
+          "attunement": true
+        },
+        {
+          "name": "Chifre de Explosão",
+          "attunement": false
+        },
+        {
+          "name": "Anel de Liberdade de Movimento",
+          "attunement": true
+        },
+        {
+          "name": "Anel de Proteção",
+          "attunement": true
+        },
+        {
+          "name": "Anel do Aríete",
+          "attunement": true
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "catalogClassId": "artificer",
+    "catalogSpecializations": [
+      "alchemist",
+      "armorer",
+      "artillerist",
+      "battle-smith"
+    ],
+    "coveredClassFeatures": 20,
+    "coveredSpecializationFeatures": 16,
+    "note": "Regras de 2014; subclasses e opções de infusão consultadas em Eberron: Rising from the Last War e Tasha's Cauldron of Everything. A lista de itens replicáveis apresenta as tabelas de nível 2, 6, 10 e 14."
+  },
+  "notes": [
+    "As magias de cada especialização ficam sempre preparadas e não contam no limite diário do Artífice.",
+    "Infusões conhecidas e itens infundidos simultaneamente são quantidades diferentes; confira ambas na progressão.",
+    "Replicar Item Mágico pode ser aprendido mais de uma vez, escolhendo um item diferente a cada aprendizado.",
+    "Itens das tabelas de Replicar Item Mágico devem atender às regras de nível, objeto e sintonização; itens comuns extras dependem dos livros disponíveis e da aprovação do Mestre.",
+    "Armeiro e Ferreiro de Batalha recebem Ataque Extra no nível 5; não é uma característica geral da classe.",
+    "O Ferreiro de Batalha pode usar Inteligência para ataques e dano apenas quando ataca com uma arma mágica."
+  ]
+}
