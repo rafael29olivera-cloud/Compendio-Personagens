@@ -10,9 +10,10 @@ const CLASS_FILES = {
   fighter: "./data/fighter.json",
   monk: "./data/monk.json",
   paladin: "./data/paladin.json",
-  ranger: "./data/ranger.json"
+  ranger: "./data/ranger.json",
+  sorcerer: "./data/sorcerer.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro", sorcerer: "Feiticeiro" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -26,7 +27,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
 const list = (values) => Array.isArray(values) ? values.map(esc).join(", ") : esc(values);
 
 function specializationsOf(data) {
-  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || data.oaths || [];
+  return data.patrons || data.traditions || data.domains || data.archetypes || data.circles || data.colleges || data.paths || data.oaths || data.origins || [];
 }
 function currentClass() { return classRecords[currentClassId]; }
 function currentSpecialization() {
@@ -277,6 +278,7 @@ function drawDetails() {
   const isMonk=data.id==="monk";
   const isPaladin=data.id==="paladin";
   const isRanger=data.id==="ranger";
+  const isSorcerer=data.id==="sorcerer";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -312,6 +314,12 @@ function drawDetails() {
       '<div class="stat"><b>Destruição Divina</b><span>'+(level>=2?'Gasta espaços de magia ao acertar':'Disponível no nível 2')+'</span></div>'+
       '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
       '<div class="stat"><b>Toque Purificador</b><span>'+esc(progression.cleansingTouchUses)+'</span></div>';
+  }
+  if(isSorcerer){
+    stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
+      '<div class="stat"><b>Pontos de Feitiçaria</b><span>'+esc(progression.sorceryPoints)+'</span></div>'+
+      '<div class="stat"><b>Metamagias conhecidas</b><span>'+(level>=17?4:level>=10?3:level>=3?2:0)+'</span></div>'+
+      '<div class="stat"><b>CD para resistir às magias</b><span>8 + proficiência + Carisma</span></div>';
   }
   if(isRanger){
     stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
@@ -424,6 +432,18 @@ function drawDetails() {
       available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
   }
 
+  if(isSorcerer && level>=3 && data.metamagicOptions?.length){
+    const total=level>=17?4:level>=10?3:2;
+    content+='<section class="panel"><h3>Metamagia — opções disponíveis</h3><p>Você conhece '+total+' opções neste nível: duas no nível 3, uma adicional no 10 e outra no 17. Escolha as que seu personagem aprendeu. Normalmente, só uma opção afeta cada magia, salvo quando uma delas permite combinação.</p>'+
+      data.metamagicOptions.map(option=>'<article class="feature"><div class="meta">'+esc(option.source)+(option.optional?' · Opcional':'')+(option.canCombine?' · Pode combinar com outra Metamagia':'')+'</div><h4>'+esc(option.name)+'</h4><p><b>Custo:</b> '+esc(option.cost)+'</p><p>'+esc(option.description)+'</p></article>').join('')+
+      '</section>';
+  }
+  if(isSorcerer && level>=2 && data.flexibleCasting){
+    content+='<section class="panel"><h3>Conjuração Flexível — conversão de Pontos de Feitiçaria</h3><p>Como ação bônus, transforme pontos não gastos em um espaço de magia, pagando o custo abaixo. O espaço criado desaparece ao terminar um descanso longo.</p>'+
+      '<div class="spellgroup">'+data.flexibleCasting.creation.map(slot=>'<p><b>'+esc(slot.spellLevel)+'º círculo:</b> '+esc(slot.cost)+' pontos de feitiçaria</p>').join('')+'</div>'+
+      '<p>'+esc(data.flexibleCasting.conversion)+'</p><p class="muted">'+esc(data.flexibleCasting.notes)+'</p></section>';
+  }
+
   if(isMonk && level>=2){
     content+='<section class="panel"><h3>Técnicas de Ki do Monge</h3><p>O Ki máximo é igual ao nível de Monge. Recupera todos os pontos gastos ao terminar descanso curto ou longo, após meditar pelo menos 30 minutos. CD das técnicas: 8 + bônus de proficiência + Sabedoria.</p>'+[
       ["Rajada de Golpes","Após usar a ação Atacar, gasta 1 Ki como ação bônus para fazer dois ataques desarmados."],
@@ -457,8 +477,9 @@ function drawDetails() {
     }
   }
 
-  if(level>=3 && specialization.surgeTable?.length){
-    content+='<section class="panel"><h3>Tabela de Surto Selvagem (1d8)</h3>'+
+  if(specialization.surgeTable?.length && (isSorcerer || level>=3)){
+    content+='<section class="panel"><h3>'+(isSorcerer?'Tabela de Surto de Magia Selvagem (d100)':'Tabela de Surto Selvagem (1d8)')+'</h3>'+
+      (isSorcerer?'<p>Depois de conjurar uma magia de Feiticeiro de 1º círculo ou superior, o Mestre pode pedir um teste d20; em 1, role nesta tabela d100. A partir do nível 14, role duas vezes e escolha um resultado.</p>':'')+
       specialization.surgeTable.map(item=>'<article class="feature"><div class="meta">Resultado '+esc(item.roll)+'</div><h4>'+esc(item.name)+'</h4><p>'+esc(item.description)+'</p></article>').join('')+
       '</section>';
   }
@@ -479,9 +500,9 @@ function drawDetails() {
   }
 
   if(spellRows.length){
-    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':isRanger?'Magias adicionais do arquétipo':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
-      '<p>'+(isRanger?'Estas magias são aprendidas como magias conhecidas adicionais do Patrulheiro. Não contam contra o limite de magias conhecidas, mas usam os espaços normais da classe.':isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
-      spellRows.map(entry=>'<div class="spellgroup"><b>Nível '+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
+    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':isRanger?'Magias adicionais do arquétipo':isSorcerer?'Magias adicionais conhecidas da origem':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
+      '<p>'+(isSorcerer?'Estas magias são aprendidas nos níveis de Feiticeiro indicados e não contam no limite de magias conhecidas.':isRanger?'Estas magias são aprendidas como magias conhecidas adicionais do Patrulheiro. Não contam contra o limite de magias conhecidas, mas usam os espaços normais da classe.':isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
+      spellRows.map(entry=>'<div class="spellgroup"><b>'+(isSorcerer?'Nível de Feiticeiro ':'Nível ')+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
       '</section>';
   }
   if(isWarlock && specialization.expandedSpellList?.length){
