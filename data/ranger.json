@@ -816,7 +816,7 @@
           "id": "hunter-level-7",
           "level": 7,
           "name": "Táticas Defensivas — escolha uma técnica",
-          "description": "Escolha uma opção. Escapar da Horda: ataques de oportunidade contra você são feitos com desvantagem. Defesa contra Ataques Múltiplos: quando uma criatura acerta você com um ataque, recebe +4 na CA contra todos os ataques subsequentes feitos por essa criatura até o início do seu próximo turno. Vontade de Aço: tem vantagem em salvaguardas contra ficar amedrontado.",
+          "description": "Escolha uma opção. Escapar da Horda: ataques de oportunidade contra você são feitos com desvantagem. Defesa contra Ataques Múltiplos: quando uma criatura acerta você com um ataque, recebe +4 na CA contra todos os ataques subsequentes feitos por essa criatura pelo restante do turno atual. Vontade de Aço: tem vantagem em salvaguardas contra ficar amedrontado.",
           "source": "Player's Handbook (2014)",
           "activation": "Passiva ou gatilho ao ser atingido",
           "bonus": "Defesa contra Ataques Múltiplos: +4 CA contra o atacante até o início do próximo turno",
@@ -855,7 +855,7 @@
           "id": "beast-master-level-3",
           "level": 3,
           "name": "Companheiro Animal",
-          "description": "Escolha uma fera de tamanho Médio ou menor cujo ND seja 1/4 ou inferior e que não tenha deslocamento de voo. Ela se torna seu companheiro e obedece aos seus comandos. Ela age na sua iniciativa, no seu turno. Enquanto você estiver consciente, ela só realiza a ação Esquivar, a menos que use sua ação bônus para comandá-la a realizar outra ação (como Atacar, Disparada, Desengajar, Esquivar, Ajudar, Esconder-se ou Procurar). Ao usar a ação Atacar, pode abrir mão de um de seus ataques para comandar a fera a realizar um ataque. O companheiro soma seu bônus de proficiência à CA, jogadas de ataque, rolagens de dano e salvaguardas; também adiciona esse bônus a testes de perícias nas quais seja proficiente. PV máximos = 4 × seu nível de Patrulheiro; dados de vida são d8. Se morrer, pode obter outro companheiro após 8 horas de vínculo mágico com uma fera adequada.",
+          "description": "Escolha uma fera de tamanho Médio ou menor cujo ND seja 1/4 ou inferior e que não tenha deslocamento de voo. Ela se torna seu companheiro e obedece aos seus comandos. Ela age na sua iniciativa, no seu turno. Enquanto você estiver consciente, ela só realiza a ação Esquivar se você não der um comando. Você pode comandá-la verbalmente a mover-se sem gastar ação; para que realize a ação Atacar, Disparada, Desengajar ou Ajudar, usa sua ação. Quando possuir Ataque Extra, ao comandar a fera a Atacar com sua ação, você também pode realizar um ataque com arma nessa mesma ação. O companheiro soma seu bônus de proficiência à CA, jogadas de ataque, rolagens de dano e salvaguardas; também adiciona esse bônus a testes de perícias nas quais seja proficiente. PV máximos iguais ao maior valor entre o máximo normal da fera e 4 × seu nível de Patrulheiro; seus dados de vida são d8. Se você estiver incapacitado ou ausente, a fera age por conta própria para proteger você e a si mesma; ela também pode usar reações sem receber comando. Se morrer, pode obter outro companheiro após 8 horas de vínculo mágico com uma fera adequada.",
           "source": "Player's Handbook (2014)",
           "activation": "Ação bônus para comandar; pode substituir um ataque da ação Atacar por comando",
           "bonus": "CA, ataques, danos, salvaguardas e perícias proficientes recebem seu bônus de proficiência; PV máximos = 4 × nível de Patrulheiro",
@@ -865,17 +865,17 @@
           "id": "beast-master-level-7",
           "level": 7,
           "name": "Treinamento Excepcional",
-          "description": "Os ataques do seu companheiro animal passam a contar como mágicos para superar resistência e imunidade a ataques não mágicos. Além disso, quando usa sua ação bônus para comandá-lo a realizar a ação Atacar, você também pode ordenar que use a ação Disparada, Desengajar, Esquivar ou Ajudar como ação bônus.",
+          "description": "Quando seu companheiro animal não realizar um ataque no turno, você pode usar sua ação bônus para comandá-lo a realizar a ação Disparada, Desengajar ou Ajudar no turno dele. Além disso, os ataques do companheiro passam a contar como mágicos para superar resistência e imunidade a ataques e dano não mágicos.",
           "source": "Player's Handbook (2014)",
           "activation": "Passiva; comando junto da ação bônus",
           "bonus": "Ataques do companheiro contam como mágicos",
-          "notes": "A ordem adicional não concede ao companheiro duas ações completas de ataque."
+          "notes": "A errata do PHB removeu Esquivar da lista de ações que podem ser comandadas por esta característica. Se não receber comando, o companheiro usa Esquivar normalmente."
         },
         {
           "id": "beast-master-level-11",
           "level": 11,
           "name": "Fúria Bestial",
-          "description": "Quando seu companheiro realiza a ação Atacar, pode fazer dois ataques ou realizar uma das ações de Multiataque disponíveis em seu bloco de estatísticas, se houver.",
+          "description": "Quando você comanda seu companheiro a realizar a ação Atacar, ele pode fazer dois ataques ou usar a ação Multiataque, se possuir essa ação em seu bloco de estatísticas.",
           "source": "Player's Handbook (2014)",
           "activation": "Ao comandar o companheiro a Atacar",
           "bonus": "Dois ataques do companheiro (ou Multiataque, se disponível)"
@@ -1019,26 +1019,23 @@
           "id": "horizon-walker-supp-02",
           "level": 3,
           "name": "Detectar Portal",
-          "description": "Como ação, detecta a distância e a direção do portal planar mais próximo a até 1,5 km. Também sente qual plano de existência ele conduz. Depois de usar, precisa terminar descanso curto ou longo para usar novamente. Usos adicionais iguais ao seu modificador de Sabedoria (mínimo 1) por descanso longo.",
+          "description": "Como ação, detecta a distância e a direção do portal planar mais próximo a até 1,6 km. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação",
-          "range": "1,5 km",
-          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
-          "recovery": "Descanso longo",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
           "notes": "Detecta apenas portais planares; não revela automaticamente sua localização exata se a descrição do portal não permitir."
         },
         {
           "id": "horizon-walker-supp-03",
           "level": 3,
           "name": "Guerreiro Planar",
-          "description": "Como ação bônus, escolha uma criatura que possa ver a até 9 m. Uma vez antes do fim do turno, quando acertar essa criatura com ataque com arma, todo o dano do ataque se torna dano de energia e o alvo sofre 1d8 de dano de energia adicional. No nível 11 de Patrulheiro, o dano adicional aumenta para 2d8. Pode usar um número de vezes igual ao modificador de Sabedoria (mínimo 1) por descanso longo.",
+          "description": "Como ação bônus, escolha uma criatura que possa ver a até 9 m. Uma vez antes do fim do turno, quando acertar essa criatura com ataque com arma, todo o dano do ataque se torna dano de energia e o alvo sofre 1d8 de dano de energia adicional. No nível 11 de Patrulheiro, o dano adicional aumenta para 2d8.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação bônus",
           "range": "9 m",
-          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
-          "recovery": "Descanso longo",
           "damage": "+1d8 energia; +2d8 no nível 11",
-          "notes": "O dano inteiro do ataque escolhido torna-se energia, além do dano adicional."
+          "notes": "Esta característica não possui limite de usos por descanso; pode ser ativada como ação bônus em seus turnos."
         },
         {
           "id": "horizon-walker-supp-04",
@@ -1168,11 +1165,11 @@
           "id": "monster-slayer-supp-06",
           "level": 15,
           "name": "Contra-ataque do Matador",
-          "description": "Se o alvo de Presa do Matador forçar você a fazer uma salvaguarda e você passar, pode usar sua reação para realizar um ataque com arma contra ele, desde que esteja dentro do alcance da arma.",
+          "description": "Quando o alvo de Presa do Matador força você a fazer uma salvaguarda, pode usar sua reação para realizar um ataque com arma contra ele imediatamente antes de fazer a salvaguarda. Se acertar, você tem sucesso automático na salvaguarda, além dos efeitos normais do ataque.",
           "source": "Xanathar's Guide to Everything (2017)",
-          "activation": "Reação após passar em salvaguarda forçada pelo alvo marcado",
+          "activation": "Reação imediatamente antes de uma salvaguarda forçada pelo alvo marcado",
           "range": "Alcance da arma",
-          "notes": "O ataque é feito contra a criatura marcada por Presa do Matador."
+          "notes": "Pode usar qualquer ataque com arma, corpo a corpo ou à distância, desde que o alvo esteja dentro do alcance ou alcance efetivo da arma. Se acertar, a salvaguarda é automaticamente bem-sucedida."
         }
       ],
       "spells": [
@@ -1269,10 +1266,10 @@
           "id": "fey-wanderer-supp-06",
           "level": 15,
           "name": "Andarilho Nebuloso",
-          "description": "Pode conjurar Passo Nebuloso sem gastar espaço de magia um número de vezes igual ao seu bônus de proficiência por descanso longo. Quando conjura Passo Nebuloso, pode levar consigo uma criatura voluntária que esteja a até 1,5 m; ela aparece em um espaço desocupado à sua escolha a até 1,5 m do destino.",
+          "description": "Pode conjurar Passo Nebuloso sem gastar espaço de magia um número de vezes igual ao seu modificador de Sabedoria (mínimo 1) por descanso longo. Quando conjura Passo Nebuloso, pode levar consigo uma criatura voluntária que esteja a até 1,5 m; ela aparece em um espaço desocupado à sua escolha a até 1,5 m do destino.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Conjuração de Passo Nebuloso",
-          "uses": "Bônus de proficiência por descanso longo",
+          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
           "recovery": "Descanso longo",
           "range": "Pode levar criatura voluntária a até 1,5 m"
         }
@@ -1426,14 +1423,14 @@
           "id": "drakewarden-audit-02",
           "level": 3,
           "name": "Companheiro Draco",
-          "description": "Como ação, invoca magicamente o draco em espaço desocupado que possa ver a até 9 m. Ao invocá-lo, escolha ácido, frio, fogo, elétrico ou veneno como essência dracônica; o draco é imune a esse tipo de dano. Ele age na sua iniciativa, imediatamente depois de você. Move-se e usa reação por conta própria, mas só realiza a ação Esquivar, a menos que você use ação bônus para comandá-lo a outra ação. Enquanto invocado, pode usar sua reação quando você acerta um ataque para fazer o draco acrescentar 1d6 do tipo escolhido ao dano. CA = 14 + bônus de proficiência; PV = 5 + cinco vezes seu nível de Patrulheiro; deslocamento 12 m; mordida + bônus de proficiência para acertar, causa 1d6 + bônus de proficiência perfurante. Pode invocar uma vez por descanso longo ou gastando espaço de magia de 1º círculo ou superior. Desaparece se chegar a 0 PV, se você invocar outro ou morrer.",
+          "description": "Como ação, invoca magicamente o draco em espaço desocupado que possa ver a até 9 m. Ao invocá-lo, escolha ácido, frio, fogo, elétrico ou veneno como essência dracônica; o draco é imune a esse tipo de dano. Ele age na sua iniciativa, imediatamente depois de você. Move-se e usa reação por conta própria, mas só realiza a ação Esquivar, a menos que você use ação bônus para comandá-lo a outra ação. Enquanto invocado, quando uma criatura que o draco possa ver e esteja a até 9 m dele acerta um ataque com arma, o draco pode usar sua reação para infundir o golpe e fazer o alvo sofrer 1d6 adicional do tipo escolhido. CA = 14 + bônus de proficiência; PV = 5 + cinco vezes seu nível de Patrulheiro; deslocamento 12 m; mordida + bônus de proficiência para acertar, causa 1d6 + bônus de proficiência perfurante. Pode invocar uma vez por descanso longo ou gastando espaço de magia de 1º círculo ou superior. Desaparece se chegar a 0 PV, se você invocar outro ou morrer.",
           "source": "Fizban's Treasury of Dragons (2021)",
           "activation": "Ação para invocar; ação bônus para comandar; reação do draco para Infused Strikes",
           "range": "Invocação a até 9 m; Infused Strikes quando você acerta ataque",
           "uses": "1 invocação por descanso longo; pode repetir gastando espaço de magia de 1º círculo ou superior",
           "recovery": "Descanso longo ou espaço de magia",
           "damage": "Mordida: 1d6 + bônus de proficiência perfurante; Infused Strikes: +1d6 do tipo da essência",
-          "notes": "O draco tem visão no escuro de 18 m, entende Dracônico e compartilha sua iniciativa. O bloco de estatísticas usa seu bônus de proficiência."
+          "notes": "O draco tem visão no escuro de 18 m, entende Dracônico e compartilha sua iniciativa. A reação Infused Strikes pode ser usada quando qualquer criatura visível a até 9 m do draco acerta um ataque com arma. O bloco de estatísticas usa seu bônus de proficiência."
         },
         {
           "id": "drakewarden-audit-03",
@@ -1494,6 +1491,9 @@
       16,
       19
     ],
-    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json"
+    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json",
+    "errataChecked": [
+      "PHB Ranger's Companion / Exceptional Training (errata 2018/2021)"
+    ]
   }
 }
