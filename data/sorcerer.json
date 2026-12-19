@@ -1,0 +1,1576 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e (2014)",
+  "id": "sorcerer",
+  "name": "Feiticeiro",
+  "source": "Player's Handbook (2014)",
+  "summary": "Conjurador cuja magia nasce de uma força inata: sangue dracônico, caos, poder divino, sombras, tempestades, energia psiônica ou ordem cósmica. Em vez de preparar magias, conhece um repertório limitado e modifica suas conjurações com Metamagia.",
+  "hitDie": "d6",
+  "hitPoints": "1º nível: 6 + modificador de Constituição. Níveis seguintes: 1d6 (ou 4) + modificador de Constituição por nível de Feiticeiro após o 1º.",
+  "armorProficiencies": [],
+  "weaponProficiencies": [
+    "Adagas",
+    "Dardos",
+    "Fundas",
+    "Bordões",
+    "Bestas leves"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Constituição",
+    "Carisma"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcanismo",
+      "Enganação",
+      "Intuição",
+      "Intimidação",
+      "Persuasão",
+      "Religião"
+    ]
+  },
+  "startingEquipment": [
+    "(a) besta leve e 20 virotes ou (b) qualquer arma simples",
+    "(a) bolsa de componentes ou (b) foco arcano",
+    "(a) pacote de explorador de masmorras ou (b) pacote de explorador",
+    "Duas adagas"
+  ],
+  "startingWealth": "3d4 × 10 po",
+  "spellcasting": {
+    "type": "full-caster",
+    "ability": "charisma",
+    "abilityLabel": "Carisma",
+    "saveDc": "8 + bônus de proficiência + modificador de Carisma",
+    "attackBonus": "bônus de proficiência + modificador de Carisma",
+    "known": "O Feiticeiro conhece as magias indicadas na progressão e não prepara uma nova lista diariamente. Ao subir um nível de Feiticeiro, pode substituir uma magia conhecida por outra da lista de Feiticeiro de um círculo para o qual possua espaços.",
+    "cantripsByLevel": [
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "spellsKnownByLevel": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15
+    ],
+    "recovery": "Todos os espaços de magia gastos são recuperados ao terminar um descanso longo.",
+    "ritual": "A classe não concede conjuração ritual como característica básica.",
+    "focus": "Pode usar um foco arcano como foco de conjuração para magias de Feiticeiro.",
+    "notes": "Conhece 4 truques e 2 magias de 1º círculo no nível 1. Usa Carisma. Magias de origem que não contam contra o limite são indicadas separadamente. A classe não prepara magias nem conjura rituais como característica básica.",
+    "slotsByCharacterLevel": {
+      "1": {
+        "1": 2
+      },
+      "2": {
+        "1": 3
+      },
+      "3": {
+        "1": 4,
+        "2": 2
+      },
+      "4": {
+        "1": 4,
+        "2": 3
+      },
+      "5": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "6": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "7": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "8": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "9": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "10": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "11": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "12": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "13": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "14": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "15": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "16": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "17": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "18": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "19": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "20": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      }
+    }
+  },
+  "subclassSelectionLevel": 1,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "cantrips": 4,
+      "spellsKnown": 0,
+      "slots": {
+        "1": 2
+      },
+      "sorceryPoints": 0,
+      "features": [
+        "Conjuração",
+        "Origem Feiticeira"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "cantrips": 4,
+      "spellsKnown": 2,
+      "slots": {
+        "1": 3
+      },
+      "sorceryPoints": 2,
+      "features": [
+        "Fonte de Magia"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "cantrips": 4,
+      "spellsKnown": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "sorceryPoints": 3,
+      "features": [
+        "Metamagia"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "cantrips": 5,
+      "spellsKnown": 4,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "sorceryPoints": 4,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "cantrips": 5,
+      "spellsKnown": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "sorceryPoints": 5,
+      "features": [
+        "Acesso a magias de 3º círculo"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "cantrips": 5,
+      "spellsKnown": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "sorceryPoints": 6,
+      "features": [
+        "Característica da Origem Feiticeira"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "cantrips": 5,
+      "spellsKnown": 7,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "sorceryPoints": 7,
+      "features": [
+        "Acesso a magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "cantrips": 5,
+      "spellsKnown": 8,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "sorceryPoints": 8,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "cantrips": 5,
+      "spellsKnown": 9,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "sorceryPoints": 9,
+      "features": [
+        "Acesso a magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "cantrips": 6,
+      "spellsKnown": 10,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "sorceryPoints": 10,
+      "features": [
+        "Metamagia adicional",
+        "Acesso a magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "cantrips": 6,
+      "spellsKnown": 11,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "sorceryPoints": 11,
+      "features": [
+        "Acesso a magias de 6º círculo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "cantrips": 6,
+      "spellsKnown": 12,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "sorceryPoints": 12,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "cantrips": 6,
+      "spellsKnown": 12,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "sorceryPoints": 13,
+      "features": [
+        "Acesso a magias de 7º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "cantrips": 6,
+      "spellsKnown": 13,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "sorceryPoints": 14,
+      "features": [
+        "Característica da Origem Feiticeira"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "cantrips": 6,
+      "spellsKnown": 13,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "sorceryPoints": 15,
+      "features": [
+        "Acesso a magias de 8º círculo"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "cantrips": 6,
+      "spellsKnown": 14,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "sorceryPoints": 16,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "cantrips": 6,
+      "spellsKnown": 14,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "sorceryPoints": 17,
+      "features": [
+        "Metamagia adicional",
+        "Acesso a magias de 9º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "cantrips": 6,
+      "spellsKnown": 15,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "sorceryPoints": 18,
+      "features": [
+        "Característica da Origem Feiticeira"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "cantrips": 6,
+      "spellsKnown": 15,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "sorceryPoints": 19,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "cantrips": 6,
+      "spellsKnown": 15,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "sorceryPoints": 20,
+      "features": [
+        "Restauração Mística"
+      ]
+    }
+  ],
+  "resourcePools": [
+    {
+      "id": "sorcery-points",
+      "name": "Pontos de Feitiçaria",
+      "availableAt": 2,
+      "maximum": "Nível de Feiticeiro",
+      "maximumByCharacterLevel": true,
+      "recovery": "long-rest",
+      "notes": "Usados para Metamagia, Conjuração Flexível e características de origem."
+    },
+    {
+      "id": "sorcerous-restoration",
+      "name": "Restauração Mística",
+      "availableAt": 20,
+      "maximum": 4,
+      "recovery": "short-rest-once-per-long-rest",
+      "notes": "Recupera até 4 pontos ao terminar um descanso curto, uma vez por descanso longo."
+    }
+  ],
+  "metamagicOptions": [
+    {
+      "id": "careful-spell",
+      "name": "Magia Cuidadosa",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia que exige salvaguarda, gaste 1 ponto e escolha até seu modificador de Carisma (mínimo 1) criaturas afetadas. As criaturas escolhidas têm sucesso automático na salvaguarda contra essa magia. Isso não as torna imunes a efeitos que ainda ocorram em caso de sucesso."
+    },
+    {
+      "id": "distant-spell",
+      "name": "Magia Distante",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia com alcance de pelo menos 1,5 m, gaste 1 ponto para dobrar o alcance. Se a magia tiver alcance Toque, o alcance passa a 9 m."
+    },
+    {
+      "id": "empowered-spell",
+      "name": "Magia Potencializada",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "canCombine": true,
+      "description": "Ao rolar o dano de uma magia, gaste 1 ponto para repetir um número de dados de dano de até seu modificador de Carisma (mínimo 1). Você deve usar os novos resultados. Pode ser usada mesmo que já tenha aplicado outra opção de Metamagia à mesma magia."
+    },
+    {
+      "id": "extended-spell",
+      "name": "Magia Estendida",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia com duração de pelo menos 1 minuto, gaste 1 ponto para dobrar sua duração, até o máximo de 24 horas. Não dobra uma duração instantânea."
+    },
+    {
+      "id": "heightened-spell",
+      "name": "Magia Elevada",
+      "cost": "3 pontos de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia que exige salvaguarda, gaste 3 pontos para impor desvantagem ao primeiro teste de resistência feito por um alvo da magia."
+    },
+    {
+      "id": "quickened-spell",
+      "name": "Magia Acelerada",
+      "cost": "2 pontos de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia cujo tempo de conjuração seja 1 ação, gaste 2 pontos para mudar o tempo daquela conjuração para 1 ação bônus. A regra de magia de ação bônus continua valendo: nesse turno, você não pode conjurar outra magia, exceto um truque com tempo de conjuração de 1 ação."
+    },
+    {
+      "id": "subtle-spell",
+      "name": "Magia Sutil",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia, gaste 1 ponto para conjurá-la sem componentes verbais nem somáticos. Componentes materiais ainda são necessários quando a magia os exige."
+    },
+    {
+      "id": "twinned-spell",
+      "name": "Magia Geminada",
+      "cost": "Nível da magia em pontos (1 para truque)",
+      "source": "Player's Handbook (2014)",
+      "description": "Ao conjurar uma magia que tenha alcance diferente de Pessoal e que, no círculo usado, seja incapaz de afetar mais de uma criatura, gaste pontos iguais ao nível da magia (1 para truque) para afetar uma segunda criatura dentro do alcance. A magia precisa ser realmente incapaz de atingir mais de um alvo naquele círculo; escolher mirar em apenas um alvo de uma magia de área não é suficiente."
+    },
+    {
+      "id": "seeking-spell",
+      "name": "Magia Buscadora",
+      "cost": "2 pontos de feitiçaria",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "canCombine": true,
+      "description": "Quando errar uma jogada de ataque de uma magia, gaste 2 pontos para repetir o d20 e usar o novo resultado. Pode ser combinada com outra opção de Metamagia na mesma magia."
+    },
+    {
+      "id": "transmuted-spell",
+      "name": "Magia Transmutada",
+      "cost": "1 ponto de feitiçaria",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Ao conjurar uma magia que cause dano ácido, congelante, ígneo, elétrico, venenoso ou trovejante, gaste 1 ponto para trocar esse tipo de dano por outro da mesma lista."
+    }
+  ],
+  "flexibleCasting": {
+    "creation": [
+      {
+        "spellLevel": 1,
+        "cost": 2
+      },
+      {
+        "spellLevel": 2,
+        "cost": 3
+      },
+      {
+        "spellLevel": 3,
+        "cost": 5
+      },
+      {
+        "spellLevel": 4,
+        "cost": 6
+      },
+      {
+        "spellLevel": 5,
+        "cost": 7
+      }
+    ],
+    "conversion": "Como ação bônus, gaste um espaço de magia e receba pontos de feitiçaria iguais ao círculo do espaço.",
+    "notes": "Só cria espaços até 5º círculo. Espaços criados desaparecem ao terminar descanso longo. Você não pode ultrapassar seu máximo de pontos de feitiçaria."
+  },
+  "optionalFeatures": [
+    {
+      "level": 1,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Magias Adicionais de Feiticeiro",
+      "description": "Opção de Tasha que amplia a lista de magias que o Feiticeiro pode escolher; não concede magias conhecidas automaticamente. A lista adiciona magias de diversas escolas e círculos, incluindo Orientação, Mensagem, Mãos Mágicas, Armadura Arcana, Queda Suave, Escuridão, Passo Nebuloso, Contramágica, Relâmpago, Porta Dimensional, Invocar Elemental e outras opções descritas no suplemento. Confirme com o Mestre se esta expansão está liberada."
+    },
+    {
+      "level": 5,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Orientação Mágica",
+      "description": "Opção adicional. Quando fizer um teste de atributo e falhar, pode gastar 1 ponto de feitiçaria para repetir o d20, devendo usar o novo resultado. Não se aplica a jogadas de ataque nem a salvaguardas."
+    }
+  ],
+  "origins": [
+    {
+      "id": "draconic-bloodline",
+      "name": "Linhagem Dracônica",
+      "source": "Player's Handbook (2014)",
+      "style": "A magia inata vem de uma linhagem de dragão, manifestando escamas, resistência elemental e poder dracônico.",
+      "features": [
+        {
+          "id": "draconic-bloodline-level-1",
+          "level": 1,
+          "name": "Ancestralidade Dracônica e Resiliência Dracônica",
+          "description": "Ancestralidade: escolha um tipo de dragão ancestral: preto ou cobre (ácido); azul ou bronze (elétrico); latão, ouro ou vermelho (fogo); verde (veneno); prata ou branco (frio). Você pode falar, ler e escrever Dracônico. Quando fizer um teste de Carisma ao interagir com dragões, seu bônus de proficiência é dobrado se for proficiente na perícia usada. Resiliência: seu máximo de PV aumenta em 1 por nível de Feiticeiro. Além disso, quando não estiver usando armadura, sua CA é 13 + modificador de Destreza.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva",
+          "bonus": "+1 PV máximo por nível de Feiticeiro; CA = 13 + Destreza sem armadura",
+          "notes": "O aumento de PV também se aplica retroativamente aos níveis anteriores. O bônus de proficiência dobrado exige proficiência na perícia."
+        },
+        {
+          "id": "draconic-bloodline-level-6",
+          "level": 6,
+          "name": "Afinidade Elemental",
+          "description": "Escolha seu tipo de dano ancestral: ácido, elétrico, fogo, frio ou veneno. Quando conjura uma magia que causa dano desse tipo, pode adicionar seu modificador de Carisma a uma rolagem de dano daquela magia. Além disso, pode gastar 1 ponto de feitiçaria para ganhar resistência a esse tipo de dano por 1 hora.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva ao causar dano; 1 ponto de feitiçaria para resistência",
+          "uses": "1 ponto para ativar a resistência",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "duration": "Resistência por 1 hora",
+          "damage": "Adiciona modificador de Carisma a uma rolagem de dano da magia",
+          "resistance": "Resistência ao tipo de dano ancestral"
+        },
+        {
+          "id": "draconic-bloodline-level-14",
+          "level": 14,
+          "name": "Asas de Dragão",
+          "description": "Como ação bônus, manifesta ou recolhe asas dracônicas. Enquanto manifestadas, recebe deslocamento de voo igual ao seu deslocamento atual. Não pode manifestar as asas enquanto estiver usando armadura, a menos que ela seja feita para acomodá-las.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus",
+          "bonus": "Deslocamento de voo igual ao deslocamento de caminhada",
+          "notes": "As asas podem ser manifestadas ou recolhidas com ação bônus; não funcionam com armadura não adaptada."
+        },
+        {
+          "id": "draconic-bloodline-level-18",
+          "level": 18,
+          "name": "Presença Dracônica",
+          "description": "Como ação, gaste 5 pontos de feitiçaria para emanar uma aura de temor ou fascínio (à sua escolha) a até 18 m. Por 1 minuto ou até ficar incapacitado, cada criatura hostil que começar o turno na aura ou entrar nela pela primeira vez em um turno deve fazer salvaguarda de Sabedoria contra sua CD de magia. Em falha, fica enfeitiçada (awe) ou amedrontada (fear), conforme a escolha, até a aura terminar. A criatura pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "Aura de 18 m",
+          "save": "Sabedoria contra CD de magia",
+          "uses": "5 pontos de feitiçaria",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto ou até ficar incapacitado",
+          "condition": "Enfeitiçado ou amedrontado"
+        }
+      ]
+    },
+    {
+      "id": "wild-magic",
+      "name": "Magia Selvagem",
+      "source": "Player's Handbook (2014)",
+      "style": "A magia do Feiticeiro é imprevisível e instável, podendo produzir efeitos caóticos quando o Mestre permite que a energia transborde.",
+      "features": [
+        {
+          "id": "wild-magic-level-1",
+          "level": 1,
+          "name": "Surto de Magia Selvagem e Marés do Caos",
+          "description": "Surto de Magia Selvagem: uma vez por turno, imediatamente após conjurar uma magia de Feiticeiro de 1º círculo ou superior, o Mestre pode pedir que role 1d20. Em resultado 1, role na tabela de Surto de Magia Selvagem (d100). Marés do Caos: depois de realizar uma jogada de ataque, teste de atributo ou salvaguarda, pode decidir obter vantagem naquela jogada. Depois de usar, recupera após descanso longo; o Mestre também pode permitir que recupere antes, exigindo um Surto de Magia Selvagem após uma magia de Feiticeiro de 1º círculo ou superior. Se um efeito da tabela fizer você conjurar uma magia, ela não exige concentração e não pode ser afetada por Metamagia.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Surto: gatilho após magia; Marés do Caos: antes de rolar ataque, teste ou salvaguarda",
+          "uses": "Marés do Caos: 1 uso",
+          "recovery": "Descanso longo ou quando o Mestre exigir um Surto",
+          "notes": "O gatilho do Surto não é automático: o Mestre decide quando pedir o d20. Um 1 no d20 desencadeia a rolagem d100."
+        },
+        {
+          "id": "wild-magic-level-6",
+          "level": 6,
+          "name": "Curvar a Sorte",
+          "description": "Quando outra criatura que você possa ver fizer uma jogada de ataque, teste de atributo ou salvaguarda, pode usar sua reação e gastar 2 pontos de feitiçaria para rolar 1d4 e aplicar o resultado como bônus ou penalidade à jogada da criatura. Pode decidir depois de ver o d20, mas antes de os efeitos da jogada ocorrerem.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Reação",
+          "range": "Uma criatura que possa ver",
+          "uses": "2 pontos de feitiçaria por uso",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "bonus": "1d4 adicionado ou subtraído da jogada"
+        },
+        {
+          "id": "wild-magic-level-14",
+          "level": 14,
+          "name": "Caos Controlado",
+          "description": "Sempre que rolar na tabela de Surto de Magia Selvagem, role duas vezes e escolha qual dos dois resultados acontece. Se ambos os resultados forem iguais, não há efeito adicional: simplesmente aplica esse resultado.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva, quando rolar na tabela de Surto",
+          "bonus": "Rola duas vezes e escolhe um resultado"
+        },
+        {
+          "id": "wild-magic-level-18",
+          "level": 18,
+          "name": "Bombardeio de Magia",
+          "description": "Uma vez em cada um dos seus turnos, quando rolar dano de uma magia e pelo menos um dado de dano mostrar seu valor máximo, escolha um desses dados e role um dado adicional do mesmo tipo. Some o novo resultado ao dano.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Uma vez por turno, ao rolar dano de magia",
+          "damage": "Um dado adicional do mesmo tipo quando algum dado mostra o valor máximo"
+        }
+      ],
+      "surgeTable": [
+        {
+          "roll": "01–02",
+          "name": "1–2",
+          "description": "No início de cada turno durante 1 minuto, role novamente nesta tabela; ignore este mesmo resultado nas novas rolagens."
+        },
+        {
+          "roll": "03–04",
+          "name": "3–4",
+          "description": "Por 1 minuto, você enxerga criaturas invisíveis que estejam em sua linha de visão."
+        },
+        {
+          "roll": "05–06",
+          "name": "5–6",
+          "description": "Um modron escolhido e controlado pelo Mestre aparece em um espaço desocupado a até 1,5 m de você e desaparece após 1 minuto."
+        },
+        {
+          "roll": "07–08",
+          "name": "7–8",
+          "description": "Você conjura Bola de Fogo de 3º círculo centrada em si mesmo."
+        },
+        {
+          "roll": "09–10",
+          "name": "9–10",
+          "description": "Você conjura Mísseis Mágicos usando um espaço de 5º círculo."
+        },
+        {
+          "roll": "11–12",
+          "name": "11–12",
+          "description": "Sua altura muda em 1d10 polegadas; resultado ímpar diminui e par aumenta."
+        },
+        {
+          "roll": "13–14",
+          "name": "13–14",
+          "description": "Você conjura Confusão centrada em si mesmo."
+        },
+        {
+          "roll": "15–16",
+          "name": "15–16",
+          "description": "Durante 1 minuto, recupera 5 PV no início de cada turno."
+        },
+        {
+          "roll": "17–18",
+          "name": "17–18",
+          "description": "Uma barba de penas aparece; quando espirra, as penas explodem e se espalham."
+        },
+        {
+          "roll": "19–20",
+          "name": "19–20",
+          "description": "Você conjura Graxa centrada em si mesmo."
+        },
+        {
+          "roll": "21–22",
+          "name": "21–22",
+          "description": "Criaturas têm desvantagem no próximo teste de resistência contra a próxima magia sua que exija resistência, dentro de 1 minuto."
+        },
+        {
+          "roll": "23–24",
+          "name": "23–24",
+          "description": "Sua pele fica azul até que Remover Maldição encerre o efeito."
+        },
+        {
+          "roll": "25–26",
+          "name": "25–26",
+          "description": "Um olho aparece na testa; por 1 minuto, você tem vantagem em Percepção baseada em visão."
+        },
+        {
+          "roll": "27–28",
+          "name": "27–28",
+          "description": "Por 1 minuto, magias suas com tempo de 1 ação passam a ser conjuradas como ação bônus."
+        },
+        {
+          "roll": "29–30",
+          "name": "29–30",
+          "description": "Você se teleporta até 18 metros para um espaço desocupado visível."
+        },
+        {
+          "roll": "31–32",
+          "name": "31–32",
+          "description": "Você vai para o Plano Astral até o fim do próximo turno e então retorna ao espaço anterior ou ao mais próximo disponível."
+        },
+        {
+          "roll": "33–34",
+          "name": "33–34",
+          "description": "O dano da próxima magia sua que causar dano dentro de 1 minuto é maximizado."
+        },
+        {
+          "roll": "35–36",
+          "name": "35–36",
+          "description": "Sua idade muda em 1d10 anos; resultado ímpar rejuvenesce (mínimo 1 ano) e par envelhece."
+        },
+        {
+          "roll": "37–38",
+          "name": "37–38",
+          "description": "1d6 flumphs escolhidos e controlados pelo Mestre aparecem em espaços desocupados a até 18 m de você. Eles ficam amedrontados de você e desaparecem após 1 minuto."
+        },
+        {
+          "roll": "39–40",
+          "name": "39–40",
+          "description": "Você recupera 2d10 PV."
+        },
+        {
+          "roll": "41–42",
+          "name": "41–42",
+          "description": "Você se transforma em uma planta em vaso até o início do seu próximo turno. Enquanto for uma planta, fica incapacitado e vulnerável a todo dano. Se seus PV caírem a 0, o vaso se quebra e você retorna à forma normal."
+        },
+        {
+          "roll": "43–44",
+          "name": "43–44",
+          "description": "Por 1 minuto, pode se teleportar até 6 metros como ação bônus em cada turno."
+        },
+        {
+          "roll": "45–46",
+          "name": "45–46",
+          "description": "Você conjura Levitação sobre si mesmo."
+        },
+        {
+          "roll": "47–48",
+          "name": "47–48",
+          "description": "Um unicórnio controlado pelo Mestre aparece em um espaço desocupado a até 1,5 m de você e desaparece após 1 minuto."
+        },
+        {
+          "roll": "49–50",
+          "name": "49–50",
+          "description": "Por 1 minuto, você não consegue falar; bolhas rosadas saem da sua boca quando tenta."
+        },
+        {
+          "roll": "51–52",
+          "name": "51–52",
+          "description": "Um escudo espectral concede +2 CA e imunidade a Mísseis Mágicos por 1 minuto."
+        },
+        {
+          "roll": "53–54",
+          "name": "53–54",
+          "description": "Você não pode ficar intoxicado por álcool durante 5d6 dias."
+        },
+        {
+          "roll": "55–56",
+          "name": "55–56",
+          "description": "Seu cabelo cai e volta a crescer em até 24 horas."
+        },
+        {
+          "roll": "57–58",
+          "name": "57–58",
+          "description": "Por 1 minuto, objetos inflamáveis que você tocar e que não estejam sendo usados ou carregados por alguém pegam fogo."
+        },
+        {
+          "roll": "59–60",
+          "name": "59–60",
+          "description": "Você recupera o espaço de magia gasto de menor círculo."
+        },
+        {
+          "roll": "61–62",
+          "name": "61–62",
+          "description": "Durante 1 minuto, precisa gritar ao falar."
+        },
+        {
+          "roll": "63–64",
+          "name": "63–64",
+          "description": "Você conjura Névoa sobre si mesmo."
+        },
+        {
+          "roll": "65–66",
+          "name": "65–66",
+          "description": "Até três criaturas escolhidas a até 9 metros sofrem 4d10 de dano elétrico."
+        },
+        {
+          "roll": "67–68",
+          "name": "67–68",
+          "description": "Você fica amedrontado pela criatura mais próxima até o fim do próximo turno."
+        },
+        {
+          "roll": "69–70",
+          "name": "69–70",
+          "description": "Todas as criaturas a até 9 m de você ficam invisíveis por 1 minuto. Para cada criatura, a invisibilidade termina quando ela ataca ou conjura uma magia."
+        },
+        {
+          "roll": "71–72",
+          "name": "71–72",
+          "description": "Você recebe resistência a todos os tipos de dano por 1 minuto."
+        },
+        {
+          "roll": "73–74",
+          "name": "73–74",
+          "description": "Uma criatura aleatória a até 18 metros fica envenenada por 1d4 horas."
+        },
+        {
+          "roll": "75–76",
+          "name": "75–76",
+          "description": "Você emite luz forte num raio de 9 metros por 1 minuto; quem termina o turno a até 1,5 metro fica cego até o fim do próximo turno."
+        },
+        {
+          "roll": "77–78",
+          "name": "77–78",
+          "description": "Você conjura Metamorfose sobre si mesmo; se falhar na resistência, vira uma ovelha durante a magia."
+        },
+        {
+          "roll": "79–80",
+          "name": "79–80",
+          "description": "Borboletas ilusórias e pétalas aparecem no ar a até 3 metros por 1 minuto."
+        },
+        {
+          "roll": "81–82",
+          "name": "81–82",
+          "description": "Você pode realizar uma ação adicional imediatamente."
+        },
+        {
+          "roll": "83–84",
+          "name": "83–84",
+          "description": "Cada criatura a até 9 metros sofre 1d10 de dano necrótico; você recupera PV iguais à soma do dano causado."
+        },
+        {
+          "roll": "85–86",
+          "name": "85–86",
+          "description": "Você conjura Imagem Espelhada sobre si mesmo."
+        },
+        {
+          "roll": "87–88",
+          "name": "87–88",
+          "description": "Uma criatura aleatória a até 18 metros recebe o efeito de Voar."
+        },
+        {
+          "roll": "89–90",
+          "name": "89–90",
+          "description": "Você fica invisível e inaudível por 1 minuto; o efeito termina quando ataca ou conjura magia."
+        },
+        {
+          "roll": "91–92",
+          "name": "91–92",
+          "description": "Se morrer no próximo minuto, retorna à vida como se fosse afetado por Reencarnação."
+        },
+        {
+          "roll": "93–94",
+          "name": "93–94",
+          "description": "Seu tamanho aumenta uma categoria por 1 minuto."
+        },
+        {
+          "roll": "95–96",
+          "name": "95–96",
+          "description": "Você e todas as criaturas a até 9 m ficam vulneráveis a dano perfurante por 1 minuto."
+        },
+        {
+          "roll": "97–98",
+          "name": "97–98",
+          "description": "Uma música etérea e suave acompanha você por 1 minuto."
+        },
+        {
+          "roll": "99–100",
+          "name": "99–100",
+          "description": "Você recupera todos os Pontos de Feitiçaria gastos."
+        }
+      ],
+      "wildMagicRules": {
+        "spellEffectsApplyMetamagic": false,
+        "spellEffectsRequireConcentration": false,
+        "spellEffectDuration": "A magia dura conforme a duração normal indicada no efeito."
+      }
+    },
+    {
+      "id": "divine-soul",
+      "name": "Alma Divina",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "A magia do Feiticeiro tem origem divina. Seu poder pode se manifestar como bênção, milagre, proteção ou força sagrada.",
+      "features": [
+        {
+          "id": "divine-soul-supp-01",
+          "level": 1,
+          "name": "Magia Divina",
+          "description": "Escolha uma afinidade divina: Bem, Mal, Ordem, Caos ou Neutralidade. Aprende uma magia adicional conforme a afinidade: Bem — Cura de Ferimentos; Mal — Infligir Ferimentos; Ordem — Bênção; Caos — Perdição; Neutralidade — Proteção contra o Bem e o Mal. Essa magia não conta no limite de magias conhecidas. Além disso, sempre que aprender ou substituir um truque ou magia de Feiticeiro, pode escolher na lista de Clérigo ou de Feiticeiro; a magia escolhida conta como magia de Feiticeiro para você.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Escolha de afinidade no 1º nível; escolha de magias ao aprender ou substituir",
+          "notes": "A magia adicional da afinidade não conta no limite de magias conhecidas. Você continua usando Carisma como atributo de conjuração, inclusive para magias escolhidas da lista de Clérigo.",
+          "choices": [
+            {
+              "id": "divine-soul-affinity",
+              "label": "Afinidade divina",
+              "required": true,
+              "options": [
+                {
+                  "id": "good",
+                  "name": "Bem — Cura de Ferimentos"
+                },
+                {
+                  "id": "evil",
+                  "name": "Mal — Infligir Ferimentos"
+                },
+                {
+                  "id": "law",
+                  "name": "Ordem — Bênção"
+                },
+                {
+                  "id": "chaos",
+                  "name": "Caos — Perdição"
+                },
+                {
+                  "id": "neutrality",
+                  "name": "Neutralidade — Proteção contra o Bem e o Mal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "divine-soul-supp-02",
+          "level": 1,
+          "name": "Favorecido pelos Deuses",
+          "description": "Quando falhar em uma jogada de ataque ou salvaguarda, pode rolar 2d4 e adicionar o total ao resultado, possivelmente transformando a falha em sucesso. Depois de usar, precisa terminar um descanso curto ou longo para usar novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Sem ação adicional, depois de falhar em ataque ou salvaguarda",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "bonus": "+2d4 ao resultado"
+        },
+        {
+          "id": "divine-soul-supp-03",
+          "level": 6,
+          "name": "Cura Potencializada",
+          "description": "Quando você ou um aliado a até 1,5 m rolar dados para determinar os pontos de vida recuperados por uma magia, pode gastar 1 ponto de feitiçaria para repetir qualquer número desses dados uma vez. Pode usar esta característica apenas uma vez por turno.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Quando você ou aliado próximo rola dados de cura de magia",
+          "range": "1,5 m",
+          "uses": "1 ponto de feitiçaria",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "healing": "Repete qualquer número dos dados de cura uma vez"
+        },
+        {
+          "id": "divine-soul-supp-04",
+          "level": 14,
+          "name": "Asas de Outro Mundo",
+          "description": "Como ação bônus, manifesta ou recolhe asas espectrais. Enquanto manifestadas, recebe deslocamento de voo de 9 m. A aparência das asas pode ser escolhida quando recebe a característica; pode ser asas de ave, morcego, libélula ou outra forma adequada.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "bonus": "Deslocamento de voo de 9 m",
+          "notes": "Pode manifestar ou recolher as asas com ação bônus."
+        },
+        {
+          "id": "divine-soul-supp-05",
+          "level": 18,
+          "name": "Recuperação Sobrenatural",
+          "description": "Como ação bônus, quando tiver menos da metade dos seus pontos de vida máximos, recupera uma quantidade de PV igual à metade do seu máximo. Depois de usar, precisa terminar um descanso longo para usar novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus, quando estiver abaixo da metade dos PV máximos",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "healing": "Recupera PV iguais à metade do máximo"
+        }
+      ]
+    },
+    {
+      "id": "shadow-magic",
+      "name": "Magia das Sombras",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "O poder do Feiticeiro vem do Pendor das Sombras ou de uma ligação profunda com a escuridão e a morte.",
+      "features": [
+        {
+          "id": "shadow-magic-supp-01",
+          "level": 1,
+          "name": "Olhos da Escuridão",
+          "description": "Recebe visão no escuro com alcance de 36 m. Se já possuir visão no escuro por outra fonte, seu alcance aumenta em 9 m. Além disso, aprende a magia Escuridão, que não conta no limite de magias conhecidas. Pode conjurar Escuridão gastando 2 pontos de feitiçaria ou um espaço de magia; quando conjurá-la usando pontos de feitiçaria, pode enxergar através da escuridão criada por ela.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva; conjuração de Escuridão",
+          "range": "Visão no escuro 36 m; +9 m se já possuir",
+          "uses": "2 pontos de feitiçaria ou um espaço de magia",
+          "notes": "Só enxerga através da Escuridão criada pela própria conjuração paga com pontos de feitiçaria."
+        },
+        {
+          "id": "shadow-magic-supp-02",
+          "level": 1,
+          "name": "Força do Túmulo",
+          "description": "Quando dano reduziria seus pontos de vida a 0, pode fazer uma salvaguarda de Carisma (CD 5 + dano sofrido). Em sucesso, em vez disso fica com 1 PV. Não pode usar se o dano for radiante ou resultar de um acerto crítico. Depois de usar, precisa terminar um descanso longo para usar novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Sem ação adicional, quando seria reduzido a 0 PV",
+          "save": "Carisma CD 5 + dano sofrido",
+          "uses": "1 uso",
+          "recovery": "Descanso longo",
+          "notes": "Não funciona contra dano radiante nem contra dano de acerto crítico."
+        },
+        {
+          "id": "shadow-magic-supp-03",
+          "level": 6,
+          "name": "Cão do Mau Agouro",
+          "description": "Como ação bônus, gaste 3 pontos de feitiçaria para invocar um cão sombrio que caça uma criatura que você possa ver a até 36 m. O cão aparece em espaço desocupado à sua escolha a até 9 m do alvo, usa as estatísticas de um lobo atroz (com as exceções desta característica), é de tamanho Médio e compartilha sua iniciativa, agindo logo após você. Ele é amigável a você e seus aliados, persegue apenas o alvo escolhido e desaparece quando o alvo chega a 0 PV, quando ele próprio chega a 0 PV ou após 5 minutos. O alvo tem desvantagem nas salvaguardas contra suas magias enquanto o cão estiver a até 1,5 m dele. O cão pode atravessar criaturas e objetos como terreno difícil; sofre 5 de dano de energia se terminar o turno dentro de um objeto.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "Alvo a até 36 m; cão aparece a até 9 m do alvo",
+          "uses": "3 pontos de feitiçaria",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "duration": "Até 5 minutos ou até uma condição de término",
+          "notes": "O cão conhece automaticamente a localização do alvo. Use o bloco de estatísticas de lobo atroz, aplicando as alterações descritas na característica."
+        },
+        {
+          "id": "shadow-magic-supp-04",
+          "level": 14,
+          "name": "Passo das Sombras",
+          "description": "Quando estiver em luz fraca ou escuridão, pode usar sua ação bônus para se teleportar até 36 m para um espaço desocupado que possa ver e que também esteja em luz fraca ou escuridão.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "36 m",
+          "notes": "O espaço de origem e o destino precisam estar em luz fraca ou escuridão; não gasta pontos de feitiçaria."
+        },
+        {
+          "id": "shadow-magic-supp-05",
+          "level": 18,
+          "name": "Forma Umbral",
+          "description": "Como ação bônus, quando estiver em luz fraca ou escuridão, gaste 6 pontos de feitiçaria para transformar-se em uma forma sombria por 1 minuto. Enquanto estiver assim, tem resistência a todo dano, exceto dano de energia (force) e radiante. Pode mover-se através de outras criaturas e objetos como se fossem terreno difícil; sofre 5 de dano de energia se terminar seu turno dentro de um objeto. O efeito termina antes se ficar incapacitado, entrar em luz plena ou encerrá-lo com ação bônus.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "6 pontos de feitiçaria",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "duration": "1 minuto",
+          "resistance": "Todos os danos, exceto energia e radiante",
+          "notes": "Não pode atravessar objetos sólidos e terminar o turno dentro deles sem sofrer o dano indicado."
+        }
+      ]
+    },
+    {
+      "id": "storm-sorcery",
+      "name": "Feitiçaria da Tempestade",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "style": "A magia do Feiticeiro nasceu de forças climáticas e elementais, permitindo voar, controlar ventos e liberar raios e trovões.",
+      "features": [
+        {
+          "id": "storm-sorcery-supp-01",
+          "level": 1,
+          "name": "Orador dos Ventos",
+          "description": "Aprende a falar, ler e escrever Primordial. Quem conhece Primordial pode entender você, e você compreende seus dialetos: Aquan, Auran, Ignan e Terran.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "Os dialetos elementais são variações do idioma Primordial."
+        },
+        {
+          "id": "storm-sorcery-supp-02",
+          "level": 1,
+          "name": "Magia Tempestuosa",
+          "description": "Imediatamente antes ou depois de conjurar uma magia de 1º círculo ou superior, pode usar uma ação bônus para voar até 3 m sem provocar ataques de oportunidade.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus, imediatamente antes ou depois de conjurar magia de 1º círculo ou superior",
+          "range": "Voo de até 3 m",
+          "notes": "O voo é um deslocamento breve e termina após percorrer a distância escolhida; não exige concentração."
+        },
+        {
+          "id": "storm-sorcery-supp-03",
+          "level": 6,
+          "name": "Coração da Tempestade",
+          "description": "Sempre que começar a conjurar uma magia de 1º círculo ou superior que cause dano elétrico ou trovejante, uma explosão de energia tempestuosa emana de você. Criaturas à sua escolha a até 3 m sofrem dano elétrico ou trovejante (conforme o tipo da magia) igual à metade do seu nível de Feiticeiro. Além disso, recebe resistência a dano elétrico e trovejante.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Gatilho ao começar conjuração de magia de 1º círculo ou superior com dano elétrico/trovejante",
+          "range": "3 m",
+          "damage": "Dano igual à metade do nível de Feiticeiro",
+          "resistance": "Elétrico e trovejante"
+        },
+        {
+          "id": "storm-sorcery-supp-04",
+          "level": 6,
+          "name": "Guia da Tempestade",
+          "description": "Pode controlar o clima próximo. Se estiver chovendo, pode usar uma ação para fazer a chuva parar em uma esfera de 6 m de raio centrada em você. Se houver vento, pode usar uma ação para alterar a direção em que ele sopra em uma área de 30 m de raio ao seu redor; o vento muda nessa direção até o fim do seu próximo turno. Esta característica não altera a velocidade do vento.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "Chuva: esfera de raio 6 m; vento: raio 30 m",
+          "duration": "Mudança na direção do vento até o fim do próximo turno",
+          "notes": "O efeito altera o clima local conforme descrito, não controla tempestades mágicas de grande escala."
+        },
+        {
+          "id": "storm-sorcery-supp-05",
+          "level": 14,
+          "name": "Fúria da Tempestade",
+          "description": "Quando uma criatura a até 9 m acerta você com um ataque corpo a corpo, pode usar sua reação para causar a ela dano elétrico igual ao seu nível de Feiticeiro. O atacante também deve fazer uma salvaguarda de Força contra sua CD de magia; em falha, é empurrado até 6 m diretamente para longe de você.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação quando uma criatura acerta você com ataque corpo a corpo",
+          "range": "Atacante a até 9 m",
+          "save": "Força contra CD de magia",
+          "damage": "Dano elétrico igual ao nível de Feiticeiro",
+          "bonus": "Empurra até 6 m em falha"
+        },
+        {
+          "id": "storm-sorcery-supp-06",
+          "level": 18,
+          "name": "Alma dos Ventos",
+          "description": "Recebe imunidade a dano elétrico e trovejante e deslocamento de voo mágico de 18 m. Como ação, pode reduzir seu deslocamento de voo para 9 m e compartilhar esse voo mágico com até 8 criaturas voluntárias que escolher, a até 9 m. O voo compartilhado dura 1 hora. Depois de concedê-lo, precisa terminar descanso curto ou longo para fazê-lo novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva; ação para compartilhar voo",
+          "range": "Aliados a até 9 m",
+          "bonus": "Voo 18 m; pode conceder voo 9 m a até 8 criaturas",
+          "uses": "1 uso para voo compartilhado",
+          "recovery": "Descanso curto ou longo",
+          "duration": "1 hora",
+          "resistance": "Imunidade a dano elétrico e trovejante"
+        }
+      ]
+    },
+    {
+      "id": "aberrant-mind",
+      "name": "Mente Aberrante",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Uma influência alienígena alterou sua mente e despertou poderes psiônicos, telepatia e controle da energia mágica.",
+      "features": [
+        {
+          "id": "aberrant-mind-supp-01",
+          "level": 1,
+          "name": "Magias Psiônicas",
+          "description": "Aprende magias adicionais conforme sua progressão: nível 1 — Braços de Hadar e Sussurros Dissonantes; nível 3 — Acalmar Emoções e Detectar Pensamentos; nível 5 — Fome de Hadar e Enviar Mensagem; nível 7 — Tentáculos Negros de Evard e Invocar Aberração; nível 9 — Ligação Telepática de Rary e Telecinese. Essas magias contam como magias de Feiticeiro, mas não contam no limite de magias conhecidas. Ao subir um nível de Feiticeiro, pode substituir uma dessas magias por outra de mesmo círculo das listas de Feiticeiro, Bruxo ou Mago, desde que seja de Adivinhação ou Encantamento.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "notes": "As magias listadas são conhecidas adicionais nos níveis de Feiticeiro indicados; podem ser substituídas apenas por magias elegíveis do mesmo círculo.",
+          "spells": [
+            {
+              "level": 1,
+              "spells": [
+                "Braços de Hadar",
+                "Sussurros Dissonantes"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Acalmar Emoções",
+                "Detectar Pensamentos"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Fome de Hadar",
+                "Enviar Mensagem"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Tentáculos Negros de Evard",
+                "Invocar Aberração"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Ligação Telepática de Rary",
+                "Telecinese"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aberrant-mind-supp-02",
+          "level": 1,
+          "name": "Fala Telepática",
+          "description": "Como ação bônus, escolha uma criatura que possa ver a até 9 m. Você e a criatura podem falar telepaticamente enquanto estiverem a uma distância em milhas igual ao seu modificador de Carisma (mínimo 1 milha). Para compreender um ao outro, cada um precisa formular mentalmente a mensagem em um idioma que o outro conheça. A conexão dura um número de minutos igual ao seu nível de Feiticeiro; termina antes se ficar incapacitado, morrer ou formar uma nova conexão com outra criatura.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "range": "Escolhe criatura a até 9 m; conexão funciona até distância em milhas igual ao modificador de Carisma (mínimo 1)",
+          "duration": "Minutos iguais ao nível de Feiticeiro",
+          "notes": "A comunicação exige que ambos usem mentalmente um idioma que o outro conheça."
+        },
+        {
+          "id": "aberrant-mind-supp-03",
+          "level": 6,
+          "name": "Feitiçaria Psiônica",
+          "description": "Ao conjurar uma magia de 1º círculo ou superior da característica Magias Psiônicas, pode gastar um número de pontos de feitiçaria igual ao círculo da magia em vez de gastar um espaço. Quando conjura dessa forma, a magia não exige componentes verbais nem somáticos e não exige componentes materiais, exceto aqueles que seriam consumidos pela magia.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ao conjurar uma magia da lista Psiônica",
+          "uses": "Pontos de feitiçaria iguais ao círculo da magia",
+          "notes": "A opção de pagar com pontos não elimina componentes materiais que sejam consumidos."
+        },
+        {
+          "id": "aberrant-mind-supp-04",
+          "level": 6,
+          "name": "Defesas Psíquicas",
+          "description": "Recebe resistência a dano psíquico e vantagem em salvaguardas para evitar ou encerrar as condições enfeitiçado e amedrontado.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "resistance": "Dano psíquico",
+          "bonus": "Vantagem em salvaguardas contra enfeitiçado e amedrontado"
+        },
+        {
+          "id": "aberrant-mind-supp-05",
+          "level": 14,
+          "name": "Revelação na Carne",
+          "description": "Como ação bônus, gaste 1 ou mais pontos de feitiçaria para transformar o corpo por 10 minutos. Para cada ponto gasto, escolha um benefício: enxergar criaturas invisíveis a até 18 m que não estejam atrás de cobertura total; ganhar voo igual ao deslocamento de caminhada e pairar; ganhar natação igual ao dobro do deslocamento de caminhada e respirar debaixo d'água; ou tornar corpo e equipamento maleáveis, atravessando espaços de 2,5 cm sem se espremer e gastando 1,5 m de movimento para escapar de agarrão ou contenção não mágica. Pode escolher um benefício mais de uma vez, quando fizer sentido, e os efeitos duram até a transformação acabar.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "1 ou mais pontos de feitiçaria; 1 benefício por ponto",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "duration": "10 minutos",
+          "bonus": "Visão de invisíveis 18 m; voo e pairar; natação dupla e respiração aquática; forma maleável para espaços de 2,5 cm"
+        },
+        {
+          "id": "aberrant-mind-supp-06",
+          "level": 18,
+          "name": "Distorcer a Realidade",
+          "description": "Como ação, teleporta-se para um espaço desocupado que possa ver a até 36 m. Imediatamente depois de desaparecer, cada criatura a até 9 m do espaço que você deixou faz salvaguarda de Força contra sua CD de magia. Em falha, sofre 3d10 de dano de energia e é puxada diretamente em direção ao espaço que você deixou, terminando no espaço desocupado mais próximo possível. Em sucesso, sofre metade do dano e não é puxada. Depois de usar, precisa terminar um descanso longo para usar novamente, a menos que gaste 5 pontos de feitiçaria para usá-la novamente.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "range": "Teleporte até 36 m; criaturas a até 9 m do espaço de origem",
+          "save": "Força contra CD de magia",
+          "damage": "3d10 de energia; metade em sucesso",
+          "uses": "1 uso por descanso longo; 5 pontos para reutilizar antes",
+          "recovery": "Descanso longo"
+        }
+      ]
+    },
+    {
+      "id": "clockwork-soul",
+      "name": "Alma Mecânica",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "style": "Uma força cósmica de ordem, associada a Mechanus, atravessa sua magia e permite anular o acaso e proteger aliados.",
+      "features": [
+        {
+          "id": "clockwork-soul-supp-01",
+          "level": 1,
+          "name": "Magia da Ordem",
+          "description": "Aprende magias adicionais nos níveis indicados: nível 1 — Alarme e Proteção contra o Bem e o Mal; nível 3 — Auxílio e Restauração Menor; nível 5 — Dissipar Magia e Proteção contra Energia; nível 7 — Movimentação Livre e Invocar Constructo; nível 9 — Restauração Maior e Muralha de Força. Contam como magias de Feiticeiro e não contam no limite de magias conhecidas. Ao ganhar um nível de Feiticeiro, pode substituir uma dessas magias por outra do mesmo círculo, da lista de Feiticeiro, Bruxo ou Mago, desde que seja de Abjuração ou Transmutação.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "notes": "Magias adicionais conhecidas; substituições devem ser do mesmo círculo e da escola permitida.",
+          "spells": [
+            {
+              "level": 1,
+              "spells": [
+                "Alarme",
+                "Proteção contra o Bem e o Mal"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Auxílio",
+                "Restauração Menor"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Dissipar Magia",
+                "Proteção contra Energia"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Movimentação Livre",
+                "Invocar Constructo"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Restauração Maior",
+                "Muralha de Força"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clockwork-soul-supp-02",
+          "level": 1,
+          "name": "Restaurar Equilíbrio",
+          "description": "Quando uma criatura que você possa ver a até 18 m estiver prestes a fazer uma jogada de d20 com vantagem ou desvantagem, pode usar sua reação para impedir que a jogada seja afetada por vantagem ou desvantagem. Usos iguais ao seu bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação antes de uma jogada de d20",
+          "range": "18 m",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "Remove tanto vantagem quanto desvantagem; não concede vantagem nem impõe desvantagem."
+        },
+        {
+          "id": "clockwork-soul-supp-03",
+          "level": 6,
+          "name": "Bastião da Lei",
+          "description": "Como ação, gaste de 1 a 5 pontos de feitiçaria para criar uma proteção mágica em você ou em outra criatura que possa ver a até 9 m. A proteção dura até terminar um descanso longo ou até usar esta característica novamente. Ela possui um número de dados d8 igual aos pontos gastos. Quando a criatura protegida sofre dano, pode gastar qualquer quantidade desses dados, rolá-los e reduzir o dano recebido pela soma dos resultados.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "range": "9 m",
+          "uses": "1 a 5 pontos de feitiçaria",
+          "recovery": "Pontos de feitiçaria: descanso longo",
+          "duration": "Até descanso longo ou até criar outra proteção",
+          "bonus": "A proteção possui 1d8 por ponto gasto e reduz o dano quando os dados são consumidos"
+        },
+        {
+          "id": "clockwork-soul-supp-04",
+          "level": 14,
+          "name": "Transe da Ordem",
+          "description": "Como ação bônus, alinha sua consciência à ordem por 1 minuto. Durante esse período, jogadas de ataque contra você não podem receber vantagem; além disso, quando fizer uma jogada de ataque, teste de atributo ou salvaguarda, pode tratar qualquer resultado 9 ou menor no d20 como 10. Depois de usar, precisa terminar descanso longo para usar novamente, a menos que gaste 5 pontos de feitiçaria para reutilizar.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "1 uso por descanso longo; 5 pontos para reutilizar antes",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "bonus": "Ataques contra você não recebem vantagem; resultados 9 ou menores no d20 contam como 10"
+        },
+        {
+          "id": "clockwork-soul-supp-05",
+          "level": 18,
+          "name": "Cavalaria Mecânica",
+          "description": "Como ação, invoca espíritos de ordem em um cubo de 9 m de lado originado em você. Os espíritos são intangíveis e invulneráveis e produzem, antes de desaparecer, os seguintes efeitos dentro do cubo: restauram até 100 PV, divididos como você escolher entre criaturas; reparam instantaneamente objetos danificados que estejam inteiramente na área; e encerram todas as magias de 6º círculo ou inferior em criaturas e objetos que você escolher. Depois de usar, precisa terminar descanso longo para usar novamente, a menos que gaste 7 pontos de feitiçaria para reutilizar.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação",
+          "area": "Cubo de 9 m de lado originado em você",
+          "healing": "Até 100 PV divididos entre criaturas escolhidas",
+          "uses": "1 uso por descanso longo; 7 pontos para reutilizar antes",
+          "recovery": "Descanso longo",
+          "notes": "Pode escolher quais criaturas e objetos recebem efeitos; só encerra magias de 6º círculo ou inferior."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Este arquivo segue as regras da classe Feiticeiro de D&D 5e 2014. Não mistura a reformulação de 2024.",
+    "As origens de Xanathar e Tasha são suplementos opcionais e dependem da aprovação do Mestre.",
+    "O Feiticeiro escolhe sua origem no 1º nível e recebe características nos níveis 1, 6, 14 e 18.",
+    "A tabela de Magias Conhecidas é diferente da tabela de espaços: ter um espaço de círculo alto não concede automaticamente uma magia conhecida desse círculo.",
+    "O custo de criar espaços por Conjuração Flexível só permite espaços de até 5º círculo; espaços de 6º a 9º círculo vêm apenas da progressão normal.",
+    "Opções de Tasha estão marcadas como opcionais e não são assumidas como permitidas por padrão."
+  ],
+  "audit": {
+    "classLevels": 20,
+    "coreFeatures": 20,
+    "origins": 7,
+    "originFeatureCount": 35,
+    "metamagicOptions": 10,
+    "asiLevels": [
+      4,
+      8,
+      12,
+      16,
+      19
+    ],
+    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json"
+  }
+}
