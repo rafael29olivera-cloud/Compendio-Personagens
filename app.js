@@ -9,9 +9,10 @@ const CLASS_FILES = {
   barbarian: "./data/barbarian.json",
   fighter: "./data/fighter.json",
   monk: "./data/monk.json",
-  paladin: "./data/paladin.json"
+  paladin: "./data/paladin.json",
+  ranger: "./data/ranger.json"
 };
-const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino" };
+const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro" };
 
 let classRecords = {};
 let currentClassId = "warlock";
@@ -275,6 +276,7 @@ function drawDetails() {
   const isFighter=data.id==="fighter";
   const isMonk=data.id==="monk";
   const isPaladin=data.id==="paladin";
+  const isRanger=data.id==="ranger";
   const spellRows=(specialization.spells||[]).filter(entry=>(entry.clericLevel||entry.level)<=level);
   const invocations=isWarlock?(data.invocations||[]).filter(item=>item.minWarlockLevel<=level):[];
   const pactBoons=isWarlock&&level>=3?(data.pactBoons||[]):[];
@@ -285,7 +287,7 @@ function drawDetails() {
   if(isRogue){
     stats+='<div class="stat"><b>Ataque Furtivo</b><span>'+esc(progression.sneakAttack)+'</span></div>'+
       '<div class="stat"><b>Especialização</b><span>'+esc(progression.expertiseCount)+' perícias/ferramentas</span></div>';
-  }else if(!isBarbarian&&!isFighter&&!isMonk&&!isPaladin){
+  }else if(!isBarbarian&&!isFighter&&!isMonk&&!isPaladin&&!isRanger){
     stats+='<div class="stat"><b>Truques conhecidos</b><span>'+esc(progression.cantrips)+'</span></div>'+
       '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>';
   }
@@ -310,6 +312,15 @@ function drawDetails() {
       '<div class="stat"><b>Destruição Divina</b><span>'+(level>=2?'Gasta espaços de magia ao acertar':'Disponível no nível 2')+'</span></div>'+
       '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
       '<div class="stat"><b>Toque Purificador</b><span>'+esc(progression.cleansingTouchUses)+'</span></div>';
+  }
+  if(isRanger){
+    stats+='<div class="stat"><b>Magias conhecidas</b><span>'+esc(progression.spellsKnown)+'</span></div>'+
+      '<div class="stat wide-stat"><b>Espaços de magia</b><span>'+esc(slots)+'</span></div>'+
+      '<div class="stat"><b>Atributo de conjuração</b><span>Sabedoria</span></div>'+
+      '<div class="stat"><b>CD para resistir às magias</b><span>8 + proficiência + Sabedoria</span></div>'+
+      '<div class="stat"><b>Ataques por ação Atacar</b><span>'+esc(progression.extraAttacks)+'</span></div>'+
+      '<div class="stat"><b>Inimigos favoritos</b><span>'+esc(progression.favoredEnemyCount)+'</span></div>'+
+      '<div class="stat"><b>Terrenos favoritos</b><span>'+esc(progression.favoredTerrainCount)+'</span></div>';
   }
   if(isMonk){
     stats+='<div class="stat"><b>Pontos de Ki</b><span>'+esc(progression.kiPoints)+'</span></div>'+
@@ -381,7 +392,7 @@ function drawDetails() {
   }
 
   if(data.fightingStyles?.length){
-    content+='<section class="panel"><h3>Estilos de Luta</h3><p>'+(isPaladin?'No 2º nível, escolha um estilo. As opções adicionais de Tasha são opcionais e dependem do Mestre.':'No 1º nível, escolha um estilo. O Campeão recebe um segundo estilo no 10º nível. As opções adicionais de Tasha são opcionais e dependem do Mestre.')+'</p><details><summary>Consultar '+data.fightingStyles.length+' estilos disponíveis</summary>'+data.fightingStyles.map(style=>'<article class="feature"><div class="meta">'+esc(style.source)+(style.optional?' · Opção adicional':'')+'</div><h4>'+esc(style.name)+'</h4><p>'+esc(style.description)+'</p></article>').join('')+'</details></section>';
+    content+='<section class="panel"><h3>Estilos de Luta</h3><p>'+(isPaladin?'No 2º nível, escolha um estilo. As opções adicionais de Tasha são opcionais e dependem do Mestre.':isRanger?'No 2º nível, escolha um estilo. As opções adicionais de Tasha são opcionais e dependem do Mestre.':'No 1º nível, escolha um estilo. O Campeão recebe um segundo estilo no 10º nível. As opções adicionais de Tasha são opcionais e dependem do Mestre.')+'</p><details><summary>Consultar '+data.fightingStyles.length+' estilos disponíveis</summary>'+data.fightingStyles.map(style=>'<article class="feature"><div class="meta">'+esc(style.source)+(style.optional?' · Opção adicional':'')+'</div><h4>'+esc(style.name)+'</h4><p>'+esc(style.description)+'</p></article>').join('')+'</details></section>';
   }
 
   if(specialization.maneuvers?.length && level>=3){
@@ -405,6 +416,12 @@ function drawDetails() {
   if(data.optionalFeatures?.length){
     const available=data.optionalFeatures.filter(f=>f.level<=level);
     if(available.length)content+='<section class="panel"><h3>Características opcionais da classe</h3>'+available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
+  }
+
+  if(specialization.optionalFeatures?.length){
+    const available=specialization.optionalFeatures.filter(f=>(f.level||0)<=level);
+    if(available.length)content+='<section class="panel"><h3>Opções opcionais do arquétipo</h3><p>Estas regras alternativas dependem da aprovação do Mestre e substituem a característica indicada; não devem ser somadas automaticamente à versão original.</p>'+
+      available.map(f=>'<article class="feature"><div class="meta">Nível '+esc(f.level)+' · '+esc(f.source)+' · Opcional</div><h4>'+esc(f.name)+'</h4><p>'+esc(f.description)+'</p></article>').join('')+'</section>';
   }
 
   if(isMonk && level>=2){
@@ -462,8 +479,8 @@ function drawDetails() {
   }
 
   if(spellRows.length){
-    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
-      '<p>'+(isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
+    content+='<section class="panel"><h3>'+(isPaladin?'Magias do juramento sempre preparadas':isRanger?'Magias adicionais do arquétipo':data.domains?'Magias do domínio sempre preparadas':isWarlock?'Magias expandidas do patrono':isDruid?'Magias do Círculo sempre preparadas':'Magias de domínio sempre preparadas')+'</h3>'+
+      '<p>'+(isRanger?'Estas magias são aprendidas como magias conhecidas adicionais do Patrulheiro. Não contam contra o limite de magias conhecidas, mas usam os espaços normais da classe.':isWarlock?'Estas magias são acrescentadas às opções de magia de Bruxo; não se tornam automaticamente magias conhecidas.': 'Estas magias ficam sempre preparadas a partir do nível indicado e não contam no limite de magias preparadas pela classe.')+'</p>'+
       spellRows.map(entry=>'<div class="spellgroup"><b>Nível '+esc(entry.clericLevel||entry.level)+(entry.circle?' · '+esc(entry.circle)+'º círculo':'')+'</b><p>'+list(entry.spells)+'</p></div>').join("")+
       '</section>';
   }
