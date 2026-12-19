@@ -1,0 +1,1459 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "D&D 5e (2014)",
+  "id": "ranger",
+  "name": "Patrulheiro",
+  "source": "Player's Handbook (2014)",
+  "summary": "Caçador e explorador que combina combate marcial, sobrevivência, rastreamento e magia ligada à natureza. Seus arquétipos definem como persegue suas presas: com técnicas de caça, companheiros, poderes planares, feéricos, sombrios, dracônicos ou enxames.",
+  "hitDie": "d10",
+  "hitPoints": "1º nível: 10 + modificador de Constituição. Níveis seguintes: 1d10 (ou 6) + modificador de Constituição por nível de Patrulheiro após o 1º.",
+  "armorProficiencies": [
+    "Armaduras leves",
+    "Armaduras médias",
+    "Escudos"
+  ],
+  "weaponProficiencies": [
+    "Armas simples",
+    "Armas marciais"
+  ],
+  "toolProficiencies": [],
+  "savingThrows": [
+    "Força",
+    "Destreza"
+  ],
+  "skillChoices": {
+    "count": 3,
+    "options": [
+      "Adestrar Animais",
+      "Atletismo",
+      "Intuição",
+      "Investigação",
+      "Natureza",
+      "Percepção",
+      "Furtividade",
+      "Sobrevivência"
+    ]
+  },
+  "startingEquipment": [
+    "(a) brunea ou (b) armadura de couro",
+    "(a) duas espadas curtas ou (b) duas armas corpo a corpo simples",
+    "(a) pacote de explorador de masmorras ou (b) pacote de explorador",
+    "Arco longo e aljava com 20 flechas"
+  ],
+  "startingWealth": "5d4 × 10 po",
+  "spellcasting": {
+    "type": "half-caster",
+    "ability": "wisdom",
+    "abilityLabel": "Sabedoria",
+    "saveDc": "8 + bônus de proficiência + modificador de Sabedoria",
+    "attackBonus": "bônus de proficiência + modificador de Sabedoria",
+    "known": "O Patrulheiro conhece uma quantidade limitada de magias da lista de Patrulheiro. A coluna Magias Conhecidas na progressão indica o total; não prepara uma nova lista diariamente.",
+    "recovery": "Recupera todos os espaços de magia gastos ao terminar um descanso longo.",
+    "ritual": "A classe não concede conjuração ritual como característica básica.",
+    "focus": "A classe básica não recebe foco de conjuração; o componente material deve ser fornecido normalmente. A opção de usar foco druídico é uma característica opcional de Tasha.",
+    "notes": "É um conjurador de meio nível: começa a conjurar no 2º nível, usa Sabedoria e alcança magias de 5º círculo no 17º. Não aprende truques pela classe básica. Ao subir de nível, pode trocar uma magia conhecida por outra da lista de Patrulheiro, respeitando os círculos para os quais possui espaços.",
+    "slotsByCharacterLevel": {
+      "1": {},
+      "2": {
+        "1": 2
+      },
+      "3": {
+        "1": 3
+      },
+      "4": {
+        "1": 3
+      },
+      "5": {
+        "1": 4,
+        "2": 2
+      },
+      "6": {
+        "1": 4,
+        "2": 2
+      },
+      "7": {
+        "1": 4,
+        "2": 3
+      },
+      "8": {
+        "1": 4,
+        "2": 3
+      },
+      "9": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "10": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "11": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "12": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "13": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "14": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "15": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "16": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "17": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "18": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "19": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "20": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      }
+    },
+    "spellsKnownByLevel": {
+      "1": 0,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 5,
+      "8": 5,
+      "9": 6,
+      "10": 6,
+      "11": 7,
+      "12": 7,
+      "13": 8,
+      "14": 8,
+      "15": 9,
+      "16": 9,
+      "17": 10,
+      "18": 10,
+      "19": 11,
+      "20": 11
+    }
+  },
+  "subclassSelectionLevel": 3,
+  "asiLevels": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "profBonus": 2,
+      "slots": {},
+      "spellsKnown": 0,
+      "extraAttacks": 1,
+      "features": [
+        "Inimigo Favorito",
+        "Explorador Natural"
+      ]
+    },
+    {
+      "level": 2,
+      "profBonus": 2,
+      "slots": {
+        "1": 2
+      },
+      "spellsKnown": 2,
+      "extraAttacks": 1,
+      "features": [
+        "Estilo de Luta",
+        "Conjuração"
+      ]
+    },
+    {
+      "level": 3,
+      "profBonus": 2,
+      "slots": {
+        "1": 3
+      },
+      "spellsKnown": 3,
+      "extraAttacks": 1,
+      "features": [
+        "Arquétipo de Patrulheiro",
+        "Consciência Primitiva"
+      ]
+    },
+    {
+      "level": 4,
+      "profBonus": 2,
+      "slots": {
+        "1": 3
+      },
+      "spellsKnown": 3,
+      "extraAttacks": 1,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 5,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "spellsKnown": 4,
+      "extraAttacks": 2,
+      "features": [
+        "Ataque Extra"
+      ]
+    },
+    {
+      "level": 6,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 2
+      },
+      "spellsKnown": 4,
+      "extraAttacks": 2,
+      "features": [
+        "Inimigo Favorito adicional",
+        "Terreno Favorito adicional"
+      ]
+    },
+    {
+      "level": 7,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "spellsKnown": 5,
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Arquétipo"
+      ]
+    },
+    {
+      "level": 8,
+      "profBonus": 3,
+      "slots": {
+        "1": 4,
+        "2": 3
+      },
+      "spellsKnown": 5,
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento",
+        "Passo da Terra"
+      ]
+    },
+    {
+      "level": 9,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "spellsKnown": 6,
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 3º círculo"
+      ]
+    },
+    {
+      "level": 10,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 2
+      },
+      "spellsKnown": 6,
+      "extraAttacks": 2,
+      "features": [
+        "Explorador Natural adicional",
+        "Esconder-se à Plena Vista"
+      ]
+    },
+    {
+      "level": 11,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "spellsKnown": 7,
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Arquétipo"
+      ]
+    },
+    {
+      "level": 12,
+      "profBonus": 4,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "spellsKnown": 7,
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 13,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "spellsKnown": 8,
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 4º círculo"
+      ]
+    },
+    {
+      "level": 14,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "spellsKnown": 8,
+      "extraAttacks": 2,
+      "features": [
+        "Inimigo Favorito adicional",
+        "Desaparecer"
+      ]
+    },
+    {
+      "level": 15,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "spellsKnown": 9,
+      "extraAttacks": 2,
+      "features": [
+        "Característica do Arquétipo"
+      ]
+    },
+    {
+      "level": 16,
+      "profBonus": 5,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 2
+      },
+      "spellsKnown": 9,
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 17,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "spellsKnown": 10,
+      "extraAttacks": 2,
+      "features": [
+        "Acesso a magias de 5º círculo"
+      ]
+    },
+    {
+      "level": 18,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "spellsKnown": 10,
+      "extraAttacks": 2,
+      "features": [
+        "Sentidos Ferais"
+      ]
+    },
+    {
+      "level": 19,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "spellsKnown": 11,
+      "extraAttacks": 2,
+      "features": [
+        "Aumento de Atributo ou Talento"
+      ]
+    },
+    {
+      "level": 20,
+      "profBonus": 6,
+      "slots": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "spellsKnown": 11,
+      "extraAttacks": 2,
+      "features": [
+        "Matador de Inimigos"
+      ]
+    }
+  ],
+  "resourcePools": [
+    {
+      "id": "primeval-awareness",
+      "name": "Consciência Primitiva",
+      "availableAt": 3,
+      "maximum": "1 espaço de magia por ativação",
+      "recovery": "long-rest",
+      "activation": "Ação; concentração",
+      "duration": "1 minuto por círculo do espaço gasto",
+      "notes": "Usa um espaço de magia para sentir se tipos específicos de criatura estão presentes na região."
+    },
+    {
+      "id": "favored-foe",
+      "name": "Presa Favorita (opcional de Tasha)",
+      "availableAt": 1,
+      "maximum": "Bônus de proficiência",
+      "recovery": "long-rest",
+      "activation": "Sem ação adicional, ao acertar ataque",
+      "duration": "Até 1 minuto, concentração",
+      "notes": "Substitui Inimigo Favorito; dano adicional progride de 1d4 para 1d6 no nível 6 e 1d8 no nível 14."
+    }
+  ],
+  "fightingStyles": [
+    {
+      "name": "Arquearia",
+      "source": "Player's Handbook (2014)",
+      "description": "Recebe +2 nas jogadas de ataque que fizer com armas à distância."
+    },
+    {
+      "name": "Defesa",
+      "source": "Player's Handbook (2014)",
+      "description": "Enquanto estiver usando armadura, recebe +1 na Classe de Armadura."
+    },
+    {
+      "name": "Duelismo",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando empunha uma arma corpo a corpo em uma mão e nenhuma outra arma, recebe +2 nas jogadas de dano com essa arma. Pode usar escudo na outra mão."
+    },
+    {
+      "name": "Combate com Duas Armas",
+      "source": "Player's Handbook (2014)",
+      "description": "Quando luta com duas armas, pode adicionar seu modificador de habilidade ao dano do segundo ataque."
+    },
+    {
+      "name": "Luta às Cegas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Consegue perceber criaturas que não estejam atrás de cobertura total mesmo quando estiver cego ou na escuridão, desde que estejam a até 3 m de você."
+    },
+    {
+      "name": "Guerreiro Druídico",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Aprende dois truques à sua escolha da lista de Druida. Eles contam como magias de Patrulheiro para você e usam Sabedoria."
+    },
+    {
+      "name": "Combate com Armas Arremessadas",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "optional": true,
+      "description": "Pode sacar uma arma com a propriedade Arremesso como parte do ataque feito com ela. Quando acerta um ataque à distância usando arma arremessada, recebe +2 na jogada de dano."
+    }
+  ],
+  "coreFeatures": [
+    {
+      "id": "ranger-level-1",
+      "level": 1,
+      "name": "Inimigo Favorito e Explorador Natural",
+      "description": "Inimigo Favorito: escolha um tipo de criatura entre aberrações, bestas, celestiais, constructos, dragões, elementais, fadas, corruptores, gigantes, monstruosidades, limos, plantas ou mortos-vivos; alternativamente, escolha duas raças de humanoides. Você tem vantagem em testes de Sabedoria (Sobrevivência) para rastrear seus inimigos favoritos e em testes de Inteligência para recordar informações sobre eles. Aprende um idioma falado por eles, se houver. Escolhe outro inimigo favorito e idioma nos níveis 6 e 14. Explorador Natural: escolha um terreno favorito entre ártico, litoral, deserto, floresta, pradaria, montanha, pântano ou Subterrâneo. Ao fazer testes de Inteligência ou Sabedoria relacionados a esse terreno, dobra seu bônus de proficiência se já for proficiente na perícia usada. Durante viagem de pelo menos 1 hora no terreno favorito: terreno difícil não reduz o ritmo do grupo; o grupo não se perde exceto por meios mágicos; você permanece alerta mesmo ao realizar outra atividade; pode mover-se furtivamente em ritmo normal quando viaja sozinho; encontra o dobro de comida ao forragear; e, ao rastrear, descobre número exato, tamanhos e há quanto tempo as criaturas passaram. Escolhe terrenos favoritos adicionais nos níveis 6 e 10.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Passiva; benefícios de viagem após pelo menos 1 hora no terreno favorito",
+      "bonus": "Vantagem em rastrear inimigos favoritos e recordar informações; bônus de proficiência dobrado em certas perícias no terreno favorito",
+      "notes": "A escolha de inimigo e terreno representa experiências reais da campanha; converse com o Mestre para escolher opções relevantes."
+    },
+    {
+      "id": "ranger-level-2",
+      "level": 2,
+      "name": "Estilo de Luta e Conjuração",
+      "description": "Estilo de Luta: escolha um estilo da lista de Patrulheiro. Você não pode escolher o mesmo estilo mais de uma vez, mesmo que receba outra oportunidade. Conjuração: aprende a conjurar magias de Patrulheiro usando Sabedoria. Conhece duas magias de 1º círculo inicialmente e aprende mais conforme a tabela; não prepara magias diariamente. Sempre que ganhar um nível de Patrulheiro, pode substituir uma magia conhecida por outra da lista, respeitando os círculos para os quais possui espaços. Recupera os espaços gastos ao terminar descanso longo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente do Estilo de Luta; magia conforme o tempo de conjuração",
+      "uses": "Magias conhecidas conforme a progressão; espaços conforme a tabela",
+      "recovery": "Descanso longo",
+      "notes": "A classe não concede truques. CD = 8 + bônus de proficiência + Sabedoria; ataque mágico = bônus de proficiência + Sabedoria."
+    },
+    {
+      "id": "ranger-level-3",
+      "level": 3,
+      "name": "Arquétipo de Patrulheiro e Consciência Primitiva",
+      "description": "Arquétipo de Patrulheiro: escolha um arquétipo, que concede características nos níveis 3, 7, 11 e 15. Consciência Primitiva: pode usar sua ação e gastar um espaço de magia para concentrar-se por 1 minuto por círculo do espaço. Durante esse período, sente se há aberrações, celestiais, dragões, elementais, fadas, corruptores ou mortos-vivos a até 1 milha (1,6 km); dentro de seu terreno favorito, o alcance aumenta para até 6 milhas (9,6 km). A característica não revela localização nem quantidade.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Consciência Primitiva: ação e concentração",
+      "range": "1 milha; até 6 milhas no terreno favorito",
+      "uses": "1 espaço de magia por ativação",
+      "recovery": "Espaços recuperados em descanso longo",
+      "duration": "1 minuto por círculo do espaço gasto",
+      "notes": "Não detecta bestas, constructos, gigantes, limos, monstruosidades ou plantas."
+    },
+    {
+      "id": "ranger-level-4",
+      "level": 4,
+      "name": "Aumento no Valor de Habilidade ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por este aumento.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente",
+      "notes": "O Patrulheiro recebe este aprimoramento nos níveis 4, 8, 12, 16 e 19."
+    },
+    {
+      "id": "ranger-level-5",
+      "level": 5,
+      "name": "Ataque Extra",
+      "description": "Quando usa a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação Atacar",
+      "bonus": "Dois ataques por ação Atacar",
+      "notes": "Não concede automaticamente uma ação bônus ou um terceiro ataque."
+    },
+    {
+      "id": "ranger-level-6",
+      "level": 6,
+      "name": "Aprimoramento de Inimigo Favorito e Explorador Natural",
+      "description": "Escolha um inimigo favorito adicional e um idioma associado. Escolha também um terreno favorito adicional. Você mantém os benefícios das escolhas anteriores.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolhas permanentes",
+      "notes": "O benefício de inimigo favorito adicional volta no nível 14; o de terreno favorito, no nível 10."
+    },
+    {
+      "id": "ranger-level-7",
+      "level": 7,
+      "name": "Característica do Arquétipo",
+      "description": "Seu arquétipo de Patrulheiro concede uma característica adicional neste nível. Consulte a seção do arquétipo escolhido.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o arquétipo"
+    },
+    {
+      "id": "ranger-level-8",
+      "level": 8,
+      "name": "Aumento no Valor de Habilidade ou Talento e Passo da Terra",
+      "description": "Aumente atributos ou escolha um talento. Passo da Terra: mover-se por terreno difícil não mágico não custa movimento adicional. Você pode atravessar plantas não mágicas sem sofrer dano nem ficar impedido por elas; além disso, tem vantagem em salvaguardas contra plantas criadas magicamente ou manipuladas para impedir movimento.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Passiva",
+      "bonus": "Ignora custo adicional de terreno difícil não mágico e atravessa plantas não mágicas sem penalidade",
+      "notes": "Plantas criadas ou manipuladas magicamente ainda podem afetá-lo, mas você tem vantagem nas salvaguardas pertinentes."
+    },
+    {
+      "id": "ranger-level-9",
+      "level": 9,
+      "name": "Acesso a Magias de 3º Círculo",
+      "description": "A progressão de conjuração concede espaços de 3º círculo. Você pode aprender magias de Patrulheiro desse círculo ao substituir uma magia conhecida ao subir de nível, conforme as regras de Conjuração.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração",
+      "notes": "O Patrulheiro não ganha uma magia conhecida extra apenas por alcançar este nível; o total está na tabela de magias conhecidas."
+    },
+    {
+      "id": "ranger-level-10",
+      "level": 10,
+      "name": "Aprimoramento de Explorador Natural e Esconder-se à Plena Vista",
+      "description": "Escolha um terreno favorito adicional. Esconder-se à Plena Vista: pode gastar 1 minuto para criar camuflagem natural. Enquanto permanecer imóvel, sem realizar ações ou reações, recebe +10 em testes de Destreza (Furtividade) contra criaturas que não o viram se esconder. Ao mover-se, agir ou reagir, precisa preparar a camuflagem novamente.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Esconder-se à Plena Vista: 1 minuto de preparação",
+      "bonus": "+10 em Destreza (Furtividade)",
+      "duration": "Enquanto permanecer imóvel e sem realizar ações ou reações",
+      "notes": "A camuflagem não é invisibilidade e não concede o bônus se a criatura observadora viu você preparar o esconderijo."
+    },
+    {
+      "id": "ranger-level-11",
+      "level": 11,
+      "name": "Característica do Arquétipo",
+      "description": "Seu arquétipo de Patrulheiro concede uma característica adicional neste nível. Consulte a seção do arquétipo escolhido.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o arquétipo"
+    },
+    {
+      "id": "ranger-level-12",
+      "level": 12,
+      "name": "Aumento no Valor de Habilidade ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "ranger-level-13",
+      "level": 13,
+      "name": "Acesso a Magias de 4º Círculo",
+      "description": "A progressão de conjuração concede espaços de 4º círculo. Você pode aprender magias de Patrulheiro desse círculo ao substituir uma magia conhecida ao subir de nível, conforme as regras de Conjuração.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "ranger-level-14",
+      "level": 14,
+      "name": "Inimigo Favorito adicional e Desaparecer",
+      "description": "Escolha outro inimigo favorito e idioma associado. Desaparecer: pode usar a ação Esconder-se como ação bônus no seu turno. Além disso, não pode ser rastreado por meios não mágicos, a menos que decida deixar um rastro.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Esconder-se: ação bônus",
+      "bonus": "Ação Esconder-se como ação bônus; não pode ser rastreado por meios não mágicos",
+      "notes": "O benefício de não deixar rastros pode ser desligado voluntariamente."
+    },
+    {
+      "id": "ranger-level-15",
+      "level": 15,
+      "name": "Característica do Arquétipo",
+      "description": "Seu arquétipo de Patrulheiro concede uma característica adicional neste nível. Consulte a seção do arquétipo escolhido.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o arquétipo"
+    },
+    {
+      "id": "ranger-level-16",
+      "level": 16,
+      "name": "Aumento no Valor de Habilidade ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "ranger-level-17",
+      "level": 17,
+      "name": "Acesso a Magias de 5º Círculo",
+      "description": "A progressão de conjuração concede espaços de 5º círculo. Você pode aprender magias de Patrulheiro desse círculo ao substituir uma magia conhecida ao subir de nível, conforme as regras de Conjuração.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "ranger-level-18",
+      "level": 18,
+      "name": "Sentidos Ferais",
+      "description": "Seus sentidos sobrenaturais ajudam a lutar contra criaturas que você não consegue ver. Sua incapacidade de ver uma criatura não impõe desvantagem às suas jogadas de ataque contra ela. Além disso, você percebe a localização de qualquer criatura invisível a até 9 m, desde que ela não esteja escondida de você e você não esteja cego nem surdo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Passiva",
+      "range": "9 m",
+      "bonus": "A invisibilidade não impõe desvantagem aos seus ataques; percebe a localização de criaturas invisíveis não escondidas",
+      "notes": "Não revela a localização se a criatura estiver escondida, ou se você estiver cego ou surdo."
+    },
+    {
+      "id": "ranger-level-19",
+      "level": 19,
+      "name": "Aumento no Valor de Habilidade ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "ranger-level-20",
+      "level": 20,
+      "name": "Matador de Inimigos",
+      "description": "Uma vez em cada um dos seus turnos, pode adicionar seu modificador de Sabedoria à jogada de ataque ou à jogada de dano de um ataque feito contra um de seus inimigos favoritos. Decide aplicar o bônus antes ou depois de rolar, mas antes de os efeitos da rolagem ocorrerem.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Uma vez por turno, ao atacar um inimigo favorito",
+      "bonus": "Modificador de Sabedoria à jogada de ataque ou de dano",
+      "notes": "Pode escolher ataque ou dano em cada uso; não adiciona Sabedoria às duas rolagens no mesmo ataque."
+    }
+  ],
+  "optionalFeatures": [
+    {
+      "level": 1,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Explorador Perspicaz (substitui Explorador Natural)",
+      "description": "Opcional. Substitui Explorador Natural. No 1º nível, escolha uma perícia na qual seja proficiente e ganhe Especialização nela (dobre o bônus de proficiência). No 6º nível, Andarilho: seu deslocamento de caminhada aumenta em 1,5 m e você ganha deslocamento de escalada e natação igual ao deslocamento de caminhada. No 10º nível, Incansável: como ação, recebe PV temporários iguais a 1d8 + modificador de Sabedoria, um número de vezes igual ao bônus de proficiência por descanso longo; além disso, ao terminar descanso curto, pode reduzir seu nível de exaustão em 1."
+    },
+    {
+      "level": 1,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Inimigo Favorito Alternativo: Presa Favorita (substitui Inimigo Favorito)",
+      "description": "Opcional. Ao acertar uma criatura com uma jogada de ataque, pode marcá-la como sua presa por até 1 minuto, exigindo concentração como se estivesse concentrando em uma magia. A primeira vez em cada um dos seus turnos que acerta a presa, inclusive no turno em que a marca, causa dano adicional: 1d4 no nível 1, 1d6 no nível 6 e 1d8 no nível 14. Usos iguais ao bônus de proficiência por descanso longo. Não pode usar enquanto estiver incapacitado."
+    },
+    {
+      "level": 3,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Consciência Primitiva Aprimorada (substitui Consciência Primitiva)",
+      "description": "Opcional. Aprende as magias indicadas e pode conjurar cada uma uma vez sem gastar espaço de magia: 3º nível — Falar com Animais; 5º — Sentido Bestial; 9º — Falar com Plantas; 13º — Localizar Criatura; 17º — Comunhão com a Natureza. Recupera a capacidade de conjurá-las gratuitamente após descanso longo. Pode também conjurá-las usando espaços de magia normalmente."
+    },
+    {
+      "level": 10,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Véu da Natureza",
+      "description": "Opcional, característica adicional. Como ação bônus, torna-se magicamente invisível até o início do seu próximo turno. Pode usar um número de vezes igual ao seu bônus de proficiência por descanso longo."
+    },
+    {
+      "level": 2,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Foco de Conjuração",
+      "description": "Opcional, característica adicional. Pode usar um foco druídico como foco de conjuração para suas magias de Patrulheiro."
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "hunter",
+      "name": "Caçador",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Especialista em identificar a fraqueza de cada presa e adaptar suas técnicas a ameaças diferentes.",
+      "features": [
+        {
+          "id": "hunter-level-3",
+          "level": 3,
+          "name": "Presa do Caçador — escolha uma técnica",
+          "description": "Escolha uma opção. Matador de Colossos: uma vez por turno, quando acerta com ataque com arma uma criatura que não esteja com todos os PV, causa 1d8 de dano adicional do mesmo tipo. Matador de Gigantes: quando uma criatura Grande ou maior a até 1,5 m acerta ou erra um ataque contra você, pode usar sua reação para atacá-la imediatamente com arma corpo a corpo, se estiver ao alcance. Quebra-Hordas: uma vez em cada um dos seus turnos, quando realiza um ataque com arma, pode fazer outro ataque com a mesma arma contra uma criatura diferente a até 1,5 m do alvo original e dentro do alcance da arma.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Depende da opção: passiva/uma vez por turno ou reação",
+          "damage": "Matador de Colossos: +1d8 uma vez por turno",
+          "range": "Matador de Gigantes: criatura Grande ou maior a até 1,5 m; Quebra-Hordas: criatura diferente a até 1,5 m do primeiro alvo",
+          "notes": "Escolha uma das três opções ao adquirir esta característica."
+        },
+        {
+          "id": "hunter-level-7",
+          "level": 7,
+          "name": "Táticas Defensivas — escolha uma técnica",
+          "description": "Escolha uma opção. Escapar da Horda: ataques de oportunidade contra você são feitos com desvantagem. Defesa contra Ataques Múltiplos: quando uma criatura acerta você com um ataque, recebe +4 na CA contra todos os ataques subsequentes feitos por essa criatura até o início do seu próximo turno. Vontade de Aço: tem vantagem em salvaguardas contra ficar amedrontado.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva ou gatilho ao ser atingido",
+          "bonus": "Defesa contra Ataques Múltiplos: +4 CA contra o atacante até o início do próximo turno",
+          "condition": "Vantagem contra a condição amedrontado",
+          "notes": "Escolha uma opção; não recebe as três simultaneamente."
+        },
+        {
+          "id": "hunter-level-11",
+          "level": 11,
+          "name": "Ataque Múltiplo — escolha uma técnica",
+          "description": "Escolha Rajada ou Redemoinho. Rajada: use sua ação para realizar um ataque à distância contra qualquer número de criaturas a até 3 m de um ponto que possa ver dentro do alcance da arma; faça uma jogada de ataque separada para cada alvo e precisa de munição para cada ataque. Redemoinho: use sua ação para realizar um ataque corpo a corpo contra qualquer número de criaturas a até 1,5 m de você, com uma jogada de ataque separada para cada alvo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "range": "Rajada: área de raio 3 m dentro do alcance da arma; Redemoinho: criaturas a até 1,5 m",
+          "notes": "Cada criatura exige uma jogada de ataque separada. Rajada consome munição para cada alvo."
+        },
+        {
+          "id": "hunter-level-15",
+          "level": 15,
+          "name": "Defesa Superior do Caçador — escolha uma técnica",
+          "description": "Escolha Evasão: quando for alvo de efeito que permite salvaguarda de Destreza para sofrer metade do dano, não sofre dano se passar e sofre apenas metade se falhar. Resistir à Maré: quando uma criatura faz ataque corpo a corpo contra você e erra, pode usar reação para fazê-la repetir o mesmo ataque contra outra criatura à sua escolha (não pode escolher a própria criatura atacante). Esquiva Sobrenatural: quando um atacante que você pode ver acerta você, use reação para reduzir à metade o dano do ataque.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Evasão: passiva; Resistir à Maré e Esquiva Sobrenatural: reação",
+          "notes": "Escolha uma opção; Esquiva Sobrenatural exige que você veja o atacante."
+        }
+      ]
+    },
+    {
+      "id": "beast-master",
+      "name": "Mestre das Feras",
+      "source": "Player's Handbook (2014)",
+      "selectionLevel": 3,
+      "style": "Forma um vínculo extraordinário com uma fera que luta ao seu lado e obedece aos seus comandos.",
+      "features": [
+        {
+          "id": "beast-master-level-3",
+          "level": 3,
+          "name": "Companheiro Animal",
+          "description": "Escolha uma fera de tamanho Médio ou menor cujo ND seja 1/4 ou inferior e que não tenha deslocamento de voo. Ela se torna seu companheiro e obedece aos seus comandos. Ela age na sua iniciativa, no seu turno. Enquanto você estiver consciente, ela só realiza a ação Esquivar, a menos que use sua ação bônus para comandá-la a realizar outra ação (como Atacar, Disparada, Desengajar, Esquivar, Ajudar, Esconder-se ou Procurar). Ao usar a ação Atacar, pode abrir mão de um de seus ataques para comandar a fera a realizar um ataque. O companheiro soma seu bônus de proficiência à CA, jogadas de ataque, rolagens de dano e salvaguardas; também adiciona esse bônus a testes de perícias nas quais seja proficiente. PV máximos = 4 × seu nível de Patrulheiro; dados de vida são d8. Se morrer, pode obter outro companheiro após 8 horas de vínculo mágico com uma fera adequada.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação bônus para comandar; pode substituir um ataque da ação Atacar por comando",
+          "bonus": "CA, ataques, danos, salvaguardas e perícias proficientes recebem seu bônus de proficiência; PV máximos = 4 × nível de Patrulheiro",
+          "notes": "Companheiro age na sua iniciativa. Sem comando, normalmente usa Esquivar. Não pode escolher fera com voo nem ND acima de 1/4."
+        },
+        {
+          "id": "beast-master-level-7",
+          "level": 7,
+          "name": "Treinamento Excepcional",
+          "description": "Os ataques do seu companheiro animal passam a contar como mágicos para superar resistência e imunidade a ataques não mágicos. Além disso, quando usa sua ação bônus para comandá-lo a realizar a ação Atacar, você também pode ordenar que use a ação Disparada, Desengajar, Esquivar ou Ajudar como ação bônus.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Passiva; comando junto da ação bônus",
+          "bonus": "Ataques do companheiro contam como mágicos",
+          "notes": "A ordem adicional não concede ao companheiro duas ações completas de ataque."
+        },
+        {
+          "id": "beast-master-level-11",
+          "level": 11,
+          "name": "Fúria Bestial",
+          "description": "Quando seu companheiro realiza a ação Atacar, pode fazer dois ataques ou realizar uma das ações de Multiataque disponíveis em seu bloco de estatísticas, se houver.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ao comandar o companheiro a Atacar",
+          "bonus": "Dois ataques do companheiro (ou Multiataque, se disponível)"
+        },
+        {
+          "id": "beast-master-level-15",
+          "level": 15,
+          "name": "Compartilhar Magias",
+          "description": "Quando conjura uma magia que tenha a si mesmo como único alvo, também pode afetar seu companheiro animal com a magia, desde que ele esteja a até 9 m de você.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Quando conjura magia com alvo apenas você",
+          "range": "9 m",
+          "notes": "A magia deve ter você como único alvo; magias que afetam uma área não são elegíveis apenas por incluírem você."
+        }
+      ],
+      "optionalFeatures": [
+        {
+          "level": 3,
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "name": "Companheiro Primitivo (substitui Companheiro Animal)",
+          "description": "Opção alternativa. Em vez de escolher uma fera comum, invoca um espírito natural que assume a forma de uma Fera da Terra, do Mar ou do Céu. Como ação, pode invocá-lo em espaço desocupado a até 1,5 m, gastando um espaço de magia ou após terminar descanso longo (sem espaço). Se for reduzido a 0 PV, pode invocá-lo novamente gastando um espaço de magia. Ele age na sua iniciativa, imediatamente após você; sem comando, usa Esquivar. Como ação bônus, ordena que realize outra ação. CA = 13 + bônus de proficiência; PV = 5 + cinco vezes seu nível de Patrulheiro. Usa seu bônus de proficiência para jogadas de ataque, dano, testes e salvaguardas proficientes. A forma determina tamanho, deslocamentos e ataque: Terra (Médio, 12 m de caminhada e escalada, mordida); Mar (Médio, natação 18 m, tentáculo); Céu (Pequeno, voo 18 m, rasgar). Os ataques são mágicos. Consulte o bloco de estatísticas da opção escolhida para os valores detalhados."
+        }
+      ]
+    },
+    {
+      "id": "gloom-stalker",
+      "name": "Perseguidor Sombrio",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Caçador que prospera na escuridão, emboscando inimigos antes que percebam sua presença.",
+      "features": [
+        {
+          "id": "gloom-stalker-supp-01",
+          "level": 3,
+          "name": "Magia do Perseguidor Sombrio",
+          "description": "Aprende magias adicionais que não contam para o limite de magias de Patrulheiro conhecidas: 3º nível — Disfarçar-se; 5º — Truque da Corda; 9º — Medo; 13º — Invisibilidade Maior; 17º — Semelhança. Cada magia é aprendida quando alcança o nível de Patrulheiro indicado.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "São magias conhecidas adicionais, não magias preparadas; usam Sabedoria e espaços normais de Patrulheiro."
+        },
+        {
+          "id": "gloom-stalker-supp-02",
+          "level": 3,
+          "name": "Emboscador Temível",
+          "description": "Adiciona seu modificador de Sabedoria às jogadas de iniciativa. No primeiro turno de cada combate, seu deslocamento aumenta em 3 m até o fim do turno. Se usar a ação Atacar nesse turno, pode realizar um ataque adicional como parte dessa ação; se acertar, causa 1d8 de dano extra do mesmo tipo da arma.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva no início do combate; ataque adicional na ação Atacar do primeiro turno",
+          "bonus": "Modificador de Sabedoria na iniciativa; +3 m de deslocamento no primeiro turno",
+          "damage": "+1d8 no ataque adicional se acertar",
+          "notes": "O ataque adicional e o dano extra são apenas no primeiro turno de cada combate."
+        },
+        {
+          "id": "gloom-stalker-supp-03",
+          "level": 3,
+          "name": "Visão Umbral",
+          "description": "Recebe visão no escuro com alcance de 18 m. Se já possuir visão no escuro, o alcance aumenta em 9 m. Além disso, enquanto estiver na escuridão, fica invisível para qualquer criatura que dependa de visão no escuro para enxergá-lo naquela escuridão.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "range": "Visão no escuro 18 m; +9 m se já possuir",
+          "notes": "A invisibilidade especial só funciona contra criaturas que estejam usando visão no escuro para ver você na escuridão; não protege contra outros sentidos."
+        },
+        {
+          "id": "gloom-stalker-supp-04",
+          "level": 7,
+          "name": "Mente de Ferro",
+          "description": "Recebe proficiência em salvaguardas de Sabedoria. Se já possuir essa proficiência, pode escolher proficiência em salvaguardas de Inteligência ou Carisma.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "bonus": "Proficiência em salvaguardas de Sabedoria (ou Inteligência/Carisma se já possuir Sabedoria)"
+        },
+        {
+          "id": "gloom-stalker-supp-05",
+          "level": 11,
+          "name": "Rajada do Perseguidor",
+          "description": "Uma vez em cada um dos seus turnos, quando errar um ataque com arma, pode realizar outro ataque com arma como parte da mesma ação.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Uma vez por turno, ao errar ataque com arma",
+          "uses": "Uma vez em cada um dos seus turnos",
+          "notes": "O novo ataque precisa ser feito com arma e integra a mesma ação."
+        },
+        {
+          "id": "gloom-stalker-supp-06",
+          "level": 15,
+          "name": "Esquiva Sombria",
+          "description": "Quando uma criatura faz uma jogada de ataque contra você e não tem vantagem nessa jogada, pode usar sua reação para impor desvantagem ao ataque. Use antes de saber o resultado da jogada.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação, antes de saber o resultado",
+          "notes": "Não pode usar se o atacante já tiver vantagem; a desvantagem é aplicada à jogada de ataque."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Disfarçar-se"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Truque da Corda"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Medo"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Invisibilidade Maior"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Semelhança"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon-walker",
+      "name": "Andarilho do Horizonte",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Guarda as fronteiras entre os planos e caça ameaças que atravessam a realidade.",
+      "features": [
+        {
+          "id": "horizon-walker-supp-01",
+          "level": 3,
+          "name": "Magia do Andarilho do Horizonte",
+          "description": "Aprende magias adicionais que não contam para o limite de magias de Patrulheiro conhecidas: 3º — Proteção contra o Bem e o Mal; 5º — Passo Nebuloso; 9º — Aceleração; 13º — Banimento; 17º — Círculo de Teletransporte.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "São magias conhecidas adicionais, não preparadas; usam Sabedoria e espaços normais de Patrulheiro."
+        },
+        {
+          "id": "horizon-walker-supp-02",
+          "level": 3,
+          "name": "Detectar Portal",
+          "description": "Como ação, detecta a distância e a direção do portal planar mais próximo a até 1,5 km. Também sente qual plano de existência ele conduz. Depois de usar, precisa terminar descanso curto ou longo para usar novamente. Usos adicionais iguais ao seu modificador de Sabedoria (mínimo 1) por descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "1,5 km",
+          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
+          "recovery": "Descanso longo",
+          "notes": "Detecta apenas portais planares; não revela automaticamente sua localização exata se a descrição do portal não permitir."
+        },
+        {
+          "id": "horizon-walker-supp-03",
+          "level": 3,
+          "name": "Guerreiro Planar",
+          "description": "Como ação bônus, escolha uma criatura que possa ver a até 9 m. Uma vez antes do fim do turno, quando acertar essa criatura com ataque com arma, todo o dano do ataque se torna dano de energia e o alvo sofre 1d8 de dano de energia adicional. No nível 11 de Patrulheiro, o dano adicional aumenta para 2d8. Pode usar um número de vezes igual ao modificador de Sabedoria (mínimo 1) por descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "9 m",
+          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
+          "recovery": "Descanso longo",
+          "damage": "+1d8 energia; +2d8 no nível 11",
+          "notes": "O dano inteiro do ataque escolhido torna-se energia, além do dano adicional."
+        },
+        {
+          "id": "horizon-walker-supp-04",
+          "level": 7,
+          "name": "Passo Etéreo",
+          "description": "Como ação bônus, conjura a magia Etéreo sem gastar espaço de magia. O efeito termina no fim do turno atual. Depois de usar, precisa terminar descanso curto ou longo para usar novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Até o fim do turno atual"
+        },
+        {
+          "id": "horizon-walker-supp-05",
+          "level": 11,
+          "name": "Ataque Distante",
+          "description": "Quando usa a ação Atacar, pode teleportar-se até 3 m para um espaço desocupado que possa ver antes de cada ataque. Se atacar pelo menos duas criaturas diferentes com a ação, pode fazer um ataque adicional contra uma terceira criatura diferente como parte da mesma ação.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Durante a ação Atacar",
+          "range": "Teleporte de até 3 m antes de cada ataque",
+          "bonus": "Um ataque adicional contra uma terceira criatura, se atingir pelo menos duas criaturas diferentes"
+        },
+        {
+          "id": "horizon-walker-supp-06",
+          "level": 15,
+          "name": "Defesa Espectral",
+          "description": "Quando sofre dano de um ataque, pode usar sua reação para ganhar resistência contra todo o dano desse ataque.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação ao sofrer dano de ataque",
+          "resistance": "Resistência a todo o dano do ataque que desencadeou a reação"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Proteção contra o Bem e o Mal"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Passo Nebuloso"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Aceleração"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Banimento"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Círculo de Teletransporte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monster-slayer",
+      "name": "Matador de Monstros",
+      "source": "Xanathar's Guide to Everything (2017)",
+      "selectionLevel": 3,
+      "style": "Estudioso de ameaças sobrenaturais, identifica fraquezas e interrompe poderes de monstros e conjuradores.",
+      "features": [
+        {
+          "id": "monster-slayer-supp-01",
+          "level": 3,
+          "name": "Presa do Matador",
+          "description": "Como ação bônus, escolhe uma criatura que possa ver a até 18 m como alvo desta característica. Uma vez em cada um dos seus turnos, quando acerta esse alvo com ataque com arma, causa 1d6 de dano adicional. O efeito dura até terminar descanso curto ou longo, ou até escolher uma criatura diferente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação bônus",
+          "range": "18 m",
+          "damage": "+1d6 uma vez por turno",
+          "notes": "Só pode ter uma criatura marcada por vez."
+        },
+        {
+          "id": "monster-slayer-supp-02",
+          "level": 3,
+          "name": "Sentidos do Caçador",
+          "description": "Como ação, escolha uma criatura que possa ver a até 18 m. Descobre se ela possui imunidades, resistências ou vulnerabilidades a dano e quais são. Se a criatura estiver protegida contra magia de adivinhação, esta característica não revela essas informações. Usos iguais ao modificador de Sabedoria (mínimo 1) por descanso longo.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Ação",
+          "range": "18 m",
+          "uses": "Modificador de Sabedoria (mínimo 1) por descanso longo",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "monster-slayer-supp-03",
+          "level": 3,
+          "name": "Magia do Matador",
+          "description": "Aprende magias adicionais que não contam para o limite de magias de Patrulheiro conhecidas: 3º — Proteção contra o Bem e o Mal; 5º — Zona da Verdade; 9º — Círculo Mágico; 13º — Banimento; 17º — Imobilizar Monstro.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Passiva",
+          "notes": "São magias conhecidas adicionais, não preparadas; usam Sabedoria e espaços normais de Patrulheiro."
+        },
+        {
+          "id": "monster-slayer-supp-04",
+          "level": 7,
+          "name": "Defesa Sobrenatural",
+          "description": "Quando o alvo marcado por Presa do Matador força você a fazer uma salvaguarda ou quando você faz um teste de habilidade para escapar de um agarrão dele, adiciona 1d6 ao resultado.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Quando alvo da Presa do Matador força salvaguarda ou agarrão",
+          "bonus": "+1d6 à salvaguarda ou teste para escapar do agarrão",
+          "notes": "Aplica-se apenas contra a criatura marcada por Presa do Matador."
+        },
+        {
+          "id": "monster-slayer-supp-05",
+          "level": 11,
+          "name": "Nêmesis de Usuário de Magia",
+          "description": "Quando vê uma criatura a até 18 m conjurar uma magia ou teleportar-se, pode usar sua reação para tentar interrompê-la. A criatura faz uma salvaguarda de Sabedoria contra sua CD de magia. Em falha, a magia ou teleporte falha e é desperdiçado. Uma vez usada, precisa terminar descanso curto ou longo para usar novamente.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação ao ver conjuração ou teleporte",
+          "range": "18 m",
+          "save": "Sabedoria contra CD de magia do Patrulheiro",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "monster-slayer-supp-06",
+          "level": 15,
+          "name": "Contra-ataque do Matador",
+          "description": "Se o alvo de Presa do Matador forçar você a fazer uma salvaguarda e você passar, pode usar sua reação para realizar um ataque com arma contra ele, desde que esteja dentro do alcance da arma.",
+          "source": "Xanathar's Guide to Everything (2017)",
+          "activation": "Reação após passar em salvaguarda forçada pelo alvo marcado",
+          "range": "Alcance da arma",
+          "notes": "O ataque é feito contra a criatura marcada por Presa do Matador."
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Proteção contra o Bem e o Mal"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Zona da Verdade"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Círculo Mágico"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Banimento"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Imobilizar Monstro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fey-wanderer",
+      "name": "Andarilho Feérico",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Patrulheiro tocado pela magia da Agrestia das Fadas, combinando carisma sobrenatural e ataques psíquicos.",
+      "features": [
+        {
+          "id": "fey-wanderer-supp-01",
+          "level": 3,
+          "name": "Golpes Assustadores",
+          "description": "Uma vez em cada um dos seus turnos, quando acerta uma criatura com ataque com arma, pode causar 1d4 de dano psíquico adicional. A partir do nível 11 de Patrulheiro, o dano adicional aumenta para 1d6. Depois de causar esse dano a uma criatura, não pode usar novamente nesta mesma criatura até o início do seu próximo turno.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Uma vez por turno, ao acertar ataque com arma",
+          "damage": "+1d4 psíquico; aumenta para +1d6 no nível 11",
+          "notes": "O dano não pode ser aplicado repetidamente à mesma criatura antes do início do seu próximo turno."
+        },
+        {
+          "id": "fey-wanderer-supp-02",
+          "level": 3,
+          "name": "Glamour Sobrenatural",
+          "description": "Adiciona seu modificador de Sabedoria (mínimo +1) a testes de Carisma. Além disso, ganha proficiência em uma perícia à sua escolha entre Enganação, Atuação ou Persuasão, se ainda não a tiver.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "bonus": "Modificador de Sabedoria em testes de Carisma; uma proficiência social adicional"
+        },
+        {
+          "id": "fey-wanderer-supp-03",
+          "level": 3,
+          "name": "Magia do Andarilho Feérico",
+          "description": "Aprende magias adicionais que não contam para o limite de magias de Patrulheiro conhecidas: 3º — Enfeitiçar Pessoa; 5º — Passo Nebuloso; 9º — Dissipar Magia; 13º — Porta Dimensional; 17º — Ilusão.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "notes": "São magias conhecidas adicionais, não preparadas; usam Sabedoria e espaços normais de Patrulheiro."
+        },
+        {
+          "id": "fey-wanderer-supp-04",
+          "level": 7,
+          "name": "Torção Sedutora",
+          "description": "Você tem vantagem em salvaguardas para evitar ou encerrar as condições enfeitiçado ou amedrontado. Além disso, quando você ou uma criatura que possa ver a até 36 m tem sucesso em uma salvaguarda contra ser enfeitiçada ou amedrontada, pode usar sua reação para escolher outra criatura que possa ver a até 36 m. Ela faz salvaguarda de Sabedoria contra sua CD de magia; em falha, fica enfeitiçada ou amedrontada por você (à sua escolha) por 1 minuto. A criatura repete a salvaguarda no fim de cada turno, encerrando o efeito em sucesso.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva; reação quando você ou outra criatura passa em salvaguarda contra encanto/medo",
+          "range": "36 m",
+          "save": "Sabedoria contra CD de magia do Patrulheiro",
+          "duration": "1 minuto; repete salvaguarda ao fim de cada turno"
+        },
+        {
+          "id": "fey-wanderer-supp-05",
+          "level": 11,
+          "name": "Reforços Feéricos",
+          "description": "Aprende a magia Invocar Fada, que não conta para suas magias conhecidas. Pode conjurá-la uma vez sem gastar espaço de magia e sem componentes materiais; recupera esse uso ao terminar descanso longo. Também pode conjurá-la normalmente usando espaços. Quando conjura Invocar Fada por esta característica, não precisa manter concentração, mas a duração da magia é de 1 minuto.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Conjuração de Invocar Fada",
+          "uses": "1 conjuração sem espaço por descanso longo; também pode usar espaços normais",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto quando conjurada sem concentração por esta característica"
+        },
+        {
+          "id": "fey-wanderer-supp-06",
+          "level": 15,
+          "name": "Andarilho Nebuloso",
+          "description": "Pode conjurar Passo Nebuloso sem gastar espaço de magia um número de vezes igual ao seu bônus de proficiência por descanso longo. Quando conjura Passo Nebuloso, pode levar consigo uma criatura voluntária que esteja a até 1,5 m; ela aparece em um espaço desocupado à sua escolha a até 1,5 m do destino.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Conjuração de Passo Nebuloso",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "range": "Pode levar criatura voluntária a até 1,5 m"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Enfeitiçar Pessoa"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Passo Nebuloso"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Dissipar Magia"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Porta Dimensional"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Ilusão"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swarmkeeper",
+      "name": "Guardião do Enxame",
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "selectionLevel": 3,
+      "style": "Luta em conjunto com um enxame de espíritos naturais que o acompanha e manipula o campo de batalha.",
+      "features": [
+        {
+          "id": "swarmkeeper-supp-01",
+          "level": 3,
+          "name": "Enxame Reunido",
+          "description": "Um enxame de espíritos naturais acompanha você. Uma vez em cada um dos seus turnos, imediatamente depois de acertar uma criatura com um ataque, escolha um efeito: o alvo sofre 1d6 de dano perfurante do enxame; o alvo faz salvaguarda de Força contra sua CD de magia e, em falha, é movido horizontalmente até 4,5 m; ou você é movido horizontalmente até 1,5 m sem provocar ataques de oportunidade. No nível 11, o dano aumenta para 1d8.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Uma vez por turno, imediatamente após acertar ataque",
+          "save": "Força contra CD de magia do Patrulheiro para evitar deslocamento",
+          "damage": "1d6 perfurante; aumenta para 1d8 no nível 11",
+          "range": "Desloca o alvo até 4,5 m ou você até 1,5 m"
+        },
+        {
+          "id": "swarmkeeper-supp-02",
+          "level": 3,
+          "name": "Magia do Enxame",
+          "description": "Aprende magias adicionais que não contam para o limite de magias de Patrulheiro conhecidas: 3º — Fogo das Fadas; 5º — Teia; 9º — Forma Gasosa; 13º — Olho Arcano; 17º — Praga de Insetos.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "notes": "São magias conhecidas adicionais, não preparadas; usam Sabedoria e espaços normais de Patrulheiro."
+        },
+        {
+          "id": "swarmkeeper-supp-03",
+          "level": 7,
+          "name": "Maré Retorcida",
+          "description": "Como ação bônus, ganha deslocamento de voo de 3 m e pode pairar por 1 minuto. Se estiver voando quando o efeito terminar, cai, a menos que tenha outro meio de permanecer no ar. Usos iguais ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Ação bônus",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "duration": "1 minuto",
+          "bonus": "Deslocamento de voo 3 m; pode pairar"
+        },
+        {
+          "id": "swarmkeeper-supp-04",
+          "level": 11,
+          "name": "Enxame Poderoso",
+          "description": "O dano de Enxame Reunido aumenta para 1d8. Além disso, quando uma criatura falha na salvaguarda contra o deslocamento do enxame, você também pode derrubá-la no chão. Quando usa o efeito para se deslocar, recebe meia cobertura até o início do seu próximo turno.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Passiva",
+          "damage": "Enxame Reunido causa 1d8 perfurante",
+          "condition": "Pode derrubar criatura que falhe na salvaguarda de Força",
+          "bonus": "Meia cobertura até o início do próximo turno quando o enxame desloca você"
+        },
+        {
+          "id": "swarmkeeper-supp-05",
+          "level": 15,
+          "name": "Dispersão do Enxame",
+          "description": "Quando sofre dano, pode usar sua reação para ganhar resistência contra esse dano. Você também pode desaparecer em seu enxame e teleportar-se para um espaço desocupado que possa ver a até 9 m. Usos iguais ao bônus de proficiência por descanso longo.",
+          "source": "Tasha's Cauldron of Everything (2020)",
+          "activation": "Reação ao sofrer dano",
+          "range": "Teleporte até 9 m",
+          "uses": "Bônus de proficiência por descanso longo",
+          "recovery": "Descanso longo",
+          "resistance": "Resistência ao dano que desencadeou a reação"
+        }
+      ],
+      "spells": [
+        {
+          "level": 3,
+          "spells": [
+            "Fogo das Fadas"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Teia"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Forma Gasosa"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "Olho Arcano"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "Praga de Insetos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drakewarden",
+      "name": "Guardião dos Dracos",
+      "source": "Fizban's Treasury of Dragons (2021)",
+      "selectionLevel": 3,
+      "style": "Cria um vínculo com um espírito dracônico que assume a forma de um pequeno draco e cresce junto com o Patrulheiro.",
+      "features": [
+        {
+          "id": "drakewarden-audit-01",
+          "level": 3,
+          "name": "Dádiva Dracônica",
+          "description": "Aprende o truque Taumaturgia. Também aprende a falar, ler e escrever Dracônico.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Passiva",
+          "notes": "Taumaturgia é um truque adicional e não substitui outro truque; a classe básica não concede truques."
+        },
+        {
+          "id": "drakewarden-audit-02",
+          "level": 3,
+          "name": "Companheiro Draco",
+          "description": "Como ação, invoca magicamente o draco em espaço desocupado que possa ver a até 9 m. Ao invocá-lo, escolha ácido, frio, fogo, elétrico ou veneno como essência dracônica; o draco é imune a esse tipo de dano. Ele age na sua iniciativa, imediatamente depois de você. Move-se e usa reação por conta própria, mas só realiza a ação Esquivar, a menos que você use ação bônus para comandá-lo a outra ação. Enquanto invocado, pode usar sua reação quando você acerta um ataque para fazer o draco acrescentar 1d6 do tipo escolhido ao dano. CA = 14 + bônus de proficiência; PV = 5 + cinco vezes seu nível de Patrulheiro; deslocamento 12 m; mordida + bônus de proficiência para acertar, causa 1d6 + bônus de proficiência perfurante. Pode invocar uma vez por descanso longo ou gastando espaço de magia de 1º círculo ou superior. Desaparece se chegar a 0 PV, se você invocar outro ou morrer.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Ação para invocar; ação bônus para comandar; reação do draco para Infused Strikes",
+          "range": "Invocação a até 9 m; Infused Strikes quando você acerta ataque",
+          "uses": "1 invocação por descanso longo; pode repetir gastando espaço de magia de 1º círculo ou superior",
+          "recovery": "Descanso longo ou espaço de magia",
+          "damage": "Mordida: 1d6 + bônus de proficiência perfurante; Infused Strikes: +1d6 do tipo da essência",
+          "notes": "O draco tem visão no escuro de 18 m, entende Dracônico e compartilha sua iniciativa. O bloco de estatísticas usa seu bônus de proficiência."
+        },
+        {
+          "id": "drakewarden-audit-03",
+          "level": 7,
+          "name": "Elo de Presa e Escama",
+          "description": "Quando invoca o draco, ele ganha asas e deslocamento de voo igual ao seu deslocamento de caminhada. Enquanto estiver invocado, cresce para tamanho Médio e pode servir de montaria a você se seu tamanho for Médio ou menor; enquanto você o cavalgar, ele não pode usar seu deslocamento de voo. A mordida do draco causa 1d6 adicional do tipo da essência dracônica, e você recebe resistência a esse tipo de dano.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Passiva enquanto o draco está invocado",
+          "bonus": "Draco Médio; voo igual ao deslocamento de caminhada; mordida +1d6 elemental",
+          "resistance": "Você ganha resistência ao tipo de dano escolhido para a essência dracônica",
+          "notes": "O draco não pode voar enquanto estiver sendo usado como montaria."
+        },
+        {
+          "id": "drakewarden-audit-04",
+          "level": 11,
+          "name": "Sopro do Dragão",
+          "description": "Como ação, você ou o draco exala um cone de 9 m. Escolha ácido, frio, fogo, elétrico ou veneno. Cada criatura na área faz salvaguarda de Destreza contra sua CD de magia; sofre 8d6 de dano em falha ou metade em sucesso. No nível 15, o dano aumenta para 10d6. Uma vez usado, recupera após descanso longo, a menos que gaste espaço de magia de 3º círculo ou superior para usar novamente.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Ação",
+          "area": "Cone de 9 m",
+          "save": "Destreza contra CD de magia do Patrulheiro",
+          "damage": "8d6; 10d6 no nível 15; metade em sucesso",
+          "uses": "1 uso por descanso longo ou espaço de magia de 3º círculo ou superior",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "drakewarden-audit-05",
+          "level": 15,
+          "name": "Elo Aperfeiçoado",
+          "description": "A mordida do draco causa 1d6 adicional do tipo da essência (2d6 adicionais ao todo). O draco cresce para tamanho Grande e pode servir de montaria a uma criatura Média; ele também pode voar enquanto você o cavalga. Quando você ou o draco sofre dano enquanto estão a até 9 m um do outro, pode usar sua reação para conceder resistência a esse dano a você ou ao draco.",
+          "source": "Fizban's Treasury of Dragons (2021)",
+          "activation": "Passiva; reação quando você ou o draco sofre dano",
+          "range": "9 m entre você e o draco",
+          "damage": "Mordida recebe +2d6 do tipo da essência no total",
+          "resistance": "Resistência ao dano daquela ocorrência",
+          "notes": "A resistência só se aplica ao dano que desencadeou a reação."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Este arquivo segue a edição D&D 5e de 2014. Não usa a reformulação de Patrulheiro de 2024.",
+    "Os arquétipos do catálogo incluem conteúdo do PHB 2014, Xanathar, Tasha e Fizban. Confirme com o Mestre quais suplementos estão permitidos.",
+    "As opções de classe de Tasha estão marcadas como opcionais. Explorador Perspicaz substitui Explorador Natural; Presa Favorita substitui Inimigo Favorito; Consciência Primitiva Aprimorada substitui Consciência Primitiva.",
+    "Magias adicionais de arquétipo são magias conhecidas adicionais para o Patrulheiro: não se tornam automaticamente preparadas e não contam contra o limite de magias conhecidas.",
+    "O Companheiro Primitivo é uma opção de Tasha para substituir Companheiro Animal do Mestre das Feras. Não se acumula com a versão original."
+  ],
+  "audit": {
+    "classLevels": 20,
+    "coreFeatures": 20,
+    "archetypes": 8,
+    "archetypeFeatureCount": 42,
+    "spellcasting": "Meio conjurador; Sabedoria; começa no nível 2; magias conhecidas; espaços recuperados em descanso longo.",
+    "asiLevels": [
+      4,
+      8,
+      12,
+      16,
+      19
+    ],
+    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json"
+  }
+}
