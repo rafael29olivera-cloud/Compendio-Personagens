@@ -67,29 +67,28 @@
       6,
       6
     ],
-    "spellsKnownByLevel": [
-      0,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      12,
-      13,
-      13,
-      14,
-      14,
-      15,
-      15,
-      15,
-      15
-    ],
+    "spellsKnownByLevel": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9,
+      "9": 10,
+      "10": 11,
+      "11": 12,
+      "12": 12,
+      "13": 13,
+      "14": 13,
+      "15": 14,
+      "16": 14,
+      "17": 15,
+      "18": 15,
+      "19": 15,
+      "20": 15
+    },
     "recovery": "Todos os espaços de magia gastos são recuperados ao terminar um descanso longo.",
     "ritual": "A classe não concede conjuração ritual como característica básica.",
     "focus": "Pode usar um foco arcano como foco de conjuração para magias de Feiticeiro.",
@@ -258,7 +257,7 @@
       "level": 1,
       "profBonus": 2,
       "cantrips": 4,
-      "spellsKnown": 0,
+      "spellsKnown": 2,
       "slots": {
         "1": 2
       },
@@ -272,7 +271,7 @@
       "level": 2,
       "profBonus": 2,
       "cantrips": 4,
-      "spellsKnown": 2,
+      "spellsKnown": 3,
       "slots": {
         "1": 3
       },
@@ -285,7 +284,7 @@
       "level": 3,
       "profBonus": 2,
       "cantrips": 4,
-      "spellsKnown": 3,
+      "spellsKnown": 4,
       "slots": {
         "1": 4,
         "2": 2
@@ -299,7 +298,7 @@
       "level": 4,
       "profBonus": 2,
       "cantrips": 5,
-      "spellsKnown": 4,
+      "spellsKnown": 5,
       "slots": {
         "1": 4,
         "2": 3
@@ -313,7 +312,7 @@
       "level": 5,
       "profBonus": 3,
       "cantrips": 5,
-      "spellsKnown": 5,
+      "spellsKnown": 6,
       "slots": {
         "1": 4,
         "2": 3,
@@ -328,7 +327,7 @@
       "level": 6,
       "profBonus": 3,
       "cantrips": 5,
-      "spellsKnown": 6,
+      "spellsKnown": 7,
       "slots": {
         "1": 4,
         "2": 3,
@@ -343,7 +342,7 @@
       "level": 7,
       "profBonus": 3,
       "cantrips": 5,
-      "spellsKnown": 7,
+      "spellsKnown": 8,
       "slots": {
         "1": 4,
         "2": 3,
@@ -359,7 +358,7 @@
       "level": 8,
       "profBonus": 3,
       "cantrips": 5,
-      "spellsKnown": 8,
+      "spellsKnown": 9,
       "slots": {
         "1": 4,
         "2": 3,
@@ -375,7 +374,7 @@
       "level": 9,
       "profBonus": 4,
       "cantrips": 5,
-      "spellsKnown": 9,
+      "spellsKnown": 10,
       "slots": {
         "1": 4,
         "2": 3,
@@ -384,15 +383,13 @@
         "5": 1
       },
       "sorceryPoints": 9,
-      "features": [
-        "Acesso a magias de 5º círculo"
-      ]
+      "features": []
     },
     {
       "level": 10,
       "profBonus": 4,
       "cantrips": 6,
-      "spellsKnown": 10,
+      "spellsKnown": 11,
       "slots": {
         "1": 4,
         "2": 3,
@@ -402,15 +399,14 @@
       },
       "sorceryPoints": 10,
       "features": [
-        "Metamagia adicional",
-        "Acesso a magias de 5º círculo"
+        "Metamagia adicional"
       ]
     },
     {
       "level": 11,
       "profBonus": 4,
       "cantrips": 6,
-      "spellsKnown": 11,
+      "spellsKnown": 12,
       "slots": {
         "1": 4,
         "2": 3,
@@ -446,7 +442,7 @@
       "level": 13,
       "profBonus": 5,
       "cantrips": 6,
-      "spellsKnown": 12,
+      "spellsKnown": 13,
       "slots": {
         "1": 4,
         "2": 3,
@@ -484,7 +480,7 @@
       "level": 15,
       "profBonus": 5,
       "cantrips": 6,
-      "spellsKnown": 13,
+      "spellsKnown": 14,
       "slots": {
         "1": 4,
         "2": 3,
@@ -524,7 +520,7 @@
       "level": 17,
       "profBonus": 6,
       "cantrips": 6,
-      "spellsKnown": 14,
+      "spellsKnown": 15,
       "slots": {
         "1": 4,
         "2": 3,
@@ -621,8 +617,8 @@
       "name": "Restauração Mística",
       "availableAt": 20,
       "maximum": 4,
-      "recovery": "short-rest-once-per-long-rest",
-      "notes": "Recupera até 4 pontos ao terminar um descanso curto, uma vez por descanso longo."
+      "recovery": "short-rest",
+      "notes": "Recupera 4 pontos de feitiçaria gastos ao terminar um descanso curto. A característica não limita o número de descansos curtos em que pode ser usada."
     }
   ],
   "metamagicOptions": [
@@ -732,13 +728,19 @@
       "level": 1,
       "source": "Tasha's Cauldron of Everything (2020)",
       "name": "Magias Adicionais de Feiticeiro",
-      "description": "Opção de Tasha que amplia a lista de magias que o Feiticeiro pode escolher; não concede magias conhecidas automaticamente. A lista adiciona magias de diversas escolas e círculos, incluindo Orientação, Mensagem, Mãos Mágicas, Armadura Arcana, Queda Suave, Escuridão, Passo Nebuloso, Contramágica, Relâmpago, Porta Dimensional, Invocar Elemental e outras opções descritas no suplemento. Confirme com o Mestre se esta expansão está liberada."
+      "description": "Opção de Tasha que amplia a lista de magias que o Feiticeiro pode escolher; não concede magias conhecidas automaticamente. Truques: Lâmina Trovejante, Lâmina Verde-Flamejante, Atrair Relâmpago, Lascas Mentais e Explosão de Espadas. 1º círculo: Graxa e Infusão Cáustica de Tasha. 2º: Lâmina Flamejante, Esfera Flamejante, Arma Mágica e Chicote Mental de Tasha. 3º: Fortaleza Intelectual e Toque Vampírico. 4º: Escudo de Fogo. 5º: Mão de Bigby. 6º: Carne para Pedra, Esfera Congelante de Otiluke e Aparência Sobrenatural de Tasha. 7º: Sonho do Véu Azul. 8º: Semiplano. 9º: Lâmina da Destruição."
+    },
+    {
+      "level": 4,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Versatilidade Feiticeira",
+      "description": "Opção adicional. Sempre que alcançar um nível que concede Aumento no Valor de Habilidade, pode substituir uma das opções de Metamagia que conhece por outra disponível ou substituir um truque aprendido pela característica Conjuração por outro truque da lista de Feiticeiro."
     },
     {
       "level": 5,
       "source": "Tasha's Cauldron of Everything (2020)",
       "name": "Orientação Mágica",
-      "description": "Opção adicional. Quando fizer um teste de atributo e falhar, pode gastar 1 ponto de feitiçaria para repetir o d20, devendo usar o novo resultado. Não se aplica a jogadas de ataque nem a salvaguardas."
+      "description": "Opção adicional. Quando falhar em um teste de atributo, pode gastar 1 ponto de feitiçaria para repetir o d20 e usar o novo resultado. Não se aplica a jogadas de ataque ou salvaguardas."
     }
   ],
   "origins": [
@@ -1571,6 +1573,210 @@
       16,
       19
     ],
-    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json"
-  }
+    "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json",
+    "spellsKnownVerified": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15
+    ],
+    "errataAndOptionalReview": [
+      "Tabela de magias conhecidas e Pontos de Feitiçaria conferidos com Basic Rules 2014",
+      "Versatilidade Feiticeira e Orientação Mágica de Tasha incluídas como opcionais",
+      "Características de classe base incluídas e revisadas"
+    ]
+  },
+  "coreFeatures": [
+    {
+      "id": "sorcerer-level-1",
+      "level": 1,
+      "name": "Conjuração e Origem Feiticeira",
+      "description": "Conjuração: sua magia inata usa Carisma. No 1º nível, conhece 4 truques e 2 magias de 1º círculo da lista de Feiticeiro. A tabela mostra quantas magias de 1º círculo ou superior conhece em cada nível. Ao subir um nível de Feiticeiro, pode substituir uma magia conhecida por outra da lista de Feiticeiro de um círculo para o qual possua espaços. Todos os espaços gastos retornam ao fim de um descanso longo. Pode usar foco arcano como foco de conjuração para magias de Feiticeiro. Origem Feiticeira: escolha uma origem já neste nível; ela concede características nos níveis 1, 6, 14 e 18.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme o tempo de conjuração da magia",
+      "uses": "Truques e magias conhecidas conforme a progressão",
+      "recovery": "Espaços de magia: descanso longo",
+      "notes": "O Feiticeiro conhece magias; não prepara uma lista diária. CD = 8 + bônus de proficiência + Carisma. Ataque mágico = bônus de proficiência + Carisma. A classe não concede conjuração ritual."
+    },
+    {
+      "id": "sorcerer-level-2",
+      "level": 2,
+      "name": "Fonte de Magia",
+      "description": "Pontos de Feitiçaria: recebe 2 pontos no 2º nível e passa a ter uma quantidade máxima igual ao seu nível de Feiticeiro. Recupera todos os pontos gastos ao terminar descanso longo. Conjuração Flexível: como ação bônus, pode gastar pontos não utilizados para criar um espaço de magia de até 5º círculo, pagando 2 pontos para 1º, 3 para 2º, 5 para 3º, 6 para 4º ou 7 para 5º. O espaço criado desaparece ao terminar descanso longo. Também como ação bônus, pode gastar um espaço de magia para recuperar pontos iguais ao círculo do espaço. Não pode ultrapassar seu máximo de pontos.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ação bônus para criar espaço ou converter espaço em pontos",
+      "uses": "Pontos máximos iguais ao nível de Feiticeiro",
+      "recovery": "Pontos: descanso longo; espaços: descanso longo",
+      "notes": "Só pode criar espaços até 5º círculo, mesmo quando já consegue conjurar magias de 6º a 9º. Um espaço criado por Conjuração Flexível desaparece após descanso longo."
+    },
+    {
+      "id": "sorcerer-level-3",
+      "level": 3,
+      "name": "Metamagia",
+      "description": "Aprende duas opções de Metamagia à sua escolha. Ao conjurar uma magia, pode gastar pontos de feitiçaria para modificar sua conjuração com uma opção conhecida. Normalmente, só pode aplicar uma opção de Metamagia por magia, salvo quando uma opção disser que pode ser combinada com outra. Aprende uma terceira opção no nível 10 e uma quarta no nível 17.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Durante a conjuração da magia, conforme a opção escolhida",
+      "uses": "2 opções conhecidas no nível 3; 3 no nível 10; 4 no nível 17",
+      "notes": "Os custos variam por opção. Metamagias opcionais de Tasha estão marcadas separadamente."
+    },
+    {
+      "id": "sorcerer-level-4",
+      "level": 4,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por meio deste aumento.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente",
+      "notes": "O Feiticeiro recebe este aprimoramento nos níveis 4, 8, 12, 16 e 19."
+    },
+    {
+      "id": "sorcerer-level-5",
+      "level": 5,
+      "name": "Acesso a Magias de 3º Círculo",
+      "description": "A progressão de conjuração concede espaços de 3º círculo. Você pode conhecer magias desse círculo ao subir de nível, conforme a quantidade de magias conhecidas e os círculos disponíveis.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "sorcerer-level-6",
+      "level": 6,
+      "name": "Característica da Origem Feiticeira",
+      "description": "Sua Origem Feiticeira concede uma característica adicional neste nível. Consulte a origem escolhida.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a origem"
+    },
+    {
+      "id": "sorcerer-level-7",
+      "level": 7,
+      "name": "Acesso a Magias de 4º Círculo",
+      "description": "A progressão de conjuração concede espaços de 4º círculo. Você pode escolher magias desse círculo ao subir de nível, respeitando o total conhecido.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "sorcerer-level-8",
+      "level": 8,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente um atributo em 2, dois atributos em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por meio deste aumento.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "sorcerer-level-9",
+      "level": 9,
+      "name": "Acesso a Magias de 5º Círculo",
+      "description": "A progressão de conjuração concede espaços de 5º círculo. Você pode conhecer magias desse círculo ao subir de nível.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "sorcerer-level-10",
+      "level": 10,
+      "name": "Metamagia Adicional",
+      "description": "Aprende uma terceira opção de Metamagia. Escolha entre as opções permitidas pela campanha; mantém as duas opções anteriores.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente",
+      "uses": "3 opções de Metamagia conhecidas no total"
+    },
+    {
+      "id": "sorcerer-level-11",
+      "level": 11,
+      "name": "Acesso a Magias de 6º Círculo",
+      "description": "A progressão de conjuração concede um espaço de 6º círculo. O Feiticeiro ainda aprende magias conforme a coluna Magias Conhecidas; espaços não significam que conhece automaticamente uma magia de cada círculo.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração",
+      "notes": "O espaço de 6º círculo é único e não é criado por Conjuração Flexível."
+    },
+    {
+      "id": "sorcerer-level-12",
+      "level": 12,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "sorcerer-level-13",
+      "level": 13,
+      "name": "Acesso a Magias de 7º Círculo",
+      "description": "A progressão de conjuração concede um espaço de 7º círculo. Escolhe magias conhecidas conforme a tabela da classe.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "sorcerer-level-14",
+      "level": 14,
+      "name": "Característica da Origem Feiticeira",
+      "description": "Sua Origem Feiticeira concede uma característica adicional neste nível.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a origem"
+    },
+    {
+      "id": "sorcerer-level-15",
+      "level": 15,
+      "name": "Acesso a Magias de 8º Círculo",
+      "description": "A progressão de conjuração concede um espaço de 8º círculo. Escolhe magias conhecidas conforme a tabela da classe.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Progressão de conjuração"
+    },
+    {
+      "id": "sorcerer-level-16",
+      "level": 16,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "sorcerer-level-17",
+      "level": 17,
+      "name": "Metamagia Adicional e Acesso a Magias de 9º Círculo",
+      "description": "Aprende sua quarta opção de Metamagia e recebe acesso a magias de 9º círculo. Possui quatro opções de Metamagia conhecidas no total.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente; progressão de conjuração",
+      "uses": "4 opções de Metamagia conhecidas no total"
+    },
+    {
+      "id": "sorcerer-level-18",
+      "level": 18,
+      "name": "Característica da Origem Feiticeira",
+      "description": "Sua Origem Feiticeira concede a característica final de sua progressão, no nível 18.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Conforme a origem"
+    },
+    {
+      "id": "sorcerer-level-19",
+      "level": 19,
+      "name": "Aumento de Atributo ou Talento",
+      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Escolha permanente"
+    },
+    {
+      "id": "sorcerer-level-20",
+      "level": 20,
+      "name": "Restauração Mística",
+      "description": "Ao terminar um descanso curto, recupera 4 Pontos de Feitiçaria gastos. Não pode ultrapassar seu máximo de pontos.",
+      "source": "Player's Handbook (2014)",
+      "activation": "Ao terminar descanso curto",
+      "uses": "4 pontos por descanso curto",
+      "recovery": "Descanso curto",
+      "notes": "A característica não impõe limite de uma utilização por descanso longo; recupera 4 pontos em cada descanso curto concluído."
+    }
+  ]
 }
