@@ -787,15 +787,45 @@
           "id": "draconic-bloodline-level-18",
           "level": 18,
           "name": "Presença Dracônica",
-          "description": "Como ação, gaste 5 pontos de feitiçaria para emanar uma aura de temor ou fascínio (à sua escolha) a até 18 m. Por 1 minuto ou até ficar incapacitado, cada criatura hostil que começar o turno na aura ou entrar nela pela primeira vez em um turno deve fazer salvaguarda de Sabedoria contra sua CD de magia. Em falha, fica enfeitiçada (awe) ou amedrontada (fear), conforme a escolha, até a aura terminar. A criatura pode repetir a salvaguarda no fim de cada turno, encerrando o efeito em sucesso.",
+          "description": "Como ação, gaste 5 pontos de feitiçaria para emanar uma aura de temor ou fascínio (à sua escolha) a até 18 m. Por 1 minuto ou até perder a concentração (como se estivesse concentrando em uma magia), cada criatura hostil que começar seu turno na aura deve fazer salvaguarda de Sabedoria contra sua CD de magia. Em falha, fica enfeitiçada (fascínio) ou amedrontada (temor), conforme a escolha, até a aura terminar. Uma criatura que tenha sucesso fica imune à sua aura por 24 horas.",
           "source": "Player's Handbook (2014)",
           "activation": "Ação",
           "range": "Aura de 18 m",
           "save": "Sabedoria contra CD de magia",
           "uses": "5 pontos de feitiçaria",
           "recovery": "Descanso longo",
-          "duration": "1 minuto ou até ficar incapacitado",
-          "condition": "Enfeitiçado ou amedrontado"
+          "duration": "1 minuto; exige concentração",
+          "condition": "Enfeitiçado ou amedrontado",
+          "notes": "A criatura faz a salvaguarda quando começa o turno na aura; uma criatura que tenha sucesso fica imune à sua aura por 24 horas."
+        }
+      ],
+      "choiceGroups": [
+        {
+          "level": 1,
+          "title": "Ancestralidade Dracônica",
+          "description": "Escolha um dragão ancestral. Essa escolha define o tipo de dano usado em suas características posteriores.",
+          "options": [
+            {
+              "name": "Preto ou Cobre — Ácido",
+              "description": "Sua ancestralidade está ligada ao dano ácido."
+            },
+            {
+              "name": "Azul ou Bronze — Elétrico",
+              "description": "Sua ancestralidade está ligada ao dano elétrico."
+            },
+            {
+              "name": "Latão, Ouro ou Vermelho — Fogo",
+              "description": "Sua ancestralidade está ligada ao dano de fogo."
+            },
+            {
+              "name": "Verde — Veneno",
+              "description": "Sua ancestralidade está ligada ao dano venenoso."
+            },
+            {
+              "name": "Prata ou Branco — Frio",
+              "description": "Sua ancestralidade está ligada ao dano congelante."
+            }
+          ]
         }
       ]
     },
@@ -809,12 +839,12 @@
           "id": "wild-magic-level-1",
           "level": 1,
           "name": "Surto de Magia Selvagem e Marés do Caos",
-          "description": "Surto de Magia Selvagem: uma vez por turno, imediatamente após conjurar uma magia de Feiticeiro de 1º círculo ou superior, o Mestre pode pedir que role 1d20. Em resultado 1, role na tabela de Surto de Magia Selvagem (d100). Marés do Caos: depois de realizar uma jogada de ataque, teste de atributo ou salvaguarda, pode decidir obter vantagem naquela jogada. Depois de usar, recupera após descanso longo; o Mestre também pode permitir que recupere antes, exigindo um Surto de Magia Selvagem após uma magia de Feiticeiro de 1º círculo ou superior. Se um efeito da tabela fizer você conjurar uma magia, ela não exige concentração e não pode ser afetada por Metamagia.",
+          "description": "Surto de Magia Selvagem: imediatamente após conjurar uma magia de Feiticeiro de 1º círculo ou superior, o Mestre pode pedir que role 1d20. Em resultado 1, role na tabela de Surto de Magia Selvagem (d100). Marés do Caos: depois de realizar uma jogada de ataque, teste de atributo ou salvaguarda, pode decidir obter vantagem naquela jogada. Depois de usar, recupera após descanso longo; o Mestre também pode permitir que recupere antes, exigindo um Surto de Magia Selvagem após uma magia de Feiticeiro de 1º círculo ou superior. Se um efeito da tabela fizer você conjurar uma magia, ela não exige concentração e não pode ser afetada por Metamagia.",
           "source": "Player's Handbook (2014)",
           "activation": "Surto: gatilho após magia; Marés do Caos: antes de rolar ataque, teste ou salvaguarda",
           "uses": "Marés do Caos: 1 uso",
           "recovery": "Descanso longo ou quando o Mestre exigir um Surto",
-          "notes": "O gatilho do Surto não é automático: o Mestre decide quando pedir o d20. Um 1 no d20 desencadeia a rolagem d100."
+          "notes": "O texto não limita o teste d20 a uma vez por turno. O Mestre decide quando pedir a rolagem; em um 1, ocorre o Surto e você rola 1d100."
         },
         {
           "id": "wild-magic-level-6",
@@ -1193,6 +1223,35 @@
           "recovery": "Descanso longo",
           "healing": "Recupera PV iguais à metade do máximo"
         }
+      ],
+      "choiceGroups": [
+        {
+          "level": 1,
+          "title": "Afinidade Divina",
+          "description": "Escolha uma afinidade. Você aprende a magia indicada sem contar contra o limite de magias conhecidas.",
+          "options": [
+            {
+              "name": "Bem — Cura de Ferimentos",
+              "description": "Aprende Cura de Ferimentos como magia adicional."
+            },
+            {
+              "name": "Mal — Infligir Ferimentos",
+              "description": "Aprende Infligir Ferimentos como magia adicional."
+            },
+            {
+              "name": "Ordem — Bênção",
+              "description": "Aprende Bênção como magia adicional."
+            },
+            {
+              "name": "Caos — Perdição",
+              "description": "Aprende Perdição como magia adicional."
+            },
+            {
+              "name": "Neutralidade — Proteção contra o Bem e o Mal",
+              "description": "Aprende Proteção contra o Bem e o Mal como magia adicional."
+            }
+          ]
+        }
       ]
     },
     {
@@ -1205,12 +1264,12 @@
           "id": "shadow-magic-supp-01",
           "level": 1,
           "name": "Olhos da Escuridão",
-          "description": "Recebe visão no escuro com alcance de 36 m. Se já possuir visão no escuro por outra fonte, seu alcance aumenta em 9 m. Além disso, aprende a magia Escuridão, que não conta no limite de magias conhecidas. Pode conjurar Escuridão gastando 2 pontos de feitiçaria ou um espaço de magia; quando conjurá-la usando pontos de feitiçaria, pode enxergar através da escuridão criada por ela.",
+          "description": "Recebe visão no escuro com alcance de 36 m. Se já possuir visão no escuro por outra fonte, seu alcance aumenta em 9 m. Ao alcançar o 3º nível de Feiticeiro, aprende a magia Escuridão, que não conta no limite de magias conhecidas. Pode conjurá-la gastando 2 pontos de feitiçaria ou um espaço de magia; quando conjurá-la usando pontos de feitiçaria, pode enxergar através da escuridão criada por ela.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Passiva; conjuração de Escuridão",
           "range": "Visão no escuro 36 m; +9 m se já possuir",
           "uses": "2 pontos de feitiçaria ou um espaço de magia",
-          "notes": "Só enxerga através da Escuridão criada pela própria conjuração paga com pontos de feitiçaria."
+          "notes": "A magia Escuridão só é aprendida no 3º nível de Feiticeiro; a visão no escuro é recebida no 1º nível."
         },
         {
           "id": "shadow-magic-supp-02",
@@ -1291,7 +1350,7 @@
           "id": "storm-sorcery-supp-03",
           "level": 6,
           "name": "Coração da Tempestade",
-          "description": "Sempre que começar a conjurar uma magia de 1º círculo ou superior que cause dano elétrico ou trovejante, uma explosão de energia tempestuosa emana de você. Criaturas à sua escolha a até 3 m sofrem dano elétrico ou trovejante (conforme o tipo da magia) igual à metade do seu nível de Feiticeiro. Além disso, recebe resistência a dano elétrico e trovejante.",
+          "description": "Sempre que começar a conjurar uma magia de 1º círculo ou superior que cause dano elétrico ou trovejante, uma explosão de energia tempestuosa emana de você. Criaturas à sua escolha a até 3 m sofrem dano elétrico ou trovejante (você escolhe o tipo a cada ativação) igual à metade do seu nível de Feiticeiro. Além disso, recebe resistência a dano elétrico e trovejante.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Gatilho ao começar conjuração de magia de 1º círculo ou superior com dano elétrico/trovejante",
           "range": "3 m",
@@ -1302,21 +1361,20 @@
           "id": "storm-sorcery-supp-04",
           "level": 6,
           "name": "Guia da Tempestade",
-          "description": "Pode controlar o clima próximo. Se estiver chovendo, pode usar uma ação para fazer a chuva parar em uma esfera de 6 m de raio centrada em você. Se houver vento, pode usar uma ação para alterar a direção em que ele sopra em uma área de 30 m de raio ao seu redor; o vento muda nessa direção até o fim do seu próximo turno. Esta característica não altera a velocidade do vento.",
+          "description": "Se estiver chovendo, pode usar uma ação para fazer a chuva parar em uma esfera de 6 m de raio centrada em você; pode encerrar esse efeito com ação bônus. Se houver vento, pode usar uma ação para alterar a direção em que ele sopra em uma área de 30 m de raio ao seu redor; o vento muda nessa direção até o fim do seu próximo turno. Esta característica não altera a velocidade do vento.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Ação",
           "range": "Chuva: esfera de raio 6 m; vento: raio 30 m",
           "duration": "Mudança na direção do vento até o fim do próximo turno",
-          "notes": "O efeito altera o clima local conforme descrito, não controla tempestades mágicas de grande escala."
+          "notes": "O controle de chuva e o controle de vento são aplicações distintas da característica."
         },
         {
           "id": "storm-sorcery-supp-05",
           "level": 14,
           "name": "Fúria da Tempestade",
-          "description": "Quando uma criatura a até 9 m acerta você com um ataque corpo a corpo, pode usar sua reação para causar a ela dano elétrico igual ao seu nível de Feiticeiro. O atacante também deve fazer uma salvaguarda de Força contra sua CD de magia; em falha, é empurrado até 6 m diretamente para longe de você.",
+          "description": "Quando uma criatura acerta você com um ataque corpo a corpo, pode usar sua reação para causar a ela dano elétrico igual ao seu nível de Feiticeiro. O atacante também deve fazer uma salvaguarda de Força contra sua CD de magia; em falha, é empurrado até 6 m diretamente para longe de você.",
           "source": "Xanathar's Guide to Everything (2017)",
           "activation": "Reação quando uma criatura acerta você com ataque corpo a corpo",
-          "range": "Atacante a até 9 m",
           "save": "Força contra CD de magia",
           "damage": "Dano elétrico igual ao nível de Feiticeiro",
           "bonus": "Empurra até 6 m em falha"
@@ -1350,44 +1408,7 @@
           "description": "Aprende magias adicionais conforme sua progressão: nível 1 — Braços de Hadar e Sussurros Dissonantes; nível 3 — Acalmar Emoções e Detectar Pensamentos; nível 5 — Fome de Hadar e Enviar Mensagem; nível 7 — Tentáculos Negros de Evard e Invocar Aberração; nível 9 — Ligação Telepática de Rary e Telecinese. Essas magias contam como magias de Feiticeiro, mas não contam no limite de magias conhecidas. Ao subir um nível de Feiticeiro, pode substituir uma dessas magias por outra de mesmo círculo das listas de Feiticeiro, Bruxo ou Mago, desde que seja de Adivinhação ou Encantamento.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Passiva",
-          "notes": "As magias listadas são conhecidas adicionais nos níveis de Feiticeiro indicados; podem ser substituídas apenas por magias elegíveis do mesmo círculo.",
-          "spells": [
-            {
-              "level": 1,
-              "spells": [
-                "Braços de Hadar",
-                "Sussurros Dissonantes"
-              ]
-            },
-            {
-              "level": 3,
-              "spells": [
-                "Acalmar Emoções",
-                "Detectar Pensamentos"
-              ]
-            },
-            {
-              "level": 5,
-              "spells": [
-                "Fome de Hadar",
-                "Enviar Mensagem"
-              ]
-            },
-            {
-              "level": 7,
-              "spells": [
-                "Tentáculos Negros de Evard",
-                "Invocar Aberração"
-              ]
-            },
-            {
-              "level": 9,
-              "spells": [
-                "Ligação Telepática de Rary",
-                "Telecinese"
-              ]
-            }
-          ]
+          "notes": "As magias listadas são conhecidas adicionais nos níveis de Feiticeiro indicados; podem ser substituídas apenas por magias elegíveis do mesmo círculo."
         },
         {
           "id": "aberrant-mind-supp-02",
@@ -1445,6 +1466,44 @@
           "uses": "1 uso por descanso longo; 5 pontos para reutilizar antes",
           "recovery": "Descanso longo"
         }
+      ],
+      "spells": [
+        {
+          "level": 1,
+          "spells": [
+            "Braços de Hadar",
+            "Sussurros Dissonantes",
+            "Lascas Mentais"
+          ]
+        },
+        {
+          "level": 3,
+          "spells": [
+            "Acalmar Emoções",
+            "Detectar Pensamentos"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Fome de Hadar",
+            "Enviar Mensagem"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "Tentáculos Negros de Evard",
+            "Invocar Aberração"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Ligação Telepática de Rary",
+            "Telecinese"
+          ]
+        }
       ]
     },
     {
@@ -1460,44 +1519,7 @@
           "description": "Aprende magias adicionais nos níveis indicados: nível 1 — Alarme e Proteção contra o Bem e o Mal; nível 3 — Auxílio e Restauração Menor; nível 5 — Dissipar Magia e Proteção contra Energia; nível 7 — Movimentação Livre e Invocar Constructo; nível 9 — Restauração Maior e Muralha de Força. Contam como magias de Feiticeiro e não contam no limite de magias conhecidas. Ao ganhar um nível de Feiticeiro, pode substituir uma dessas magias por outra do mesmo círculo, da lista de Feiticeiro, Bruxo ou Mago, desde que seja de Abjuração ou Transmutação.",
           "source": "Tasha's Cauldron of Everything (2020)",
           "activation": "Passiva",
-          "notes": "Magias adicionais conhecidas; substituições devem ser do mesmo círculo e da escola permitida.",
-          "spells": [
-            {
-              "level": 1,
-              "spells": [
-                "Alarme",
-                "Proteção contra o Bem e o Mal"
-              ]
-            },
-            {
-              "level": 3,
-              "spells": [
-                "Auxílio",
-                "Restauração Menor"
-              ]
-            },
-            {
-              "level": 5,
-              "spells": [
-                "Dissipar Magia",
-                "Proteção contra Energia"
-              ]
-            },
-            {
-              "level": 7,
-              "spells": [
-                "Movimentação Livre",
-                "Invocar Constructo"
-              ]
-            },
-            {
-              "level": 9,
-              "spells": [
-                "Restauração Maior",
-                "Muralha de Força"
-              ]
-            }
-          ]
+          "notes": "Magias adicionais conhecidas; substituições devem ser do mesmo círculo e da escola permitida."
         },
         {
           "id": "clockwork-soul-supp-02",
@@ -1548,6 +1570,43 @@
           "uses": "1 uso por descanso longo; 7 pontos para reutilizar antes",
           "recovery": "Descanso longo",
           "notes": "Pode escolher quais criaturas e objetos recebem efeitos; só encerra magias de 6º círculo ou inferior."
+        }
+      ],
+      "spells": [
+        {
+          "level": 1,
+          "spells": [
+            "Alarme",
+            "Proteção contra o Bem e o Mal"
+          ]
+        },
+        {
+          "level": 3,
+          "spells": [
+            "Auxílio",
+            "Restauração Menor"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "Dissipar Magia",
+            "Proteção contra Energia"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "Movimentação Livre",
+            "Invocar Constructo"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "Restauração Maior",
+            "Muralha de Força"
+          ]
         }
       ]
     }
