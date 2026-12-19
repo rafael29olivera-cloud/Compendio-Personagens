@@ -40,7 +40,7 @@
   "startingWealth": "3d4 × 10 po",
   "spellcasting": {
     "type": "full-caster",
-    "ability": "charisma",
+    "ability": "Carisma",
     "abilityLabel": "Carisma",
     "saveDc": "8 + bônus de proficiência + modificador de Carisma",
     "attackBonus": "bônus de proficiência + modificador de Carisma",
