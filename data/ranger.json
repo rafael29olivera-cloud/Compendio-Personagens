@@ -620,7 +620,7 @@
       "id": "ranger-level-5",
       "level": 5,
       "name": "Ataque Extra",
-      "description": "Quando usa a ação Atacar no seu turno, pode realizar dois ataques em vez de um.",
+      "description": "Quando usa a ação Atacar no seu turno, pode realizar dois ataques em vez de um. Os dois ataques fazem parte da mesma ação Atacar; isso não concede uma segunda ação.",
       "source": "Player's Handbook (2014)",
       "activation": "Ação Atacar",
       "bonus": "Dois ataques por ação Atacar",
@@ -685,7 +685,7 @@
       "id": "ranger-level-12",
       "level": 12,
       "name": "Aumento no Valor de Habilidade ou Talento",
-      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "description": "Aumente um atributo em 2 ou dois atributos diferentes em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por meio deste aumento.",
       "source": "Player's Handbook (2014)",
       "activation": "Escolha permanente"
     },
@@ -719,7 +719,7 @@
       "id": "ranger-level-16",
       "level": 16,
       "name": "Aumento no Valor de Habilidade ou Talento",
-      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "description": "Aumente um atributo em 2 ou dois atributos diferentes em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por meio deste aumento.",
       "source": "Player's Handbook (2014)",
       "activation": "Escolha permanente"
     },
@@ -746,7 +746,7 @@
       "id": "ranger-level-19",
       "level": 19,
       "name": "Aumento no Valor de Habilidade ou Talento",
-      "description": "Aumente atributos ou escolha um talento permitido pelo Mestre.",
+      "description": "Aumente um atributo em 2 ou dois atributos diferentes em 1, ou escolha um talento permitido pelo Mestre. Nenhum atributo pode ultrapassar 20 por meio deste aumento.",
       "source": "Player's Handbook (2014)",
       "activation": "Escolha permanente"
     },
@@ -784,13 +784,25 @@
       "level": 10,
       "source": "Tasha's Cauldron of Everything (2020)",
       "name": "Véu da Natureza",
-      "description": "Opcional, característica adicional. Como ação bônus, torna-se magicamente invisível até o início do seu próximo turno. Pode usar um número de vezes igual ao seu bônus de proficiência por descanso longo."
+      "description": "Opcional de Tasha; substitui Esconder-se à Plena Vista (você não recebe os benefícios da característica substituída). Como ação bônus, torna-se magicamente invisível junto com o equipamento que veste ou carrega até o início do seu próximo turno. Pode usar um número de vezes igual ao bônus de proficiência por descanso longo."
     },
     {
       "level": 2,
       "source": "Tasha's Cauldron of Everything (2020)",
       "name": "Foco de Conjuração",
       "description": "Opcional, característica adicional. Pode usar um foco druídico como foco de conjuração para suas magias de Patrulheiro."
+    },
+    {
+      "level": 2,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Magias Adicionais de Patrulheiro",
+      "description": "Opção adicional: as magias desta lista são acrescentadas à lista de magias de Patrulheiro que você pode aprender; não se tornam automaticamente magias conhecidas. 1º círculo: Enredar, Golpe Abrasador. 2º: Auxílio, Aprimorar Habilidade, Rajada de Vento, Arma Mágica, Invocar Fera. 3º: Arma Elemental, Moldar Rocha, Revivificar, Invocar Fada. 4º: Dominar Fera, Invocar Elemental. 5º: Restauração Maior."
+    },
+    {
+      "level": 4,
+      "source": "Tasha's Cauldron of Everything (2020)",
+      "name": "Versatilidade Marcial",
+      "description": "Opção adicional. Sempre que alcançar um nível de Patrulheiro que conceda Aumento no Valor de Habilidade, pode substituir um Estilo de Luta conhecido por outro estilo disponível para Patrulheiros. Isso representa uma mudança de foco no treinamento marcial."
     }
   ],
   "archetypes": [
@@ -855,7 +867,7 @@
           "id": "beast-master-level-3",
           "level": 3,
           "name": "Companheiro Animal",
-          "description": "Escolha uma fera de tamanho Médio ou menor cujo ND seja 1/4 ou inferior e que não tenha deslocamento de voo. Ela se torna seu companheiro e obedece aos seus comandos. Ela age na sua iniciativa, no seu turno. Enquanto você estiver consciente, ela só realiza a ação Esquivar se você não der um comando. Você pode comandá-la verbalmente a mover-se sem gastar ação; para que realize a ação Atacar, Disparada, Desengajar ou Ajudar, usa sua ação. Quando possuir Ataque Extra, ao comandar a fera a Atacar com sua ação, você também pode realizar um ataque com arma nessa mesma ação. O companheiro soma seu bônus de proficiência à CA, jogadas de ataque, rolagens de dano e salvaguardas; também adiciona esse bônus a testes de perícias nas quais seja proficiente. PV máximos iguais ao maior valor entre o máximo normal da fera e 4 × seu nível de Patrulheiro; seus dados de vida são d8. Se você estiver incapacitado ou ausente, a fera age por conta própria para proteger você e a si mesma; ela também pode usar reações sem receber comando. Se morrer, pode obter outro companheiro após 8 horas de vínculo mágico com uma fera adequada.",
+          "description": "Escolha uma fera de tamanho Médio ou menor cujo ND seja 1/4 ou inferior e que não tenha deslocamento de voo. Ela se torna seu companheiro e obedece aos seus comandos. Ela age na sua iniciativa, no seu turno. Enquanto você estiver consciente, ela só realiza a ação Esquivar se você não der um comando. Você pode comandá-la verbalmente a mover-se sem gastar ação; para que realize a ação Atacar, Disparada, Desengajar ou Ajudar, usa sua ação. Quando possuir Ataque Extra, ao comandar a fera a Atacar com sua ação, você também pode realizar um ataque com arma nessa mesma ação. O companheiro soma seu bônus de proficiência à CA, jogadas de ataque, rolagens de dano e salvaguardas; também adiciona esse bônus a testes de perícias nas quais seja proficiente. PV máximos iguais ao maior valor entre o máximo normal da fera e 4 × seu nível de Patrulheiro; seus dados de vida são d8. Se você estiver incapacitado ou ausente, a fera age por conta própria para proteger você e a si mesma; ela também pode usar reações sem receber comando. Se morrer, pode obter outro companheiro após 8 horas de vínculo mágico com uma fera adequada. Ela pode gastar Dados de Vida durante descansos curtos, como qualquer criatura.",
           "source": "Player's Handbook (2014)",
           "activation": "Ação bônus para comandar; pode substituir um ataque da ação Atacar por comando",
           "bonus": "CA, ataques, danos, salvaguardas e perícias proficientes recebem seu bônus de proficiência; PV máximos = 4 × nível de Patrulheiro",
@@ -1414,7 +1426,7 @@
           "id": "drakewarden-audit-01",
           "level": 3,
           "name": "Dádiva Dracônica",
-          "description": "Aprende o truque Taumaturgia. Também aprende a falar, ler e escrever Dracônico.",
+          "description": "Aprende o truque Taumaturgia como truque adicional. Também aprende a falar, ler e escrever Dracônico.",
           "source": "Fizban's Treasury of Dragons (2021)",
           "activation": "Passiva",
           "notes": "Taumaturgia é um truque adicional e não substitui outro truque; a classe básica não concede truques."
@@ -1494,6 +1506,7 @@
     "sourceCatalog": "Ficha-rpg/data/classes.json + subclasses.json + features.json",
     "errataChecked": [
       "PHB Ranger's Companion / Exceptional Training (errata 2018/2021)"
-    ]
+    ],
+    "optionalFeatures": 7
   }
 }
