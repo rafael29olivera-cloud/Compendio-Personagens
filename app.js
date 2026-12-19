@@ -469,7 +469,7 @@ function drawDetails() {
   if(specialization.choiceGroups?.length){
     const groups=specialization.choiceGroups.filter(group=>!group.level||(mode==="all"?group.level<=level:group.level===level));
     if(groups.length){
-      content+='<section class="panel"><h3>Escolhas do caminho</h3>'+
+      content+='<section class="panel"><h3>'+(isSorcerer?'Escolhas da origem feiticeira':'Escolhas do caminho')+'</h3>'+
         groups.map(group=>'<div class="spellgroup"><b>'+esc(group.title)+'</b>'+
           (group.description?'<p>'+esc(group.description)+'</p>':'')+
           (group.options||[]).map(option=>'<article class="feature"><h4>'+esc(option.name)+'</h4><p>'+esc(option.description)+'</p></article>').join('')+
