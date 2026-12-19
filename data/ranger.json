@@ -193,7 +193,9 @@
       "features": [
         "Inimigo Favorito",
         "Explorador Natural"
-      ]
+      ],
+      "favoredEnemyCount": 1,
+      "favoredTerrainCount": 1
     },
     {
       "level": 2,
@@ -206,7 +208,9 @@
       "features": [
         "Estilo de Luta",
         "Conjuração"
-      ]
+      ],
+      "favoredEnemyCount": 1,
+      "favoredTerrainCount": 1
     },
     {
       "level": 3,
@@ -219,7 +223,9 @@
       "features": [
         "Arquétipo de Patrulheiro",
         "Consciência Primitiva"
-      ]
+      ],
+      "favoredEnemyCount": 1,
+      "favoredTerrainCount": 1
     },
     {
       "level": 4,
@@ -231,7 +237,9 @@
       "extraAttacks": 1,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "favoredEnemyCount": 1,
+      "favoredTerrainCount": 1
     },
     {
       "level": 5,
@@ -244,7 +252,9 @@
       "extraAttacks": 2,
       "features": [
         "Ataque Extra"
-      ]
+      ],
+      "favoredEnemyCount": 1,
+      "favoredTerrainCount": 1
     },
     {
       "level": 6,
@@ -258,7 +268,9 @@
       "features": [
         "Inimigo Favorito adicional",
         "Terreno Favorito adicional"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 2
     },
     {
       "level": 7,
@@ -271,7 +283,9 @@
       "extraAttacks": 2,
       "features": [
         "Característica do Arquétipo"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 2
     },
     {
       "level": 8,
@@ -285,7 +299,9 @@
       "features": [
         "Aumento de Atributo ou Talento",
         "Passo da Terra"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 2
     },
     {
       "level": 9,
@@ -299,7 +315,9 @@
       "extraAttacks": 2,
       "features": [
         "Acesso a magias de 3º círculo"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 2
     },
     {
       "level": 10,
@@ -314,7 +332,9 @@
       "features": [
         "Explorador Natural adicional",
         "Esconder-se à Plena Vista"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 3
     },
     {
       "level": 11,
@@ -328,7 +348,9 @@
       "extraAttacks": 2,
       "features": [
         "Característica do Arquétipo"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 3
     },
     {
       "level": 12,
@@ -342,7 +364,9 @@
       "extraAttacks": 2,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 3
     },
     {
       "level": 13,
@@ -357,7 +381,9 @@
       "extraAttacks": 2,
       "features": [
         "Acesso a magias de 4º círculo"
-      ]
+      ],
+      "favoredEnemyCount": 2,
+      "favoredTerrainCount": 3
     },
     {
       "level": 14,
@@ -373,7 +399,9 @@
       "features": [
         "Inimigo Favorito adicional",
         "Desaparecer"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 15,
@@ -388,7 +416,9 @@
       "extraAttacks": 2,
       "features": [
         "Característica do Arquétipo"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 16,
@@ -403,7 +433,9 @@
       "extraAttacks": 2,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 17,
@@ -419,7 +451,9 @@
       "extraAttacks": 2,
       "features": [
         "Acesso a magias de 5º círculo"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 18,
@@ -435,7 +469,9 @@
       "extraAttacks": 2,
       "features": [
         "Sentidos Ferais"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 19,
@@ -451,7 +487,9 @@
       "extraAttacks": 2,
       "features": [
         "Aumento de Atributo ou Talento"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     },
     {
       "level": 20,
@@ -467,7 +505,9 @@
       "extraAttacks": 2,
       "features": [
         "Matador de Inimigos"
-      ]
+      ],
+      "favoredEnemyCount": 3,
+      "favoredTerrainCount": 3
     }
   ],
   "resourcePools": [
