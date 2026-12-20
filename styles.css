@@ -29,7 +29,7 @@ details ul{margin:8px 0;padding-left:23px;color:var(--muted)}
 .class-source b{font-size:.82rem;color:var(--gold)}
 .class-source span{font-size:.92rem}
 #class-select{min-height:46px}
-.domain-card small{display:block;margin-top:5px}
+.domain-card small{display:block;margin-top:5px}.domain-card span{display:block;margin-top:7px;color:var(--muted);font-size:.9rem;line-height:1.45}
 .domain-card.active{box-shadow:inset 0 0 0 1px var(--gold)}
 
 .invocation-list{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#151b28}
