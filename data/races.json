@@ -1,0 +1,1059 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "Dungeons & Dragons 5e — regras de 2014",
+  "sourceBook": "Player's Handbook (2014)",
+  "sourceLabel": "Livro do Jogador (2014)",
+  "summary": "Catálogo de raças e sub-raças do Livro do Jogador de 2014. Raças de outros livros serão acrescentadas ao registro da raça correspondente quando forem variantes ou sub-raças dessa família, preservando a fonte e a versão.",
+  "heightMethod": "As alturas máximas indicadas são os maiores resultados possíveis da tabela aleatória de altura do Livro do Jogador: altura-base + resultado máximo do modificador em dados. São referências de geração de personagem, não limites absolutos para todos os indivíduos.",
+  "races": [
+    {
+      "id": "dwarf",
+      "name": "Anão",
+      "source": "Player's Handbook (2014)",
+      "summary": "Povo robusto, resistente e tradicional, conhecido por sua habilidade com pedra, metal e ferramentas. Anões costumam valorizar clãs, juramentos, ofícios e memória ancestral.",
+      "age": {
+        "maturity": "Amadurecem aproximadamente no mesmo ritmo que humanos, mas só são considerados adultos socialmente por volta dos 50 anos.",
+        "lifespan": "Vivem em média cerca de 350 anos; alguns ultrapassam 400."
+      },
+      "height": {
+        "typical": "Entre 1,22 m e 1,52 m, com constituição compacta.",
+        "note": "A altura exata varia conforme a sub-raça. O máximo abaixo é o maior resultado possível da tabela aleatória de altura do livro."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 25,
+        "meters": 7.5,
+        "note": "O deslocamento não é reduzido pelo uso de armadura pesada."
+      },
+      "abilityBonuses": {
+        "constitution": 2
+      },
+      "languages": [
+        "Comum",
+        "Anão"
+      ],
+      "traits": [
+        {
+          "id": "dwarf-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Acostumado à vida subterrânea, enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Não distingue cores na escuridão, apenas tons de cinza.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "dwarf-dwarven-resilience",
+          "name": "Resiliência Anã",
+          "description": "Tem vantagem em testes de resistência contra veneno e resistência a dano venenoso.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "poison"
+            ],
+            "damageResistance": [
+              "poison"
+            ]
+          }
+        },
+        {
+          "id": "dwarf-combat-training",
+          "name": "Treinamento de Combate Anão",
+          "description": "Recebe proficiência com machado de batalha, machadinha, martelo leve e martelo de guerra.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "weaponProficiencies": [
+              "Machado de batalha",
+              "Machadinha",
+              "Martelo leve",
+              "Martelo de guerra"
+            ]
+          }
+        },
+        {
+          "id": "dwarf-tool-proficiency",
+          "name": "Proficiência com Ferramentas",
+          "description": "Escolhe proficiência com ferramentas de ferreiro, suprimentos de cervejeiro ou ferramentas de pedreiro.",
+          "source": "Player's Handbook (2014)",
+          "choice": {
+            "count": 1,
+            "options": [
+              "Ferramentas de ferreiro",
+              "Suprimentos de cervejeiro",
+              "Ferramentas de pedreiro"
+            ]
+          }
+        },
+        {
+          "id": "dwarf-stonecunning",
+          "name": "Conhecimento de Pedra",
+          "description": "Ao fazer um teste de Inteligência (História) relacionado à origem de trabalhos em pedra, é considerado proficiente e dobra o bônus de proficiência nesse teste.",
+          "source": "Player's Handbook (2014)"
+        }
+      ],
+      "subraces": [
+        {
+          "id": "hill-dwarf",
+          "name": "Anão da Colina",
+          "summary": "Mais atento e resistente, com uma tradição de perseverança e tenacidade.",
+          "abilityBonuses": {
+            "wisdom": 1
+          },
+          "height": {
+            "base": "3'8\"",
+            "modifier": "2d4",
+            "maximum": "4'4\"",
+            "maximumInches": 52,
+            "typical": "1,12 m a 1,32 m"
+          },
+          "traits": [
+            {
+              "id": "dwarf-hill-toughness",
+              "name": "Robustez Anã",
+              "description": "Seu máximo de pontos de vida aumenta em 1, e aumenta em mais 1 sempre que você ganha um nível.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "hitPointMaximumPerLevel": 1
+              }
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "mountain-dwarf",
+          "name": "Anão da Montanha",
+          "summary": "Mais alto e musculoso que outros anões, tradicionalmente treinado para a guerra e o combate pesado.",
+          "abilityBonuses": {
+            "strength": 2
+          },
+          "height": {
+            "base": "4'0\"",
+            "modifier": "2d4",
+            "maximum": "4'8\"",
+            "maximumInches": 56,
+            "typical": "1,22 m a 1,42 m"
+          },
+          "traits": [
+            {
+              "id": "dwarf-mountain-armor",
+              "name": "Treinamento com Armaduras Anãs",
+              "description": "Recebe proficiência com armaduras leves e médias.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "armorProficiencies": [
+                  "Armaduras leves",
+                  "Armaduras médias"
+                ]
+              }
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        }
+      ]
+    },
+    {
+      "id": "elf",
+      "name": "Elfo",
+      "source": "Player's Handbook (2014)",
+      "summary": "Povo de vida muito longa, sentidos aguçados e ligação com a magia e o mundo feérico. Elfos valorizam arte, conhecimento, natureza e liberdade, e podem levar décadas para formar vínculos profundos.",
+      "age": {
+        "maturity": "Atingem maturidade física em idade semelhante à humana, mas normalmente só se consideram adultos por volta dos 100 anos.",
+        "lifespan": "Podem viver cerca de 750 anos."
+      },
+      "height": {
+        "typical": "De menos de 1,52 m a mais de 1,83 m, geralmente com porte esguio.",
+        "note": "A tabela de altura varia para o Drow; consulte a altura da sub-raça escolhida."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "dexterity": 2
+      },
+      "languages": [
+        "Comum",
+        "Élfico"
+      ],
+      "traits": [
+        {
+          "id": "elf-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "elf-keen-senses",
+          "name": "Sentidos Aguçados",
+          "description": "Recebe proficiência na perícia Percepção.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "skillProficiencies": [
+              "Percepção"
+            ]
+          }
+        },
+        {
+          "id": "elf-fey-ancestry",
+          "name": "Ancestralidade Feérica",
+          "description": "Tem vantagem em testes de resistência para evitar ou encerrar a condição enfeitiçado. Magia não pode colocá-lo para dormir.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "charmed"
+            ],
+            "immuneToMagicalSleep": true
+          }
+        },
+        {
+          "id": "elf-trance",
+          "name": "Transe",
+          "description": "Não precisa dormir. Em vez disso, medita profundamente durante 4 horas por dia, permanecendo semiconsciente. Ao concluir o transe, recebe os mesmos benefícios que um humano obtém com 8 horas de sono.",
+          "source": "Player's Handbook (2014)"
+        }
+      ],
+      "subraces": [
+        {
+          "id": "high-elf",
+          "name": "Alto Elfo",
+          "summary": "Elfos de mente estudiosa e tradição arcana. Muitos dominam os fundamentos da magia; algumas comunidades são reservadas e orgulhosas, enquanto outras convivem facilmente com outros povos.",
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "height": {
+            "base": "4'6\"",
+            "modifier": "2d10",
+            "maximum": "6'2\"",
+            "maximumInches": 74,
+            "typical": "1,37 m a 1,88 m"
+          },
+          "traits": [
+            {
+              "id": "high-elf-weapon-training",
+              "name": "Treinamento Élfico com Armas",
+              "description": "Recebe proficiência com espada longa, espada curta, arco curto e arco longo.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "weaponProficiencies": [
+                  "Espada longa",
+                  "Espada curta",
+                  "Arco curto",
+                  "Arco longo"
+                ]
+              }
+            },
+            {
+              "id": "high-elf-cantrip",
+              "name": "Truque",
+              "description": "Aprende um truque à sua escolha da lista de mago. Inteligência é seu atributo de conjuração para ele.",
+              "source": "Player's Handbook (2014)",
+              "choice": {
+                "count": 1,
+                "source": "Lista de mago",
+                "ability": "Inteligência"
+              }
+            },
+            {
+              "id": "high-elf-extra-language",
+              "name": "Idioma Adicional",
+              "description": "Aprende a falar, ler e escrever um idioma adicional à sua escolha.",
+              "source": "Player's Handbook (2014)",
+              "choice": {
+                "count": 1,
+                "options": "Qualquer idioma permitido pelo Mestre"
+              }
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "wood-elf",
+          "name": "Elfo da Floresta",
+          "summary": "Elfos de sentidos aguçados, passos rápidos e forte ligação com florestas. Costumam ser reservados e discretos, movendo-se com facilidade em ambientes naturais.",
+          "abilityBonuses": {
+            "wisdom": 1
+          },
+          "height": {
+            "base": "4'6\"",
+            "modifier": "2d10",
+            "maximum": "6'2\"",
+            "maximumInches": 74,
+            "typical": "1,37 m a 1,88 m"
+          },
+          "traits": [
+            {
+              "id": "wood-elf-weapon-training",
+              "name": "Treinamento Élfico com Armas",
+              "description": "Recebe proficiência com espada longa, espada curta, arco curto e arco longo.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "weaponProficiencies": [
+                  "Espada longa",
+                  "Espada curta",
+                  "Arco curto",
+                  "Arco longo"
+                ]
+              }
+            },
+            {
+              "id": "wood-elf-fleet-of-foot",
+              "name": "Pés Ligeiros",
+              "description": "Seu deslocamento de caminhada aumenta para 10,5 m.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "walkingSpeedMeters": 10.5
+              }
+            },
+            {
+              "id": "wood-elf-mask-of-the-wild",
+              "name": "Máscara da Natureza",
+              "description": "Pode tentar se esconder mesmo quando estiver apenas levemente obscurecido por folhagem, chuva forte, neve, névoa ou outros fenômenos naturais.",
+              "source": "Player's Handbook (2014)"
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "dark-elf",
+          "name": "Drow (Elfo Negro)",
+          "summary": "Elfos de pele normalmente escura e olhos adaptados à escuridão do Subterrâneo. Sua cultura varia entre mundos, mas muitas comunidades drow foram moldadas por sociedades subterrâneas rígidas e perigosas.",
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "height": {
+            "base": "4'5\"",
+            "modifier": "2d6",
+            "maximum": "5'5\"",
+            "maximumInches": 65,
+            "typical": "1,35 m a 1,52 m"
+          },
+          "traits": [
+            {
+              "id": "drow-superior-darkvision",
+              "name": "Visão no Escuro Superior",
+              "description": "Seu alcance de Visão no Escuro aumenta para 36 m.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "darkvisionMeters": 36,
+                "overrides": "Visão no Escuro élfica de 18 m"
+              }
+            },
+            {
+              "id": "drow-sunlight-sensitivity",
+              "name": "Sensibilidade à Luz Solar",
+              "description": "Tem desvantagem em jogadas de ataque e em testes de Sabedoria (Percepção) baseados em visão quando você, o alvo do ataque ou aquilo que tenta perceber está sob luz solar direta.",
+              "source": "Player's Handbook (2014)"
+            },
+            {
+              "id": "drow-weapon-training",
+              "name": "Treinamento com Armas Drow",
+              "description": "Recebe proficiência com rapieiras, espadas curtas e bestas de mão.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "weaponProficiencies": [
+                  "Rapieira",
+                  "Espada curta",
+                  "Besta de mão"
+                ]
+              }
+            },
+            {
+              "id": "drow-magic",
+              "name": "Magia Drow",
+              "description": "Aprende o truque Luzes Dançantes. Ao alcançar o 3º nível, pode conjurar Fogo das Fadas uma vez por descanso longo; ao alcançar o 5º nível, pode conjurar Escuridão uma vez por descanso longo. Carisma é seu atributo de conjuração para essas magias. Também pode conjurá-las usando espaços de magia apropriados.",
+              "source": "Player's Handbook (2014)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Luzes Dançantes",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Fogo das Fadas",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 5,
+                  "name": "Escuridão",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        }
+      ]
+    },
+    {
+      "id": "halfling",
+      "name": "Halfling",
+      "source": "Player's Handbook (2014)",
+      "summary": "Povo pequeno, sociável e prático, que costuma valorizar conforto, comunidade, boa comida e amizade. Apesar da aparência discreta, demonstra coragem e agilidade quando necessário.",
+      "age": {
+        "maturity": "Alcançam a idade adulta aos 20 anos.",
+        "lifespan": "Geralmente vivem até aproximadamente 150 anos."
+      },
+      "height": {
+        "typical": "Em média cerca de 0,91 m de altura.",
+        "note": "Pés-Leves e Robustos usam a mesma faixa de altura da tabela aleatória."
+      },
+      "size": "Pequeno",
+      "speed": {
+        "feet": 25,
+        "meters": 7.5
+      },
+      "abilityBonuses": {
+        "dexterity": 2
+      },
+      "languages": [
+        "Comum",
+        "Halfling"
+      ],
+      "traits": [
+        {
+          "id": "halfling-lucky",
+          "name": "Sortudo",
+          "description": "Quando obtém 1 natural em uma jogada de ataque, teste de habilidade ou teste de resistência, pode rolar novamente o d20 e deve usar o novo resultado.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "halfling-brave",
+          "name": "Corajoso",
+          "description": "Tem vantagem em testes de resistência para evitar ou encerrar a condição amedrontado.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "frightened"
+            ]
+          }
+        },
+        {
+          "id": "halfling-nimbleness",
+          "name": "Agilidade Halfling",
+          "description": "Pode atravessar o espaço ocupado por qualquer criatura cujo tamanho seja maior que o seu.",
+          "source": "Player's Handbook (2014)"
+        }
+      ],
+      "subraces": [
+        {
+          "id": "lightfoot-halfling",
+          "name": "Halfling Pés-Leves",
+          "summary": "Mais sociável e inclinado a viajar, consegue desaparecer com facilidade atrás de criaturas maiores.",
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "height": {
+            "base": "2'7\"",
+            "modifier": "2d4",
+            "maximum": "3'3\"",
+            "maximumInches": 39,
+            "typical": "0,79 m a 0,99 m"
+          },
+          "traits": [
+            {
+              "id": "lightfoot-naturally-stealthy",
+              "name": "Furtividade Natural",
+              "description": "Pode tentar se esconder mesmo quando está obscurecido apenas por uma criatura que seja pelo menos um tamanho maior que você.",
+              "source": "Player's Handbook (2014)"
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "stout-halfling",
+          "name": "Halfling Robusto",
+          "summary": "Mais resistente que a média dos halflings. Algumas tradições associam sua resistência à influência de sangue anão.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "height": {
+            "base": "2'7\"",
+            "modifier": "2d4",
+            "maximum": "3'3\"",
+            "maximumInches": 39,
+            "typical": "0,79 m a 0,99 m"
+          },
+          "traits": [
+            {
+              "id": "stout-resilience",
+              "name": "Resiliência Robusta",
+              "description": "Tem vantagem em testes de resistência contra veneno e resistência a dano venenoso.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "savingThrowAdvantage": [
+                  "poison"
+                ],
+                "damageResistance": [
+                  "poison"
+                ]
+              }
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "name": "Humano",
+      "source": "Player's Handbook (2014)",
+      "summary": "Povo extremamente adaptável e diverso, com grande variedade de culturas, aparências, talentos e ambições. Sua vida relativamente curta costuma impulsionar a busca por conquistas e mudanças.",
+      "age": {
+        "maturity": "Alcançam a idade adulta no fim da adolescência.",
+        "lifespan": "Vivem menos de um século."
+      },
+      "height": {
+        "typical": "Grande variedade física; a descrição do livro vai de pouco menos de 1,52 m a bem mais de 1,83 m.",
+        "base": "4'8\"",
+        "modifier": "2d10",
+        "maximum": "6'4\"",
+        "maximumInches": 76,
+        "note": "O máximo representa o maior resultado da tabela aleatória de altura."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "strength": 1,
+        "dexterity": 1,
+        "constitution": 1,
+        "intelligence": 1,
+        "wisdom": 1,
+        "charisma": 1
+      },
+      "languages": [
+        "Comum",
+        "Um idioma adicional à escolha"
+      ],
+      "traits": [],
+      "variants": [
+        {
+          "id": "variant-human",
+          "name": "Humano Variante",
+          "source": "Player's Handbook (2014)",
+          "optional": true,
+          "summary": "Regra opcional ligada ao uso de talentos. Substitui o aumento de +1 em todos os atributos do Humano padrão.",
+          "abilityBonusesChoice": {
+            "count": 2,
+            "amount": 1,
+            "distinct": true,
+            "options": [
+              "Força",
+              "Destreza",
+              "Constituição",
+              "Inteligência",
+              "Sabedoria",
+              "Carisma"
+            ]
+          },
+          "traits": [
+            {
+              "id": "variant-human-skill",
+              "name": "Perícia",
+              "description": "Recebe proficiência em uma perícia à sua escolha.",
+              "source": "Player's Handbook (2014)",
+              "choice": {
+                "count": 1,
+                "options": "Qualquer perícia"
+              }
+            },
+            {
+              "id": "variant-human-feat",
+              "name": "Talento",
+              "description": "Recebe um talento à sua escolha para o qual cumpra os pré-requisitos.",
+              "source": "Player's Handbook (2014)",
+              "choice": {
+                "count": 1,
+                "options": "Talento permitido pelo Mestre"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dragonborn",
+      "name": "Draconato",
+      "source": "Player's Handbook (2014)",
+      "summary": "Descendentes de dragões, altos e fortes, com escamas, presença marcante e uma ligação hereditária com um tipo específico de dragão. Essa ancestralidade determina seu sopro e sua resistência.",
+      "age": {
+        "maturity": "Crescem muito depressa e atingem a idade adulta por volta dos 15 anos.",
+        "lifespan": "Vivem aproximadamente 80 anos."
+      },
+      "height": {
+        "typical": "Geralmente mais altos e pesados que humanos, com mais de 1,83 m em muitos casos.",
+        "base": "5'6\"",
+        "modifier": "2d8",
+        "maximum": "6'10\"",
+        "maximumInches": 82,
+        "note": "O máximo corresponde ao maior resultado da tabela de altura aleatória."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "strength": 2,
+        "charisma": 1
+      },
+      "languages": [
+        "Comum",
+        "Dracônico"
+      ],
+      "traits": [
+        {
+          "id": "dragonborn-draconic-ancestry",
+          "name": "Ancestralidade Dracônica",
+          "description": "Escolhe uma ancestralidade dracônica. Ela determina o tipo de dano, o formato e a resistência associada à sua Arma de Sopro.",
+          "source": "Player's Handbook (2014)",
+          "choice": {
+            "count": 1,
+            "options": [
+              {
+                "name": "Preto",
+                "damage": "Ácido",
+                "shape": "Linha de 1,5 m por 9 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Azul",
+                "damage": "Elétrico",
+                "shape": "Linha de 1,5 m por 9 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Latão",
+                "damage": "Fogo",
+                "shape": "Linha de 1,5 m por 9 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Bronze",
+                "damage": "Elétrico",
+                "shape": "Linha de 1,5 m por 9 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Cobre",
+                "damage": "Ácido",
+                "shape": "Linha de 1,5 m por 9 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Ouro",
+                "damage": "Fogo",
+                "shape": "Cone de 4,5 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Verde",
+                "damage": "Veneno",
+                "shape": "Cone de 4,5 m",
+                "save": "Constituição"
+              },
+              {
+                "name": "Vermelho",
+                "damage": "Fogo",
+                "shape": "Cone de 4,5 m",
+                "save": "Destreza"
+              },
+              {
+                "name": "Prata",
+                "damage": "Frio",
+                "shape": "Cone de 4,5 m",
+                "save": "Constituição"
+              },
+              {
+                "name": "Branco",
+                "damage": "Frio",
+                "shape": "Cone de 4,5 m",
+                "save": "Constituição"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dragonborn-breath-weapon",
+          "name": "Arma de Sopro",
+          "description": "Como ação, expele energia em uma linha de 1,5 m por 9 m ou cone de 4,5 m, conforme a ancestralidade. Cada criatura na área faz o teste de resistência indicado pela ancestralidade contra CD 8 + bônus de proficiência + modificador de Constituição. Sofre 2d6 de dano em falha ou metade em sucesso. O dano aumenta para 3d6 no nível 6, 4d6 no nível 11 e 5d6 no nível 16. Recupera o uso após descanso curto ou longo.",
+          "source": "Player's Handbook (2014)",
+          "activation": "Ação",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "damage": "2d6; 3d6 no nível 6; 4d6 no nível 11; 5d6 no nível 16",
+          "save": "Conforme a ancestralidade dracônica"
+        },
+        {
+          "id": "dragonborn-damage-resistance",
+          "name": "Resistência Dracônica",
+          "description": "Tem resistência ao tipo de dano associado à sua ancestralidade dracônica.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "damageResistance": "Tipo escolhido na Ancestralidade Dracônica"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gnome",
+      "name": "Gnomo",
+      "source": "Player's Handbook (2014)",
+      "summary": "Povo pequeno, curioso e inventivo, conhecido pela inteligência, engenhosidade, humor e interesse por magia, natureza e mecanismos.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos, mas normalmente assumem a vida adulta por volta dos 40 anos.",
+        "lifespan": "Podem viver de 350 a quase 500 anos."
+      },
+      "height": {
+        "typical": "Entre aproximadamente 0,91 m e 1,22 m.",
+        "base": "2'11\"",
+        "modifier": "2d4",
+        "maximum": "3'7\"",
+        "maximumInches": 43,
+        "note": "O máximo corresponde ao maior resultado da tabela aleatória de altura."
+      },
+      "size": "Pequeno",
+      "speed": {
+        "feet": 25,
+        "meters": 7.5
+      },
+      "abilityBonuses": {
+        "intelligence": 2
+      },
+      "languages": [
+        "Comum",
+        "Gnômico"
+      ],
+      "traits": [
+        {
+          "id": "gnome-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "gnome-cunning",
+          "name": "Esperteza Gnômica",
+          "description": "Tem vantagem em todos os testes de resistência de Inteligência, Sabedoria e Carisma contra magia.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "Inteligência, Sabedoria e Carisma contra magia"
+            ]
+          }
+        }
+      ],
+      "subraces": [
+        {
+          "id": "forest-gnome",
+          "name": "Gnomo da Floresta",
+          "summary": "Mais reservado e ligado à natureza, combina talento para ilusões com facilidade em se comunicar com pequenos animais.",
+          "abilityBonuses": {
+            "dexterity": 1
+          },
+          "height": {
+            "base": "2'11\"",
+            "modifier": "2d4",
+            "maximum": "3'7\"",
+            "maximumInches": 43,
+            "typical": "0,89 m a 1,09 m"
+          },
+          "traits": [
+            {
+              "id": "forest-gnome-natural-illusionist",
+              "name": "Ilusionista Natural",
+              "description": "Conhece o truque Ilusão Menor. Inteligência é seu atributo de conjuração.",
+              "source": "Player's Handbook (2014)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "name": "Ilusão Menor",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "id": "forest-gnome-speak-small-beasts",
+              "name": "Falar com Pequenas Feras",
+              "description": "Por meio de sons e gestos, pode comunicar ideias simples a feras Pequenas ou menores. A comunicação não concede capacidade de compreender pensamentos complexos.",
+              "source": "Player's Handbook (2014)"
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "rock-gnome",
+          "name": "Gnomo das Rochas",
+          "summary": "Inventivo e resistente, destaca-se por conhecimento técnico, familiaridade com itens mágicos e pequenos dispositivos mecânicos.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "height": {
+            "base": "2'11\"",
+            "modifier": "2d4",
+            "maximum": "3'7\"",
+            "maximumInches": 43,
+            "typical": "0,89 m a 1,09 m"
+          },
+          "traits": [
+            {
+              "id": "rock-gnome-artificers-lore",
+              "name": "Conhecimento de Artífice",
+              "description": "Ao fazer um teste de Inteligência (História) relacionado a itens mágicos, objetos alquímicos ou dispositivos tecnológicos, dobra o bônus de proficiência aplicado ao teste.",
+              "source": "Player's Handbook (2014)"
+            },
+            {
+              "id": "rock-gnome-tinker",
+              "name": "Engenhoqueiro",
+              "description": "Recebe proficiência com ferramentas de funileiro. Pode gastar 1 hora e 10 PO em materiais para construir um dispositivo mecânico Minúsculo, CA 5 e 1 PV. Ele funciona por 24 horas, a menos que gaste 1 hora para repará-lo. Pode manter até três dispositivos ativos. Escolha: brinquedo mecânico que se move 1,5 m por turno em direção aleatória; acendedor que produz uma pequena chama; ou caixa de música que toca uma única canção.",
+              "source": "Player's Handbook (2014)",
+              "effects": {
+                "toolProficiencies": [
+                  "Ferramentas de funileiro"
+                ],
+                "maxDevices": 3,
+                "deviceDurationHours": 24,
+                "deviceCostGp": 10,
+                "deviceCraftHours": 1
+              }
+            }
+          ],
+          "source": "Player's Handbook (2014)"
+        }
+      ]
+    },
+    {
+      "id": "half-elf",
+      "name": "Meio-Elfo",
+      "source": "Player's Handbook (2014)",
+      "summary": "Herdeiro de ascendência humana e élfica, muitas vezes situado entre duas culturas. Combina facilidade social, sentidos élficos e grande flexibilidade para desenvolver talentos.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos e chegam à idade adulta por volta dos 20 anos.",
+        "lifespan": "Frequentemente ultrapassam 180 anos."
+      },
+      "height": {
+        "typical": "Aproximadamente de 1,52 m a 1,83 m.",
+        "base": "4'9\"",
+        "modifier": "2d8",
+        "maximum": "6'1\"",
+        "maximumInches": 73,
+        "note": "O máximo corresponde ao maior resultado da tabela aleatória de altura."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "charisma": 2
+      },
+      "abilityBonusesChoice": {
+        "count": 2,
+        "amount": 1,
+        "distinct": true,
+        "options": [
+          "Força",
+          "Destreza",
+          "Constituição",
+          "Inteligência",
+          "Sabedoria"
+        ]
+      },
+      "languages": [
+        "Comum",
+        "Élfico",
+        "Um idioma adicional à escolha"
+      ],
+      "traits": [
+        {
+          "id": "half-elf-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m; não distingue cores na escuridão.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "half-elf-fey-ancestry",
+          "name": "Ancestralidade Feérica",
+          "description": "Tem vantagem em testes de resistência para evitar ou encerrar a condição enfeitiçado. Magia não pode colocá-lo para dormir.",
+          "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "half-elf-skill-versatility",
+          "name": "Versatilidade em Perícias",
+          "description": "Recebe proficiência em duas perícias à sua escolha.",
+          "source": "Player's Handbook (2014)",
+          "choice": {
+            "count": 2,
+            "options": "Qualquer perícia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-orc",
+      "name": "Meio-Orc",
+      "source": "Player's Handbook (2014)",
+      "summary": "Descendente de humanos e orcs, costuma ser mais alto e robusto que humanos. Sua herança pode trazer força física, visão no escuro e uma capacidade notável de resistir a golpes fatais.",
+      "age": {
+        "maturity": "Atingem a idade adulta mais cedo que humanos, por volta dos 14 anos.",
+        "lifespan": "Envelhecem visivelmente mais rápido e raramente vivem além dos 75 anos."
+      },
+      "height": {
+        "typical": "Geralmente entre cerca de 1,52 m e mais de 1,83 m, com estrutura robusta.",
+        "base": "4'10\"",
+        "modifier": "2d10",
+        "maximum": "6'6\"",
+        "maximumInches": 78,
+        "note": "O máximo corresponde ao maior resultado da tabela aleatória de altura."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "strength": 2,
+        "constitution": 1
+      },
+      "languages": [
+        "Comum",
+        "Orc"
+      ],
+      "traits": [
+        {
+          "id": "half-orc-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "half-orc-menacing",
+          "name": "Ameaçador",
+          "description": "Recebe proficiência na perícia Intimidação.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "skillProficiencies": [
+              "Intimidação"
+            ]
+          }
+        },
+        {
+          "id": "half-orc-relentless-endurance",
+          "name": "Resistência Implacável",
+          "description": "Quando é reduzido a 0 pontos de vida, mas não morre imediatamente, pode ficar com 1 PV em vez disso. Depois de usar, precisa terminar um descanso longo para usar novamente.",
+          "source": "Player's Handbook (2014)",
+          "uses": "1 vez",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "half-orc-savage-attacks",
+          "name": "Ataques Selvagens",
+          "description": "Quando consegue um acerto crítico com um ataque corpo a corpo com arma, pode rolar um dos dados de dano da arma mais uma vez e adicioná-lo ao dano extra do crítico.",
+          "source": "Player's Handbook (2014)"
+        }
+      ]
+    },
+    {
+      "id": "tiefling",
+      "name": "Tiefling",
+      "source": "Player's Handbook (2014)",
+      "summary": "Descendente de uma linhagem tocada pelos planos infernais. Chifres, cauda, olhos incomuns e outras marcas variam bastante; sua herança concede resistência ao fogo e magia infernal, mas não determina sua personalidade ou moralidade.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos.",
+        "lifespan": "Vivem alguns anos a mais que humanos; o livro não fixa uma idade máxima exata."
+      },
+      "height": {
+        "typical": "Em geral têm altura e constituição semelhantes às humanas.",
+        "base": "4'9\"",
+        "modifier": "2d8",
+        "maximum": "6'1\"",
+        "maximumInches": 73,
+        "note": "O máximo corresponde ao maior resultado da tabela aleatória de altura."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "intelligence": 1,
+        "charisma": 2
+      },
+      "languages": [
+        "Comum",
+        "Infernal"
+      ],
+      "traits": [
+        {
+          "id": "tiefling-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "tiefling-hellish-resistance",
+          "name": "Resistência Infernal",
+          "description": "Tem resistência a dano de fogo.",
+          "source": "Player's Handbook (2014)",
+          "effects": {
+            "damageResistance": [
+              "fogo"
+            ]
+          }
+        },
+        {
+          "id": "tiefling-infernal-legacy",
+          "name": "Legado Infernal",
+          "description": "Conhece o truque Taumaturgia. A partir do 3º nível, pode conjurar Repreensão Infernal como magia de 2º círculo uma vez por descanso longo; a partir do 5º nível, pode conjurar Escuridão uma vez por descanso longo. Carisma é seu atributo de conjuração. Também pode conjurar essas magias usando espaços de magia apropriados.",
+          "source": "Player's Handbook (2014)",
+          "spellcastingAbility": "Carisma",
+          "spells": [
+            {
+              "name": "Taumaturgia",
+              "level": 1,
+              "uses": "Truque"
+            },
+            {
+              "name": "Repreensão Infernal",
+              "level": 3,
+              "uses": "1 vez por descanso longo, como magia de 2º círculo"
+            },
+            {
+              "name": "Escuridão",
+              "level": 5,
+              "uses": "1 vez por descanso longo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Inclui as 9 raças principais do Livro do Jogador de 2014: Anão, Elfo, Halfling, Humano, Draconato, Gnomo, Meio-Elfo, Meio-Orc e Tiefling.",
+    "As 9 sub-raças da seleção principal são: Anão da Colina, Anão da Montanha, Alto Elfo, Elfo da Floresta, Drow, Gnomo da Floresta, Gnomo das Rochas, Halfling Pés-Leves e Halfling Robusto.",
+    "Humano Variante foi incluído como variante opcional, não como sub-raça.",
+    "As alturas máximas são calculadas a partir das tabelas aleatórias de altura, e podem diferir de descrições narrativas gerais como 'mais de 1,83 m'.",
+    "A variante de Tasha que permite realocar aumentos de atributos não está incluída nesta etapa; este arquivo representa as regras raciais originais do PHB 2014.",
+    "Drow possui Sensibilidade à Luz Solar no PHB 2014; esta penalidade não deve ser confundida com as regras revisadas de livros posteriores."
+  ]
+}
