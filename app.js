@@ -86,6 +86,10 @@ function raceById(id) {
   return (raceRecords.races || []).find(race => race.id === id);
 }
 
+function raceSourceLabel(source) {
+  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)");
+}
+
 function raceAbilityNames(bonuses) {
   const names = {strength:"Força",dexterity:"Destreza",constitution:"Constituição",intelligence:"Inteligência",wisdom:"Sabedoria",charisma:"Carisma"};
   return Object.entries(bonuses || {}).map(([ability,value]) => "+"+value+" em "+(names[ability] || ability)).join(" · ");
@@ -101,7 +105,7 @@ function raceView() {
     '<h2>Escolha uma raça</h2>' +
     '<p>'+esc(raceRecords.summary || "Catálogo racial.")+'</p>' +
     '<label>Raça<select id="race-select">'+races.map(race=>'<option value="'+esc(race.id)+'" '+(race.id===currentRaceId?'selected':'')+'>'+esc(race.name)+'</option>').join('')+'</select></label>' +
-    '<div class="domain-grid" id="race-list">'+races.map(race=>'<button class="domain-card race-card '+(race.id===currentRaceId?'active':'')+'" data-race="'+esc(race.id)+'"><strong>'+esc(race.name)+'</strong><small>'+esc(race.sourceLabel || race.source || raceRecords.sourceLabel)+'</small><span>'+esc(race.summary)+'</span></button>').join('')+'</div>' +
+    '<div class="domain-grid" id="race-list">'+races.map(race=>'<button class="domain-card race-card '+(race.id===currentRaceId?'active':'')+'" data-race="'+esc(race.id)+'"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourceLabel(race.source))+'</small><span>'+esc(race.summary)+'</span></button>').join('')+'</div>' +
     '</section>' +
     '<div id="race-details"></div>';
 }
@@ -148,7 +152,7 @@ function raceTraitCard(feature) {
       feature.spells.map(spell=>esc(spell.level>=3?'Nível '+spell.level+': ':'')+esc(spell.name)+' — '+esc(spell.uses||"")).join('<br>')+
       '</p></div>';
   }
-  return '<article class="feature"><div class="meta">'+esc(feature.source || "Livro do Jogador (2014)")+'</div>'+
+  return '<article class="feature"><div class="meta">'+esc(raceSourceLabel(feature.source || "Player's Handbook (2014)"))+'</div>'+
     '<h4>'+esc(feature.name)+'</h4><p>'+esc(feature.description)+'</p>'+
     (detailRows.length?'<div class="mechanics">'+detailRows.map(row=>'<div class="mechanic"><b>'+esc(row[0])+'</b><span>'+esc(row[1])+'</span></div>').join('')+'</div>':'')+
     extra+'</article>';
@@ -171,8 +175,9 @@ function drawRaceDetails() {
     if (selectedSubrace?.abilityBonuses) bonuses.push(raceAbilityNames(selectedSubrace.abilityBonuses));
   }
   const heightFormula = height.base ? height.base+' + '+height.modifier : "";
-  const maxHeight = height.maximum ? 'Máximo pela rolagem: '+height.maximum : "";
-  let html = '<section class="panel"><div class="eyebrow">'+esc(race.source || raceRecords.sourceLabel)+'</div>'+
+  const maxHeightMetric = height.maximumInches ? (height.maximumInches * 2.54 / 100).toFixed(2).replace(".",",") + " m" : "";
+  const maxHeight = height.maximum ? 'Máximo teórico pela tabela: '+height.maximum+(maxHeightMetric?' (~'+maxHeightMetric+')':'') : "";
+  let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourceLabel(race.source))+'</div>'+
     '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+'</h2>'+
     '<p>'+esc(race.summary)+'</p>'+
     (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
@@ -191,7 +196,7 @@ function drawRaceDetails() {
 
   if (subs.length) {
     html += '<section class="panel"><h3>Escolha uma sub-raça</h3><p>As características básicas de '+esc(race.name)+' permanecem. A opção escolhida acrescenta os aumentos de atributos e as características abaixo.</p>'+
-      '<div class="domain-grid">'+subs.map(item=>'<button class="domain-card subrace-card '+(selectedSubraceId===item.id?'active':'')+'" data-subrace="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(item.source || race.source)+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div></section>';
+      '<div class="domain-grid">'+subs.map(item=>'<button class="domain-card subrace-card '+(selectedSubraceId===item.id?'active':'')+'" data-subrace="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(raceSourceLabel(item.source || race.source))+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div></section>';
   }
   if (variants.length) {
     html += '<section class="panel"><h3>Variante opcional</h3><p>Esta opção não é uma sub-raça. Ela substitui as características raciais indicadas e depende da aprovação do Mestre.</p>'+
