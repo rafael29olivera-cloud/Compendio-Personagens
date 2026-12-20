@@ -87,7 +87,7 @@ function raceById(id) {
 }
 
 function raceSourceLabel(source) {
-  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)");
+  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)").replace("Volo's Guide to Monsters (2016)", "Guia de Volo para Monstros (2016)");
 }
 
 function raceAbilityNames(bonuses) {
@@ -189,6 +189,7 @@ function drawRaceDetails() {
       '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
       '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
       '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSubrace?.speed?.meters || race.speed?.meters || "—"))+' m</span></div>'+
+      ((selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters) ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters)+' m</span></div>' : '')+
       '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
       '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc((race.languages || []).join(", "))+'</span></div>'+
     '</div>'+
