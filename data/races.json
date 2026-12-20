@@ -3,8 +3,8 @@
   "ruleset": "Dungeons & Dragons 5e — regras de 2014",
   "sourceBook": "Player's Handbook (2014)",
   "sourceLabel": "Livro do Jogador (2014)",
-  "summary": "Catálogo de raças e sub-raças do Livro do Jogador de 2014. Raças de outros livros serão acrescentadas ao registro da raça correspondente quando forem variantes ou sub-raças dessa família, preservando a fonte e a versão.",
-  "heightMethod": "As alturas máximas indicadas são os maiores resultados possíveis da tabela aleatória de altura do Livro do Jogador: altura-base + resultado máximo do modificador em dados. São referências de geração de personagem, não limites absolutos para todos os indivíduos.",
+  "summary": "Catálogo de raças e sub-raças de D&D 5e organizado por livro de origem. Cada família reúne as opções da própria linhagem; versões antigas e revisadas permanecem identificadas, sem duplicar a raça principal.",
+  "heightMethod": "As alturas máximas indicadas são os maiores resultados possíveis da tabela aleatória de altura do livro de origem de cada raça: altura-base + resultado máximo dos dados de altura. São referências de criação de personagem, não limites biológicos absolutos.",
   "races": [
     {
       "id": "dwarf",
@@ -2126,5 +2126,9 @@
     "As opções monstruosas de Volo permanecem como versões legadas de 2014. Quando uma edição posterior revisar uma dessas raças, ela será adicionada à mesma família como versão alternativa, sem substituir silenciosamente esta ficha.",
     "Errata oficial aplicada: ajustes de Orc (Força +2, Constituição +1 e Intuição Primal), Kobold (retirada da penalidade de Força) e Tritão (Visão no Escuro e resistência a frio em Guardiões das Profundezas). Os traços de alinhamento removidos pela errata não foram incluídos como regras obrigatórias.",
     "O Livro do Jogador usa 'Meio-Orc' como raça própria; o Orc de Volo é uma opção distinta e aparece em sua própria entrada."
+  ],
+  "includedBooks": [
+    "Player's Handbook (2014)",
+    "Volo's Guide to Monsters (2016)"
   ]
 }
