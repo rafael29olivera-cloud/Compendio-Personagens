@@ -114,7 +114,7 @@
             "modifier": "2d4",
             "maximum": "4'4\"",
             "maximumInches": 52,
-            "typical": "1,12 m a 1,32 m"
+            "typical": "1,17 m a 1,32 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -141,7 +141,7 @@
             "modifier": "2d4",
             "maximum": "4'8\"",
             "maximumInches": 56,
-            "typical": "1,22 m a 1,42 m"
+            "typical": "1,27 m a 1,42 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -243,7 +243,7 @@
             "modifier": "2d10",
             "maximum": "6'2\"",
             "maximumInches": 74,
-            "typical": "1,37 m a 1,88 m"
+            "typical": "1,42 m a 1,88 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -296,7 +296,7 @@
             "modifier": "2d10",
             "maximum": "6'2\"",
             "maximumInches": 74,
-            "typical": "1,37 m a 1,88 m"
+            "typical": "1,42 m a 1,88 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -347,7 +347,7 @@
             "modifier": "2d6",
             "maximum": "5'5\"",
             "maximumInches": 65,
-            "typical": "1,35 m a 1,52 m"
+            "typical": "1,40 m a 1,65 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -475,7 +475,7 @@
             "modifier": "2d4",
             "maximum": "3'3\"",
             "maximumInches": 39,
-            "typical": "0,79 m a 0,99 m"
+            "typical": "0,84 m a 0,99 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -499,7 +499,7 @@
             "modifier": "2d4",
             "maximum": "3'3\"",
             "maximumInches": 39,
-            "typical": "0,79 m a 0,99 m"
+            "typical": "0,84 m a 0,99 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -531,7 +531,7 @@
         "lifespan": "Vivem menos de um século."
       },
       "height": {
-        "typical": "Grande variedade física; a descrição do livro vai de pouco menos de 1,52 m a bem mais de 1,83 m.",
+        "typical": "1,47 m a 1,93 m pela tabela aleatória",
         "base": "4'8\"",
         "modifier": "2d10",
         "maximum": "6'4\"",
@@ -611,7 +611,7 @@
         "lifespan": "Vivem aproximadamente 80 anos."
       },
       "height": {
-        "typical": "Geralmente mais altos e pesados que humanos, com mais de 1,83 m em muitos casos.",
+        "typical": "1,73 m a 2,08 m pela tabela aleatória",
         "base": "5'6\"",
         "modifier": "2d8",
         "maximum": "6'10\"",
@@ -735,7 +735,7 @@
         "lifespan": "Podem viver de 350 a quase 500 anos."
       },
       "height": {
-        "typical": "Entre aproximadamente 0,91 m e 1,22 m.",
+        "typical": "0,94 m a 1,09 m pela tabela aleatória",
         "base": "2'11\"",
         "modifier": "2d4",
         "maximum": "3'7\"",
@@ -789,7 +789,7 @@
             "modifier": "2d4",
             "maximum": "3'7\"",
             "maximumInches": 43,
-            "typical": "0,89 m a 1,09 m"
+            "typical": "0,94 m a 1,09 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -826,7 +826,7 @@
             "modifier": "2d4",
             "maximum": "3'7\"",
             "maximumInches": 43,
-            "typical": "0,89 m a 1,09 m"
+            "typical": "0,94 m a 1,09 m pela tabela aleatória"
           },
           "traits": [
             {
@@ -865,7 +865,7 @@
         "lifespan": "Frequentemente ultrapassam 180 anos."
       },
       "height": {
-        "typical": "Aproximadamente de 1,52 m a 1,83 m.",
+        "typical": "1,50 m a 1,85 m pela tabela aleatória",
         "base": "4'9\"",
         "modifier": "2d8",
         "maximum": "6'1\"",
@@ -935,7 +935,7 @@
         "lifespan": "Envelhecem visivelmente mais rápido e raramente vivem além dos 75 anos."
       },
       "height": {
-        "typical": "Geralmente entre cerca de 1,52 m e mais de 1,83 m, com estrutura robusta.",
+        "typical": "1,52 m a 1,98 m pela tabela aleatória",
         "base": "4'10\"",
         "modifier": "2d10",
         "maximum": "6'6\"",
@@ -1002,7 +1002,7 @@
         "lifespan": "Vivem alguns anos a mais que humanos; o livro não fixa uma idade máxima exata."
       },
       "height": {
-        "typical": "Em geral têm altura e constituição semelhantes às humanas.",
+        "typical": "1,50 m a 1,85 m pela tabela aleatória",
         "base": "4'9\"",
         "modifier": "2d8",
         "maximum": "6'1\"",
