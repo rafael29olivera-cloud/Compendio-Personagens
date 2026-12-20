@@ -101,7 +101,7 @@ function raceView() {
   if (!selected) return '<section class="panel"><h2>Raças e sub-raças</h2><p>Nenhuma raça foi carregada.</p></section>';
   currentRaceId = selected.id;
   return '<section class="panel race-picker">' +
-    '<div class="eyebrow">Raças e sub-raças · Livro do Jogador (2014)</div>' +
+    '<div class="eyebrow">Raças e sub-raças · Catálogo por livro</div>' +
     '<h2>Escolha uma raça</h2>' +
     '<p>'+esc(raceRecords.summary || "Catálogo racial.")+'</p>' +
     '<label>Raça<select id="race-select">'+races.map(race=>'<option value="'+esc(race.id)+'" '+(race.id===currentRaceId?'selected':'')+'>'+esc(race.name)+'</option>').join('')+'</select></label>' +
