@@ -3,7 +3,7 @@
   "ruleset": "Dungeons & Dragons 5e — regras de 2014",
   "sourceBook": "Player's Handbook (2014)",
   "sourceLabel": "Livro do Jogador (2014)",
-  "summary": "Catálogo de raças e sub-raças de D&D 5e organizado por livro de origem. Cada família reúne as opções da própria linhagem; versões antigas e revisadas permanecem identificadas, sem duplicar a raça principal.",
+  "summary": "Catálogo de raças e sub-raças de D&D 5e organizado por livro de origem. Cada família reúne as opções da própria linhagem; versões de 2014, erratas e revisões posteriores permanecem identificadas, sem duplicar a raça principal.",
   "heightMethod": "As alturas máximas indicadas são os maiores resultados possíveis da tabela aleatória de altura do livro de origem de cada raça: altura-base + resultado máximo dos dados de altura. São referências de criação de personagem, não limites biológicos absolutos.",
   "races": [
     {
@@ -158,6 +158,74 @@
             }
           ],
           "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "duergar",
+          "name": "Duergar (Anão Cinzento)",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Anões cinzentos do Subterrâneo. Conservam as características básicas dos anões, mas desenvolveram visão superior, resistência mental e magia psíquica; a luz solar direta é especialmente debilitante.",
+          "abilityBonuses": {
+            "strength": 1
+          },
+          "traits": [
+            {
+              "id": "duergar-superior-darkvision",
+              "name": "Visão no Escuro Superior",
+              "description": "O alcance de sua Visão no Escuro aumenta para 36 m, substituindo o alcance normal de 18 m dos anões.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "darkvisionMeters": 36,
+                "overrides": "Visão no Escuro anã de 18 m"
+              }
+            },
+            {
+              "id": "duergar-extra-language",
+              "name": "Idioma Adicional",
+              "description": "Aprende a falar, ler e escrever Subcomum.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "languages": [
+                "Subcomum"
+              ]
+            },
+            {
+              "id": "duergar-resilience",
+              "name": "Resiliência Duergar",
+              "description": "Tem vantagem em testes de resistência contra ilusões e para evitar ou encerrar as condições enfeitiçado e paralisado.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "savingThrowAdvantage": [
+                  "ilusões",
+                  "enfeitiçado",
+                  "paralisado"
+                ]
+              }
+            },
+            {
+              "id": "duergar-magic",
+              "name": "Magia Duergar",
+              "description": "A partir do 3º nível, pode conjurar Aumentar/Reduzir em si mesmo, usando apenas a opção Aumentar. A partir do 5º nível, pode conjurar Invisibilidade em si mesmo. Cada magia pode ser usada uma vez por descanso longo; não exige componentes materiais. Não pode conjurá-las sob luz solar direta, mas a luz solar não interrompe seus efeitos depois de conjuradas. Inteligência é seu atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "level": 3,
+                  "name": "Aumentar/Reduzir (somente Aumentar)",
+                  "uses": "1 vez por descanso longo; apenas em si mesmo"
+                },
+                {
+                  "level": 5,
+                  "name": "Invisibilidade",
+                  "uses": "1 vez por descanso longo; apenas em si mesmo"
+                }
+              ]
+            },
+            {
+              "id": "duergar-sunlight-sensitivity",
+              "name": "Sensibilidade à Luz Solar",
+              "description": "Tem desvantagem em jogadas de ataque e em testes de Sabedoria (Percepção) baseados em visão quando você, o alvo do ataque ou aquilo que tenta perceber está sob luz solar direta.",
+              "source": "Mordenkainen's Tome of Foes (2018)"
+            }
+          ]
         }
       ]
     },
@@ -405,6 +473,143 @@
             }
           ],
           "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "eladrin",
+          "name": "Eladrin",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Elfos nativos da Agrestia das Fadas, ligados às quatro estações. A estação influencia aparência e temperamento e pode mudar após um descanso longo.",
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "height": {
+            "typical": "1,37 m a 1,98 m pela tabela aleatória.",
+            "base": "4'6\"",
+            "modifier": "2d12",
+            "maximum": "6'6\"",
+            "maximumInches": 78
+          },
+          "traits": [
+            {
+              "id": "eladrin-fey-step",
+              "name": "Passo Feérico",
+              "description": "Como ação bônus, teleporta-se magicamente até 9 m para um espaço desocupado que possa ver. Pode usar uma vez por descanso curto ou longo. A partir do 3º nível, o teleporte recebe um efeito da estação escolhida; a CD é 8 + bônus de proficiência + modificador de Carisma. Pode mudar de estação ao terminar um descanso longo.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "activation": "Ação bônus",
+              "range": "9 m",
+              "uses": "1 uso",
+              "recovery": "Descanso curto ou longo",
+              "choice": {
+                "count": 1,
+                "options": [
+                  "Outono: após o teleporte, até duas criaturas que você veja a até 3 m fazem salvaguarda de Sabedoria; em falha, ficam enfeitiçadas por 1 minuto ou até você ou seus aliados causarem dano a elas.",
+                  "Inverno: antes de teleportar, escolha uma criatura que veja a até 1,5 m; ela faz salvaguarda de Sabedoria ou fica amedrontada até o fim do seu próximo turno.",
+                  "Primavera: pode tocar uma criatura voluntária a até 1,5 m; ela teleporta em seu lugar para um espaço desocupado que você veja a até 9 m.",
+                  "Verão: após teleportar, criaturas escolhidas por você que veja a até 1,5 m sofrem dano de fogo igual ao seu modificador de Carisma (mínimo 1)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "sea-elf",
+          "name": "Elfo do Mar",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Elfos adaptados à vida oceânica, que navegam as correntes e vivem em comunidades escondidas sob as águas.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "height": {
+            "typical": "1,37 m a 1,78 m pela tabela aleatória.",
+            "base": "4'6\"",
+            "modifier": "2d8",
+            "maximum": "5'10\"",
+            "maximumInches": 70
+          },
+          "speed": {
+            "feet": 30,
+            "meters": 9,
+            "swimFeet": 30,
+            "swimMeters": 9
+          },
+          "languages": [
+            "Aquan"
+          ],
+          "traits": [
+            {
+              "id": "sea-elf-training",
+              "name": "Treinamento do Elfo do Mar",
+              "description": "Recebe proficiência com lança, tridente, besta leve e rede.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "weaponProficiencies": [
+                  "Lança",
+                  "Tridente",
+                  "Besta leve",
+                  "Rede"
+                ]
+              }
+            },
+            {
+              "id": "sea-elf-child-of-the-sea",
+              "name": "Filho do Mar",
+              "description": "Possui deslocamento de natação de 9 m e pode respirar tanto ar quanto água.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "swimmingSpeedMeters": 9,
+                "breatheAirAndWater": true
+              }
+            },
+            {
+              "id": "sea-elf-friend-of-the-sea",
+              "name": "Amigo do Mar",
+              "description": "Por meio de gestos e sons, pode comunicar ideias simples a qualquer fera que possua deslocamento de natação inato.",
+              "source": "Mordenkainen's Tome of Foes (2018)"
+            }
+          ]
+        },
+        {
+          "id": "shadar-kai",
+          "name": "Shadar-kai",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Elfos do Pendor das Sombras, marcados pela influência da Rainha Corvo e por uma existência entre a vida e a morte.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "height": {
+            "typical": "1,42 m a 1,83 m pela tabela aleatória.",
+            "base": "4'8\"",
+            "modifier": "2d8",
+            "maximum": "6'0\"",
+            "maximumInches": 72
+          },
+          "traits": [
+            {
+              "id": "shadar-kai-necrotic-resistance",
+              "name": "Resistência Necrótica",
+              "description": "Possui resistência a dano necrótico.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "damageResistance": [
+                  "necrótico"
+                ]
+              }
+            },
+            {
+              "id": "shadar-kai-blessing-raven-queen",
+              "name": "Bênção da Rainha Corvo",
+              "description": "Como ação bônus, teleporta-se magicamente até 9 m para um espaço desocupado que possa ver. Pode usar uma vez por descanso longo. A partir do 3º nível, ao teleportar, também recebe resistência a todos os tipos de dano até o início do seu próximo turno.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "activation": "Ação bônus",
+              "range": "9 m",
+              "uses": "1 uso",
+              "recovery": "Descanso longo",
+              "effects": {
+                "resistanceToAllDamageFromLevel": 3,
+                "resistanceDuration": "Até o início do próximo turno"
+              }
+            }
+          ]
         }
       ]
     },
@@ -852,6 +1057,62 @@
             }
           ],
           "source": "Player's Handbook (2014)"
+        },
+        {
+          "id": "deep-gnome",
+          "name": "Gnomo das Profundezas (Svirfneblin)",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Gnomos cautelosos e pragmáticos do Subterrâneo, conhecidos por sobreviver em comunidades escondidas e por camuflagem sobrenatural entre rochas.",
+          "abilityBonuses": {
+            "dexterity": 1
+          },
+          "age": {
+            "maturity": "Amadurecem no mesmo ritmo que humanos e são considerados adultos por volta dos 25 anos.",
+            "lifespan": "Vivem geralmente de 200 a 250 anos."
+          },
+          "height": {
+            "typical": "Usa a referência de altura dos Gnomos do Livro do Jogador: aproximadamente 0,94 m a 1,09 m pela tabela aleatória.",
+            "base": "2'11\"",
+            "modifier": "2d4",
+            "maximum": "3'7\"",
+            "maximumInches": 43,
+            "note": "Mordenkainen's Tome of Foes não apresenta uma tabela de altura própria para o Gnomo das Profundezas; a referência de Gnomo do Livro do Jogador é mantida."
+          },
+          "languages": [
+            "Subcomum"
+          ],
+          "traits": [
+            {
+              "id": "deep-gnome-superior-darkvision",
+              "name": "Visão no Escuro Superior",
+              "description": "O alcance de sua Visão no Escuro aumenta para 36 m, substituindo os 18 m da característica básica de Gnomo.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "darkvisionMeters": 36,
+                "overrides": "Visão no Escuro gnômica de 18 m"
+              }
+            },
+            {
+              "id": "deep-gnome-stone-camouflage",
+              "name": "Camuflagem nas Rochas",
+              "description": "Tem vantagem em testes de Destreza (Furtividade) para se esconder em terreno rochoso ou subterrâneo.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "skillCheckAdvantage": [
+                  "Destreza (Furtividade) em terreno rochoso ou subterrâneo"
+                ]
+              }
+            },
+            {
+              "id": "deep-gnome-extra-language",
+              "name": "Idioma Adicional",
+              "description": "Aprende a falar, ler e escrever Subcomum.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "languages": [
+                "Subcomum"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1015,7 +1276,6 @@
         "meters": 9
       },
       "abilityBonuses": {
-        "intelligence": 1,
         "charisma": 2
       },
       "languages": [
@@ -1042,28 +1302,321 @@
               "fogo"
             ]
           }
+        }
+      ],
+      "subraces": [
+        {
+          "id": "tiefling-asmodeus",
+          "name": "Linhagem de Asmodeus",
+          "source": "Player's Handbook (2014)",
+          "summary": "A linhagem infernal tradicional do Livro do Jogador, associada a Asmodeus e à magia de fogo e escuridão.",
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-asmodeus",
+              "name": "Legado Infernal",
+              "description": "Conhece Taumaturgia. As magias concedidas também podem ser conjuradas usando espaços de magia apropriados.",
+              "source": "Player's Handbook (2014)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Taumaturgia",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Repreensão Infernal",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Escuridão",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "tiefling-infernal-legacy",
-          "name": "Legado Infernal",
-          "description": "Conhece o truque Taumaturgia. A partir do 3º nível, pode conjurar Repreensão Infernal como magia de 2º círculo uma vez por descanso longo; a partir do 5º nível, pode conjurar Escuridão uma vez por descanso longo. Carisma é seu atributo de conjuração. Também pode conjurar essas magias usando espaços de magia apropriados.",
-          "source": "Player's Handbook (2014)",
-          "spellcastingAbility": "Carisma",
-          "spells": [
+          "id": "tiefling-baalzebul",
+          "name": "Linhagem de Baalzebul",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Associada a Maladomini; sua magia permite corromper e manipular física ou mentalmente outras criaturas.",
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "traits": [
             {
-              "name": "Taumaturgia",
-              "level": 1,
-              "uses": "Truque"
-            },
+              "id": "tiefling-legacy-baalzebul",
+              "name": "Legado de Maladomini",
+              "description": "Conhece Taumaturgia. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Taumaturgia",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Raio da Doença",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Coroa da Loucura",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-dispater",
+          "name": "Linhagem de Dispater",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Ligada à cidade de Dis, concede magia útil para espionagem, disfarce e descoberta de segredos.",
+          "abilityBonuses": {
+            "dexterity": 1
+          },
+          "traits": [
             {
-              "name": "Repreensão Infernal",
-              "level": 3,
-              "uses": "1 vez por descanso longo, como magia de 2º círculo"
-            },
+              "id": "tiefling-legacy-dispater",
+              "name": "Legado de Dis",
+              "description": "Conhece Taumaturgia. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Taumaturgia",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Disfarçar-se",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Detectar Pensamentos",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-fierna",
+          "name": "Linhagem de Fierna",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Associada a Phlegethos; concede magia de influência e manipulação social.",
+          "abilityBonuses": {
+            "wisdom": 1
+          },
+          "traits": [
             {
-              "name": "Escuridão",
-              "level": 5,
-              "uses": "1 vez por descanso longo"
+              "id": "tiefling-legacy-fierna",
+              "name": "Legado de Phlegethos",
+              "description": "Conhece Amigos. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Amigos",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Enfeitiçar Pessoa",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Sugestão",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-glasya",
+          "name": "Linhagem de Glasya",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Ligada a Malbolge, concede ilusões, disfarces e invisibilidade, favorecendo furtividade e infiltração.",
+          "abilityBonuses": {
+            "dexterity": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-glasya",
+              "name": "Legado de Malbolge",
+              "description": "Conhece Ilusão Menor. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Ilusão Menor",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Disfarçar-se",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Invisibilidade",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-levistus",
+          "name": "Linhagem de Levistus",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Associada a Stygia e ao frio; sua magia favorece resistência e proteção em situações perigosas.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-levistus",
+              "name": "Legado de Stygia",
+              "description": "Conhece Raio de Gelo. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Raio de Gelo",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Armadura de Agathys",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Escuridão",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-mammon",
+          "name": "Linhagem de Mammon",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Ligada a Minauros; sua magia permite mover objetos, transportar carga e proteger tesouros.",
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-mammon",
+              "name": "Legado de Minauros",
+              "description": "Conhece Mão Mágica. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Mão Mágica",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Disco Flutuante de Tenser",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Tranca Arcana",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-mephistopheles",
+          "name": "Linhagem de Mephistopheles",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Associada a Cania, concede magia arcana de fogo e conhecimento infernal.",
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-mephistopheles",
+              "name": "Legado de Cania",
+              "description": "Conhece Mão Mágica. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Mão Mágica",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Mãos Flamejantes",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Lâmina Flamejante",
+                  "uses": "1 vez por descanso longo, como magia de 3º círculo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tiefling-zariel",
+          "name": "Linhagem de Zariel",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Associada à arquidiaba Zariel; concede força física e magia voltada ao combate corpo a corpo.",
+          "abilityBonuses": {
+            "strength": 1
+          },
+          "traits": [
+            {
+              "id": "tiefling-legacy-zariel",
+              "name": "Legado de Avernus",
+              "description": "Conhece Taumaturgia. Cada magia concedida por esta linhagem pode ser conjurada uma vez por descanso longo; Carisma é o atributo de conjuração.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Taumaturgia",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 3,
+                  "name": "Golpe Abrasador",
+                  "uses": "1 vez por descanso longo, como magia de 2º círculo"
+                },
+                {
+                  "level": 5,
+                  "name": "Golpe Marcador",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
             }
           ]
         }
@@ -2111,6 +2664,154 @@
         }
       ],
       "notes": "A errata oficial removeu o traço de alinhamento da descrição racial; não há alinhamento obrigatório."
+    },
+    {
+      "id": "gith",
+      "name": "Gith",
+      "source": "Mordenkainen's Tome of Foes (2018)",
+      "summary": "Povo alto e esguio que se libertou do domínio dos devoradores de mente e se dividiu em duas culturas rivais: os guerreiros githyanki e os contemplativos githzerai.",
+      "age": {
+        "maturity": "Atingem a idade adulta no fim da adolescência.",
+        "lifespan": "Vivem aproximadamente um século."
+      },
+      "height": {
+        "typical": "Githyanki e githzerai são altos e esguios; cada linhagem possui sua própria tabela de altura.",
+        "note": "Consulte a fórmula específica da sub-raça escolhida."
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "intelligence": 1
+      },
+      "languages": [
+        "Comum",
+        "Gith"
+      ],
+      "traits": [],
+      "subraces": [
+        {
+          "id": "githyanki",
+          "name": "Githyanki",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Guerreiros treinados desde o nascimento, conhecidos por sua disciplina militar, incursões planares e lealdade à rainha-lich Vlaakith.",
+          "abilityBonuses": {
+            "strength": 2
+          },
+          "height": {
+            "typical": "1,52 m a 2,13 m pela tabela aleatória.",
+            "base": "5'0\"",
+            "modifier": "2d12",
+            "maximum": "7'0\"",
+            "maximumInches": 84
+          },
+          "traits": [
+            {
+              "id": "githyanki-decadent-mastery",
+              "name": "Maestria Decadente",
+              "description": "Aprende um idioma adicional à escolha e recebe proficiência em uma perícia ou ferramenta à escolha.",
+              "source": "Mordenkainen's Tome of Foes (2018)"
+            },
+            {
+              "id": "githyanki-martial-prodigy",
+              "name": "Prodígio Marcial",
+              "description": "Recebe proficiência com armaduras leves e médias, espadas curtas, espadas longas e espadões.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "armorProficiencies": [
+                  "Armaduras leves",
+                  "Armaduras médias"
+                ],
+                "weaponProficiencies": [
+                  "Espada curta",
+                  "Espada longa",
+                  "Espadão"
+                ]
+              }
+            },
+            {
+              "id": "githyanki-psionics",
+              "name": "Psionismo Githyanki",
+              "description": "Conhece o truque Mão Mágica; a mão criada por ele é invisível. A partir do 3º nível, pode conjurar Salto uma vez por descanso longo. A partir do 5º nível, pode conjurar Passo Nebuloso uma vez por descanso longo. Inteligência é seu atributo de conjuração e essas magias não exigem componentes.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Mão Mágica",
+                  "uses": "Truque; mão invisível"
+                },
+                {
+                  "level": 3,
+                  "name": "Salto",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 5,
+                  "name": "Passo Nebuloso",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "githzerai",
+          "name": "Githzerai",
+          "source": "Mordenkainen's Tome of Foes (2018)",
+          "summary": "Ascetas e filósofos de Limbo, que treinam a mente para resistir à influência externa e moldar poderes psíquicos.",
+          "abilityBonuses": {
+            "wisdom": 2
+          },
+          "height": {
+            "typical": "1,50 m a 2,11 m pela tabela aleatória.",
+            "base": "4'11\"",
+            "modifier": "2d12",
+            "maximum": "6'11\"",
+            "maximumInches": 83
+          },
+          "traits": [
+            {
+              "id": "githzerai-mental-discipline",
+              "name": "Disciplina Mental",
+              "description": "Tem vantagem em testes de resistência contra as condições enfeitiçado e amedrontado.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "effects": {
+                "savingThrowAdvantage": [
+                  "enfeitiçado",
+                  "amedrontado"
+                ]
+              }
+            },
+            {
+              "id": "githzerai-psionics",
+              "name": "Psionismo Githzerai",
+              "description": "Conhece o truque Mão Mágica; a mão criada por ele é invisível. A partir do 3º nível, pode conjurar Escudo uma vez por descanso longo. A partir do 5º nível, pode conjurar Detectar Pensamentos uma vez por descanso longo. Sabedoria é seu atributo de conjuração e essas magias não exigem componentes.",
+              "source": "Mordenkainen's Tome of Foes (2018)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Mão Mágica",
+                  "uses": "Truque; mão invisível"
+                },
+                {
+                  "level": 3,
+                  "name": "Escudo",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 5,
+                  "name": "Detectar Pensamentos",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "notes": [
@@ -2120,12 +2821,18 @@
     "As alturas máximas são calculadas a partir das tabelas aleatórias de altura, e podem diferir de descrições narrativas gerais como 'mais de 1,83 m'.",
     "A variante de Tasha que permite realocar aumentos de atributos não está incluída nesta etapa; este arquivo representa as regras raciais originais do PHB 2014.",
     "Drow possui Sensibilidade à Luz Solar no PHB 2014; esta penalidade não deve ser confundida com as regras revisadas de livros posteriores.",
-    "O Livro do Jogador menciona os Gnomos das Profundezas (svirfneblin) em um texto lateral, mas não fornece ali uma ficha racial completa com aumentos de atributos e características jogáveis. Eles serão acrescentados à família dos Gnomos quando trabalharmos o livro que apresenta suas regras.",
     "Volo's Guide to Monsters acrescenta 12 raças jogáveis nesta biblioteca: Aasimar, Bugbear, Firbolg, Goblin, Hobgoblin, Kenku, Kobold, Povo-Lagarto, Orc, Tabaxi, Tritão e Sangue Puro Yuan-ti.",
     "Aasimar possui três sub-raças na versão de Volo: Protetor, Flagelo e Caído. Seus aumentos de atributos e poderes de 3º nível aparecem na família Aasimar.",
     "As opções monstruosas de Volo permanecem como versões legadas de 2014. Quando uma edição posterior revisar uma dessas raças, ela será adicionada à mesma família como versão alternativa, sem substituir silenciosamente esta ficha.",
     "Errata oficial aplicada: ajustes de Orc (Força +2, Constituição +1 e Intuição Primal), Kobold (retirada da penalidade de Força) e Tritão (Visão no Escuro e resistência a frio em Guardiões das Profundezas). Os traços de alinhamento removidos pela errata não foram incluídos como regras obrigatórias.",
-    "O Livro do Jogador usa 'Meio-Orc' como raça própria; o Orc de Volo é uma opção distinta e aparece em sua própria entrada."
+    "O Livro do Jogador usa 'Meio-Orc' como raça própria; o Orc de Volo é uma opção distinta e aparece em sua própria entrada.",
+    "Mordenkainen's Tome of Foes (2018) acrescenta opções jogáveis à mesma família: Eladrin, Elfo do Mar e Shadar-kai em Elfo; Duergar em Anão; Gnomo das Profundezas em Gnomo; e Githyanki/Githzerai como sub-raças de Gith.",
+    "A família Tiefling separa os traços comuns (+2 Carisma, Visão no Escuro e Resistência Infernal) das linhagens: Asmodeus (Livro do Jogador) e oito linhagens de Mordenkainen's Tome of Foes. Escolha apenas uma linhagem, que determina o aumento adicional de atributo e o Legado mágico.",
+    "As características de Mordenkainen's Tome of Foes foram cadastradas na versão original de 2018 para D&D 5e 2014. As versões revisadas em Mordenkainen Presents: Monsters of the Multiverse (2022) não foram misturadas com estas regras.",
+    "O Elfo do Mar de 2018 recebe natação e respiração aquática, mas não recebe resistência a dano de frio nessa versão; essa resistência pertence à versão revisada posterior.",
+    "O Gnomo das Profundezas amadurece no mesmo ritmo que humanos, é considerado adulto aos 25 anos e vive cerca de 200 a 250 anos. Como Mordenkainen's Tome of Foes não fornece uma tabela de altura específica, a referência de altura de Gnomo do Livro do Jogador é mantida.",
+    "Duergar compartilha as características básicas de Anão. Mordenkainen's Tome of Foes não fornece uma tabela aleatória de altura separada para Duergar; a referência de altura da família Anão é mantida.",
+    "O talento opcional Magia Svirfneblin (Svirfneblin Magic) não é uma característica racial automática: depende da regra de talentos e da permissão do Mestre. Ele permite conjurar Nondetecção em si mesmo à vontade e, uma vez por descanso longo cada, Cegueira/Surdez, Blur e Disfarçar-se."
   ],
   "includedBooks": [
     "Player's Handbook (2014)",
