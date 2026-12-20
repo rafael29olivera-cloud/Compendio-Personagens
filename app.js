@@ -87,7 +87,7 @@ function raceById(id) {
 }
 
 function raceSourceLabel(source) {
-  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)").replace("Volo's Guide to Monsters (2016)", "Guia de Volo para Monstros (2016)");
+  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)").replace("Volo's Guide to Monsters (2016)", "Guia de Volo para Monstros (2016)").replace("Mordenkainen's Tome of Foes (2018)", "Tomo de Inimigos de Mordenkainen (2018)");
 }
 
 function raceAbilityNames(bonuses) {
@@ -175,6 +175,7 @@ function drawRaceDetails() {
     if (race.abilityBonusesChoice) bonuses.push("Escolha "+race.abilityBonusesChoice.count+" outros atributos: +"+race.abilityBonusesChoice.amount+" em cada");
     if (selectedSubrace?.abilityBonuses) bonuses.push(raceAbilityNames(selectedSubrace.abilityBonuses));
   }
+  const selectedLanguages = [...new Set([...(race.languages || []), ...(selectedSubrace?.languages || [])])];
   const heightFormula = height.base ? height.base+' + '+height.modifier : "";
   const maxHeightMetric = height.maximumInches ? (height.maximumInches * 2.54 / 100).toFixed(2).replace(".",",") + " m" : "";
   const maxHeight = height.maximum ? 'Máximo teórico pela tabela: '+height.maximum+(maxHeightMetric?' (~'+maxHeightMetric+')':'') : "";
@@ -183,15 +184,15 @@ function drawRaceDetails() {
     '<p>'+esc(race.summary)+'</p>'+
     (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
     '<div class="summary">'+
-      '<div class="stat"><b>Idade adulta</b><span>'+esc(race.age?.maturity || "Não especificada")+'</span></div>'+
-      '<div class="stat"><b>Longevidade</b><span>'+esc(race.age?.lifespan || "Não especificada")+'</span></div>'+
+      '<div class="stat"><b>Idade adulta</b><span>'+esc((selectedSubrace?.age || race.age)?.maturity || "Não especificada")+'</span></div>'+
+      '<div class="stat"><b>Longevidade</b><span>'+esc((selectedSubrace?.age || race.age)?.lifespan || "Não especificada")+'</span></div>'+
       '<div class="stat"><b>Altura típica</b><span>'+esc(height.typical || race.height?.typical || "Variável")+'</span></div>'+
       '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
       '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
       '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSubrace?.speed?.meters || race.speed?.meters || "—"))+' m</span></div>'+
       ((selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters) ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters)+' m</span></div>' : '')+
       '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
-      '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc((race.languages || []).join(", "))+'</span></div>'+
+      '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc(selectedLanguages.join(", "))+'</span></div>'+
     '</div>'+
     (height.note?'<p class="muted">'+esc(height.note)+'</p>':'')+
     '</section>';
