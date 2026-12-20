@@ -17,8 +17,12 @@ const CLASS_FILES = {
 const CLASS_LABELS = { cleric: "Clérigo", wizard: "Mago", warlock: "Bruxo", rogue: "Ladino", druid: "Druida", bard: "Bardo", barbarian: "Bárbaro", fighter: "Guerreiro", monk: "Monge", paladin: "Paladino", ranger: "Patrulheiro", sorcerer: "Feiticeiro", artificer: "Artífice" };
 
 let classRecords = {};
+let raceRecords = { races: [] };
 let currentClassId = "warlock";
 let selectedSpecializationId = null;
+let currentRaceId = "elf";
+let selectedSubraceId = null;
+let selectedRaceVariantId = null;
 let activeTab = "classes";
 
 const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
@@ -44,6 +48,9 @@ async function init() {
       return [id, await response.json()];
     }));
     classRecords = Object.fromEntries(entries);
+    const raceResponse = await fetch("./data/races.json");
+    if (!raceResponse.ok) throw new Error("Falha ao carregar ./data/races.json: HTTP " + raceResponse.status);
+    raceRecords = await raceResponse.json();
     render();
   } catch (error) {
     $("#content").innerHTML = '<div class="notice">Não foi possível carregar as bibliotecas de classes. Atualize a página e tente novamente.</div>';
@@ -65,14 +72,159 @@ function render() {
     button.addEventListener("click", () => {
       activeTab = button.dataset.tab;
       tabs.querySelectorAll("button").forEach((tab) => tab.setAttribute("aria-selected", String(tab === button)));
-      $("#workarea").innerHTML = activeTab === "classes"
-        ? classView()
-        : '<section class="panel"><h2>Raças e sub-raças</h2><p>Esta seção ficará separada das classes. O catálogo racial será desenvolvido depois da revisão das classes.</p></section>';
+      $("#workarea").innerHTML = activeTab === "classes" ? classView() : raceView();
       if (activeTab === "classes") wireClass();
+      else wireRaces();
     });
   });
   root.insertAdjacentHTML("beforeend", '<div id="workarea">' + classView() + "</div>");
   wireClass();
+}
+
+
+function raceById(id) {
+  return (raceRecords.races || []).find(race => race.id === id);
+}
+
+function raceAbilityNames(bonuses) {
+  const names = {strength:"Força",dexterity:"Destreza",constitution:"Constituição",intelligence:"Inteligência",wisdom:"Sabedoria",charisma:"Carisma"};
+  return Object.entries(bonuses || {}).map(([ability,value]) => "+"+value+" em "+(names[ability] || ability)).join(" · ");
+}
+
+function raceView() {
+  const races = raceRecords.races || [];
+  const selected = raceById(currentRaceId) || races[0];
+  if (!selected) return '<section class="panel"><h2>Raças e sub-raças</h2><p>Nenhuma raça foi carregada.</p></section>';
+  currentRaceId = selected.id;
+  return '<section class="panel race-picker">' +
+    '<div class="eyebrow">Raças e sub-raças · Livro do Jogador (2014)</div>' +
+    '<h2>Escolha uma raça</h2>' +
+    '<p>'+esc(raceRecords.summary || "Catálogo racial.")+'</p>' +
+    '<label>Raça<select id="race-select">'+races.map(race=>'<option value="'+esc(race.id)+'" '+(race.id===currentRaceId?'selected':'')+'>'+esc(race.name)+'</option>').join('')+'</select></label>' +
+    '<div class="domain-grid" id="race-list">'+races.map(race=>'<button class="domain-card race-card '+(race.id===currentRaceId?'active':'')+'" data-race="'+esc(race.id)+'"><strong>'+esc(race.name)+'</strong><small>'+esc(race.sourceLabel || race.source || raceRecords.sourceLabel)+'</small><span>'+esc(race.summary)+'</span></button>').join('')+'</div>' +
+    '</section>' +
+    '<div id="race-details"></div>';
+}
+
+function wireRaces() {
+  $("#race-select").addEventListener("change", () => {
+    currentRaceId = $("#race-select").value;
+    selectedSubraceId = null;
+    selectedRaceVariantId = null;
+    $("#workarea").innerHTML = raceView();
+    wireRaces();
+  });
+  document.querySelectorAll(".race-card").forEach(button => {
+    button.addEventListener("click", () => {
+      currentRaceId = button.dataset.race;
+      selectedSubraceId = null;
+      selectedRaceVariantId = null;
+      $("#race-select").value = currentRaceId;
+      document.querySelectorAll(".race-card").forEach(card=>card.classList.toggle("active",card===button));
+      drawRaceDetails();
+    });
+  });
+  drawRaceDetails();
+}
+
+function raceTraitCard(feature) {
+  const detailRows = [
+    ["Ativação",feature.activation],["Usos",feature.uses],["Recuperação",feature.recovery],
+    ["Dano",feature.damage],["Alcance",feature.range],["CD",feature.save]
+  ].filter(row=>row[1]);
+  let extra = "";
+  if (feature.choice && Array.isArray(feature.choice.options)) {
+    const opts = feature.choice.options;
+    extra += '<div class="spellgroup"><b>Escolha disponível</b><p>'+
+      opts.map(option=>{
+        if (typeof option === "string") return esc(option);
+        return '<span><b>'+esc(option.name || option.id || "Opção")+'</b>'+
+          ((option.damage || option.shape || option.save) ? ' — '+esc([option.damage,option.shape,"Salvaguarda: "+(option.save||"")].filter(Boolean).join(" · ")) : '')+
+          '</span>';
+      }).join('<br>')+'</p></div>';
+  }
+  if (feature.spells?.length) {
+    extra += '<div class="spellgroup"><b>Magias concedidas</b><p>'+
+      feature.spells.map(spell=>esc(spell.level>=3?'Nível '+spell.level+': ':'')+esc(spell.name)+' — '+esc(spell.uses||"")).join('<br>')+
+      '</p></div>';
+  }
+  return '<article class="feature"><div class="meta">'+esc(feature.source || "Livro do Jogador (2014)")+'</div>'+
+    '<h4>'+esc(feature.name)+'</h4><p>'+esc(feature.description)+'</p>'+
+    (detailRows.length?'<div class="mechanics">'+detailRows.map(row=>'<div class="mechanic"><b>'+esc(row[0])+'</b><span>'+esc(row[1])+'</span></div>').join('')+'</div>':'')+
+    extra+'</article>';
+}
+
+function drawRaceDetails() {
+  const race = raceById(currentRaceId);
+  if (!race) return;
+  const subs = race.subraces || [];
+  const selectedSubrace = subs.find(item=>item.id===selectedSubraceId) || null;
+  const variants = race.variants || [];
+  const selectedVariant = variants.find(item=>item.id===selectedRaceVariantId) || null;
+  const height = selectedSubrace?.height || race.height || {};
+  const bonuses = [];
+  if (selectedVariant?.abilityBonusesChoice) {
+    bonuses.push("Escolha "+selectedVariant.abilityBonusesChoice.count+" atributos diferentes: +"+selectedVariant.abilityBonusesChoice.amount+" em cada");
+  } else {
+    if (Object.keys(race.abilityBonuses || {}).length) bonuses.push(raceAbilityNames(race.abilityBonuses));
+    if (race.abilityBonusesChoice) bonuses.push("Escolha "+race.abilityBonusesChoice.count+" outros atributos: +"+race.abilityBonusesChoice.amount+" em cada");
+    if (selectedSubrace?.abilityBonuses) bonuses.push(raceAbilityNames(selectedSubrace.abilityBonuses));
+  }
+  const heightFormula = height.base ? height.base+' + '+height.modifier : "";
+  const maxHeight = height.maximum ? 'Máximo pela rolagem: '+height.maximum : "";
+  let html = '<section class="panel"><div class="eyebrow">'+esc(race.source || raceRecords.sourceLabel)+'</div>'+
+    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+'</h2>'+
+    '<p>'+esc(race.summary)+'</p>'+
+    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
+    '<div class="summary">'+
+      '<div class="stat"><b>Idade adulta</b><span>'+esc(race.age?.maturity || "Não especificada")+'</span></div>'+
+      '<div class="stat"><b>Longevidade</b><span>'+esc(race.age?.lifespan || "Não especificada")+'</span></div>'+
+      '<div class="stat"><b>Altura típica</b><span>'+esc(height.typical || race.height?.typical || "Variável")+'</span></div>'+
+      '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
+      '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
+      '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSubrace?.speed?.meters || race.speed?.meters || "—"))+' m</span></div>'+
+      '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
+      '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc((race.languages || []).join(", "))+'</span></div>'+
+    '</div>'+
+    (height.note?'<p class="muted">'+esc(height.note)+'</p>':'')+
+    '</section>';
+
+  if (subs.length) {
+    html += '<section class="panel"><h3>Escolha uma sub-raça</h3><p>As características básicas de '+esc(race.name)+' permanecem. A opção escolhida acrescenta os aumentos de atributos e as características abaixo.</p>'+
+      '<div class="domain-grid">'+subs.map(item=>'<button class="domain-card subrace-card '+(selectedSubraceId===item.id?'active':'')+'" data-subrace="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(item.source || race.source)+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div></section>';
+  }
+  if (variants.length) {
+    html += '<section class="panel"><h3>Variante opcional</h3><p>Esta opção não é uma sub-raça. Ela substitui as características raciais indicadas e depende da aprovação do Mestre.</p>'+
+      '<div class="domain-grid"><button class="domain-card variant-card '+(selectedRaceVariantId===variants[0].id?'active':'')+'" data-variant="'+esc(variants[0].id)+'"><strong>'+esc(variants[0].name)+'</strong><small>Opcional</small><span>'+esc(variants[0].summary)+'</span></button></div>'+
+      (selectedVariant?'<button class="tab" id="clear-variant" type="button">Usar Humano Padrão</button>':'<p class="muted">Humano Padrão está selecionado.</p>')+'</section>';
+  }
+  if (race.traits?.length) {
+    html += '<section class="panel"><h3>Características raciais</h3>'+race.traits.map(raceTraitCard).join('')+'</section>';
+  } else {
+    html += '<section class="panel"><h3>Características raciais</h3><p class="muted">O Humano padrão não recebe características especiais além dos aumentos de atributos, deslocamento, tamanho e idiomas. Veja a variante opcional acima.</p></section>';
+  }
+  if (selectedSubrace?.traits?.length) {
+    html += '<section class="panel"><h3>Características de '+esc(selectedSubrace.name)+'</h3>'+selectedSubrace.traits.map(raceTraitCard).join('')+'</section>';
+  } else if (subs.length) {
+    html += '<section class="panel"><h3>Características da sub-raça</h3><p class="muted">Selecione uma das sub-raças acima para ver as características exclusivas.</p></section>';
+  }
+  if (selectedVariant?.traits?.length) {
+    html += '<section class="panel"><h3>Características de '+esc(selectedVariant.name)+'</h3>'+selectedVariant.traits.map(raceTraitCard).join('')+'</section>';
+  }
+  html += '<p class="muted">'+esc(raceRecords.heightMethod || '')+'</p>';
+  $("#race-details").innerHTML = html;
+  document.querySelectorAll(".subrace-card").forEach(button=>button.addEventListener("click",()=>{
+    selectedSubraceId=button.dataset.subrace;
+    drawRaceDetails();
+  }));
+  document.querySelectorAll(".variant-card").forEach(button=>button.addEventListener("click",()=>{
+    selectedRaceVariantId=selectedRaceVariantId===button.dataset.variant?null:button.dataset.variant;
+    drawRaceDetails();
+  }));
+  $("#clear-variant")?.addEventListener("click",()=>{
+    selectedRaceVariantId=null;
+    drawRaceDetails();
+  });
 }
 
 function classView() {
