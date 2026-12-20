@@ -1068,6 +1068,1049 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aasimar",
+      "name": "Aasimar",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Descendentes de humanos tocados pelo poder celestial. A herança se manifesta em traços luminosos ou incomuns e pode vir acompanhada de orientação espiritual recebida em sonhos. A linhagem celestial não determina automaticamente a personalidade ou as escolhas morais do personagem.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos.",
+        "lifespan": "Podem viver até aproximadamente 160 anos."
+      },
+      "height": {
+        "typical": "Possuem a mesma faixa de altura e peso dos humanos.",
+        "base": "4'8\"",
+        "modifier": "2d10",
+        "maximum": "7'0\"",
+        "maximumInches": 84,
+        "typicalMetric": "1,47 m a 2,13 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "charisma": 2
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Celestial"
+      ],
+      "traits": [
+        {
+          "id": "aasimar-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "aasimar-celestial-resistance",
+          "name": "Resistência Celestial",
+          "description": "Tem resistência a dano necrótico e radiante.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "damageResistance": [
+              "necrótico",
+              "radiante"
+            ]
+          }
+        },
+        {
+          "id": "aasimar-healing-hands",
+          "name": "Cura pelas Mãos",
+          "description": "Como ação, toca uma criatura e restaura pontos de vida iguais ao seu nível total de personagem. Recupera o uso ao concluir um descanso longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação",
+          "range": "Toque",
+          "healing": "Pontos de vida iguais ao nível total do personagem",
+          "uses": "1 uso",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "aasimar-light-bearer",
+          "name": "Portador da Luz",
+          "description": "Conhece o truque Luz. Carisma é seu atributo de conjuração para esta magia.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "spellcastingAbility": "Carisma",
+          "spells": [
+            {
+              "name": "Luz",
+              "level": 1,
+              "uses": "Truque"
+            }
+          ]
+        }
+      ],
+      "subraces": [
+        {
+          "id": "aasimar-protector-volo",
+          "name": "Aasimar Protetor",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "summary": "A herança celestial se expressa em proteção e asas luminosas, permitindo voar e ferir inimigos com energia radiante.",
+          "abilityBonuses": {
+            "wisdom": 1
+          },
+          "traits": [
+            {
+              "id": "aasimar-radiant-soul",
+              "name": "Alma Radiante",
+              "description": "A partir do 3º nível, como ação, libera energia celestial e ganha asas luminosas que concedem deslocamento de voo de 9 m. A transformação dura 1 minuto ou até encerrá-la como ação bônus. Uma vez em cada um dos seus turnos, quando causar dano a uma criatura com um ataque ou magia, pode acrescentar dano radiante igual ao seu nível total de personagem a um alvo. Depois de usar, precisa concluir um descanso longo para usar novamente.",
+              "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+              "activation": "Ação; encerra como ação bônus",
+              "uses": "1 uso",
+              "recovery": "Descanso longo",
+              "duration": "1 minuto",
+              "damage": "Dano radiante adicional igual ao nível total, uma vez por turno",
+              "bonus": "Deslocamento de voo de 9 m"
+            }
+          ]
+        },
+        {
+          "id": "aasimar-scourge-volo",
+          "name": "Aasimar Flagelo",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "summary": "A energia celestial manifesta-se de forma intensa e perigosa, irradiando luz e queimando criaturas próximas — inclusive o próprio Aasimar.",
+          "abilityBonuses": {
+            "constitution": 1
+          },
+          "traits": [
+            {
+              "id": "aasimar-radiant-consumption",
+              "name": "Consumo Radiante",
+              "description": "A partir do 3º nível, como ação, libera energia divina por 1 minuto ou até encerrar a transformação como ação bônus. Emite luz plena em um raio de 3 m e penumbra por mais 3 m. Ao ativar a característica e no final de cada um dos seus turnos, você e cada criatura a até 3 m sofrem dano radiante igual à metade do seu nível total, arredondada para cima. Além disso, uma vez em cada turno, quando causar dano a uma criatura com um ataque ou magia, pode acrescentar dano radiante igual ao seu nível total a um alvo. Depois de usar, precisa concluir um descanso longo para usar novamente.",
+              "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+              "activation": "Ação; encerra como ação bônus",
+              "area": "Raio de 3 m",
+              "uses": "1 uso",
+              "recovery": "Descanso longo",
+              "duration": "1 minuto",
+              "damage": "Dano radiante igual à metade do nível (arredondado para cima) a você e criaturas próximas; uma vez por turno, +nível total de dano radiante a um alvo",
+              "notes": "O dano de aura ocorre ao ativar e no fim de cada um de seus turnos; afeta você também."
+            }
+          ]
+        },
+        {
+          "id": "aasimar-fallen-volo",
+          "name": "Aasimar Caído",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "summary": "A herança celestial foi marcada por corrupção ou rebeldia. Uma aura sombria e asas espectrais sem capacidade de voo podem aterrorizar criaturas próximas.",
+          "abilityBonuses": {
+            "strength": 1
+          },
+          "traits": [
+            {
+              "id": "aasimar-necrotic-shroud",
+              "name": "Véu Necrótico",
+              "description": "A partir do 3º nível, como ação, manifesta uma aura sombria por 1 minuto ou até encerrá-la como ação bônus. Os olhos tornam-se poços de escuridão e surgem asas espectrais esqueléticas que não permitem voar. Cada criatura que não seja sua aliada a até 3 m e que possa vê-lo faz um teste de resistência de Carisma contra CD 8 + bônus de proficiência + modificador de Carisma; em falha, fica amedrontada até o fim do seu próximo turno. Uma vez em cada um dos seus turnos, quando causar dano a uma criatura com ataque ou magia, pode acrescentar dano necrótico igual ao seu nível total a um alvo. Depois de usar, precisa concluir um descanso longo para usar novamente.",
+              "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+              "activation": "Ação; encerra como ação bônus",
+              "area": "Raio de 3 m",
+              "save": "Carisma contra CD 8 + proficiência + modificador de Carisma",
+              "uses": "1 uso",
+              "recovery": "Descanso longo",
+              "duration": "1 minuto",
+              "damage": "Dano necrótico adicional igual ao nível total, uma vez por turno",
+              "condition": "Amedrontado até o fim do próximo turno em falha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bugbear",
+      "name": "Bugbear",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides goblinoides grandes, de braços compridos e movimentos surpreendentemente furtivos. Combinam força física, alcance incomum e ataques devastadores contra adversários pegos de surpresa.",
+      "age": {
+        "maturity": "Atingem a idade adulta aos 16 anos.",
+        "lifespan": "Vivem até cerca de 80 anos."
+      },
+      "height": {
+        "typical": "Geralmente têm entre 1,83 m e 2,44 m e são muito robustos; o livro descreve peso entre 113 e 159 kg.",
+        "base": "6'0\"",
+        "modifier": "2d12",
+        "maximum": "8'0\"",
+        "maximumInches": 96,
+        "typicalMetric": "1,88 m a 2,44 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "strength": 2,
+        "dexterity": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Goblin"
+      ],
+      "traits": [
+        {
+          "id": "bugbear-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "bugbear-long-limbed",
+          "name": "Membros Alongados",
+          "description": "Quando faz um ataque corpo a corpo no seu turno, seu alcance para esse ataque aumenta em 1,5 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "meleeReachBonusMeters": 1.5
+          }
+        },
+        {
+          "id": "bugbear-powerful-build",
+          "name": "Constituição Poderosa",
+          "description": "Conta como uma categoria de tamanho maior ao determinar sua capacidade de carga e o peso que pode empurrar, arrastar ou erguer.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "effectiveSizeForCarrying": "Uma categoria maior"
+          }
+        },
+        {
+          "id": "bugbear-sneaky",
+          "name": "Furtivo",
+          "description": "Recebe proficiência na perícia Furtividade.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "skillProficiencies": [
+              "Furtividade"
+            ]
+          }
+        },
+        {
+          "id": "bugbear-surprise-attack",
+          "name": "Ataque Surpresa",
+          "description": "Se surpreender uma criatura e acertá-la com um ataque durante seu primeiro turno no combate, o ataque causa 2d6 de dano adicional. Só pode usar esta característica uma vez por combate.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ao acertar no primeiro turno após surpreender o alvo",
+          "uses": "1 vez por combate",
+          "damage": "2d6 adicional",
+          "notes": "O alvo precisa estar surpreso; a característica não se aplica apenas por agir antes de uma criatura que não esteja surpresa."
+        }
+      ]
+    },
+    {
+      "id": "firbolg",
+      "name": "Firbolg",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides feéricos de grande estatura, associados a comunidades florestais, equilíbrio natural e magia druídica. Preferem a discrição, mas são fisicamente poderosos e protegem os lugares que consideram sagrados.",
+      "age": {
+        "maturity": "Atingem a idade adulta por volta dos 30 anos.",
+        "lifespan": "Os mais velhos podem viver até aproximadamente 500 anos."
+      },
+      "height": {
+        "typical": "Geralmente têm entre 2,13 m e 2,44 m e pesam aproximadamente 109 a 136 kg.",
+        "base": "6'2\"",
+        "modifier": "2d12",
+        "maximum": "8'2\"",
+        "maximumInches": 98,
+        "typicalMetric": "1,98 m a 2,49 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "wisdom": 2,
+        "strength": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Élfico",
+        "Gigante"
+      ],
+      "traits": [
+        {
+          "id": "firbolg-firbolg-magic",
+          "name": "Magia Firbolg",
+          "description": "Pode conjurar Detectar Magia e Disfarçar-se usando Sabedoria como atributo de conjuração. Depois de conjurar cada uma dessas magias com esta característica, não pode conjurá-la novamente por meio dela até concluir um descanso curto ou longo. Ao usar Disfarçar-se desta forma, pode parecer até 90 cm mais baixo que sua altura normal.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "spellcastingAbility": "Sabedoria",
+          "spells": [
+            {
+              "name": "Detectar Magia",
+              "level": 1,
+              "uses": "1 vez por descanso curto ou longo"
+            },
+            {
+              "name": "Disfarçar-se",
+              "level": 1,
+              "uses": "1 vez por descanso curto ou longo"
+            }
+          ],
+          "recovery": "Descanso curto ou longo"
+        },
+        {
+          "id": "firbolg-hidden-step",
+          "name": "Passo Oculto",
+          "description": "Como ação bônus, fica magicamente invisível até o início do seu próximo turno ou até atacar, causar dano ou forçar alguém a fazer um teste de resistência. Recupera o uso ao concluir um descanso curto ou longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação bônus",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Até o início do próximo turno ou até atacar, causar dano ou forçar salvaguarda"
+        },
+        {
+          "id": "firbolg-powerful-build",
+          "name": "Constituição Poderosa",
+          "description": "Conta como uma categoria de tamanho maior ao determinar sua capacidade de carga e o peso que pode empurrar, arrastar ou erguer.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "effectiveSizeForCarrying": "Uma categoria maior"
+          }
+        },
+        {
+          "id": "firbolg-speech-beast-leaf",
+          "name": "Fala da Besta e da Folha",
+          "description": "Pode comunicar ideias simples a feras e plantas. Elas compreendem o sentido das suas palavras, mas você não recebe capacidade especial de compreender o que elas dizem. Tem vantagem em testes de Carisma para influenciá-las.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "advantageOnCharismaChecksToInfluence": [
+              "Bestas",
+              "Plantas"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Pequenos goblinoides ágeis e engenhosos que sobrevivem com astúcia, oportunismo e cooperação. Seu tamanho não impede que sejam perigosos quando lutam em condições favoráveis.",
+      "age": {
+        "maturity": "Atingem a idade adulta aos 8 anos.",
+        "lifespan": "Podem viver até cerca de 60 anos."
+      },
+      "height": {
+        "typical": "Geralmente têm entre 0,91 m e 1,22 m e pesam aproximadamente 18 a 36 kg.",
+        "base": "3'5\"",
+        "modifier": "2d4",
+        "maximum": "4'1\"",
+        "maximumInches": 49,
+        "typicalMetric": "0,99 m a 1,25 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "dexterity": 2,
+        "constitution": 1
+      },
+      "size": "Pequeno",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Goblin"
+      ],
+      "traits": [
+        {
+          "id": "goblin-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "goblin-fury-small",
+          "name": "Fúria dos Pequenos",
+          "description": "Quando causa dano a uma criatura maior que você com um ataque ou magia, pode causar dano adicional igual ao seu nível total de personagem. Depois de usar, recupera a característica ao concluir um descanso curto ou longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Quando causa dano a criatura maior",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "damage": "Dano adicional igual ao nível total de personagem"
+        },
+        {
+          "id": "goblin-nimble-escape",
+          "name": "Fuga Ágil",
+          "description": "Pode realizar a ação Desengajar ou Esconder-se como ação bônus em cada um de seus turnos.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação bônus"
+        }
+      ]
+    },
+    {
+      "id": "hobgoblin",
+      "name": "Hobgoblin",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Goblinoides disciplinados, treinados em organização militar, estratégia e hierarquia. Sua cultura valoriza competência, reputação e desempenho diante do grupo.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos.",
+        "lifespan": "Têm expectativa de vida semelhante à humana."
+      },
+      "height": {
+        "typical": "Geralmente têm entre 1,52 m e 1,83 m e pesam aproximadamente 68 a 91 kg.",
+        "base": "4'8\"",
+        "modifier": "2d10",
+        "maximum": "6'4\"",
+        "maximumInches": 76,
+        "typicalMetric": "1,27 m a 1,93 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "constitution": 2,
+        "intelligence": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Goblin"
+      ],
+      "traits": [
+        {
+          "id": "hobgoblin-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "hobgoblin-martial-training",
+          "name": "Treinamento Marcial",
+          "description": "Recebe proficiência com armaduras leves e com duas armas marciais à sua escolha.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "choice": {
+            "count": 2,
+            "options": "Armas marciais"
+          },
+          "effects": {
+            "armorProficiencies": [
+              "Armaduras leves"
+            ]
+          }
+        },
+        {
+          "id": "hobgoblin-saving-face",
+          "name": "Salvar a Face",
+          "description": "Quando erra uma jogada de ataque ou falha em um teste de habilidade ou resistência, pode receber um bônus igual ao número de aliados que consegue ver a até 9 m, até o máximo de +5. Só pode usar depois de ver o resultado do d20, mas antes de o Mestre declarar se o resultado foi sucesso ou falha. Recupera o uso após descanso curto ou longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Depois de ver o d20 e antes do resultado ser declarado",
+          "range": "Aliados a até 9 m que você possa ver",
+          "bonus": "+1 por aliado visível, até +5",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        }
+      ]
+    },
+    {
+      "id": "kenku",
+      "name": "Kenku",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides semelhantes a aves, sem capacidade de voo, conhecidos por imitar sons e reproduzir com precisão escrita e trabalhos manuais. Costumam aprender observando e copiando o que encontram.",
+      "age": {
+        "maturity": "Atingem a maturidade por volta dos 12 anos.",
+        "lifespan": "Podem viver até cerca de 60 anos."
+      },
+      "height": {
+        "typical": "Têm aproximadamente 1,22 m a 1,52 m de altura e pesam cerca de 23 a 27 kg.",
+        "base": "4'4\"",
+        "modifier": "2d8",
+        "maximum": "5'8\"",
+        "maximumInches": 68,
+        "typicalMetric": "1,17 m a 1,73 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "dexterity": 2,
+        "wisdom": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum (leitura e escrita)",
+        "Auran (leitura e escrita)"
+      ],
+      "traits": [
+        {
+          "id": "kenku-expert-forgery",
+          "name": "Falsificação Especializada",
+          "description": "Pode duplicar a caligrafia e os trabalhos manuais de outras criaturas. Tem vantagem em testes feitos para produzir falsificações ou cópias de objetos existentes.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "advantageOnChecks": [
+              "Produzir falsificações",
+              "Duplicar objetos existentes"
+            ]
+          }
+        },
+        {
+          "id": "kenku-training",
+          "name": "Treinamento Kenku",
+          "description": "Recebe proficiência em duas perícias à sua escolha entre Acrobacia, Enganação, Furtividade e Prestidigitação.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "choice": {
+            "count": 2,
+            "options": [
+              "Acrobacia",
+              "Enganação",
+              "Furtividade",
+              "Prestidigitação"
+            ]
+          }
+        },
+        {
+          "id": "kenku-mimicry",
+          "name": "Imitação",
+          "description": "Pode imitar sons que ouviu, inclusive vozes. Uma criatura que ouça a imitação pode perceber que é falsa vencendo um teste resistido de Sabedoria (Intuição) contra seu teste de Carisma (Enganação). Você só pode falar usando sons e frases que tenha ouvido; não possui voz própria para criar sons novos.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "notes": "Pode falar imitando sons e frases já ouvidos; não cria uma voz ou som inteiramente novo."
+        }
+      ],
+      "notes": "O Kenku pode falar por meio da característica Imitação; seus idiomas permitem leitura e escrita, não fala convencional independente."
+    },
+    {
+      "id": "kobold",
+      "name": "Kobold",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Pequenos humanoides reptilianos de comunidades organizadas, famosos por armadilhas, túneis e trabalho em grupo. Compensam a fragilidade física com cooperação e estratégias oportunistas.",
+      "age": {
+        "maturity": "Atingem a idade adulta aos 6 anos.",
+        "lifespan": "Podem viver até cerca de 120 anos, embora poucos alcancem essa idade."
+      },
+      "height": {
+        "typical": "Geralmente têm entre 0,61 m e 0,91 m e pesam cerca de 11 a 16 kg.",
+        "base": "2'1\"",
+        "modifier": "2d4",
+        "maximum": "2'9\"",
+        "maximumInches": 33,
+        "typicalMetric": "0,64 m a 0,84 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "dexterity": 2
+      },
+      "size": "Pequeno",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Dracônico"
+      ],
+      "traits": [
+        {
+          "id": "kobold-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "kobold-grovel-cower-beg",
+          "name": "Encolher-se, Amedrontar e Implorar",
+          "description": "Como ação, encolhe-se e implora por misericórdia, distraindo inimigos. Até o fim do seu próximo turno, seus aliados têm vantagem nas jogadas de ataque contra inimigos a até 3 m de você que possam vê-lo. Recupera o uso após descanso curto ou longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação",
+          "area": "Inimigos a até 3 m que possam ver você",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "duration": "Até o fim do próximo turno"
+        },
+        {
+          "id": "kobold-pack-tactics",
+          "name": "Táticas de Matilha",
+          "description": "Tem vantagem em uma jogada de ataque contra uma criatura se pelo menos um aliado não incapacitado estiver a até 1,5 m do alvo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "advantageOnAttacks": "Quando um aliado não incapacitado está a até 1,5 m do alvo"
+          }
+        },
+        {
+          "id": "kobold-sunlight-sensitivity",
+          "name": "Sensibilidade à Luz Solar",
+          "description": "Tem desvantagem em jogadas de ataque e em testes de Sabedoria (Percepção) baseados em visão quando você, o alvo do ataque ou aquilo que tenta perceber está sob luz solar direta.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada"
+        }
+      ],
+      "notes": "A errata oficial removeu o redutor de Força que aparecia em uma impressão inicial; o aumento de Destreza +2 é mantido."
+    },
+    {
+      "id": "lizardfolk",
+      "name": "Povo-Lagarto",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides reptilianos de mentalidade pragmática, adaptados a pântanos, rios e regiões úmidas. Sobrevivência, alimentação e utilidade dos recursos são prioridades culturais importantes.",
+      "age": {
+        "maturity": "Atingem a maturidade por volta dos 14 anos.",
+        "lifespan": "Raramente vivem além dos 60 anos."
+      },
+      "height": {
+        "typical": "São um pouco mais altos e robustos que humanos; sua altura varia conforme a tabela aleatória.",
+        "base": "4'9\"",
+        "modifier": "2d10",
+        "maximum": "6'5\"",
+        "maximumInches": 77,
+        "typicalMetric": "1,45 m a 1,96 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "constitution": 2,
+        "wisdom": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9,
+        "swimFeet": 30,
+        "swimMeters": 9
+      },
+      "languages": [
+        "Comum",
+        "Dracônico"
+      ],
+      "traits": [
+        {
+          "id": "lizardfolk-bite",
+          "name": "Mordida",
+          "description": "Sua mandíbula é uma arma natural que pode ser usada para ataques desarmados. Ao acertar, causa 1d6 + modificador de Força de dano perfurante, em vez do dano contundente normal de um ataque desarmado.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ataque desarmado",
+          "damage": "1d6 + modificador de Força, perfurante"
+        },
+        {
+          "id": "lizardfolk-cunning-artisan",
+          "name": "Artesão Astuto",
+          "description": "Durante um descanso curto, pode colher ossos e couro de uma criatura morta do tipo besta, constructo, dragão, monstruosidade ou planta, desde que seja Pequena ou maior. Com uma lâmina ou ferramentas apropriadas, fabrica um escudo, clava, azagaia ou 1d4 dardos/agulhas de zarabatana.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Durante um descanso curto",
+          "uses": "Um objeto da lista ou 1d4 dardos/agulas de zarabatana",
+          "notes": "Exige material de criatura elegível e lâmina ou ferramentas apropriadas."
+        },
+        {
+          "id": "lizardfolk-hold-breath",
+          "name": "Prender a Respiração",
+          "description": "Pode prender a respiração por até 15 minutos.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "duration": "15 minutos"
+        },
+        {
+          "id": "lizardfolk-hunters-lore",
+          "name": "Conhecimento do Caçador",
+          "description": "Recebe proficiência em duas perícias à sua escolha entre Adestrar Animais, Natureza, Percepção, Furtividade e Sobrevivência.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "choice": {
+            "count": 2,
+            "options": [
+              "Adestrar Animais",
+              "Natureza",
+              "Percepção",
+              "Furtividade",
+              "Sobrevivência"
+            ]
+          }
+        },
+        {
+          "id": "lizardfolk-natural-armor",
+          "name": "Armadura Natural",
+          "description": "Sua pele escamosa fornece CA 13 + modificador de Destreza quando não está usando armadura. Se a armadura que vestir oferecer CA inferior, pode usar a CA natural. Os benefícios de um escudo se aplicam normalmente.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "naturalArmor": "13 + modificador de Destreza"
+          }
+        },
+        {
+          "id": "lizardfolk-hungry-jaws",
+          "name": "Mandíbulas Famintas",
+          "description": "Como ação bônus, faz um ataque especial de mordida. Se acertar, causa o dano normal da mordida e recebe pontos de vida temporários iguais ao modificador de Constituição (mínimo 1). Recupera o uso após descanso curto ou longo.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação bônus",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo",
+          "damage": "Dano normal da mordida",
+          "temporaryHP": "Modificador de Constituição (mínimo 1)"
+        }
+      ]
+    },
+    {
+      "id": "orc",
+      "name": "Orc",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides robustos, de grande força e presença física. A versão de Volo é diferente do Meio-Orc do Livro do Jogador: trata-se de uma raça própria, com mobilidade agressiva, sentidos no escuro e intuição primal.",
+      "age": {
+        "maturity": "Atingem a idade adulta aos 12 anos.",
+        "lifespan": "Vivem até aproximadamente 50 anos."
+      },
+      "height": {
+        "typical": "Geralmente ultrapassam 1,83 m e pesam aproximadamente 104 a 127 kg.",
+        "base": "5'4\"",
+        "modifier": "2d8",
+        "maximum": "6'8\"",
+        "maximumInches": 80,
+        "typicalMetric": "1,68 m a 2,03 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "strength": 2,
+        "constitution": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Orc"
+      ],
+      "traits": [
+        {
+          "id": "orc-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "orc-aggressive",
+          "name": "Agressivo",
+          "description": "Como ação bônus, pode mover-se até seu deslocamento em direção a um inimigo à sua escolha que consiga ver ou ouvir. Deve terminar esse movimento mais perto do inimigo do que estava antes.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ação bônus",
+          "range": "Até seu deslocamento"
+        },
+        {
+          "id": "orc-primal-intuition",
+          "name": "Intuição Primal",
+          "description": "Recebe proficiência em duas perícias à sua escolha entre Adestrar Animais, Intuição, Intimidação, Medicina, Natureza, Percepção e Sobrevivência.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "choice": {
+            "count": 2,
+            "options": [
+              "Adestrar Animais",
+              "Intuição",
+              "Intimidação",
+              "Medicina",
+              "Natureza",
+              "Percepção",
+              "Sobrevivência"
+            ]
+          }
+        },
+        {
+          "id": "orc-powerful-build",
+          "name": "Constituição Poderosa",
+          "description": "Conta como uma categoria de tamanho maior ao determinar sua capacidade de carga e o peso que pode empurrar, arrastar ou erguer.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "effectiveSizeForCarrying": "Uma categoria maior"
+          }
+        }
+      ],
+      "notes": "Errata oficial aplicada: o aumento de atributo é Força +2 e Constituição +1; Intimidação foi substituída por Intuição Primal, que permite escolher duas perícias."
+    },
+    {
+      "id": "tabaxi",
+      "name": "Tabaxi",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Humanoides felinos curiosos e viajantes, interessados em histórias, artefatos, lugares distantes e descobertas. Seus reflexos, garras e agilidade os tornam exploradores naturais.",
+      "age": {
+        "maturity": "Amadurecem e envelhecem em ritmo equivalente ao dos humanos.",
+        "lifespan": "Têm expectativa de vida semelhante à humana."
+      },
+      "height": {
+        "typical": "São, em média, mais altos que humanos e relativamente esguios.",
+        "base": "4'10\"",
+        "modifier": "2d10",
+        "maximum": "6'6\"",
+        "maximumInches": 78,
+        "typicalMetric": "1,47 m a 1,98 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "dexterity": 2,
+        "charisma": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9,
+        "climbFeet": 20,
+        "climbMeters": 6
+      },
+      "languages": [
+        "Comum",
+        "Um idioma adicional à escolha"
+      ],
+      "traits": [
+        {
+          "id": "tabaxi-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "tabaxi-feline-agility",
+          "name": "Agilidade Felina",
+          "description": "Quando se move no seu turno em combate, pode dobrar seu deslocamento até o fim do turno. Depois de usar, não pode usar novamente até passar um turno em que se mova 0 m.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "activation": "Ao se mover no turno",
+          "bonus": "Deslocamento dobrado até o fim do turno",
+          "recovery": "Após passar um turno movendo-se 0 m"
+        },
+        {
+          "id": "tabaxi-cats-claws",
+          "name": "Garras de Gato",
+          "description": "Recebe deslocamento de escalada de 6 m. Suas garras são armas naturais para ataques desarmados; ao acertar, causam 1d4 + modificador de Força de dano cortante, em vez do dano contundente normal.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "climbingSpeedMeters": 6,
+            "naturalWeaponDamage": "1d4 + modificador de Força, cortante"
+          }
+        },
+        {
+          "id": "tabaxi-cats-talent",
+          "name": "Talento Felino",
+          "description": "Recebe proficiência nas perícias Percepção e Furtividade.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "skillProficiencies": [
+              "Percepção",
+              "Furtividade"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "triton",
+      "name": "Tritão",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Povo aquático que protege as profundezas oceânicas e os locais onde planos elementais ameaçam o mundo. Pode viver fora d'água, mas conserva capacidades anfíbias, resistência ao frio e magia elemental.",
+      "age": {
+        "maturity": "Atingem a maturidade por volta dos 15 anos.",
+        "lifespan": "Podem viver até aproximadamente 200 anos."
+      },
+      "height": {
+        "typical": "São ligeiramente mais baixos que humanos, com altura média em torno de 1,52 m.",
+        "base": "4'6\"",
+        "modifier": "2d10",
+        "maximum": "6'2\"",
+        "maximumInches": 74,
+        "typicalMetric": "1,42 m a 1,88 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "strength": 1,
+        "constitution": 1,
+        "charisma": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9,
+        "swimFeet": 30,
+        "swimMeters": 9
+      },
+      "languages": [
+        "Comum",
+        "Primordial"
+      ],
+      "traits": [
+        {
+          "id": "triton-amphibious",
+          "name": "Anfíbio",
+          "description": "Pode respirar ar e água.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "amphibious": true
+          }
+        },
+        {
+          "id": "triton-control-air-water",
+          "name": "Controle do Ar e da Água",
+          "description": "Pode conjurar Nuvem de Neblina. A partir do 3º nível, também pode conjurar Lufada de Vento; a partir do 5º nível, Muralha de Água. Cada magia só pode ser conjurada uma vez por descanso longo por meio desta característica. Carisma é seu atributo de conjuração.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "spellcastingAbility": "Carisma",
+          "spells": [
+            {
+              "name": "Nuvem de Neblina",
+              "level": 1,
+              "uses": "1 vez por descanso longo"
+            },
+            {
+              "name": "Lufada de Vento",
+              "level": 3,
+              "uses": "1 vez por descanso longo"
+            },
+            {
+              "name": "Muralha de Água",
+              "level": 5,
+              "uses": "1 vez por descanso longo"
+            }
+          ],
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "triton-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Errata oficial de Volo",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "triton-emissary-sea",
+          "name": "Emissário do Mar",
+          "description": "Pode comunicar ideias simples a bestas que respiram água. Elas compreendem o sentido das suas palavras, mas você não recebe capacidade especial de compreender o que elas dizem.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada"
+        },
+        {
+          "id": "triton-guardians-depths",
+          "name": "Guardiões das Profundezas",
+          "description": "Adaptado às pressões e temperaturas extremas do oceano profundo, tem resistência a dano de frio.",
+          "source": "Errata oficial de Volo",
+          "effects": {
+            "damageResistance": [
+              "frio"
+            ]
+          }
+        }
+      ],
+      "notes": "A errata oficial acrescentou Visão no Escuro de 18 m e ajustou Guardiões das Profundezas para conceder resistência a dano de frio."
+    },
+    {
+      "id": "yuan-ti",
+      "name": "Sangue Puro Yuan-ti",
+      "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+      "edition": "2014",
+      "legacy": true,
+      "summary": "Descendentes de uma antiga civilização que transformou a própria linhagem por meio de rituais serpentinos. Sua aparência é quase humana, mas podem apresentar olhos, língua ou traços de serpente. São conhecidos por resistência mágica e conjuração inata.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos.",
+        "lifespan": "Têm expectativa de vida semelhante à humana."
+      },
+      "height": {
+        "typical": "Possuem altura e peso médios semelhantes aos humanos.",
+        "base": "4'8\"",
+        "modifier": "2d10",
+        "maximum": "6'4\"",
+        "maximumInches": 76,
+        "typicalMetric": "1,27 m a 1,93 m pela tabela aleatória."
+      },
+      "abilityBonuses": {
+        "charisma": 2,
+        "intelligence": 1
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "languages": [
+        "Comum",
+        "Abissal",
+        "Dracônico"
+      ],
+      "traits": [
+        {
+          "id": "yuan-ti-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m. Na escuridão, vê apenas tons de cinza.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "yuan-ti-innate-spellcasting",
+          "name": "Conjuração Inata",
+          "description": "Conhece o truque Névoa Venenosa. Pode conjurar Amizade Animal à vontade, mas somente contra serpentes. A partir do 3º nível, pode conjurar Sugestão uma vez por descanso longo. Carisma é seu atributo de conjuração para essas magias.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "spellcastingAbility": "Carisma",
+          "spells": [
+            {
+              "name": "Névoa Venenosa",
+              "level": 1,
+              "uses": "Truque"
+            },
+            {
+              "name": "Amizade Animal",
+              "level": 1,
+              "uses": "À vontade, somente contra serpentes"
+            },
+            {
+              "name": "Sugestão",
+              "level": 3,
+              "uses": "1 vez por descanso longo"
+            }
+          ]
+        },
+        {
+          "id": "yuan-ti-magic-resistance",
+          "name": "Resistência à Magia",
+          "description": "Tem vantagem em testes de resistência contra magias e outros efeitos mágicos.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "savingThrowAdvantage": [
+              "Magias e outros efeitos mágicos"
+            ]
+          }
+        },
+        {
+          "id": "yuan-ti-poison-immunity",
+          "name": "Imunidade a Veneno",
+          "description": "É imune a dano venenoso e à condição envenenado.",
+          "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
+          "effects": {
+            "damageImmunity": [
+              "veneno"
+            ],
+            "conditionImmunity": [
+              "envenenado"
+            ]
+          }
+        }
+      ],
+      "notes": "A errata oficial removeu o traço de alinhamento da descrição racial; não há alinhamento obrigatório."
     }
   ],
   "notes": [
@@ -1077,6 +2120,11 @@
     "As alturas máximas são calculadas a partir das tabelas aleatórias de altura, e podem diferir de descrições narrativas gerais como 'mais de 1,83 m'.",
     "A variante de Tasha que permite realocar aumentos de atributos não está incluída nesta etapa; este arquivo representa as regras raciais originais do PHB 2014.",
     "Drow possui Sensibilidade à Luz Solar no PHB 2014; esta penalidade não deve ser confundida com as regras revisadas de livros posteriores.",
-    "O Livro do Jogador menciona os Gnomos das Profundezas (svirfneblin) em um texto lateral, mas não fornece ali uma ficha racial completa com aumentos de atributos e características jogáveis. Eles serão acrescentados à família dos Gnomos quando trabalharmos o livro que apresenta suas regras."
+    "O Livro do Jogador menciona os Gnomos das Profundezas (svirfneblin) em um texto lateral, mas não fornece ali uma ficha racial completa com aumentos de atributos e características jogáveis. Eles serão acrescentados à família dos Gnomos quando trabalharmos o livro que apresenta suas regras.",
+    "Volo's Guide to Monsters acrescenta 12 raças jogáveis nesta biblioteca: Aasimar, Bugbear, Firbolg, Goblin, Hobgoblin, Kenku, Kobold, Povo-Lagarto, Orc, Tabaxi, Tritão e Sangue Puro Yuan-ti.",
+    "Aasimar possui três sub-raças na versão de Volo: Protetor, Flagelo e Caído. Seus aumentos de atributos e poderes de 3º nível aparecem na família Aasimar.",
+    "As opções monstruosas de Volo permanecem como versões legadas de 2014. Quando uma edição posterior revisar uma dessas raças, ela será adicionada à mesma família como versão alternativa, sem substituir silenciosamente esta ficha.",
+    "Errata oficial aplicada: ajustes de Orc (Força +2, Constituição +1 e Intuição Primal), Kobold (retirada da penalidade de Força) e Tritão (Visão no Escuro e resistência a frio em Guardiões das Profundezas). Os traços de alinhamento removidos pela errata não foram incluídos como regras obrigatórias.",
+    "O Livro do Jogador usa 'Meio-Orc' como raça própria; o Orc de Volo é uma opção distinta e aparece em sua própria entrada."
   ]
 }
