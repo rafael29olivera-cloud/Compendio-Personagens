@@ -107,7 +107,8 @@ function raceView() {
     '<label>Raça<select id="race-select">'+races.map(race=>'<option value="'+esc(race.id)+'" '+(race.id===currentRaceId?'selected':'')+'>'+esc(race.name)+'</option>').join('')+'</select></label>' +
     '<div class="domain-grid" id="race-list">'+races.map(race=>'<button class="domain-card race-card '+(race.id===currentRaceId?'active':'')+'" data-race="'+esc(race.id)+'"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourceLabel(race.source))+'</small><span>'+esc(race.summary)+'</span></button>').join('')+'</div>' +
     '</section>' +
-    '<div id="race-details"></div>';
+    '<div id="race-details"></div>' +
+    (raceRecords.notes?.length ? '<details class="panel"><summary>Notas sobre as regras e as fontes</summary><ul>'+raceRecords.notes.map(note=>'<li>'+esc(note)+'</li>').join('')+'</ul></details>' : '');
 }
 
 function wireRaces() {
