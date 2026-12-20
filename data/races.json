@@ -17,7 +17,11 @@
       },
       "height": {
         "typical": "Entre 1,22 m e 1,52 m, com constituição compacta.",
-        "note": "A altura exata varia conforme a sub-raça. O máximo abaixo é o maior resultado possível da tabela aleatória de altura do livro."
+        "base": "3'8\"",
+        "modifier": "2d4",
+        "maximum": "4'4\"",
+        "maximumInches": 52,
+        "note": "O Anão da Colina usa esta linha; o Anão da Montanha parte de 4'0\" e pode alcançar 4'8\" na tabela aleatória."
       },
       "size": "Médio",
       "speed": {
@@ -33,6 +37,12 @@
         "Anão"
       ],
       "traits": [
+        {
+          "id": "dwarf-heavy-armor-speed",
+          "name": "Passo Anão",
+          "description": "Seu deslocamento de caminhada não é reduzido por vestir armadura pesada.",
+          "source": "Player's Handbook (2014)"
+        },
         {
           "id": "dwarf-darkvision",
           "name": "Visão no Escuro",
@@ -162,7 +172,11 @@
       },
       "height": {
         "typical": "De menos de 1,52 m a mais de 1,83 m, geralmente com porte esguio.",
-        "note": "A tabela de altura varia para o Drow; consulte a altura da sub-raça escolhida."
+        "base": "4'6\"",
+        "modifier": "2d10",
+        "maximum": "6'2\"",
+        "maximumInches": 74,
+        "note": "Alto Elfo e Elfo da Floresta usam esta linha; o Drow usa 4'5\" + 2d6 e pode alcançar 5'5\"."
       },
       "size": "Médio",
       "speed": {
@@ -315,7 +329,11 @@
               "source": "Player's Handbook (2014)"
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "speed": {
+            "feet": 35,
+            "meters": 10.5
+          }
         },
         {
           "id": "dark-elf",
@@ -401,7 +419,11 @@
       },
       "height": {
         "typical": "Em média cerca de 0,91 m de altura.",
-        "note": "Pés-Leves e Robustos usam a mesma faixa de altura da tabela aleatória."
+        "base": "2'7\"",
+        "modifier": "2d4",
+        "maximum": "3'3\"",
+        "maximumInches": 39,
+        "note": "Pés-Leves e Robustos usam a mesma tabela de altura."
       },
       "size": "Pequeno",
       "speed": {
@@ -718,7 +740,7 @@
         "modifier": "2d4",
         "maximum": "3'7\"",
         "maximumInches": 43,
-        "note": "O máximo corresponde ao maior resultado da tabela aleatória de altura."
+        "note": "As duas sub-raças de Gnomo usam a mesma tabela de altura."
       },
       "size": "Pequeno",
       "speed": {
