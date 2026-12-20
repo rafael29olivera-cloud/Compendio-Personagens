@@ -1184,15 +1184,15 @@
             {
               "id": "aasimar-radiant-consumption",
               "name": "Consumo Radiante",
-              "description": "A partir do 3º nível, como ação, libera energia divina por 1 minuto ou até encerrar a transformação como ação bônus. Emite luz plena em um raio de 3 m e penumbra por mais 3 m. Ao ativar a característica e no final de cada um dos seus turnos, você e cada criatura a até 3 m sofrem dano radiante igual à metade do seu nível total, arredondada para cima. Além disso, uma vez em cada turno, quando causar dano a uma criatura com um ataque ou magia, pode acrescentar dano radiante igual ao seu nível total a um alvo. Depois de usar, precisa concluir um descanso longo para usar novamente.",
+              "description": "A partir do 3º nível, como ação, libera energia divina por 1 minuto ou até encerrar a transformação como ação bônus. Emite luz plena em um raio de 3 m e penumbra por mais 3 m. No final de cada um dos seus turnos, você e cada criatura a até 3 m sofrem dano radiante igual à metade do seu nível total, arredondada para cima. Além disso, uma vez em cada turno, quando causar dano a uma criatura com um ataque ou magia, pode acrescentar dano radiante igual ao seu nível total a um alvo. Depois de usar, precisa concluir um descanso longo para usar novamente.",
               "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
               "activation": "Ação; encerra como ação bônus",
               "area": "Raio de 3 m",
               "uses": "1 uso",
               "recovery": "Descanso longo",
               "duration": "1 minuto",
-              "damage": "Dano radiante igual à metade do nível (arredondado para cima) a você e criaturas próximas; uma vez por turno, +nível total de dano radiante a um alvo",
-              "notes": "O dano de aura ocorre ao ativar e no fim de cada um de seus turnos; afeta você também."
+              "damage": "No final de cada turno: metade do nível (arredondada para cima) a você e criaturas a até 3 m; adicional de nível total a um alvo, uma vez por turno",
+              "notes": "O dano da aura não é aplicado imediatamente ao ativar; ocorre no final dos seus turnos. A característica também pode ferir o próprio Aasimar."
             }
           ]
         },
@@ -1297,12 +1297,12 @@
         {
           "id": "bugbear-surprise-attack",
           "name": "Ataque Surpresa",
-          "description": "Se surpreender uma criatura e acertá-la com um ataque durante seu primeiro turno no combate, o ataque causa 2d6 de dano adicional. Só pode usar esta característica uma vez por combate.",
+          "description": "Se surpreender uma criatura e acertá-la com um ataque durante seu primeiro turno no combate, o ataque causa 2d6 de dano adicional a essa criatura.",
           "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
           "activation": "Ao acertar no primeiro turno após surpreender o alvo",
-          "uses": "1 vez por combate",
+          "uses": "Aplica-se aos ataques que atendam às condições de surpresa no primeiro turno",
           "damage": "2d6 adicional",
-          "notes": "O alvo precisa estar surpreso; a característica não se aplica apenas por agir antes de uma criatura que não esteja surpresa."
+          "notes": "O texto oficial não estabelece um limite de uma vez por combate: a condição é surpreender a criatura e acertá-la no primeiro turno."
         }
       ]
     },
