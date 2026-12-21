@@ -127,7 +127,8 @@
               }
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Em comparação com os anões da montanha, tendem a ser mais compactos e de tons de pele mais quentes ou bronzeados; cabelos e barbas seguem a variedade comum dos anões."
         },
         {
           "id": "mountain-dwarf",
@@ -157,7 +158,8 @@
               }
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Costumam ser um pouco mais altos e robustos que os anões da colina, e tendem a tons de pele mais claros em algumas tradições."
         },
         {
           "id": "duergar",
@@ -225,7 +227,8 @@
               "description": "Tem desvantagem em jogadas de ataque e em testes de Sabedoria (Percepção) baseados em visão quando você, o alvo do ataque ou aquilo que tenta perceber está sob luz solar direta.",
               "source": "Mordenkainen's Tome of Foes (2018)"
             }
-          ]
+          ],
+          "appearance": "A pele é normalmente cinzenta, lembrando pedra ou cinza; cabelos e barbas costumam ser pálidos, brancos ou cinzentos. O visual é frequentemente severo e adaptado à vida subterrânea."
         }
       ],
       "variants": [
@@ -312,9 +315,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um desenho dracônico na pele, normalmente associado a linhas e formas que lembram selos, fechaduras ou barreiras."
         }
-      ]
+      ],
+      "appearance": "Baixos e robustos, com tronco largo, ombros fortes e constituição compacta. A pele varia bastante entre povos e regiões, de tons bronzeados e castanhos a tons mais claros. Cabelos costumam ser espessos e usados longos ou trançados; barbas e bigodes são muito comuns e frequentemente recebem tranças, anéis e adornos."
     },
     {
       "id": "elf",
@@ -437,7 +442,8 @@
               }
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Aparência esguia e refinada, com orelhas pontudas; tons de pele e cabelo variam conforme a cultura e a região, sem uma cor universal obrigatória."
         },
         {
           "id": "wood-elf",
@@ -488,7 +494,8 @@
           "speed": {
             "feet": 35,
             "meters": 10.5
-          }
+          },
+          "appearance": "A pele costuma ter tonalidade acobreada, às vezes com nuances esverdeadas; cabelos tendem a castanho ou preto, ocasionalmente louro ou acobreado; olhos frequentemente verdes, castanhos ou cor de avelã."
         },
         {
           "id": "dark-elf",
@@ -559,7 +566,8 @@
               ]
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Na apresentação clássica do Subterrâneo, costuma ter pele escura em tons de carvão ou ébano, cabelos brancos ou prateados e olhos muito claros ou avermelhados. Em outras ambientações podem existir variações, mas esses são os traços mais reconhecíveis."
         },
         {
           "id": "eladrin",
@@ -596,7 +604,8 @@
                 ]
               }
             }
-          ]
+          ],
+          "appearance": "Mantém a silhueta élfica esguia e as orelhas pontudas, mas a aparência pode refletir a estação: primavera mais fresca e florida, verão luminoso e intenso, outono em tons quentes e inverno pálido e frio. A influência sazonal pode alterar cabelo, pele e olhos."
         },
         {
           "id": "sea-elf",
@@ -653,7 +662,8 @@
               "description": "Por meio de gestos e sons, pode comunicar ideias simples a qualquer fera que possua deslocamento de natação inato.",
               "source": "Mordenkainen's Tome of Foes (2018)"
             }
-          ]
+          ],
+          "appearance": "A pele costuma apresentar tons azulados, verdes ou azul-esverdeados; cabelos podem lembrar algas, corais ou águas profundas. Membranas entre os dedos e outros traços aquáticos são comuns."
         },
         {
           "id": "shadar-kai",
@@ -696,7 +706,8 @@
                 "resistanceDuration": "Até o início do próximo turno"
               }
             }
-          ]
+          ],
+          "appearance": "A influência do Pendor das Sombras deixa a pele pálida, acinzentada ou quase sem cor. Cabelos tendem a ser pálidos ou negros; olhos e expressões podem parecer frios, e marcas, cicatrizes e adornos escuros são frequentes."
         }
       ],
       "variants": [
@@ -778,9 +789,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um desenho dracônico na pele; costuma parecer discreta ou sombria, mas o formato exato varia entre portadores."
         }
-      ]
+      ],
+      "appearance": "Humanoides esguios, de movimentos graciosos e orelhas longas e pontudas. Em geral têm pouca ou nenhuma pilosidade facial ou corporal. Tom de pele, cabelo e olhos variam segundo a linhagem e a região; traços finos e olhos expressivos são frequentes."
     },
     {
       "id": "halfling",
@@ -859,7 +872,8 @@
               "source": "Player's Handbook (2014)"
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Costumam ter porte mais leve e discreto, com os traços comuns dos halflings; sua aparência não possui uma cor de pele exclusiva."
         },
         {
           "id": "stout-halfling",
@@ -891,7 +905,8 @@
               }
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Tendem a ser mais robustos e resistentes, com constituição mais larga; a aparência geral segue a variedade comum dos halflings."
         }
       ],
       "variants": [
@@ -973,7 +988,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, frequentemente associado a formas delicadas ou orgânicas."
         },
         {
           "id": "mark-of-hospitality",
@@ -1058,9 +1074,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele; o desenho é próprio de cada portador."
         }
-      ]
+      ],
+      "appearance": "Pequenos, de corpo compacto e tendência a uma constituição roliça. A pele costuma variar de clara a bronzeada, muitas vezes com rubor; cabelos geralmente castanhos ou castanho-claros, frequentemente ondulados, e olhos castanhos ou cor de avelã. Pés largos e peludos são uma marca comum."
     },
     {
       "id": "human",
@@ -1235,7 +1253,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um desenho dracônico na pele, com traços próprios de cada portador."
         },
         {
           "id": "mark-of-handling",
@@ -1327,7 +1346,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, associado a formas vivas ou naturais."
         },
         {
           "id": "mark-of-making",
@@ -1429,7 +1449,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, associado a linhas geométricas ou formas de ferramentas."
         },
         {
           "id": "mark-of-passage",
@@ -1529,7 +1550,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, frequentemente associado a caminhos, rotas ou movimento."
         },
         {
           "id": "mark-of-sentinel",
@@ -1615,9 +1637,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, associado a proteção e vigilância."
         }
-      ]
+      ],
+      "appearance": "Aparência extremamente diversa: altura, porte, tom de pele, textura e cor do cabelo e cor dos olhos variam entre povos, famílias e regiões. Não existe um único padrão físico humano."
     },
     {
       "id": "dragonborn",
@@ -1741,7 +1765,8 @@
             "damageResistance": "Tipo escolhido na Ancestralidade Dracônica"
           }
         }
-      ]
+      ],
+      "appearance": "Humanoides dracônicos altos e fortes, com escamas finas pelo corpo, focinho, dentes e garras. Não possuem asas nem cauda na versão padrão do Livro do Jogador. As escamas podem ser metálicas ou cromáticas — como cobre, bronze, ouro, prata, vermelho, verde, azul, branco ou negro — e algumas linhagens apresentam cores mais apagadas ou misturadas."
     },
     {
       "id": "gnome",
@@ -1830,7 +1855,8 @@
               "source": "Player's Handbook (2014)"
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Mantém a pequena estatura gnômica; costuma aparecer com tons de pele terrosos, cabelo em cores naturais ou vivas e uma aparência ágil e vivaz."
         },
         {
           "id": "rock-gnome",
@@ -1869,7 +1895,8 @@
               }
             }
           ],
-          "source": "Player's Handbook (2014)"
+          "source": "Player's Handbook (2014)",
+          "appearance": "Geralmente tem aparência mais robusta e prática, frequentemente com mãos marcadas pelo trabalho artesanal; conserva a grande variedade de cores de pele e cabelo dos gnomos."
         },
         {
           "id": "deep-gnome",
@@ -1925,7 +1952,8 @@
                 "Subcomum"
               ]
             }
-          ]
+          ],
+          "appearance": "Pele em tons de cinza, marrom acinzentado ou dun, com olhos escuros ou cinzentos. Muitos usam pouco cabelo ou são carecas; a aparência é discreta, adaptada a viver no Subterrâneo."
         }
       ],
       "variants": [
@@ -2012,9 +2040,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, com linhas que podem lembrar escrita ou caracteres."
         }
-      ]
+      ],
+      "appearance": "Pequenos, de feições marcadas, orelhas pontudas, maçãs do rosto altas e queixo definido. A pele pode variar de bronze-avermelhado e marrom amadeirado a cinza-pedra; cabelos aparecem em muitas cores, e olhos costumam ser muito escuros e brilhantes. Cabelos desalinhados e penteados excêntricos são comuns."
     },
     {
       "id": "half-elf",
@@ -2184,7 +2214,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, associado à percepção e à revelação de detalhes."
         },
         {
           "id": "mark-of-storm",
@@ -2279,9 +2310,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um símbolo dracônico na pele, com linhas que podem lembrar vento, nuvens ou relâmpagos."
         }
-      ]
+      ],
+      "appearance": "Misturam traços humanos e élficos. Podem ter a variedade de tons de pele e cabelo de ambos os povos, orelhas pontudas e olhos frequentemente herdados do lado élfico. O porte tende a ficar entre o corpo esguio dos elfos e a constituição mais larga de muitos humanos."
     },
     {
       "id": "half-orc",
@@ -2444,9 +2477,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "A marca aparece como um desenho dracônico na pele, com traços próprios de cada portador."
         }
-      ]
+      ],
+      "appearance": "Geralmente altos, largos e musculosos, com pele em tons humanos frequentemente acinzentados ou esverdeados, mandíbula forte, testa pesada e caninos inferiores proeminentes que lembram pequenas presas. O cabelo e os olhos variam bastante."
     },
     {
       "id": "tiefling",
@@ -2533,7 +2568,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não exige cor específica de pele, chifres ou olhos."
         },
         {
           "id": "tiefling-baalzebul",
@@ -2568,7 +2604,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; pequenas diferenças podem aparecer em chifres, olhos ou marcas, mas não há uma aparência obrigatória por linhagem."
         },
         {
           "id": "tiefling-dispater",
@@ -2603,7 +2640,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não fixa cor de pele, cabelo ou formato dos chifres."
         },
         {
           "id": "tiefling-fierna",
@@ -2638,7 +2676,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não fixa cor de pele, cabelo ou formato dos chifres."
         },
         {
           "id": "tiefling-glasya",
@@ -2673,7 +2712,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não fixa cor de pele, cabelo ou formato dos chifres."
         },
         {
           "id": "tiefling-levistus",
@@ -2708,7 +2748,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a associação ao frio pode inspirar cores frias, mas azul ou branco não são exigências das regras."
         },
         {
           "id": "tiefling-mammon",
@@ -2743,7 +2784,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não fixa cor de pele, cabelo ou formato dos chifres."
         },
         {
           "id": "tiefling-mephistopheles",
@@ -2778,7 +2820,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem não fixa cor de pele, cabelo ou formato dos chifres."
         },
         {
           "id": "tiefling-zariel",
@@ -2813,9 +2856,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Mantém os traços infernais comuns dos Tieflings; a linhagem pode inspirar uma aparência imponente ou marcial, sem exigir cor específica."
         }
-      ]
+      ],
+      "appearance": "Parecem humanoides marcados por uma herança infernal: normalmente têm chifres de formatos variados, cauda espessa e não preênsil, caninos pontiagudos e olhos de cor sólida, sem branco ou pupila visível (podem ser negros, vermelhos, brancos, prateados ou dourados). A pele pode cobrir toda a variedade de tons humanos — inclusive muito claros — e também vários tons de vermelho. Cabelos costumam ser escuros, mas azul e roxo também são comuns."
     },
     {
       "id": "aasimar",
@@ -2918,7 +2963,8 @@
               "damage": "Dano radiante adicional igual ao nível total, uma vez por turno",
               "bonus": "Deslocamento de voo de 9 m"
             }
-          ]
+          ],
+          "appearance": "A herança celestial pode se manifestar em olhos luminosos, cabelo brilhante ou traços especialmente radiantes; a aparência humana de base continua variada."
         },
         {
           "id": "aasimar-scourge-volo",
@@ -2942,7 +2988,8 @@
               "damage": "No final de cada turno: metade do nível (arredondada para cima) a você e criaturas a até 3 m; adicional de nível total a um alvo, uma vez por turno",
               "notes": "O dano da aura não é aplicado imediatamente ao ativar; ocorre no final dos seus turnos. A característica também pode ferir o próprio Aasimar."
             }
-          ]
+          ],
+          "appearance": "A aparência pode transmitir uma luminosidade intensa ou inquietante, como se a energia celestial pressionasse para sair; marcas brilhantes podem aparecer durante a manifestação do poder."
         },
         {
           "id": "aasimar-fallen-volo",
@@ -2967,9 +3014,11 @@
               "damage": "Dano necrótico adicional igual ao nível total, uma vez por turno",
               "condition": "Amedrontado até o fim do próximo turno em falha"
             }
-          ]
+          ],
+          "appearance": "A aparência pode ser mais sombria ou marcada por sinais de perda da graça, como sombras ao redor dos olhos ou uma presença inquietante; não há uma cor de pele obrigatória."
         }
-      ]
+      ],
+      "appearance": "De aparência majoritariamente humana, mas com algo luminoso ou sobrenatural: olhos podem brilhar ou ter tons claros e metálicos, traços parecem especialmente harmoniosos e algumas pessoas exibem marcas de luz, brilho na pele ou uma presença serena. Tons de pele, cabelos e corpos continuam variados; a herança celestial não exige uma aparência única."
     },
     {
       "id": "bugbear",
@@ -3075,7 +3124,8 @@
             }
           ]
         }
-      ]
+      ],
+      "appearance": "Humanoides goblinoides grandes, de braços longos, corpo desengonçado e postura muitas vezes curvada. O corpo costuma ser coberto por pelos grossos, especialmente na cabeça e nos braços; focinho, orelhas pontudas, dentes e olhos atentos reforçam a aparência bestial. Pelagem e pele variam entre castanhos, amarelados e tons avermelhados."
     },
     {
       "id": "firbolg",
@@ -3162,7 +3212,8 @@
             ]
           }
         }
-      ]
+      ],
+      "appearance": "Humanoides muito altos e largos, com aparência gentil ou rústica. Costumam ter orelhas e narizes proeminentes, traços bovinos discretos e cabelos espessos, às vezes com aspecto de musgo ou folhas. Tons de pele e cabelo variam; muitos parecem ligados a florestas e ambientes naturais."
     },
     {
       "id": "goblin",
@@ -3226,7 +3277,8 @@
       ],
       "additionalSources": [
         "Eberron: Rising from the Last War (2019)"
-      ]
+      ],
+      "appearance": "Pequenos humanoides de orelhas grandes e pontudas, testa inclinada, nariz achatado e dentes afiados. A pele costuma aparecer em tons de amarelo, laranja, vermelho ou verde, variando entre indivíduos e tribos; olhos geralmente são vivos e expressivos."
     },
     {
       "id": "hobgoblin",
@@ -3299,7 +3351,8 @@
       ],
       "additionalSources": [
         "Eberron: Rising from the Last War (2019)"
-      ]
+      ],
+      "appearance": "Goblinoides de porte alto e físico rígido, com orelhas pontudas, rosto anguloso e traços marciais. A pele costuma ter tons avermelhados, alaranjados ou vermelho-acastanhados; cabelos escuros e olhos atentos são comuns. A aparência varia entre povos e culturas."
     },
     {
       "id": "kenku",
@@ -3369,7 +3422,8 @@
           "notes": "Pode falar imitando sons e frases já ouvidos; não cria uma voz ou som inteiramente novo."
         }
       ],
-      "notes": "O Kenku pode falar por meio da característica Imitação; seus idiomas permitem leitura e escrita, não fala convencional independente."
+      "notes": "O Kenku pode falar por meio da característica Imitação; seus idiomas permitem leitura e escrita, não fala convencional independente.",
+      "appearance": "Humanoides com aparência de aves, cobertos de penas e com bico, olhos pequenos e membros terminando em garras capazes de manipular objetos. As penas tendem a tons de corvos e gralhas — pretos, cinzentos ou castanhos —, mas podem variar. Na versão de Volo, não possuem asas funcionais nem capacidade de voar."
     },
     {
       "id": "kobold",
@@ -3439,7 +3493,8 @@
           "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada"
         }
       ],
-      "notes": "A errata oficial removeu o redutor de Força que aparecia em uma impressão inicial; o aumento de Destreza +2 é mantido."
+      "notes": "A errata oficial removeu o redutor de Força que aparecia em uma impressão inicial; o aumento de Destreza +2 é mantido.",
+      "appearance": "Pequenos humanoides reptilianos com focinho, escamas, cauda e mãos com garras. As cores e padrões das escamas variam muito entre tribos: podem ser cinzentos, marrons, avermelhados, verdes, azulados ou apresentar listras e manchas."
     },
     {
       "id": "lizardfolk",
@@ -3536,7 +3591,8 @@
           "damage": "Dano normal da mordida",
           "temporaryHP": "Modificador de Constituição (mínimo 1)"
         }
-      ]
+      ],
+      "appearance": "Humanoides reptilianos cobertos por escamas, com focinho alongado, dentes afiados, garras e cauda. A coloração costuma acompanhar o ambiente e pode incluir verdes, marrons, cinzentos e tons de pântano; cristas e formas do corpo variam de indivíduo para indivíduo."
     },
     {
       "id": "orc",
@@ -3619,7 +3675,8 @@
       "notes": "Errata oficial aplicada: o aumento de atributo é Força +2 e Constituição +1; Intimidação foi substituída por Intuição Primal, que permite escolher duas perícias.",
       "additionalSources": [
         "Eberron: Rising from the Last War (2019)"
-      ]
+      ],
+      "appearance": "Humanoides altos e poderosos, de ombros largos, musculatura pesada, pele frequentemente cinzenta ou cinza-esverdeada e caninos inferiores que se projetam como presas. O rosto costuma ter mandíbula forte, nariz largo e sobrancelhas marcadas."
     },
     {
       "id": "tabaxi",
@@ -3696,7 +3753,8 @@
             ]
           }
         }
-      ]
+      ],
+      "appearance": "Humanoides felinos cobertos de pelo, com orelhas de gato, olhos felinos, vibrissas, cauda e garras retráteis. A pelagem pode lembrar diferentes felinos, com manchas, listras, rosetas ou cores uniformes; porte, focinho e padrões variam muito."
     },
     {
       "id": "triton",
@@ -3795,7 +3853,8 @@
           }
         }
       ],
-      "notes": "A errata oficial acrescentou Visão no Escuro de 18 m e ajustou Guardiões das Profundezas para conceder resistência a dano de frio."
+      "notes": "A errata oficial acrescentou Visão no Escuro de 18 m e ajustou Guardiões das Profundezas para conceder resistência a dano de frio.",
+      "appearance": "Humanoides aquáticos com pele em tons de azul, verde ou turquesa, muitas vezes com reflexos perolados. Podem apresentar membranas entre os dedos, pequenas barbatanas, guelras discretas e cabelos que lembram algas ou correntes. Os detalhes variam conforme a linhagem e o ambiente oceânico."
     },
     {
       "id": "yuan-ti",
@@ -3890,7 +3949,8 @@
           }
         }
       ],
-      "notes": "A errata oficial removeu o traço de alinhamento da descrição racial; não há alinhamento obrigatório."
+      "notes": "A errata oficial removeu o traço de alinhamento da descrição racial; não há alinhamento obrigatório.",
+      "appearance": "Os Sangues Puros parecem quase humanos, mas podem apresentar escamas discretas, olhos de serpente, língua bifurcada, pupilas verticais ou traços faciais reptilianos. A pele humana varia de tons castanhos a amarelados e avermelhados; as escamas podem ser pretas, verdes, marrons, azuis, vermelhas ou até albinas, com padrões diversos."
     },
     {
       "id": "gith",
@@ -3982,7 +4042,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Geralmente têm pele amarelada ou verde-amarelada, corpo alto e magro, feições angulosas e nariz achatado. Cabelos e penteados variam conforme a tradição militar e cultural."
         },
         {
           "id": "githzerai",
@@ -4036,9 +4097,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "appearance": "Costumam ser esguios, às vezes quase ascéticos, com pele salpicada em tons de amarelo, verde ou marrom e feições angulosas."
         }
-      ]
+      ],
+      "appearance": "Humanoides esguios e angulosos, com feições alienígenas, nariz achatado ou estreito, olhos fundos e orelhas pontudas. Tons de pele variam entre amarelo, verde, oliva e marrom, às vezes salpicados ou manchados. As duas linhagens compartilham a ancestralidade, mas têm estilos e apresentação próprios."
     },
     {
       "id": "changeling",
@@ -4103,7 +4166,8 @@
             ]
           }
         }
-      ]
+      ],
+      "appearance": "Na forma verdadeira, costuma ter pele muito clara ou pálida, olhos sem cor definida e cabelo branco-prateado. Os traços faciais são pouco marcados e podem parecer quase inacabados. Changelings frequentemente usam outras aparências como máscaras e podem alterar cor da pele, cabelo, voz, altura e peso dentro dos limites da própria categoria de tamanho."
     },
     {
       "id": "kalashtar",
@@ -4176,7 +4240,8 @@
             "immuneToMagicRequiringDreaming": true
           }
         }
-      ]
+      ],
+      "appearance": "Fisicamente parecem humanos, com a mesma diversidade de tons de pele, cabelos e olhos. Em geral são descritos como altos ou esguios, com feições simétricas e um pouco angulosas; os olhos podem brilhar quando estão concentrados ou sentem emoções fortes."
     },
     {
       "id": "shifter",
@@ -4263,7 +4328,8 @@
               "description": "Enquanto estiver transformado, recebe 1d6 pontos de vida temporários adicionais e bônus de +1 na CA.",
               "source": "Eberron: Rising from the Last War (2019)"
             }
-          ]
+          ],
+          "appearance": "Durante a transformação, a pele pode ficar mais espessa ou coberta por pelo; a aparência costuma evocar ursos ou javalis, embora a herança individual possa variar."
         },
         {
           "id": "shifter-longtooth",
@@ -4292,7 +4358,8 @@
               "description": "Enquanto estiver transformado, pode realizar um ataque desarmado com as presas como ação bônus. Em um acerto, causa dano perfurante de 1d6 + modificador de Força.",
               "source": "Eberron: Rising from the Last War (2019)"
             }
-          ]
+          ],
+          "appearance": "Durante a transformação, os caninos crescem e o rosto assume traços lupinos; muitos lembram lobos ou outros predadores de matilha."
         },
         {
           "id": "shifter-swiftstride",
@@ -4321,7 +4388,8 @@
               "description": "Enquanto estiver transformado, seu deslocamento de caminhada aumenta em 3 m. Além disso, como reação quando uma criatura termina seu turno a até 1,5 m de você, pode mover-se até 3 m sem provocar ataques de oportunidade.",
               "source": "Eberron: Rising from the Last War (2019)"
             }
-          ]
+          ],
+          "appearance": "Durante a transformação, os traços ficam mais felinos ou leves; olhos, orelhas, pernas e movimentos podem lembrar gatos ou animais rápidos."
         },
         {
           "id": "shifter-wildhunt",
@@ -4354,9 +4422,11 @@
               "uses": "1 uso",
               "recovery": "Descanso curto ou longo"
             }
-          ]
+          ],
+          "appearance": "Durante a transformação, os sentidos e os traços de rastreamento ficam evidentes. A herança pode vir de qualquer criatura que rastreie presas, não apenas de um animal específico."
         }
-      ]
+      ],
+      "appearance": "Humanoides de aparência em parte humana e em parte animal. Podem apresentar focinho, orelhas, olhos, dentes, pelos, garras, cauda ou sentidos aguçados que lembram mamíferos. A herança bestial varia muito; a transformação temporária torna esses traços mais evidentes."
     },
     {
       "id": "warforged",
@@ -4478,7 +4548,8 @@
             }
           ]
         }
-      ]
+      ],
+      "appearance": "Seres artificiais de madeira, metal, pedra e fibras resistentes, com placas articuladas que formam corpo e membros. A cabeça pode ter rosto simples ou quase sem feições; olhos podem brilhar. A forma corporal costuma ser neutra, mas cada Warforged pode personalizar placas, rosto, proporções e adornos, criando silhuetas muito diferentes."
     }
   ],
   "notes": [
@@ -4511,5 +4582,6 @@
   "includedBooks": [
     "Player's Handbook (2014)",
     "Volo's Guide to Monsters (2016)"
-  ]
+  ],
+  "appearanceNote": "As descrições físicas indicam tendências e referências dos livros, não um molde obrigatório para todo indivíduo. Herança familiar, região, cultura, ambiente e escolha do jogador podem produzir variações. Quando uma linhagem ou sub-raça tem traços marcantes, eles são descritos separadamente."
 }
