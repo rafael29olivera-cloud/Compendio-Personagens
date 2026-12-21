@@ -220,8 +220,8 @@ function drawRaceDetails() {
   const choiceDescription = choice => {
     if (!choice) return "";
     const excluded = choice.exclude?.length ? " (exceto "+choice.exclude.join(", ")+")" : "";
-    return "Escolha "+choice.count+" atributo(s): +"+choice.amount+" em cada"+excluded+
-      (Array.isArray(choice.options) ? " — "+choice.options.join(", ") : "");
+    const options = Array.isArray(choice.options) ? " entre "+choice.options.join(", ") : "";
+    return "Escolha "+choice.count+" atributo(s): +"+choice.amount+" em cada"+excluded+options;
   };
   if (selectedVariant?.choiceReplacesBase) {
     if (selectedVariant.abilityBonusesChoice) bonuses.push(choiceDescription(selectedVariant.abilityBonusesChoice));
@@ -243,71 +243,78 @@ function drawRaceDetails() {
   const heightFormula = height.base ? height.base+' + '+height.modifier : "";
   const maxHeightMetric = height.maximumInches ? (height.maximumInches * 2.54 / 100).toFixed(2).replace(".",",") + " m" : "";
   const maxHeight = height.maximum ? 'Máximo teórico pela tabela: '+height.maximum+(maxHeightMetric?' (~'+maxHeightMetric+')':'') : "";
-  let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourcesLabel(race))+'</div>'+
-    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+(selectedVariant?' — '+esc(selectedVariant.name):'')+'</h2>'+
-    '<p>'+esc(race.summary)+'</p>'+
-    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
-    (selectedVariant?'<div class="progress-features"><b>Sobre esta variante:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
-    '<div class="summary">'+
-      '<div class="stat"><b>Idade adulta</b><span>'+esc((selectedSubrace?.age || race.age)?.maturity || "Não especificada")+'</span></div>'+
-      '<div class="stat"><b>Longevidade</b><span>'+esc((selectedSubrace?.age || race.age)?.lifespan || "Não especificada")+'</span></div>'+
-      '<div class="stat"><b>Altura típica</b><span>'+esc(height.typical || race.height?.typical || "Variável")+'</span></div>'+
-      '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
-      '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
-      '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSpeed.meters || "—"))+' m</span></div>'+
-      ((selectedSpeed.swimMeters) ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSpeed.swimMeters)+' m</span></div>' : '')+
-      '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
-      '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc(selectedLanguages.join(", "))+'</span></div>'+
-    '</div>'+
-    (height.note?'<p class="muted">'+esc(height.note)+'</p>':'')+
+
+  const subraceSelector = subs.length
+    ? '<label class="selector-label">Sub-raça / linhagem<select id="subrace-select"><option value="">Nenhuma — ver apenas a raça base</option>'+
+      subs.map(item=>'<option value="'+esc(item.id)+'" '+(selectedSubraceId===item.id?'selected':'')+'>'+esc(item.name)+'</option>').join('')+
+      '</select></label>' : '';
+  const variantSelector = variants.length
+    ? '<label class="selector-label">Variante / Marca Dracônica<select id="variant-select"><option value="">Nenhuma variante</option>'+
+      variants.map(item=>'<option value="'+esc(item.id)+'" '+(selectedRaceVariantId===item.id?'selected':'')+'>'+esc(item.name)+(item.optional?' · Opcional':'')+'</option>').join('')+
+      '</select></label>' : '';
+
+  let html =
+    '<section class="panel race-overview">'+
+      '<div class="eyebrow">'+esc(raceSourcesLabel(race))+'</div>'+
+      '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+(selectedVariant?' · '+esc(selectedVariant.name):'')+'</h2>'+
+      '<p>'+esc(race.summary)+'</p>'+
+      (selectedSubrace?'<div class="progress-features"><b>O que esta sub-raça acrescenta:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
+      (selectedVariant?'<div class="progress-features"><b>Sobre a variante selecionada:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
+      (subraceSelector || variantSelector ? '<div class="race-selectors">'+subraceSelector+variantSelector+'</div>' : '')+
+      '<div class="summary">'+
+        '<div class="stat"><b>Idade adulta</b><span>'+esc((selectedSubrace?.age || race.age)?.maturity || "Não especificada")+'</span></div>'+
+        '<div class="stat"><b>Longevidade</b><span>'+esc((selectedSubrace?.age || race.age)?.lifespan || "Não especificada")+'</span></div>'+
+        '<div class="stat"><b>Altura típica</b><span>'+esc(height.typical || race.height?.typical || "Variável")+'</span></div>'+
+        '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
+        '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
+        '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSpeed.meters || "—"))+' m</span></div>'+
+        (selectedSpeed.swimMeters ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSpeed.swimMeters)+' m</span></div>' : '')+
+        '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
+        '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc(selectedLanguages.join(", ") || "Variam conforme a origem")+'</span></div>'+
+      '</div>'+
+      (height.note?'<p class="muted">'+esc(height.note)+'</p>':'')+
     '</section>';
 
-  if (subs.length) {
-    html += '<section class="panel"><h3>Escolha uma sub-raça</h3><p>As características básicas de '+esc(race.name)+' permanecem. A opção escolhida acrescenta os aumentos de atributos e as características abaixo.</p>'+
-      '<div class="domain-grid">'+subs.map(item=>'<button class="domain-card subrace-card '+(selectedSubraceId===item.id?'active':'')+'" data-subrace="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(raceSourceLabel(item.source || race.source))+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div></section>';
-  }
-  if (variants.length) {
-    html += '<section class="panel"><h3>Variantes raciais e Marcas Dracônicas</h3><p>Estas opções não são sub-raças. Selecione uma para aplicar seus aumentos de atributos e características; marcas e variantes de cenário dependem da aprovação do Mestre. Uma variante selecionada substitui somente as características indicadas em sua descrição.</p>'+
-      '<div class="domain-grid">'+variants.map(item=>'<button class="domain-card variant-card '+(selectedRaceVariantId===item.id?'active':'')+'" data-variant="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(raceSourcesLabel(item))+(item.optional?' · Opcional':'')+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div>'+
-      (selectedVariant?'<button class="tab" id="clear-variant" type="button">Remover variante selecionada</button>':'<p class="muted">Nenhuma variante selecionada.</p>')+'</section>';
-  }
+  html += '<section class="panel appearance-panel"><div class="eyebrow">Descrição física</div><h3>Aparência e traços físicos</h3>'+
+    '<p>'+esc(race.appearance || "O livro não estabelece uma aparência física única para esta raça.")+'</p>'+
+    (selectedSubrace?.appearance?'<div class="appearance-sub"><b>Variação desta sub-raça</b><p>'+esc(selectedSubrace.appearance)+'</p></div>':'')+
+    (selectedVariant?.appearance?'<div class="appearance-sub"><b>Traços visuais da variante</b><p>'+esc(selectedVariant.appearance)+'</p></div>':'')+
+    (raceRecords.appearanceNote?'<p class="muted appearance-note">'+esc(raceRecords.appearanceNote)+'</p>':'')+
+    '</section>';
+
   const visibleRaceTraits = selectedVariant?.replacesAllTraits
     ? []
     : (race.traits || []).filter(feature => !(selectedVariant?.replacesTraitIds || []).includes(feature.id));
-  if (visibleRaceTraits.length) {
-    html += '<section class="panel"><h3>Características raciais</h3>'+visibleRaceTraits.map(raceTraitCard).join('')+'</section>';
-  } else if (!selectedVariant?.replacesAllTraits) {
-    html += '<section class="panel"><h3>Características raciais</h3><p class="muted">Esta família não possui características raciais adicionais além dos aumentos de atributos, tamanho, deslocamento e idiomas. Consulte as variantes disponíveis acima.</p></section>';
-  }
-  if (selectedSubrace?.traits?.length) {
-    html += '<section class="panel"><h3>Características de '+esc(selectedSubrace.name)+'</h3>'+selectedSubrace.traits.map(raceTraitCard).join('')+'</section>';
+  html += '<section class="panel"><h3>Características raciais de '+esc(race.name)+'</h3>'+
+    (visibleRaceTraits.length ? visibleRaceTraits.map(raceTraitCard).join('') : '<p class="muted">Nenhuma característica mecânica básica adicional nesta entrada.</p>')+
+    '</section>';
+  if (selectedSubrace) {
+    html += '<section class="panel"><h3>Características de '+esc(selectedSubrace.name)+'</h3>'+
+      (selectedSubrace.traits?.length ? selectedSubrace.traits.map(raceTraitCard).join('') : '<p class="muted">Esta opção não acrescenta outras características mecânicas além das listadas acima.</p>')+
+      '</section>';
   } else if (subs.length) {
-    html += '<section class="panel"><h3>Características da sub-raça</h3><p class="muted">Selecione uma das sub-raças acima para ver as características exclusivas.</p></section>';
+    html += '<section class="panel compact-hint"><p>Escolha uma sub-raça no seletor acima para ver seus aumentos de atributos, aparência específica e características adicionais. A raça base continua valendo.</p></section>';
   }
-  if (selectedVariant?.traits?.length) {
-    html += '<section class="panel"><h3>Características de '+esc(selectedVariant.name)+'</h3>'+selectedVariant.traits.map(raceTraitCard).join('')+'</section>';
+  if (selectedVariant) {
+    html += '<section class="panel"><h3>Características de '+esc(selectedVariant.name)+'</h3>'+
+      (selectedVariant.traits?.length ? selectedVariant.traits.map(raceTraitCard).join('') : '<p class="muted">Esta variante não acrescenta outras características mecânicas.</p>')+
+      '</section>';
+  }
+  if (race.variants?.length && !selectedVariant) {
+    html += '<section class="panel compact-hint"><p>Há variantes ou Marcas Dracônicas opcionais para esta raça. Selecione uma no campo acima para consultar suas regras.</p></section>';
   }
   html += '<p class="muted">'+esc(raceRecords.heightMethod || '')+'</p>';
   $("#race-details").innerHTML = html;
-  document.querySelectorAll(".subrace-card").forEach(button=>button.addEventListener("click",()=>{
-    selectedSubraceId=selectedSubraceId===button.dataset.subrace?null:button.dataset.subrace;
+
+  $("#subrace-select")?.addEventListener("change", () => {
+    selectedSubraceId = $("#subrace-select").value || null;
     drawRaceDetails();
-  }));
-  document.querySelectorAll(".variant-card").forEach(button=>button.addEventListener("click",()=>{
-    selectedRaceVariantId=selectedRaceVariantId===button.dataset.variant?null:button.dataset.variant;
-    drawRaceDetails();
-  }));
-  $("#clear-variant")?.addEventListener("click",()=>{
-    selectedRaceVariantId=null;
+  });
+  $("#variant-select")?.addEventListener("change", () => {
+    selectedRaceVariantId = $("#variant-select").value || null;
     drawRaceDetails();
   });
 }
-
-const CLASS_ICONS = {
-  cleric:"✨", wizard:"📘", warlock:"🔮", rogue:"🗡️", druid:"🌿",
-  bard:"🎵", barbarian:"🪓", fighter:"⚔️", monk:"🥋",
-  paladin:"🛡️", ranger:"🏹", sorcerer:"🔥", artificer:"⚙️"
-};
 
 function classCatalogView() {
   return '<section class="panel catalog-panel">' +
