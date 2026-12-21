@@ -3,7 +3,7 @@
   "ruleset": "Dungeons & Dragons 5e — regras de 2014",
   "sourceBook": "Player's Handbook (2014)",
   "sourceLabel": "Livro do Jogador (2014)",
-  "summary": "Catálogo de raças e sub-raças de D&D 5e organizado por livro de origem. Cada família reúne as opções da própria linhagem; versões de 2014, erratas e revisões posteriores permanecem identificadas, sem duplicar a raça principal.",
+  "summary": "Catálogo de raças e sub-raças de D&D 5e organizado por livro de origem. Inclui raças, linhagens, variantes e Marcas Dracônicas, preservando as famílias e identificando versões e erratas.",
   "heightMethod": "As alturas máximas indicadas são os maiores resultados possíveis da tabela aleatória de altura do livro de origem de cada raça: altura-base + resultado máximo dos dados de altura. São referências de criação de personagem, não limites biológicos absolutos.",
   "races": [
     {
@@ -224,6 +224,93 @@
               "name": "Sensibilidade à Luz Solar",
               "description": "Tem desvantagem em jogadas de ataque e em testes de Sabedoria (Percepção) baseados em visão quando você, o alvo do ataque ou aquilo que tenta perceber está sob luz solar direta.",
               "source": "Mordenkainen's Tome of Foes (2018)"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-warding",
+          "name": "Marca da Proteção",
+          "summary": "Anões com a Marca da Proteção são ligados à guarda, às fechaduras e aos selos mágicos.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "intelligence": 1
+          },
+          "abilityBonusesMode": "add",
+          "traits": [
+            {
+              "id": "mark-warding-warders-intuition",
+              "name": "Intuição do Guardião",
+              "description": "Quando faz um teste de Inteligência (Investigação) ou um teste usando ferramentas de ladrão, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-warding-wards-and-seals",
+              "name": "Proteções e Selos",
+              "description": "Pode conjurar Alarme e Armadura Arcana uma vez cada por descanso longo, sem gastar espaços de magia. Inteligência é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Alarme",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 1,
+                  "name": "Armadura Arcana",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Tranca Arcana",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-warding-spells",
+              "name": "Magias da Marca da Proteção",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Alarme",
+                    "Armadura de Agathys"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Tranca Arcana",
+                    "Arrombar"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Glifo de Proteção",
+                    "Círculo Mágico"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Baú Secreto de Leomund",
+                    "Cão Fiel de Mordenkainen"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Casca Antivida"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -611,6 +698,88 @@
             }
           ]
         }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-shadow",
+          "name": "Marca das Sombras",
+          "summary": "Elfos com a Marca das Sombras dominam ilusões, disfarces e magia de ocultação.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "abilityBonusesMode": "add",
+          "traits": [
+            {
+              "id": "mark-shadow-cunning-intuition",
+              "name": "Intuição Ardilosa",
+              "description": "Quando faz um teste de Destreza (Furtividade) ou Carisma (Atuação), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-shadow-shape-shadows",
+              "name": "Moldar Sombras",
+              "description": "Aprende o truque Ilusão Menor. A partir do 3º nível, pode conjurar Invisibilidade uma vez por descanso longo, sem gastar espaço de magia. Carisma é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Ilusão Menor",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 2,
+                  "name": "Invisibilidade",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-shadow-spells",
+              "name": "Magias da Marca das Sombras",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Disfarçar-se",
+                    "Imagem Silenciosa"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Escuridão",
+                    "Passar sem Deixar Rastros"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Clarividência",
+                    "Imagem Maior"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Invisibilidade Maior",
+                    "Terreno Alucinógeno"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Despistar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -724,6 +893,173 @@
           ],
           "source": "Player's Handbook (2014)"
         }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-healing",
+          "name": "Marca da Cura",
+          "summary": "Halflings com a Marca da Cura desenvolvem talento sobrenatural para tratar ferimentos e doenças.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "wisdom": 1
+          },
+          "abilityBonusesMode": "add",
+          "traits": [
+            {
+              "id": "mark-healing-medical-intuition",
+              "name": "Intuição Médica",
+              "description": "Quando faz um teste de Sabedoria (Medicina) ou um teste usando um kit de herbalismo, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-healing-healing-touch",
+              "name": "Toque Curativo",
+              "description": "Pode conjurar Curar Ferimentos uma vez por descanso longo, sem gastar espaço de magia. A partir do 3º nível, também pode conjurar Restauração Menor uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Curar Ferimentos",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Restauração Menor",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-healing-spells",
+              "name": "Magias da Marca da Cura",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Curar Ferimentos",
+                    "Palavra Curativa"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Restauração Menor",
+                    "Oração de Cura"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Aura de Vitalidade",
+                    "Palavra Curativa em Massa"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Aura de Pureza",
+                    "Aura de Vida"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Restauração Maior"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-hospitality",
+          "name": "Marca da Hospitalidade",
+          "summary": "Halflings com a Marca da Hospitalidade atraem visitantes e tornam qualquer abrigo acolhedor.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "abilityBonusesMode": "add",
+          "traits": [
+            {
+              "id": "mark-hospitality-ever-hospitable",
+              "name": "Sempre Hospitaleiro",
+              "description": "Quando faz um teste de Carisma (Persuasão) ou um teste usando utensílios de cervejeiro ou de cozinheiro, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-hospitality-innkeepers-magic",
+              "name": "Magia do Estalajadeiro",
+              "description": "Aprende o truque Prestidigitação. Pode conjurar Purificar Alimentos e Bebidas e Servo Invisível uma vez cada por descanso longo, sem gastar espaços de magia. Carisma é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Prestidigitação",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 1,
+                  "name": "Purificar Alimentos e Bebidas",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 1,
+                  "name": "Servo Invisível",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-hospitality-spells",
+              "name": "Magias da Marca da Hospitalidade",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Bom Fruto",
+                    "Sono"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Ajuda",
+                    "Acalmar Emoções"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Criar Comida e Água",
+                    "Pequena Cabana de Leomund"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Aura de Pureza",
+                    "Santuário Particular de Mordenkainen"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Consagração"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -801,6 +1137,482 @@
                 "count": 1,
                 "options": "Talento permitido pelo Mestre"
               }
+            }
+          ]
+        },
+        {
+          "id": "mark-of-finding",
+          "name": "Marca da Busca",
+          "summary": "A Marca da Busca permite localizar presas, rastrear criaturas e encontrar objetos escondidos.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "wisdom": 2,
+            "constitution": 1
+          },
+          "abilityBonusesMode": "replace",
+          "replacesAllTraits": true,
+          "languagesMode": "replace",
+          "languages": [
+            "Comum",
+            "Goblin"
+          ],
+          "traits": [
+            {
+              "id": "mark-finding-darkvision",
+              "name": "Visão no Escuro",
+              "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "darkvisionMeters": 18
+              }
+            },
+            {
+              "id": "mark-finding-hunters-intuition",
+              "name": "Intuição do Caçador",
+              "description": "Quando faz um teste de Sabedoria (Percepção) ou Sabedoria (Sobrevivência), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-finding-finders-magic",
+              "name": "Magia do Localizador",
+              "description": "Pode conjurar Marca do Caçador uma vez por descanso longo, sem gastar espaço de magia. A partir do 3º nível, também pode conjurar Localizar Objeto uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Marca do Caçador",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Localizar Objeto",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-finding-spells",
+              "name": "Magias da Marca da Busca",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Fogo das Fadas",
+                    "Passos Longos"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Localizar Animais ou Plantas",
+                    "Localizar Objeto"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Clarividência",
+                    "Falar com Plantas"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Adivinhação",
+                    "Localizar Criatura"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Comunhão com a Natureza"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-handling",
+          "name": "Marca do Domínio",
+          "summary": "Humanos com a Marca do Domínio criam vínculos extraordinários com animais e outras criaturas.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "wisdom": 2
+          },
+          "abilityBonusesMode": "replace",
+          "abilityBonusesChoice": {
+            "count": 1,
+            "amount": 1,
+            "distinct": true,
+            "options": [
+              "Força",
+              "Destreza",
+              "Constituição",
+              "Inteligência",
+              "Carisma"
+            ]
+          },
+          "traits": [
+            {
+              "id": "mark-handling-wild-intuition",
+              "name": "Intuição Selvagem",
+              "description": "Quando faz um teste de Sabedoria (Adestrar Animais) ou Inteligência (Natureza), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-handling-primal-connection",
+              "name": "Conexão Primal",
+              "description": "Pode conjurar Amizade Animal e Falar com Animais uma vez cada por descanso longo, sem gastar espaços de magia. A partir do 3º nível, Amizade Animal também pode afetar uma monstruosidade com Inteligência 3 ou menor. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Amizade Animal",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 1,
+                  "name": "Falar com Animais",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-handling-spells",
+              "name": "Magias da Marca do Domínio",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Amizade Animal",
+                    "Falar com Animais"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Sentido Bestial",
+                    "Acalmar Emoções"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Sinal de Esperança",
+                    "Conjurar Animais"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Aura de Vida",
+                    "Dominar Fera"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Despertar"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-making",
+          "name": "Marca da Criação",
+          "summary": "Humanos com a Marca da Criação possuem talento para artesanato, reparo e encantamento de objetos.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "intelligence": 2
+          },
+          "abilityBonusesMode": "replace",
+          "abilityBonusesChoice": {
+            "count": 1,
+            "amount": 1,
+            "distinct": true,
+            "options": [
+              "Força",
+              "Destreza",
+              "Constituição",
+              "Sabedoria",
+              "Carisma"
+            ]
+          },
+          "traits": [
+            {
+              "id": "mark-making-artisans-intuition",
+              "name": "Intuição do Artesão",
+              "description": "Quando faz um teste de Inteligência (Arcanismo) ou um teste usando ferramentas de artesão, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-making-artisans-gift",
+              "name": "Presente do Artesão",
+              "description": "Recebe proficiência em um tipo de ferramenta de artesão à sua escolha.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "choice": {
+                "count": 1,
+                "options": "Qualquer ferramenta de artesão"
+              }
+            },
+            {
+              "id": "mark-making-spellsmith",
+              "name": "Forjador de Magias",
+              "description": "Aprende o truque Consertar. Pode conjurar Arma Mágica uma vez por descanso longo, sem gastar espaço de magia; quando conjurada assim, dura 1 hora e não exige concentração. Inteligência é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Consertar",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 2,
+                  "name": "Arma Mágica",
+                  "uses": "1 vez por descanso longo; duração de 1 hora sem concentração"
+                }
+              ]
+            },
+            {
+              "id": "mark-making-spells",
+              "name": "Magias da Marca da Criação",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Identificação",
+                    "Disco Flutuante de Tenser"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Chama Contínua",
+                    "Arma Mágica"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Conjurar Barragem",
+                    "Arma Elemental"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Fabricar",
+                    "Moldar Pedra"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Criação"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-passage",
+          "name": "Marca da Passagem",
+          "summary": "Humanos com a Marca da Passagem são velozes e possuem magia de teletransporte e deslocamento.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "dexterity": 2
+          },
+          "abilityBonusesMode": "replace",
+          "abilityBonusesChoice": {
+            "count": 1,
+            "amount": 1,
+            "distinct": true,
+            "options": [
+              "Força",
+              "Constituição",
+              "Inteligência",
+              "Sabedoria",
+              "Carisma"
+            ]
+          },
+          "speed": {
+            "feet": 35,
+            "meters": 10.5
+          },
+          "traits": [
+            {
+              "id": "mark-passage-couriers-speed",
+              "name": "Velocidade do Mensageiro",
+              "description": "Seu deslocamento de caminhada aumenta para 10,5 m.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "walkingSpeedMeters": 10.5
+              }
+            },
+            {
+              "id": "mark-passage-intuitive-motion",
+              "name": "Movimento Intuitivo",
+              "description": "Quando faz um teste de Destreza (Acrobacia) ou um teste usando veículos terrestres, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-passage-magical-passage",
+              "name": "Passagem Mágica",
+              "description": "Pode conjurar Passo Nebuloso uma vez por descanso longo, sem gastar espaço de magia. Destreza é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Destreza",
+              "spells": [
+                {
+                  "level": 2,
+                  "name": "Passo Nebuloso",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-passage-spells",
+              "name": "Magias da Marca da Passagem",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Retirada Acelerada",
+                    "Salto"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Passo Nebuloso",
+                    "Passar sem Deixar Rastros"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Piscar",
+                    "Corcel Fantasmagórico"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Porta Dimensional",
+                    "Liberdade de Movimento"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Círculo de Teletransporte"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-sentinel",
+          "name": "Marca da Sentinela",
+          "summary": "Humanos com a Marca da Sentinela protegem aliados e antecipam ameaças.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "constitution": 2,
+            "wisdom": 1
+          },
+          "abilityBonusesMode": "replace",
+          "traits": [
+            {
+              "id": "mark-sentinel-sentinels-intuition",
+              "name": "Intuição da Sentinela",
+              "description": "Quando faz um teste de Sabedoria (Intuição) ou Sabedoria (Percepção), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-sentinel-guardians-shield",
+              "name": "Escudo do Guardião",
+              "description": "Pode conjurar Escudo uma vez por descanso longo, sem gastar espaço de magia. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Escudo",
+                  "uses": "1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-sentinel-vigilant-guardian",
+              "name": "Guardião Vigilante",
+              "description": "Quando uma criatura que você veja a até 1,5 m é atingida por um ataque, pode usar sua reação para trocar de lugar com ela e receber o ataque no lugar do alvo. Pode usar uma vez por descanso longo.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "activation": "Reação",
+              "range": "1,5 m",
+              "uses": "1 uso",
+              "recovery": "Descanso longo"
+            },
+            {
+              "id": "mark-sentinel-spells",
+              "name": "Magias da Marca da Sentinela",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Duelo Compelido",
+                    "Escudo da Fé"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Vínculo Protetor",
+                    "Zona da Verdade"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Contramágica",
+                    "Proteção contra Energia"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Interdição da Morte",
+                    "Guardião da Fé"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Mão de Bigby"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1114,6 +1926,93 @@
             }
           ]
         }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-scribing",
+          "name": "Marca da Escrita",
+          "summary": "Gnomos com a Marca da Escrita são especialistas em idiomas, registros e comunicação mágica.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "charisma": 1
+          },
+          "abilityBonusesMode": "add",
+          "traits": [
+            {
+              "id": "mark-scribing-gifted-scribe",
+              "name": "Escriba Talentoso",
+              "description": "Quando faz um teste de Inteligência (História) ou um teste com suprimentos de calígrafo, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-scribing-scribes-insight",
+              "name": "Percepção do Escriba",
+              "description": "Aprende o truque Mensagem. Pode conjurar Compreender Idiomas uma vez por descanso longo e, a partir do 3º nível, Boca Mágica uma vez por descanso longo, sem gastar espaços de magia. Inteligência é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Inteligência",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Mensagem",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 1,
+                  "name": "Compreender Idiomas",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Boca Mágica",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-scribing-spells",
+              "name": "Magias da Marca da Escrita",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Compreender Idiomas",
+                    "Escrita Ilusória"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Mensageiro Animal",
+                    "Silêncio"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Enviar Mensagem",
+                    "Idiomas"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Olho Arcano",
+                    "Adivinhação"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Sonho"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -1184,6 +2083,203 @@
             "options": "Qualquer perícia"
           }
         }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-detection",
+          "name": "Marca da Detecção",
+          "summary": "Meio-elfos com a Marca da Detecção identificam ameaças, venenos e sinais de magia.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "wisdom": 2
+          },
+          "abilityBonusesMode": "replace",
+          "abilityBonusesChoice": {
+            "count": 1,
+            "amount": 1,
+            "distinct": true,
+            "options": [
+              "Força",
+              "Destreza",
+              "Constituição",
+              "Inteligência",
+              "Carisma"
+            ]
+          },
+          "replacesTraitIds": [
+            "half-elf-skill-versatility"
+          ],
+          "traits": [
+            {
+              "id": "mark-detection-deductive-intuition",
+              "name": "Intuição Dedutiva",
+              "description": "Quando faz um teste de Inteligência (Investigação) ou Sabedoria (Intuição), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-detection-magical-detection",
+              "name": "Detecção Mágica",
+              "description": "Pode conjurar Detectar Magia e Detectar Veneno e Doença uma vez cada por descanso longo, sem gastar espaços de magia. A partir do 3º nível, também pode conjurar Ver o Invisível uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Detectar Magia",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 1,
+                  "name": "Detectar Veneno e Doença",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Ver o Invisível",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-detection-spells",
+              "name": "Magias da Marca da Detecção",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Detectar Magia",
+                    "Detectar Veneno e Doença"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Detectar Pensamentos",
+                    "Encontrar Armadilhas"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Clarividência",
+                    "Não Detecção"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Olho Arcano",
+                    "Adivinhação"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Conhecimento da Lenda"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mark-of-storm",
+          "name": "Marca da Tempestade",
+          "summary": "Meio-elfos com a Marca da Tempestade dominam ventos e tempestades, e resistem a relâmpagos.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "charisma": 2,
+            "dexterity": 1
+          },
+          "abilityBonusesMode": "replace",
+          "replacesTraitIds": [
+            "half-elf-skill-versatility"
+          ],
+          "traits": [
+            {
+              "id": "mark-storm-windwright-intuition",
+              "name": "Intuição do Navegador dos Ventos",
+              "description": "Quando faz um teste de Destreza (Acrobacia) ou um teste usando ferramentas de navegador, pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-storm-storms-boon",
+              "name": "Bênção da Tempestade",
+              "description": "Possui resistência a dano elétrico.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "damageResistance": [
+                  "elétrico"
+                ]
+              }
+            },
+            {
+              "id": "mark-storm-headwinds",
+              "name": "Ventos Favoráveis",
+              "description": "Aprende o truque Rajada. A partir do 3º nível, pode conjurar Lufada de Vento uma vez por descanso longo, sem gastar espaço. Carisma é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Carisma",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Rajada",
+                  "uses": "Truque"
+                },
+                {
+                  "level": 2,
+                  "name": "Lufada de Vento",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-storm-spells",
+              "name": "Magias da Marca da Tempestade",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Queda Suave",
+                    "Névoa"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Lufada de Vento",
+                    "Levitação"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Tempestade de Granizo",
+                    "Muralha de Vento"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Conjurar Elementais Menores",
+                    "Controlar Água"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Conjurar Elemental"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -1250,6 +2346,104 @@
           "name": "Ataques Selvagens",
           "description": "Quando consegue um acerto crítico com um ataque corpo a corpo com arma, pode rolar um dos dados de dano da arma mais uma vez e adicioná-lo ao dano extra do crítico.",
           "source": "Player's Handbook (2014)"
+        }
+      ],
+      "variants": [
+        {
+          "id": "mark-of-finding",
+          "name": "Marca da Busca",
+          "summary": "A Marca da Busca permite localizar presas, rastrear criaturas e encontrar objetos escondidos.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "abilityBonuses": {
+            "wisdom": 2,
+            "constitution": 1
+          },
+          "abilityBonusesMode": "replace",
+          "replacesAllTraits": true,
+          "languagesMode": "replace",
+          "languages": [
+            "Comum",
+            "Goblin"
+          ],
+          "traits": [
+            {
+              "id": "mark-finding-darkvision",
+              "name": "Visão no Escuro",
+              "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "darkvisionMeters": 18
+              }
+            },
+            {
+              "id": "mark-finding-hunters-intuition",
+              "name": "Intuição do Caçador",
+              "description": "Quando faz um teste de Sabedoria (Percepção) ou Sabedoria (Sobrevivência), pode adicionar 1d4 ao resultado.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            },
+            {
+              "id": "mark-finding-finders-magic",
+              "name": "Magia do Localizador",
+              "description": "Pode conjurar Marca do Caçador uma vez por descanso longo, sem gastar espaço de magia. A partir do 3º nível, também pode conjurar Localizar Objeto uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellcastingAbility": "Sabedoria",
+              "spells": [
+                {
+                  "level": 1,
+                  "name": "Marca do Caçador",
+                  "uses": "1 vez por descanso longo"
+                },
+                {
+                  "level": 2,
+                  "name": "Localizar Objeto",
+                  "uses": "A partir do 3º nível; 1 vez por descanso longo"
+                }
+              ]
+            },
+            {
+              "id": "mark-finding-spells",
+              "name": "Magias da Marca da Busca",
+              "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "spellLists": [
+                {
+                  "level": 1,
+                  "spells": [
+                    "Fogo das Fadas",
+                    "Passos Longos"
+                  ]
+                },
+                {
+                  "level": 2,
+                  "spells": [
+                    "Localizar Animais ou Plantas",
+                    "Localizar Objeto"
+                  ]
+                },
+                {
+                  "level": 3,
+                  "spells": [
+                    "Clarividência",
+                    "Falar com Plantas"
+                  ]
+                },
+                {
+                  "level": 4,
+                  "spells": [
+                    "Adivinhação",
+                    "Localizar Criatura"
+                  ]
+                },
+                {
+                  "level": 5,
+                  "spells": [
+                    "Comunhão com a Natureza"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2320,7 +3514,7 @@
       "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
       "edition": "2014",
       "legacy": true,
-      "summary": "Humanoides robustos, de grande força e presença física. A versão de Volo é diferente do Meio-Orc do Livro do Jogador: trata-se de uma raça própria, com mobilidade agressiva, sentidos no escuro e intuição primal.",
+      "summary": "Humanoides robustos, de grande força e presença física. A versão de Volo, também apresentada em Eberron, é diferente do Meio-Orc do Livro do Jogador: trata-se de uma raça própria, com mobilidade agressiva, sentidos no escuro e intuição primal.",
       "age": {
         "maturity": "Atingem a idade adulta aos 12 anos.",
         "lifespan": "Vivem até aproximadamente 50 anos."
@@ -2392,7 +3586,10 @@
           }
         }
       ],
-      "notes": "Errata oficial aplicada: o aumento de atributo é Força +2 e Constituição +1; Intimidação foi substituída por Intuição Primal, que permite escolher duas perícias."
+      "notes": "Errata oficial aplicada: o aumento de atributo é Força +2 e Constituição +1; Intimidação foi substituída por Intuição Primal, que permite escolher duas perícias.",
+      "additionalSources": [
+        "Eberron: Rising from the Last War (2019)"
+      ]
     },
     {
       "id": "tabaxi",
@@ -2812,6 +4009,438 @@
           ]
         }
       ]
+    },
+    {
+      "id": "changeling",
+      "name": "Changeling",
+      "source": "Eberron: Rising from the Last War (2019)",
+      "summary": "Povo capaz de alterar rosto, voz e aparência, construindo identidades diferentes para circular entre culturas e comunidades. A transformação muda a aparência, não as capacidades físicas ou estatísticas.",
+      "age": {
+        "maturity": "Amadurecem um pouco mais rápido que humanos.",
+        "lifespan": "Raramente vivem mais de um século."
+      },
+      "height": {
+        "typical": "Altura variável, geralmente próxima à humana.",
+        "base": "5'1\"",
+        "modifier": "2d4",
+        "maximum": "5'9\"",
+        "maximumInches": 69
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "charisma": 2
+      },
+      "abilityBonusesChoice": {
+        "count": 1,
+        "amount": 1,
+        "distinct": true,
+        "options": [
+          "Força",
+          "Destreza",
+          "Constituição",
+          "Inteligência",
+          "Sabedoria"
+        ]
+      },
+      "languages": [
+        "Comum",
+        "Dois idiomas à escolha"
+      ],
+      "traits": [
+        {
+          "id": "changeling-shapechanger",
+          "name": "Metamorfo",
+          "description": "Como ação, altera sua aparência e voz, incluindo altura, peso, traços faciais e coloração. Não muda seu tamanho, arranjo básico dos membros nem suas estatísticas. Não copia uma pessoa que nunca viu, e roupas/equipamentos não se transformam. Mantém a forma até mudar novamente ou morrer.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "activation": "Ação"
+        },
+        {
+          "id": "changeling-instincts",
+          "name": "Instintos de Changeling",
+          "description": "Recebe proficiência em duas perícias à sua escolha entre Enganação, Intuição, Intimidação e Persuasão.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "choice": {
+            "count": 2,
+            "options": [
+              "Enganação",
+              "Intuição",
+              "Intimidação",
+              "Persuasão"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kalashtar",
+      "name": "Kalashtar",
+      "source": "Eberron: Rising from the Last War (2019)",
+      "summary": "Povo humanoide ligado espiritualmente aos quori, espíritos do plano dos sonhos. A união confere disciplina mental, resistência psíquica e comunicação telepática.",
+      "age": {
+        "maturity": "Amadurecem no mesmo ritmo que humanos.",
+        "lifespan": "Vivem menos de um século, em geral."
+      },
+      "height": {
+        "typical": "Altura e constituição semelhantes às humanas.",
+        "base": "5'4\"",
+        "modifier": "2d6",
+        "maximum": "6'4\"",
+        "maximumInches": 76
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "wisdom": 2,
+        "charisma": 1
+      },
+      "languages": [
+        "Comum",
+        "Quori",
+        "Um idioma à escolha"
+      ],
+      "traits": [
+        {
+          "id": "kalashtar-dual-mind",
+          "name": "Mente Dupla",
+          "description": "Tem vantagem em todos os testes de resistência de Sabedoria.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "Sabedoria"
+            ]
+          }
+        },
+        {
+          "id": "kalashtar-mental-discipline",
+          "name": "Disciplina Mental",
+          "description": "Possui resistência a dano psíquico.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "damageResistance": [
+              "psíquico"
+            ]
+          }
+        },
+        {
+          "id": "kalashtar-mind-link",
+          "name": "Vínculo Mental",
+          "description": "Pode falar telepaticamente com uma criatura que veja a até 3 m por nível de personagem. Não precisa compartilhar idioma, mas o alvo deve compreender pelo menos um idioma. Como ação, pode permitir que uma criatura vinculada responda telepaticamente por até 1 hora; só pode manter uma criatura nesse vínculo por vez.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "range": "3 m × nível de personagem",
+          "activation": "Ação para permitir resposta",
+          "duration": "Até 1 hora"
+        },
+        {
+          "id": "kalashtar-severed-from-dreams",
+          "name": "Separado dos Sonhos",
+          "description": "Não se conecta ao plano dos sonhos durante o sono. É imune a magias e efeitos mágicos que exijam que esteja sonhando; continua podendo dormir normalmente.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "immuneToMagicRequiringDreaming": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "shifter",
+      "name": "Metamorfo (Shifter)",
+      "source": "Eberron: Rising from the Last War (2019)",
+      "summary": "Descendentes de humanos tocados por uma herança licantropa. Por breves períodos, manifestam traços bestiais, aguçando sentidos, resistência ou velocidade.",
+      "age": {
+        "maturity": "Atingem a maturidade por volta dos 10 anos.",
+        "lifespan": "Raramente vivem além dos 70 anos."
+      },
+      "height": {
+        "typical": "Geralmente de 1,37 m a 1,78 m pela tabela aleatória.",
+        "base": "4'6\"",
+        "modifier": "2d8",
+        "maximum": "5'10\"",
+        "maximumInches": 70
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {},
+      "languages": [
+        "Comum"
+      ],
+      "traits": [
+        {
+          "id": "shifter-darkvision",
+          "name": "Visão no Escuro",
+          "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "darkvisionMeters": 18
+          }
+        },
+        {
+          "id": "shifter-keen-senses",
+          "name": "Sentidos Aguçados",
+          "description": "Recebe proficiência na perícia Percepção.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "skillProficiencies": [
+              "Percepção"
+            ]
+          }
+        },
+        {
+          "id": "shifter-shifting",
+          "name": "Transformação Bestial",
+          "description": "Como ação bônus, assume uma forma bestial por 1 minuto. Ao se transformar, recebe pontos de vida temporários iguais ao seu nível de personagem + modificador de Constituição (mínimo 1), além do benefício específico da sua sub-raça. Pode usar novamente após descanso curto ou longo.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "activation": "Ação bônus",
+          "duration": "1 minuto",
+          "uses": "1 uso",
+          "recovery": "Descanso curto ou longo"
+        }
+      ],
+      "subraces": [
+        {
+          "id": "shifter-beasthide",
+          "name": "Pele de Fera (Beasthide)",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "summary": "Metamorfos resistentes, de pele espessa e constituição robusta.",
+          "abilityBonuses": {
+            "constitution": 2,
+            "strength": 1
+          },
+          "traits": [
+            {
+              "id": "shifter-beasthide-athlete",
+              "name": "Atleta Natural",
+              "description": "Recebe proficiência na perícia Atletismo.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "skillProficiencies": [
+                  "Atletismo"
+                ]
+              }
+            },
+            {
+              "id": "shifter-beasthide-shifting",
+              "name": "Transformação Resistente",
+              "description": "Enquanto estiver transformado, recebe 1d6 pontos de vida temporários adicionais e bônus de +1 na CA.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            }
+          ]
+        },
+        {
+          "id": "shifter-longtooth",
+          "name": "Dente Longo (Longtooth)",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "summary": "Metamorfos predatórios, que manifestam presas afiadas e instintos agressivos.",
+          "abilityBonuses": {
+            "strength": 2,
+            "dexterity": 1
+          },
+          "traits": [
+            {
+              "id": "shifter-longtooth-ferocity",
+              "name": "Ferocidade Natural",
+              "description": "Recebe proficiência na perícia Intimidação.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "skillProficiencies": [
+                  "Intimidação"
+                ]
+              }
+            },
+            {
+              "id": "shifter-longtooth-shifting",
+              "name": "Presas Afiadas",
+              "description": "Enquanto estiver transformado, pode realizar um ataque desarmado com as presas como ação bônus. Em um acerto, causa dano perfurante de 1d6 + modificador de Força.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            }
+          ]
+        },
+        {
+          "id": "shifter-swiftstride",
+          "name": "Passo Veloz (Swiftstride)",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "summary": "Metamorfos ágeis e velozes, com reflexos rápidos e movimentos difíceis de acompanhar.",
+          "abilityBonuses": {
+            "dexterity": 2,
+            "charisma": 1
+          },
+          "traits": [
+            {
+              "id": "shifter-swiftstride-graceful",
+              "name": "Graça Natural",
+              "description": "Recebe proficiência na perícia Acrobacia.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "skillProficiencies": [
+                  "Acrobacia"
+                ]
+              }
+            },
+            {
+              "id": "shifter-swiftstride-shifting",
+              "name": "Deslocamento Veloz",
+              "description": "Enquanto estiver transformado, seu deslocamento de caminhada aumenta em 3 m. Além disso, como reação quando uma criatura termina seu turno a até 1,5 m de você, pode mover-se até 3 m sem provocar ataques de oportunidade.",
+              "source": "Eberron: Rising from the Last War (2019)"
+            }
+          ]
+        },
+        {
+          "id": "shifter-wildhunt",
+          "name": "Caça Selvagem (Wildhunt)",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "summary": "Metamorfos rastreadores, capazes de perceber movimentos e presenças que escapam aos sentidos comuns.",
+          "abilityBonuses": {
+            "wisdom": 2
+          },
+          "traits": [
+            {
+              "id": "shifter-wildhunt-tracker",
+              "name": "Rastreador Natural",
+              "description": "Recebe proficiência na perícia Sobrevivência.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "effects": {
+                "skillProficiencies": [
+                  "Sobrevivência"
+                ]
+              }
+            },
+            {
+              "id": "shifter-wildhunt-shifting",
+              "name": "Sentidos do Caçador",
+              "description": "Enquanto estiver transformado, tem vantagem em testes de Sabedoria. Também pode, como ação bônus, marcar uma criatura que veja a até 9 m; até o fim do próximo descanso longo, dobra seu bônus de proficiência em testes para encontrá-la e sabe sua localização enquanto estiver a até 18 m. Usar a marca novamente exige descanso curto ou longo.",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "activation": "Ação bônus para marcar",
+              "range": "9 m para marcar; 18 m para localizar",
+              "duration": "Até o próximo descanso longo",
+              "uses": "1 uso",
+              "recovery": "Descanso curto ou longo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warforged",
+      "name": "Warforged",
+      "source": "Eberron: Rising from the Last War (2019)",
+      "summary": "Seres artificiais sencientes construídos para a Última Guerra. Embora tenham corpos de madeira, metal e pedra, são criaturas vivas, com vontade própria e identidades individuais.",
+      "age": {
+        "maturity": "Desenvolvem-se rapidamente e podem estar ativos desde os 2 anos.",
+        "lifespan": "Não possuem limite máximo de vida conhecido."
+      },
+      "height": {
+        "typical": "Altura e constituição variam bastante; a tabela aleatória parte de 1,78 m.",
+        "base": "5'10\"",
+        "modifier": "2d6",
+        "maximum": "6'10\"",
+        "maximumInches": 82
+      },
+      "size": "Médio",
+      "speed": {
+        "feet": 30,
+        "meters": 9
+      },
+      "abilityBonuses": {
+        "constitution": 2
+      },
+      "abilityBonusesChoice": {
+        "count": 1,
+        "amount": 1,
+        "distinct": true,
+        "options": [
+          "Força",
+          "Destreza",
+          "Inteligência",
+          "Sabedoria",
+          "Carisma"
+        ]
+      },
+      "languages": [
+        "Comum",
+        "Um idioma à escolha"
+      ],
+      "traits": [
+        {
+          "id": "warforged-constructed-resilience",
+          "name": "Resiliência Construída",
+          "description": "Tem vantagem em testes de resistência contra envenenamento e resistência a dano venenoso; é imune a doenças. Não precisa comer, beber ou respirar. Não precisa dormir e magia não pode fazê-lo dormir.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "savingThrowAdvantage": [
+              "envenenamento"
+            ],
+            "damageResistance": [
+              "veneno"
+            ],
+            "immuneToDisease": true,
+            "noNeedToEatDrinkBreathe": true,
+            "noNeedToSleep": true,
+            "immuneToMagicalSleep": true
+          }
+        },
+        {
+          "id": "warforged-sentry-rest",
+          "name": "Descanso de Sentinela",
+          "description": "Ao terminar um descanso longo, permanece imóvel e inativo por pelo menos 6 horas, em vez de dormir. Durante esse período, parece inerte, mas continua consciente e pode ver e ouvir normalmente.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "duration": "6 horas",
+          "recovery": "Descanso longo"
+        },
+        {
+          "id": "warforged-integrated-protection",
+          "name": "Proteção Integrada",
+          "description": "Seu corpo possui proteção incorporada que concede +1 na CA. Você pode incorporar uma armadura com a qual seja proficiente ao seu corpo: o processo leva 1 hora mantendo contato físico; para removê-la, também gasta 1 hora. Pode descansar durante o processo. Escudos não são incorporados por essa regra, e a armadura incorporada não pode ser removida contra sua vontade enquanto estiver vivo.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "effects": {
+            "armorClassBonus": 1,
+            "armorIncorporationHours": 1,
+            "shieldIntegrated": false,
+            "armorCannotBeRemovedAgainstWill": true
+          }
+        },
+        {
+          "id": "warforged-specialized-design",
+          "name": "Projeto Especializado",
+          "description": "Recebe proficiência em uma perícia e em um tipo de ferramenta à sua escolha.",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "choice": {
+            "count": 1,
+            "options": [
+              "Acrobacia",
+              "Arcanismo",
+              "Atletismo",
+              "Atuação",
+              "Enganação",
+              "Furtividade",
+              "História",
+              "Intimidação",
+              "Intuição",
+              "Investigação",
+              "Lidar com Animais",
+              "Medicina",
+              "Natureza",
+              "Percepção",
+              "Persuasão",
+              "Prestidigitação",
+              "Religião",
+              "Sobrevivência"
+            ]
+          },
+          "effects": {
+            "chooseOneSkill": true,
+            "chooseOneTool": true
+          }
+        }
+      ]
     }
   ],
   "notes": [
@@ -2826,13 +4455,19 @@
     "As opções monstruosas de Volo permanecem como versões legadas de 2014. Quando uma edição posterior revisar uma dessas raças, ela será adicionada à mesma família como versão alternativa, sem substituir silenciosamente esta ficha.",
     "Errata oficial aplicada: ajustes de Orc (Força +2, Constituição +1 e Intuição Primal), Kobold (retirada da penalidade de Força) e Tritão (Visão no Escuro e resistência a frio em Guardiões das Profundezas). Os traços de alinhamento removidos pela errata não foram incluídos como regras obrigatórias.",
     "O Livro do Jogador usa 'Meio-Orc' como raça própria; o Orc de Volo é uma opção distinta e aparece em sua própria entrada.",
-    "Mordenkainen's Tome of Foes (2018) acrescenta opções jogáveis à mesma família: Eladrin, Elfo do Mar e Shadar-kai em Elfo; Duergar em Anão; Gnomo das Profundezas em Gnomo; e Githyanki/Githzerai como sub-raças de Gith.",
     "A família Tiefling separa os traços comuns (+2 Carisma, Visão no Escuro e Resistência Infernal) das linhagens: Asmodeus (Livro do Jogador) e oito linhagens de Mordenkainen's Tome of Foes. Escolha apenas uma linhagem, que determina o aumento adicional de atributo e o Legado mágico.",
     "As características de Mordenkainen's Tome of Foes foram cadastradas na versão original de 2018 para D&D 5e 2014. As versões revisadas em Mordenkainen Presents: Monsters of the Multiverse (2022) não foram misturadas com estas regras.",
     "O Elfo do Mar de 2018 recebe natação e respiração aquática, mas não recebe resistência a dano de frio nessa versão; essa resistência pertence à versão revisada posterior.",
     "O Gnomo das Profundezas amadurece no mesmo ritmo que humanos, é considerado adulto aos 25 anos e vive cerca de 200 a 250 anos. Como Mordenkainen's Tome of Foes não fornece uma tabela de altura específica, a referência de altura de Gnomo do Livro do Jogador é mantida.",
     "Duergar compartilha as características básicas de Anão. Mordenkainen's Tome of Foes não fornece uma tabela aleatória de altura separada para Duergar; a referência de altura da família Anão é mantida.",
-    "O talento opcional Magia Svirfneblin (Svirfneblin Magic) não é uma característica racial automática: depende da regra de talentos e da permissão do Mestre. Ele permite conjurar Nondetecção em si mesmo à vontade e, uma vez por descanso longo cada, Cegueira/Surdez, Blur e Disfarçar-se."
+    "O talento opcional Magia Svirfneblin (Svirfneblin Magic) não é uma característica racial automática: depende da regra de talentos e da permissão do Mestre. Ele permite conjurar Nondetecção em si mesmo à vontade e, uma vez por descanso longo cada, Cegueira/Surdez, Blur e Disfarçar-se.",
+    "Eberron: Rising from the Last War (2019) acrescenta quatro famílias jogáveis: Changeling, Kalashtar, Metamorfo e Warforged. O Metamorfo possui quatro sub-raças: Pele de Fera, Dente Longo, Passo Veloz e Caça Selvagem.",
+    "O Orc apresentado em Eberron usa o mesmo bloco racial do Orc de Volo's Guide to Monsters, com os ajustes de errata já aplicados. Foi identificado como fonte adicional na família Orc, sem criar uma raça duplicada.",
+    "As Marcas Dracônicas são variantes raciais próprias de Eberron, não sub-raças universais. Foram incluídas nas famílias compatíveis: Detecção (Meio-Elfo), Busca (Humano e Meio-Orc), Domínio (Humano), Cura e Hospitalidade (Halfling), Criação, Passagem e Sentinela (Humano), Escrita (Gnomo), Sombras (Elfo), Tempestade (Meio-Elfo) e Proteção (Anão).",
+    "Errata oficial de 30 de abril de 2025 aplicada ao texto de Eberron 2019: Changeling recebe +2 Carisma e +1 em outro atributo diferente; a Marca da Busca também pode ser escolhida por humanos; a Marca da Detecção usa Sabedoria como atributo de conjuração; e a Proteção Integrada do Warforged não incorpora escudos e não pode ser removida contra a vontade do personagem.",
+    "As Magias da Marca são adicionadas à lista de magias de uma classe somente se o personagem possuir Conjuração ou Magia de Pacto. Elas não ficam automaticamente preparadas ou conhecidas. As magias raciais concedidas por características específicas são registradas separadamente.",
+    "A Marca Aberrante é um talento opcional, não uma variante racial do grupo de Marcas Dracônicas; por isso não foi cadastrada como uma nova raça ou variante.",
+    "Eberron apresenta as raças do Livro do Jogador dentro do cenário, mas não cria um bloco racial novo para cada uma delas. Foram acrescentadas como variantes somente as Marcas Dracônicas com regras próprias."
   ],
   "includedBooks": [
     "Player's Handbook (2014)",
