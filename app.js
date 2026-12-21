@@ -210,7 +210,7 @@ function drawRaceDetails() {
   const maxHeightMetric = height.maximumInches ? (height.maximumInches * 2.54 / 100).toFixed(2).replace(".",",") + " m" : "";
   const maxHeight = height.maximum ? 'Máximo teórico pela tabela: '+height.maximum+(maxHeightMetric?' (~'+maxHeightMetric+')':'') : "";
   let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourcesLabel(race))+'</div>'+
-    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):selectedVariant?' — '+esc(selectedVariant.name):'')+'</h2>'+
+    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+(selectedVariant?' — '+esc(selectedVariant.name):'')+'</h2>'+
     '<p>'+esc(race.summary)+'</p>'+
     (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
     (selectedVariant?'<div class="progress-features"><b>Sobre esta variante:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
