@@ -153,6 +153,11 @@ function raceTraitCard(feature) {
           '</span>';
       }).join('<br>')+'</p></div>';
   }
+  if (feature.choices?.length) {
+    extra += feature.choices.map(group=>'<div class="spellgroup"><b>Escolha de '+esc(group.label || "característica")+'</b><p>'+
+      (Array.isArray(group.options) ? group.options.map(esc).join(", ") : esc(group.options || "Opção permitida pelo Mestre"))+
+      '</p></div>').join("");
+  }
   if (feature.spells?.length) {
     extra += '<div class="spellgroup"><b>Magias concedidas pela característica</b><p>'+
       feature.spells.map(spell=>esc(spell.level>=3?'Nível '+spell.level+': ':'')+esc(spell.name)+' — '+esc(spell.uses||"")).join('<br>')+
@@ -189,6 +194,7 @@ function drawRaceDetails() {
   } else if (selectedVariant?.abilityBonusesMode === "replace") {
     if (Object.keys(selectedVariant.abilityBonuses || {}).length) bonuses.push(raceAbilityNames(selectedVariant.abilityBonuses));
     if (selectedVariant.abilityBonusesChoice) bonuses.push(choiceDescription(selectedVariant.abilityBonusesChoice));
+    if (selectedSubrace?.abilityBonuses) bonuses.push(raceAbilityNames(selectedSubrace.abilityBonuses));
   } else {
     if (Object.keys(race.abilityBonuses || {}).length) bonuses.push(raceAbilityNames(race.abilityBonuses));
     if (race.abilityBonusesChoice) bonuses.push(choiceDescription(race.abilityBonusesChoice));
@@ -206,7 +212,8 @@ function drawRaceDetails() {
   let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourcesLabel(race))+'</div>'+
     '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):selectedVariant?' — '+esc(selectedVariant.name):'')+'</h2>'+
     '<p>'+esc(race.summary)+'</p>'+
-    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':selectedVariant?'<div class="progress-features"><b>Sobre esta variante:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
+    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
+    (selectedVariant?'<div class="progress-features"><b>Sobre esta variante:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
     '<div class="summary">'+
       '<div class="stat"><b>Idade adulta</b><span>'+esc((selectedSubrace?.age || race.age)?.maturity || "Não especificada")+'</span></div>'+
       '<div class="stat"><b>Longevidade</b><span>'+esc((selectedSubrace?.age || race.age)?.lifespan || "Não especificada")+'</span></div>'+
@@ -249,13 +256,11 @@ function drawRaceDetails() {
   html += '<p class="muted">'+esc(raceRecords.heightMethod || '')+'</p>';
   $("#race-details").innerHTML = html;
   document.querySelectorAll(".subrace-card").forEach(button=>button.addEventListener("click",()=>{
-    selectedSubraceId=button.dataset.subrace;
-    selectedRaceVariantId=null;
+    selectedSubraceId=selectedSubraceId===button.dataset.subrace?null:button.dataset.subrace;
     drawRaceDetails();
   }));
   document.querySelectorAll(".variant-card").forEach(button=>button.addEventListener("click",()=>{
     selectedRaceVariantId=selectedRaceVariantId===button.dataset.variant?null:button.dataset.variant;
-    selectedSubraceId=null;
     drawRaceDetails();
   }));
   $("#clear-variant")?.addEventListener("click",()=>{
