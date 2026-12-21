@@ -238,7 +238,7 @@
           "abilityBonuses": {
             "intelligence": 1
           },
-          "abilityBonusesMode": "add",
+          "abilityBonusesMode": "replace",
           "traits": [
             {
               "id": "mark-warding-warders-intuition",
@@ -709,7 +709,7 @@
           "abilityBonuses": {
             "charisma": 1
           },
-          "abilityBonusesMode": "add",
+          "abilityBonusesMode": "replace",
           "traits": [
             {
               "id": "mark-shadow-cunning-intuition",
@@ -904,7 +904,7 @@
           "abilityBonuses": {
             "wisdom": 1
           },
-          "abilityBonusesMode": "add",
+          "abilityBonusesMode": "replace",
           "traits": [
             {
               "id": "mark-healing-medical-intuition",
@@ -984,7 +984,7 @@
           "abilityBonuses": {
             "charisma": 1
           },
-          "abilityBonusesMode": "add",
+          "abilityBonusesMode": "replace",
           "traits": [
             {
               "id": "mark-hospitality-ever-hospitable",
@@ -1138,7 +1138,8 @@
                 "options": "Talento permitido pelo Mestre"
               }
             }
-          ]
+          ],
+          "choiceReplacesBase": true
         },
         {
           "id": "mark-of-finding",
@@ -1937,7 +1938,7 @@
           "abilityBonuses": {
             "charisma": 1
           },
-          "abilityBonusesMode": "add",
+          "abilityBonusesMode": "replace",
           "traits": [
             {
               "id": "mark-scribing-gifted-scribe",
@@ -3051,6 +3052,29 @@
           "damage": "2d6 adicional",
           "notes": "O texto oficial não estabelece um limite de uma vez por combate: a condição é surpreender a criatura e acertá-la no primeiro turno."
         }
+      ],
+      "additionalSources": [
+        "Eberron: Rising from the Last War (2019)"
+      ],
+      "variants": [
+        {
+          "id": "bugbear-eberron",
+          "name": "Versão de Eberron",
+          "source": "Eberron: Rising from the Last War (2019)",
+          "optional": true,
+          "summary": "A versão de Eberron limita a característica Ataque Surpresa a uma utilização por combate.",
+          "replacesTraitIds": [
+            "bugbear-surprise-attack"
+          ],
+          "traits": [
+            {
+              "id": "bugbear-eberron-surprise-attack",
+              "name": "Ataque Surpresa (Eberron)",
+              "source": "Eberron: Rising from the Last War (2019)",
+              "description": "Se surpreender uma criatura e acertá-la com um ataque no seu primeiro turno do combate, o ataque causa 2d6 de dano adicional. Pode usar esta característica somente uma vez por combate."
+            }
+          ]
+        }
       ]
     },
     {
@@ -3199,6 +3223,9 @@
           "source": "Volo's Guide to Monsters (2016) — errata oficial aplicada",
           "activation": "Ação bônus"
         }
+      ],
+      "additionalSources": [
+        "Eberron: Rising from the Last War (2019)"
       ]
     },
     {
@@ -3269,6 +3296,9 @@
           "uses": "1 uso",
           "recovery": "Descanso curto ou longo"
         }
+      ],
+      "additionalSources": [
+        "Eberron: Rising from the Last War (2019)"
       ]
     },
     {
@@ -4316,10 +4346,10 @@
             {
               "id": "shifter-wildhunt-shifting",
               "name": "Sentidos do Caçador",
-              "description": "Enquanto estiver transformado, tem vantagem em testes de Sabedoria. Também pode, como ação bônus, marcar uma criatura que veja a até 9 m; até o fim do próximo descanso longo, dobra seu bônus de proficiência em testes para encontrá-la e sabe sua localização enquanto estiver a até 18 m. Usar a marca novamente exige descanso curto ou longo.",
+              "description": "Enquanto estiver transformado, tem vantagem em testes de Sabedoria. Além disso, como ação bônus, pode marcar uma criatura que veja a até 3 m; até o fim do próximo descanso longo, dobra seu bônus de proficiência em testes para encontrá-la e sabe sua localização enquanto estiver a até 18 m. Pode usar a marca uma vez por descanso curto ou longo.",
               "source": "Eberron: Rising from the Last War (2019)",
               "activation": "Ação bônus para marcar",
-              "range": "9 m para marcar; 18 m para localizar",
+              "range": "3 m para marcar; 18 m para localizar",
               "duration": "Até o próximo descanso longo",
               "uses": "1 uso",
               "recovery": "Descanso curto ou longo"
@@ -4412,33 +4442,41 @@
           "name": "Projeto Especializado",
           "description": "Recebe proficiência em uma perícia e em um tipo de ferramenta à sua escolha.",
           "source": "Eberron: Rising from the Last War (2019)",
-          "choice": {
-            "count": 1,
-            "options": [
-              "Acrobacia",
-              "Arcanismo",
-              "Atletismo",
-              "Atuação",
-              "Enganação",
-              "Furtividade",
-              "História",
-              "Intimidação",
-              "Intuição",
-              "Investigação",
-              "Lidar com Animais",
-              "Medicina",
-              "Natureza",
-              "Percepção",
-              "Persuasão",
-              "Prestidigitação",
-              "Religião",
-              "Sobrevivência"
-            ]
-          },
           "effects": {
             "chooseOneSkill": true,
             "chooseOneTool": true
-          }
+          },
+          "choices": [
+            {
+              "label": "Perícia",
+              "count": 1,
+              "options": [
+                "Acrobacia",
+                "Arcanismo",
+                "Atletismo",
+                "Atuação",
+                "Enganação",
+                "Furtividade",
+                "História",
+                "Intimidação",
+                "Intuição",
+                "Investigação",
+                "Lidar com Animais",
+                "Medicina",
+                "Natureza",
+                "Percepção",
+                "Persuasão",
+                "Prestidigitação",
+                "Religião",
+                "Sobrevivência"
+              ]
+            },
+            {
+              "label": "Ferramenta",
+              "count": 1,
+              "options": "Qualquer ferramenta"
+            }
+          ]
         }
       ]
     }
@@ -4467,7 +4505,8 @@
     "Errata oficial de 30 de abril de 2025 aplicada ao texto de Eberron 2019: Changeling recebe +2 Carisma e +1 em outro atributo diferente; a Marca da Busca também pode ser escolhida por humanos; a Marca da Detecção usa Sabedoria como atributo de conjuração; e a Proteção Integrada do Warforged não incorpora escudos e não pode ser removida contra a vontade do personagem.",
     "As Magias da Marca são adicionadas à lista de magias de uma classe somente se o personagem possuir Conjuração ou Magia de Pacto. Elas não ficam automaticamente preparadas ou conhecidas. As magias raciais concedidas por características específicas são registradas separadamente.",
     "A Marca Aberrante é um talento opcional, não uma variante racial do grupo de Marcas Dracônicas; por isso não foi cadastrada como uma nova raça ou variante.",
-    "Eberron apresenta as raças do Livro do Jogador dentro do cenário, mas não cria um bloco racial novo para cada uma delas. Foram acrescentadas como variantes somente as Marcas Dracônicas com regras próprias."
+    "Eberron apresenta as raças do Livro do Jogador dentro do cenário, mas não cria um bloco racial novo para cada uma delas. Foram acrescentadas como variantes somente as Marcas Dracônicas com regras próprias.",
+    "Bugbear possui uma diferença entre os blocos de Volo e Eberron: na versão de Eberron, Ataque Surpresa pode ser usado somente uma vez por combate. A variante 'Versão de Eberron' mostra essa redação sem apagar a versão de Volo."
   ],
   "includedBooks": [
     "Player's Handbook (2014)",
