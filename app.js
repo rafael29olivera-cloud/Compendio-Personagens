@@ -85,6 +85,45 @@ function render() {
   wireClassCatalog();
 }
 
+function normalizeSearchText(value) {
+  return String(value || "").toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function classPickerOptions(query="") {
+  const q=normalizeSearchText(query.trim());
+  return Object.entries(CLASS_LABELS).filter(([id,label]) => {
+    const record=classRecords[id] || {};
+    return !q || normalizeSearchText([id,label,record.name,record.summary].filter(Boolean).join(" ")).includes(q);
+  }).map(([id,label])=>({value:id,label,meta:"Dado de vida "+(classRecords[id]?.hitDie || "—")}));
+}
+
+function racePickerOptions(query="") {
+  const q=normalizeSearchText(query.trim());
+  const matches=[];
+  const add=(value,label,meta)=>matches.push({value,label,meta});
+  for(const race of (raceRecords.races || [])){
+    const familyText=normalizeSearchText([race.name,race.id].join(" "));
+    if(!q || familyText.includes(q)) add(race.id,race.name,raceSourcesLabel(race));
+    for(const sub of race.subraces || []){
+      const subText=normalizeSearchText([sub.name,sub.id,race.name].join(" "));
+      if(q && subText.includes(q)) add(race.id+"::"+sub.id,sub.name+" — "+race.name,"Sub-raça · "+raceSourceLabel(sub.source || race.source));
+    }
+    for(const variant of race.variants || []){
+      const variantText=normalizeSearchText([variant.name,variant.id,race.name].join(" "));
+      if(q && variantText.includes(q)) add(race.id+"::variant::"+variant.id,variant.name+" — "+race.name,"Variante · "+raceSourceLabel(variant.source || race.source));
+    }
+  }
+  return matches;
+}
+
+function fillPicker(select,options,placeholder) {
+  if(!select) return;
+  const current=select.value;
+  select.innerHTML='<option value="">'+esc(placeholder)+'</option>'+
+    options.map(item=>'<option value="'+esc(item.value)+'">'+esc(item.label)+'</option>').join("");
+  if(options.some(item=>item.value===current)) select.value=current;
+}
+
 function raceById(id) {
   return (raceRecords.races || []).find(race => race.id === id);
 }
@@ -116,34 +155,22 @@ function raceCatalogView() {
   return '<section class="panel catalog-panel catalog-landing">' +
     '<div class="eyebrow">Biblioteca de raças</div>' +
     '<h2>Raças e sub-raças</h2>' +
+    '<label class="selector-label">Selecionar raça<select id="race-picker-select"><option value="">Rolar a lista e escolher uma raça...</option>'+
+      (raceRecords.races||[]).map(race=>'<option value="'+esc(race.id)+'">'+esc(race.name)+'</option>').join('')+
+    '</select></label>' +
     '<div class="catalog-search-launch">' +
-      '<span>Pesquisar uma raça</span>' +
-      '<button type="button" class="search-icon-button" id="open-race-search" aria-label="Abrir pesquisa de raças" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
+      '<span>Ou pesquisar pelo nome</span>' +
+      '<button type="button" class="search-icon-button" id="open-race-search" aria-label="Pesquisar raças" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
     '</div>' +
     '<div id="race-search-area"></div>' +
     '</section>';
 }
 
 function paintRaceResults(query="") {
-  const raw = String(query || "").trim();
-  const races = raceRecords.races || [];
-  if (!raw) {
-    $("#race-results").innerHTML = "";
-    $("#race-count").textContent = "Digite para encontrar uma raça.";
-    return;
-  }
-  const q = raw.toLocaleLowerCase("pt-BR");
-  const matches = races.filter(race => {
-    const nested = [...(race.subraces||[]).map(x=>x.name),...(race.variants||[]).map(x=>x.name)].join(" ");
-    return [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
-  });
-  $("#race-results").innerHTML = matches.length ? matches.map(race =>
-    '<button type="button" class="catalog-card" data-race="'+esc(race.id)+'">' +
-      '<span class="catalog-icon">'+(RACE_ICONS[race.id] || "🧬")+'</span>' +
-      '<span class="catalog-card-copy"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourcesLabel(race))+'</small></span>' +
-      '<span class="catalog-arrow">›</span></button>'
-  ).join("") : '<p class="empty-state">Nenhuma raça encontrada. Tente pesquisar por uma sub-raça ou outro nome.</p>';
-  $("#race-count").textContent = matches.length+" resultado(s)";
+  const options=racePickerOptions(query);
+  fillPicker($("#race-picker-select"),options,"Escolher entre "+options.length+" resultado(s)...");
+  const count=$("#race-count");
+  if(count) count.textContent=String(options.length)+" opção(ões) para selecionar";
 }
 
 function raceView() {
@@ -151,46 +178,60 @@ function raceView() {
 }
 
 function wireRaces() {
-  $("#open-race-search")?.addEventListener("click", () => {
-    raceSearchOpen = true;
-    $("#race-search-area").innerHTML =
-      '<div class="search-panel-open">' +
-        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>' +
-        '<input id="race-search" type="search" placeholder="Nome da raça ou sub-raça..." value="'+esc(raceSearchTerm)+'" autocomplete="off">' +
-        '<button type="button" class="search-close" id="close-race-search" aria-label="Fechar pesquisa">×</button></div>' +
-        '<div class="catalog-count" id="race-count"></div>' +
-        '<div class="catalog-grid" id="race-results"></div>' +
+  const picker=$("#race-picker-select");
+  picker?.addEventListener("change",()=>{
+    const value=picker.value;
+    if(!value) return;
+    const parts=value.split("::");
+    if(parts[1]==="variant"){
+      openRaceDetail(parts[0],null,parts.slice(2).join("::"));
+    } else {
+      openRaceDetail(parts[0],parts[1] || null,null);
+    }
+  });
+  $("#open-race-search")?.addEventListener("click",()=>{
+    if(raceSearchOpen){
+      raceSearchOpen=false;
+      raceSearchTerm="";
+      $("#race-search-area").innerHTML="";
+      fillPicker(picker,racePickerOptions(""),"Rolar a lista e escolher uma raça...");
+      return;
+    }
+    raceSearchOpen=true;
+    $("#race-search-area").innerHTML=
+      '<div class="search-panel-open">'+
+        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>'+
+        '<input id="race-search" type="search" placeholder="Digite: anão, eladrin, tiefling..." value="'+esc(raceSearchTerm)+'" autocomplete="off">'+
+        '<button type="button" class="search-close" id="close-race-search" aria-label="Fechar pesquisa">×</button></div>'+
+        '<div class="catalog-count" id="race-count">Pesquise e depois escolha no seletor.</div>'+
       '</div>';
-    const search = $("#race-search");
+    const search=$("#race-search");
     search.focus();
     paintRaceResults(raceSearchTerm);
-    search.addEventListener("input", () => {
-      raceSearchTerm = search.value;
+    search.addEventListener("input",()=>{
+      raceSearchTerm=search.value;
       paintRaceResults(raceSearchTerm);
     });
-    $("#close-race-search")?.addEventListener("click", () => {
-      raceSearchOpen = false;
-      raceSearchTerm = "";
-      $("#race-search-area").innerHTML = "";
-    });
-    $("#race-results").addEventListener("click", event => {
-      const card = event.target.closest("[data-race]");
-      if (card) openRaceDetail(card.dataset.race);
+    $("#close-race-search")?.addEventListener("click",()=>{
+      raceSearchOpen=false;
+      raceSearchTerm="";
+      $("#race-search-area").innerHTML="";
+      fillPicker(picker,racePickerOptions(""),"Rolar a lista e escolher uma raça...");
     });
   });
 }
 
-function openRaceDetail(id) {
+function openRaceDetail(id,subraceId=null,variantId=null) {
   if (!raceById(id)) return;
-  currentRaceId = id;
-  selectedSubraceId = null;
-  selectedRaceVariantId = null;
-  raceSearchOpen = false;
-  raceSearchTerm = "";
-  $("#workarea").innerHTML =
-    '<div class="detail-shell"><button type="button" class="back-button" id="race-back">← Voltar à pesquisa</button><div id="race-details"></div></div>';
-  $("#race-back").addEventListener("click", () => {
-    $("#workarea").innerHTML = raceCatalogView();
+  currentRaceId=id;
+  selectedSubraceId=subraceId;
+  selectedRaceVariantId=variantId;
+  raceSearchOpen=false;
+  raceSearchTerm="";
+  $("#workarea").innerHTML=
+    '<div class="detail-shell"><button type="button" class="back-button" id="race-back">← Voltar à seleção</button><div id="race-details"></div></div>';
+  $("#race-back").addEventListener("click",()=>{
+    $("#workarea").innerHTML=raceCatalogView();
     wireRaces();
   });
   drawRaceDetails();
@@ -345,80 +386,75 @@ function classCatalogView() {
   return '<section class="panel catalog-panel catalog-landing">' +
     '<div class="eyebrow">Biblioteca de classes</div>' +
     '<h2>Classes e subclasses</h2>' +
+    '<label class="selector-label">Selecionar classe<select id="class-picker-select"><option value="">Rolar a lista e escolher uma classe...</option>'+
+      Object.entries(CLASS_LABELS).map(([id,label])=>'<option value="'+esc(id)+'">'+esc(label)+'</option>').join('')+
+    '</select></label>' +
     '<div class="catalog-search-launch">' +
-      '<span>Pesquisar uma classe</span>' +
-      '<button type="button" class="search-icon-button" id="open-class-search" aria-label="Abrir pesquisa de classes" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
+      '<span>Ou pesquisar pelo nome</span>' +
+      '<button type="button" class="search-icon-button" id="open-class-search" aria-label="Pesquisar classes" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
     '</div>' +
     '<div id="class-search-area"></div>' +
     '</section>';
 }
 
 function paintClassResults(query="") {
-  const raw = String(query || "").trim();
-  if (!raw) {
-    $("#class-results").innerHTML = "";
-    $("#class-count").textContent = "Digite para encontrar uma classe.";
-    return;
-  }
-  const q = raw.toLocaleLowerCase("pt-BR");
-  const entries = Object.entries(CLASS_LABELS).filter(([id,label]) => {
-    const record = classRecords[id] || {};
-    return [id,label,record.name,record.summary,record.hitDie].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
-  });
-  $("#class-results").innerHTML = entries.length ? entries.map(([id,label]) => {
-    const record = classRecords[id] || {};
-    return '<button type="button" class="catalog-card" data-class="'+esc(id)+'">' +
-      '<span class="catalog-icon">'+(CLASS_ICONS[id] || "📖")+'</span>' +
-      '<span class="catalog-card-copy"><strong>'+esc(label)+'</strong><small>Dado de vida '+esc(record.hitDie || "—")+'</small></span>' +
-      '<span class="catalog-arrow">›</span></button>';
-  }).join("") : '<p class="empty-state">Nenhuma classe encontrada. Confira o nome digitado.</p>';
-  $("#class-count").textContent = entries.length+" resultado(s)";
+  const options=classPickerOptions(query);
+  fillPicker($("#class-picker-select"),options,"Escolher entre "+options.length+" resultado(s)...");
+  const count=$("#class-count");
+  if(count) count.textContent=String(options.length)+" classe(s) para selecionar";
 }
 
 function wireClassCatalog() {
-  $("#open-class-search")?.addEventListener("click", () => {
-    classSearchOpen = true;
-    $("#class-search-area").innerHTML =
-      '<div class="search-panel-open">' +
-        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>' +
-        '<input id="class-search" type="search" placeholder="Nome da classe..." value="'+esc(classSearchTerm)+'" autocomplete="off">' +
-        '<button type="button" class="search-close" id="close-class-search" aria-label="Fechar pesquisa">×</button></div>' +
-        '<div class="catalog-count" id="class-count"></div>' +
-        '<div class="catalog-grid" id="class-results"></div>' +
+  const picker=$("#class-picker-select");
+  picker?.addEventListener("change",()=>{
+    if(picker.value) openClassDetail(picker.value);
+  });
+  $("#open-class-search")?.addEventListener("click",()=>{
+    if(classSearchOpen){
+      classSearchOpen=false;
+      classSearchTerm="";
+      $("#class-search-area").innerHTML="";
+      fillPicker(picker,classPickerOptions(""),"Rolar a lista e escolher uma classe...");
+      return;
+    }
+    classSearchOpen=true;
+    $("#class-search-area").innerHTML=
+      '<div class="search-panel-open">'+
+        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>'+
+        '<input id="class-search" type="search" placeholder="Digite: mago, druida, guerreiro..." value="'+esc(classSearchTerm)+'" autocomplete="off">'+
+        '<button type="button" class="search-close" id="close-class-search" aria-label="Fechar pesquisa">×</button></div>'+
+        '<div class="catalog-count" id="class-count">Pesquise e depois escolha no seletor.</div>'+
       '</div>';
-    const search = $("#class-search");
+    const search=$("#class-search");
     search.focus();
     paintClassResults(classSearchTerm);
-    search.addEventListener("input", () => {
-      classSearchTerm = search.value;
+    search.addEventListener("input",()=>{
+      classSearchTerm=search.value;
       paintClassResults(classSearchTerm);
     });
-    $("#close-class-search")?.addEventListener("click", () => {
-      classSearchOpen = false;
-      classSearchTerm = "";
-      $("#class-search-area").innerHTML = "";
-    });
-    $("#class-results").addEventListener("click", event => {
-      const card = event.target.closest("[data-class]");
-      if (card) openClassDetail(card.dataset.class);
+    $("#close-class-search")?.addEventListener("click",()=>{
+      classSearchOpen=false;
+      classSearchTerm="";
+      $("#class-search-area").innerHTML="";
+      fillPicker(picker,classPickerOptions(""),"Rolar a lista e escolher uma classe...");
     });
   });
 }
 
 function openClassDetail(id) {
-  if (!classRecords[id]) return;
-  currentClassId = id;
-  classSearchOpen = false;
-  classSearchTerm = "";
-  selectedSpecializationId = specializationsOf(currentClass())[0]?.id || null;
-  $("#workarea").innerHTML = classDetailView();
+  if(!classRecords[id]) return;
+  currentClassId=id;
+  classSearchOpen=false;
+  classSearchTerm="";
+  selectedSpecializationId=specializationsOf(currentClass())[0]?.id || null;
+  $("#workarea").innerHTML=classDetailView();
   wireClass();
 }
 
 function backToClassCatalog() {
-  classSearchOpen = false;
-  classSearchTerm = "";
-  $("#workarea").innerHTML = classCatalogView();
+  classSearchOpen=false;
+  classSearchTerm="";
+  $("#workarea").innerHTML=classCatalogView();
   wireClassCatalog();
 }
 
