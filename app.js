@@ -122,12 +122,18 @@ function raceCatalogView() {
 }
 
 function paintRaceResults(query="") {
-  const q = String(query || "").trim().toLocaleLowerCase("pt-BR");
+  const raw = String(query || "").trim();
   const races = raceRecords.races || [];
+  if (!raw) {
+    $("#race-results").innerHTML = '<p class="empty-state">Digite o nome de uma raça, sub-raça ou linhagem para ver os resultados.</p>';
+    $("#race-count").textContent = races.length+" famílias disponíveis para pesquisa";
+    return;
+  }
+  const q = raw.toLocaleLowerCase("pt-BR");
   const matches = races.filter(race => {
     const nested = [...(race.subraces||[]).map(x=>x.name),...(race.variants||[]).map(x=>x.name)].join(" ");
-    const text = [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR");
-    return text.includes(q);
+    const text = [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
+    return text;
   });
   $("#race-results").innerHTML = matches.length ? matches.map(race =>
     '<button type="button" class="catalog-card" data-race="'+esc(race.id)+'">' +
@@ -135,7 +141,7 @@ function paintRaceResults(query="") {
       '<span class="catalog-card-copy"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourcesLabel(race))+'</small></span>' +
       '<span class="catalog-arrow">›</span></button>'
   ).join("") : '<p class="empty-state">Nenhuma raça encontrada. Tente pesquisar por uma sub-raça ou outro nome.</p>';
-  $("#race-count").textContent = matches.length+" de "+races.length+" raças";
+  $("#race-count").textContent = matches.length+" de "+races.length+" famílias";
 }
 
 function raceView() {
@@ -328,7 +334,13 @@ function classCatalogView() {
 }
 
 function paintClassResults(query="") {
-  const q = String(query || "").trim().toLocaleLowerCase("pt-BR");
+  const raw = String(query || "").trim();
+  if (!raw) {
+    $("#class-results").innerHTML = '<p class="empty-state">Digite o nome de uma classe para ver os resultados.</p>';
+    $("#class-count").textContent = Object.keys(CLASS_LABELS).length+" classes disponíveis para pesquisa";
+    return;
+  }
+  const q = raw.toLocaleLowerCase("pt-BR");
   const entries = Object.entries(CLASS_LABELS).filter(([id,label]) => {
     const record = classRecords[id] || {};
     return [id,label,record.name,record.summary,record.hitDie].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
