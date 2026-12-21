@@ -4227,7 +4227,7 @@
         {
           "id": "shifter-shifting",
           "name": "Transformação Bestial",
-          "description": "Como ação bônus, assume uma forma bestial por 1 minuto. Ao se transformar, recebe pontos de vida temporários iguais ao seu nível de personagem + modificador de Constituição (mínimo 1), além do benefício específico da sua sub-raça. Pode usar novamente após descanso curto ou longo.",
+          "description": "Como ação bônus, assume uma forma mais bestial por 1 minuto, até morrer ou até reverter à forma normal usando outra ação bônus. Ao se transformar, recebe pontos de vida temporários iguais ao seu nível de personagem + modificador de Constituição (mínimo 1), além do benefício específico da sub-raça. Pode usar novamente após descanso curto ou longo.",
           "source": "Eberron: Rising from the Last War (2019)",
           "activation": "Ação bônus",
           "duration": "1 minuto",
@@ -4346,7 +4346,7 @@
             {
               "id": "shifter-wildhunt-shifting",
               "name": "Sentidos do Caçador",
-              "description": "Enquanto estiver transformado, tem vantagem em testes de Sabedoria. Além disso, como ação bônus, pode marcar uma criatura que veja a até 3 m; até o fim do próximo descanso longo, dobra seu bônus de proficiência em testes para encontrá-la e sabe sua localização enquanto estiver a até 18 m. Pode usar a marca uma vez por descanso curto ou longo.",
+              "description": "Enquanto estiver transformado, tem vantagem em testes de Sabedoria, e nenhuma criatura a até 9 m pode fazer uma jogada de ataque contra você com vantagem, a menos que esteja incapacitado. Além disso, como ação bônus, pode marcar uma criatura que veja a até 3 m; até o fim do próximo descanso longo, dobra seu bônus de proficiência em testes para encontrá-la e sabe sua localização enquanto estiver a até 18 m. Pode usar a marca uma vez por descanso curto ou longo.",
               "source": "Eberron: Rising from the Last War (2019)",
               "activation": "Ação bônus para marcar",
               "range": "3 m para marcar; 18 m para localizar",
