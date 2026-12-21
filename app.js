@@ -26,6 +26,8 @@ let selectedRaceVariantId = null;
 let activeTab = "classes";
 let classSearchTerm = "";
 let raceSearchTerm = "";
+let classSearchOpen = false;
+let raceSearchOpen = false;
 
 const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
@@ -111,13 +113,14 @@ const RACE_ICONS = {
 };
 
 function raceCatalogView() {
-  return '<section class="panel catalog-panel">' +
+  return '<section class="panel catalog-panel catalog-landing">' +
     '<div class="eyebrow">Biblioteca de raças</div>' +
-    '<h2>Pesquisar raça</h2>' +
-    '<p>Pesquise pelo nome da raça, sub-raça ou linhagem. Toque no resultado para abrir sua página.</p>' +
-    '<label class="search-field"><span>⌕</span><input id="race-search" type="search" placeholder="Pesquisar: anão, eladrin, tiefling..." value="'+esc(raceSearchTerm)+'" autocomplete="off"></label>' +
-    '<div class="catalog-count" id="race-count"></div>' +
-    '<div class="catalog-grid" id="race-results"></div>' +
+    '<h2>Raças e sub-raças</h2>' +
+    '<div class="catalog-search-launch">' +
+      '<span>Pesquisar uma raça</span>' +
+      '<button type="button" class="search-icon-button" id="open-race-search" aria-label="Abrir pesquisa de raças" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
+    '</div>' +
+    '<div id="race-search-area"></div>' +
     '</section>';
 }
 
@@ -125,15 +128,14 @@ function paintRaceResults(query="") {
   const raw = String(query || "").trim();
   const races = raceRecords.races || [];
   if (!raw) {
-    $("#race-results").innerHTML = '<p class="empty-state">Digite o nome de uma raça, sub-raça ou linhagem para ver os resultados.</p>';
-    $("#race-count").textContent = races.length+" famílias disponíveis para pesquisa";
+    $("#race-results").innerHTML = "";
+    $("#race-count").textContent = "Digite para encontrar uma raça.";
     return;
   }
   const q = raw.toLocaleLowerCase("pt-BR");
   const matches = races.filter(race => {
     const nested = [...(race.subraces||[]).map(x=>x.name),...(race.variants||[]).map(x=>x.name)].join(" ");
-    const text = [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
-    return text;
+    return [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
   });
   $("#race-results").innerHTML = matches.length ? matches.map(race =>
     '<button type="button" class="catalog-card" data-race="'+esc(race.id)+'">' +
@@ -141,7 +143,7 @@ function paintRaceResults(query="") {
       '<span class="catalog-card-copy"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourcesLabel(race))+'</small></span>' +
       '<span class="catalog-arrow">›</span></button>'
   ).join("") : '<p class="empty-state">Nenhuma raça encontrada. Tente pesquisar por uma sub-raça ou outro nome.</p>';
-  $("#race-count").textContent = matches.length+" de "+races.length+" famílias";
+  $("#race-count").textContent = matches.length+" resultado(s)";
 }
 
 function raceView() {
@@ -149,17 +151,32 @@ function raceView() {
 }
 
 function wireRaces() {
-  const search = $("#race-search");
-  const results = $("#race-results");
-  if (!search || !results) return;
-  paintRaceResults(raceSearchTerm);
-  search.addEventListener("input", () => {
-    raceSearchTerm = search.value;
+  $("#open-race-search")?.addEventListener("click", () => {
+    raceSearchOpen = true;
+    $("#race-search-area").innerHTML =
+      '<div class="search-panel-open">' +
+        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>' +
+        '<input id="race-search" type="search" placeholder="Nome da raça ou sub-raça..." value="'+esc(raceSearchTerm)+'" autocomplete="off">' +
+        '<button type="button" class="search-close" id="close-race-search" aria-label="Fechar pesquisa">×</button></div>' +
+        '<div class="catalog-count" id="race-count"></div>' +
+        '<div class="catalog-grid" id="race-results"></div>' +
+      '</div>';
+    const search = $("#race-search");
+    search.focus();
     paintRaceResults(raceSearchTerm);
-  });
-  results.addEventListener("click", event => {
-    const card = event.target.closest("[data-race]");
-    if (card) openRaceDetail(card.dataset.race);
+    search.addEventListener("input", () => {
+      raceSearchTerm = search.value;
+      paintRaceResults(raceSearchTerm);
+    });
+    $("#close-race-search")?.addEventListener("click", () => {
+      raceSearchOpen = false;
+      raceSearchTerm = "";
+      $("#race-search-area").innerHTML = "";
+    });
+    $("#race-results").addEventListener("click", event => {
+      const card = event.target.closest("[data-race]");
+      if (card) openRaceDetail(card.dataset.race);
+    });
   });
 }
 
@@ -168,8 +185,10 @@ function openRaceDetail(id) {
   currentRaceId = id;
   selectedSubraceId = null;
   selectedRaceVariantId = null;
+  raceSearchOpen = false;
+  raceSearchTerm = "";
   $("#workarea").innerHTML =
-    '<div class="detail-shell"><button type="button" class="back-button" id="race-back">← Pesquisar raças</button><div id="race-details"></div></div>';
+    '<div class="detail-shell"><button type="button" class="back-button" id="race-back">← Voltar à pesquisa</button><div id="race-details"></div></div>';
   $("#race-back").addEventListener("click", () => {
     $("#workarea").innerHTML = raceCatalogView();
     wireRaces();
@@ -323,21 +342,22 @@ function drawRaceDetails() {
 }
 
 function classCatalogView() {
-  return '<section class="panel catalog-panel">' +
-    '<div class="eyebrow">Biblioteca de personagens</div>' +
-    '<h2>Pesquisar classe</h2>' +
-    '<p>Digite o nome ou escolha uma classe para abrir sua página.</p>' +
-    '<label class="search-field"><span>⌕</span><input id="class-search" type="search" placeholder="Pesquisar: mago, druida, guerreiro..." value="'+esc(classSearchTerm)+'" autocomplete="off"></label>' +
-    '<div class="catalog-count" id="class-count"></div>' +
-    '<div class="catalog-grid" id="class-results"></div>' +
+  return '<section class="panel catalog-panel catalog-landing">' +
+    '<div class="eyebrow">Biblioteca de classes</div>' +
+    '<h2>Classes e subclasses</h2>' +
+    '<div class="catalog-search-launch">' +
+      '<span>Pesquisar uma classe</span>' +
+      '<button type="button" class="search-icon-button" id="open-class-search" aria-label="Abrir pesquisa de classes" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>' +
+    '</div>' +
+    '<div id="class-search-area"></div>' +
     '</section>';
 }
 
 function paintClassResults(query="") {
   const raw = String(query || "").trim();
   if (!raw) {
-    $("#class-results").innerHTML = '<p class="empty-state">Digite o nome de uma classe para ver os resultados.</p>';
-    $("#class-count").textContent = Object.keys(CLASS_LABELS).length+" classes disponíveis para pesquisa";
+    $("#class-results").innerHTML = "";
+    $("#class-count").textContent = "Digite para encontrar uma classe.";
     return;
   }
   const q = raw.toLocaleLowerCase("pt-BR");
@@ -352,33 +372,52 @@ function paintClassResults(query="") {
       '<span class="catalog-card-copy"><strong>'+esc(label)+'</strong><small>Dado de vida '+esc(record.hitDie || "—")+'</small></span>' +
       '<span class="catalog-arrow">›</span></button>';
   }).join("") : '<p class="empty-state">Nenhuma classe encontrada. Confira o nome digitado.</p>';
-  $("#class-count").textContent = entries.length+" de "+Object.keys(CLASS_LABELS).length+" classes";
+  $("#class-count").textContent = entries.length+" resultado(s)";
 }
 
 function wireClassCatalog() {
-  const search = $("#class-search");
-  const results = $("#class-results");
-  if (!search || !results) return;
-  paintClassResults(classSearchTerm);
-  search.addEventListener("input", () => {
-    classSearchTerm = search.value;
+  $("#open-class-search")?.addEventListener("click", () => {
+    classSearchOpen = true;
+    $("#class-search-area").innerHTML =
+      '<div class="search-panel-open">' +
+        '<div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>' +
+        '<input id="class-search" type="search" placeholder="Nome da classe..." value="'+esc(classSearchTerm)+'" autocomplete="off">' +
+        '<button type="button" class="search-close" id="close-class-search" aria-label="Fechar pesquisa">×</button></div>' +
+        '<div class="catalog-count" id="class-count"></div>' +
+        '<div class="catalog-grid" id="class-results"></div>' +
+      '</div>';
+    const search = $("#class-search");
+    search.focus();
     paintClassResults(classSearchTerm);
-  });
-  results.addEventListener("click", event => {
-    const card = event.target.closest("[data-class]");
-    if (card) openClassDetail(card.dataset.class);
+    search.addEventListener("input", () => {
+      classSearchTerm = search.value;
+      paintClassResults(classSearchTerm);
+    });
+    $("#close-class-search")?.addEventListener("click", () => {
+      classSearchOpen = false;
+      classSearchTerm = "";
+      $("#class-search-area").innerHTML = "";
+    });
+    $("#class-results").addEventListener("click", event => {
+      const card = event.target.closest("[data-class]");
+      if (card) openClassDetail(card.dataset.class);
+    });
   });
 }
 
 function openClassDetail(id) {
   if (!classRecords[id]) return;
   currentClassId = id;
+  classSearchOpen = false;
+  classSearchTerm = "";
   selectedSpecializationId = specializationsOf(currentClass())[0]?.id || null;
   $("#workarea").innerHTML = classDetailView();
   wireClass();
 }
 
 function backToClassCatalog() {
+  classSearchOpen = false;
+  classSearchTerm = "";
   $("#workarea").innerHTML = classCatalogView();
   wireClassCatalog();
 }
