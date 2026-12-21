@@ -24,6 +24,8 @@ let currentRaceId = "elf";
 let selectedSubraceId = null;
 let selectedRaceVariantId = null;
 let activeTab = "classes";
+let classSearchTerm = "";
+let raceSearchTerm = "";
 
 const esc = (value) => String(value ?? "").replace(/[&<>"]/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
@@ -71,16 +73,15 @@ function render() {
   tabs.querySelectorAll("button").forEach((button) => {
     button.addEventListener("click", () => {
       activeTab = button.dataset.tab;
-      tabs.querySelectorAll("button").forEach((tab) => tab.setAttribute("aria-selected", String(tab === button)));
-      $("#workarea").innerHTML = activeTab === "classes" ? classView() : raceView();
-      if (activeTab === "classes") wireClass();
+      tabs.querySelectorAll(".tab").forEach((tab) => tab.setAttribute("aria-selected", String(tab === button)));
+      $("#workarea").innerHTML = activeTab === "classes" ? classCatalogView() : raceView();
+      if (activeTab === "classes") wireClassCatalog();
       else wireRaces();
     });
   });
-  root.insertAdjacentHTML("beforeend", '<div id="workarea">' + classView() + "</div>");
-  wireClass();
+  root.insertAdjacentHTML("beforeend", '<div id="workarea">' + classCatalogView() + "</div>");
+  wireClassCatalog();
 }
-
 
 function raceById(id) {
   return (raceRecords.races || []).find(race => race.id === id);
@@ -100,39 +101,72 @@ function raceAbilityNames(bonuses) {
   return Object.entries(bonuses || {}).map(([ability,value]) => "+"+value+" em "+(names[ability] || ability)).join(" · ");
 }
 
-function raceView() {
+const RACE_ICONS = {
+  dwarf:"⛏️", elf:"🧝", halfling:"🍀", human:"👤", dragonborn:"🐉",
+  gnome:"🧙", "half-elf":"🌙", "half-orc":"🗡️", tiefling:"😈",
+  aasimar:"🌟", bugbear:"🐻", firbolg:"🌳", goblin:"👺", hobgoblin:"⚔️",
+  kenku:"🐦‍⬛", kobold:"🦎", lizardfolk:"🐊", orc:"👹", tabaxi:"🐈",
+  triton:"🌊", "yuan-ti":"🐍", gith:"🌀", changeling:"🎭",
+  kalashtar:"🧠", shifter:"🐺", warforged:"🤖"
+};
+
+function raceCatalogView() {
+  return '<section class="panel catalog-panel">' +
+    '<div class="eyebrow">Biblioteca de raças</div>' +
+    '<h2>Pesquisar raça</h2>' +
+    '<p>Pesquise pelo nome da raça, sub-raça ou linhagem. Toque no resultado para abrir sua página.</p>' +
+    '<label class="search-field"><span>⌕</span><input id="race-search" type="search" placeholder="Pesquisar: anão, eladrin, tiefling..." value="'+esc(raceSearchTerm)+'" autocomplete="off"></label>' +
+    '<div class="catalog-count" id="race-count"></div>' +
+    '<div class="catalog-grid" id="race-results"></div>' +
+    '</section>';
+}
+
+function paintRaceResults(query="") {
+  const q = String(query || "").trim().toLocaleLowerCase("pt-BR");
   const races = raceRecords.races || [];
-  const selected = raceById(currentRaceId) || races[0];
-  if (!selected) return '<section class="panel"><h2>Raças e sub-raças</h2><p>Nenhuma raça foi carregada.</p></section>';
-  currentRaceId = selected.id;
-  return '<section class="panel race-picker">' +
-    '<div class="eyebrow">Raças e sub-raças · Catálogo por livro</div>' +
-    '<h2>Escolha uma raça</h2>' +
-    '<p>'+esc(raceRecords.summary || "Catálogo racial.")+'</p>' +
-    '<label>Raça<select id="race-select">'+races.map(race=>'<option value="'+esc(race.id)+'" '+(race.id===currentRaceId?'selected':'')+'>'+esc(race.name)+'</option>').join('')+'</select></label>' +
-    '<div class="domain-grid" id="race-list">'+races.map(race=>'<button class="domain-card race-card '+(race.id===currentRaceId?'active':'')+'" data-race="'+esc(race.id)+'"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourcesLabel(race))+'</small><span>'+esc(race.summary)+'</span></button>').join('')+'</div>' +
-    '</section>' +
-    '<div id="race-details"></div>' +
-    (raceRecords.notes?.length ? '<details class="panel"><summary>Notas sobre as regras e as fontes</summary><ul>'+raceRecords.notes.map(note=>'<li>'+esc(note)+'</li>').join('')+'</ul></details>' : '');
+  const matches = races.filter(race => {
+    const nested = [...(race.subraces||[]).map(x=>x.name),...(race.variants||[]).map(x=>x.name)].join(" ");
+    const text = [race.name,race.summary,race.source,raceSourcesLabel(race),nested].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR");
+    return text.includes(q);
+  });
+  $("#race-results").innerHTML = matches.length ? matches.map(race =>
+    '<button type="button" class="catalog-card" data-race="'+esc(race.id)+'">' +
+      '<span class="catalog-icon">'+(RACE_ICONS[race.id] || "🧬")+'</span>' +
+      '<span class="catalog-card-copy"><strong>'+esc(race.name)+'</strong><small>'+esc(raceSourcesLabel(race))+'</small></span>' +
+      '<span class="catalog-arrow">›</span></button>'
+  ).join("") : '<p class="empty-state">Nenhuma raça encontrada. Tente pesquisar por uma sub-raça ou outro nome.</p>';
+  $("#race-count").textContent = matches.length+" de "+races.length+" raças";
+}
+
+function raceView() {
+  return raceCatalogView();
 }
 
 function wireRaces() {
-  $("#race-select").addEventListener("change", () => {
-    currentRaceId = $("#race-select").value;
-    selectedSubraceId = null;
-    selectedRaceVariantId = null;
-    $("#workarea").innerHTML = raceView();
-    wireRaces();
+  const search = $("#race-search");
+  const results = $("#race-results");
+  if (!search || !results) return;
+  paintRaceResults(raceSearchTerm);
+  search.addEventListener("input", () => {
+    raceSearchTerm = search.value;
+    paintRaceResults(raceSearchTerm);
   });
-  document.querySelectorAll(".race-card").forEach(button => {
-    button.addEventListener("click", () => {
-      currentRaceId = button.dataset.race;
-      selectedSubraceId = null;
-      selectedRaceVariantId = null;
-      $("#race-select").value = currentRaceId;
-      document.querySelectorAll(".race-card").forEach(card=>card.classList.toggle("active",card===button));
-      drawRaceDetails();
-    });
+  results.addEventListener("click", event => {
+    const card = event.target.closest("[data-race]");
+    if (card) openRaceDetail(card.dataset.race);
+  });
+}
+
+function openRaceDetail(id) {
+  if (!raceById(id)) return;
+  currentRaceId = id;
+  selectedSubraceId = null;
+  selectedRaceVariantId = null;
+  $("#workarea").innerHTML =
+    '<div class="detail-shell"><button type="button" class="back-button" id="race-back">← Pesquisar raças</button><div id="race-details"></div></div>';
+  $("#race-back").addEventListener("click", () => {
+    $("#workarea").innerHTML = raceCatalogView();
+    wireRaces();
   });
   drawRaceDetails();
 }
@@ -269,7 +303,68 @@ function drawRaceDetails() {
   });
 }
 
-function classView() {
+const CLASS_ICONS = {
+  cleric:"✨", wizard:"📘", warlock:"🔮", rogue:"🗡️", druid:"🌿",
+  bard:"🎵", barbarian:"🪓", fighter:"⚔️", monk:"🥋",
+  paladin:"🛡️", ranger:"🏹", sorcerer:"🔥", artificer:"⚙️"
+};
+
+function classCatalogView() {
+  return '<section class="panel catalog-panel">' +
+    '<div class="eyebrow">Biblioteca de personagens</div>' +
+    '<h2>Pesquisar classe</h2>' +
+    '<p>Digite o nome ou escolha uma classe para abrir sua página.</p>' +
+    '<label class="search-field"><span>⌕</span><input id="class-search" type="search" placeholder="Pesquisar: mago, druida, guerreiro..." value="'+esc(classSearchTerm)+'" autocomplete="off"></label>' +
+    '<div class="catalog-count" id="class-count"></div>' +
+    '<div class="catalog-grid" id="class-results"></div>' +
+    '</section>';
+}
+
+function paintClassResults(query="") {
+  const q = String(query || "").trim().toLocaleLowerCase("pt-BR");
+  const entries = Object.entries(CLASS_LABELS).filter(([id,label]) => {
+    const record = classRecords[id] || {};
+    return [id,label,record.name,record.summary,record.hitDie].filter(Boolean).join(" ").toLocaleLowerCase("pt-BR").includes(q);
+  });
+  $("#class-results").innerHTML = entries.length ? entries.map(([id,label]) => {
+    const record = classRecords[id] || {};
+    return '<button type="button" class="catalog-card" data-class="'+esc(id)+'">' +
+      '<span class="catalog-icon">'+(CLASS_ICONS[id] || "📖")+'</span>' +
+      '<span class="catalog-card-copy"><strong>'+esc(label)+'</strong><small>Dado de vida '+esc(record.hitDie || "—")+'</small></span>' +
+      '<span class="catalog-arrow">›</span></button>';
+  }).join("") : '<p class="empty-state">Nenhuma classe encontrada. Confira o nome digitado.</p>';
+  $("#class-count").textContent = entries.length+" de "+Object.keys(CLASS_LABELS).length+" classes";
+}
+
+function wireClassCatalog() {
+  const search = $("#class-search");
+  const results = $("#class-results");
+  if (!search || !results) return;
+  paintClassResults(classSearchTerm);
+  search.addEventListener("input", () => {
+    classSearchTerm = search.value;
+    paintClassResults(classSearchTerm);
+  });
+  results.addEventListener("click", event => {
+    const card = event.target.closest("[data-class]");
+    if (card) openClassDetail(card.dataset.class);
+  });
+}
+
+function openClassDetail(id) {
+  if (!classRecords[id]) return;
+  currentClassId = id;
+  selectedSpecializationId = specializationsOf(currentClass())[0]?.id || null;
+  $("#workarea").innerHTML = classDetailView();
+  wireClass();
+}
+
+function backToClassCatalog() {
+  $("#workarea").innerHTML = classCatalogView();
+  wireClassCatalog();
+}
+
+function classDetailView() {
   const data = currentClass();
   const specializations = specializationsOf(data);
   if (!specializations.some((entry) => entry.id === selectedSpecializationId)) selectedSpecializationId = specializations[0]?.id || null;
@@ -279,15 +374,9 @@ function classView() {
 
   return (
     '<section class="panel class-picker">' +
-      '<div class="eyebrow">Biblioteca de classes</div>' +
-      '<div class="controls">' +
-        '<label>Escolha a classe<select id="class-select">' +
-          Object.entries(CLASS_LABELS).map(([id, name]) =>
-            '<option value="' + id + '" ' + (id === currentClassId ? "selected" : "") + '>' + name + '</option>'
-          ).join("") +
-        '</select></label>' +
-        '<div class="class-source"><b>Fonte da classe</b><span>' + esc(data.source) + ' · Regras de 2014</span></div>' +
-      '</div>' +
+      '<button type="button" class="back-button" id="class-back">← Pesquisar classes</button>' +
+      '<div class="eyebrow">Página da classe</div>' +
+      '<div class="class-source"><b>Fonte da classe</b><span>' + esc(data.source) + ' · Regras de 2014</span></div>' +
       '<h2>' + esc(data.name) + '</h2>' +
       '<p>' + esc(data.summary) + '</p>' +
       '<div class="summary">' +
@@ -340,15 +429,13 @@ function classView() {
                     : data.specialists
                       ? "O Artífice escolhe sua Especialização no 3º nível. Alquimista, Armeiro, Artilheiro e Ferreiro de Batalha recebem características nos níveis 3, 5, 9 e 15, além de magias sempre preparadas."
                       : "O Mago escolhe sua Tradição Arcana no 2º nível. Cada tradição concede características nos níveis 2, 6, 10 e 14.") + '</p>' +
-      '<div class="domain-grid" id="specializations">' +
+      '<label class="selector-label">Especialização<select id="specialization-select">' +
         specializations.map((entry) =>
-          '<button class="domain-card" data-specialization="' + esc(entry.id) + '">' +
-            '<strong>' + esc(entry.name) + '</strong>' +
-            '<small>' + esc(entry.source) + '</small>' +
-            (entry.optional ? '<span class="restricted-label">Opção opcional — aprovação do Mestre</span>' : '') +
-          '</button>'
+          '<option value="' + esc(entry.id) + '" ' + (entry.id===selectedSpecializationId?'selected':'') + '>' +
+            esc(entry.name) + (entry.optional?' · Opcional':'') + ' — ' + esc(entry.source || data.source) +
+          '</option>'
         ).join("") +
-      '</div>' +
+      '</select></label>' +
     '</section>' +
 
     '<section class="panel">' +
@@ -370,18 +457,10 @@ function classView() {
 }
 
 function wireClass() {
-  $("#class-select").addEventListener("change", () => {
-    currentClassId = $("#class-select").value;
-    selectedSpecializationId = specializationsOf(currentClass())[0]?.id || null;
-    $("#workarea").innerHTML = classView();
-    wireClass();
-  });
-  document.querySelectorAll(".domain-card").forEach((button) => {
-    button.addEventListener("click", () => {
-      selectedSpecializationId = button.dataset.specialization;
-      document.querySelectorAll(".domain-card").forEach((card) => card.classList.toggle("active", card === button));
-      drawDetails();
-    });
+  $("#class-back")?.addEventListener("click", backToClassCatalog);
+  $("#specialization-select")?.addEventListener("change", () => {
+    selectedSpecializationId = $("#specialization-select").value;
+    drawDetails();
   });
   $("#level").addEventListener("change", () => {
     $("#levelrange").value = $("#level").value;
@@ -394,8 +473,6 @@ function wireClass() {
     drawDetails();
   });
   $("#viewmode").addEventListener("change", drawDetails);
-  const first = currentSpecialization();
-  if (first) document.querySelector('[data-specialization="' + first.id + '"]')?.classList.add("active");
   drawDetails();
 }
 
