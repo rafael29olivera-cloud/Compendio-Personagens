@@ -87,7 +87,12 @@ function raceById(id) {
 }
 
 function raceSourceLabel(source) {
-  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)").replace("Volo's Guide to Monsters (2016)", "Guia de Volo para Monstros (2016)").replace("Mordenkainen's Tome of Foes (2018)", "Tomo de Inimigos de Mordenkainen (2018)");
+  return String(source || raceRecords.sourceLabel || "").replace("Player's Handbook (2014)", "Livro do Jogador (2014)").replace("Volo's Guide to Monsters (2016)", "Guia de Volo para Monstros (2016)").replace("Mordenkainen's Tome of Foes (2018)", "Tomo de Inimigos de Mordenkainen (2018)").replace("Eberron: Rising from the Last War (2019)", "Eberron: Ascensão da Última Guerra (2019)");
+}
+
+function raceSourcesLabel(item) {
+  const sources = [item?.source, ...(item?.additionalSources || [])].filter(Boolean);
+  return [...new Set(sources.map(raceSourceLabel))].join(" · ") || raceSourceLabel("");
 }
 
 function raceAbilityNames(bonuses) {
@@ -149,9 +154,14 @@ function raceTraitCard(feature) {
       }).join('<br>')+'</p></div>';
   }
   if (feature.spells?.length) {
-    extra += '<div class="spellgroup"><b>Magias concedidas</b><p>'+
+    extra += '<div class="spellgroup"><b>Magias concedidas pela característica</b><p>'+
       feature.spells.map(spell=>esc(spell.level>=3?'Nível '+spell.level+': ':'')+esc(spell.name)+' — '+esc(spell.uses||"")).join('<br>')+
       '</p></div>';
+  }
+  if (feature.spellLists?.length) {
+    extra += '<div class="spellgroup"><b>Magias da Marca — adicionadas à lista da classe</b><p>'+
+      feature.spellLists.map(row=>'círculo '+esc(row.level)+': '+(row.spells||[]).map(esc).join(', ')).join('<br>')+
+      '</p><p class="muted">Estas magias são acrescentadas às listas de Conjuração ou Magia de Pacto do personagem; não ficam automaticamente conhecidas ou preparadas.</p></div>';
   }
   return '<article class="feature"><div class="meta">'+esc(raceSourceLabel(feature.source || "Player's Handbook (2014)"))+'</div>'+
     '<h4>'+esc(feature.name)+'</h4><p>'+esc(feature.description)+'</p>'+
@@ -168,29 +178,43 @@ function drawRaceDetails() {
   const selectedVariant = variants.find(item=>item.id===selectedRaceVariantId) || null;
   const height = selectedSubrace?.height || race.height || {};
   const bonuses = [];
-  if (selectedVariant?.abilityBonusesChoice) {
-    bonuses.push("Escolha "+selectedVariant.abilityBonusesChoice.count+" atributos diferentes: +"+selectedVariant.abilityBonusesChoice.amount+" em cada");
+  const choiceDescription = choice => {
+    if (!choice) return "";
+    const excluded = choice.exclude?.length ? " (exceto "+choice.exclude.join(", ")+")" : "";
+    return "Escolha "+choice.count+" atributo(s): +"+choice.amount+" em cada"+excluded+
+      (Array.isArray(choice.options) ? " — "+choice.options.join(", ") : "");
+  };
+  if (selectedVariant?.choiceReplacesBase) {
+    if (selectedVariant.abilityBonusesChoice) bonuses.push(choiceDescription(selectedVariant.abilityBonusesChoice));
+  } else if (selectedVariant?.abilityBonusesMode === "replace") {
+    if (Object.keys(selectedVariant.abilityBonuses || {}).length) bonuses.push(raceAbilityNames(selectedVariant.abilityBonuses));
+    if (selectedVariant.abilityBonusesChoice) bonuses.push(choiceDescription(selectedVariant.abilityBonusesChoice));
   } else {
     if (Object.keys(race.abilityBonuses || {}).length) bonuses.push(raceAbilityNames(race.abilityBonuses));
-    if (race.abilityBonusesChoice) bonuses.push("Escolha "+race.abilityBonusesChoice.count+" outros atributos: +"+race.abilityBonusesChoice.amount+" em cada");
+    if (race.abilityBonusesChoice) bonuses.push(choiceDescription(race.abilityBonusesChoice));
     if (selectedSubrace?.abilityBonuses) bonuses.push(raceAbilityNames(selectedSubrace.abilityBonuses));
+    if (selectedVariant?.abilityBonuses) bonuses.push(raceAbilityNames(selectedVariant.abilityBonuses));
+    if (selectedVariant?.abilityBonusesChoice) bonuses.push(choiceDescription(selectedVariant.abilityBonusesChoice));
   }
-  const selectedLanguages = [...new Set([...(race.languages || []), ...(selectedSubrace?.languages || [])])];
+  const selectedLanguages = selectedVariant?.languagesMode === "replace"
+    ? [...new Set(selectedVariant.languages || [])]
+    : [...new Set([...(race.languages || []), ...(selectedSubrace?.languages || []), ...(selectedVariant?.languages || [])])];
+  const selectedSpeed = selectedVariant?.speed || selectedSubrace?.speed || race.speed || {};
   const heightFormula = height.base ? height.base+' + '+height.modifier : "";
   const maxHeightMetric = height.maximumInches ? (height.maximumInches * 2.54 / 100).toFixed(2).replace(".",",") + " m" : "";
   const maxHeight = height.maximum ? 'Máximo teórico pela tabela: '+height.maximum+(maxHeightMetric?' (~'+maxHeightMetric+')':'') : "";
-  let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourceLabel(race.source))+'</div>'+
-    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):'')+'</h2>'+
+  let html = '<section class="panel"><div class="eyebrow">'+esc(raceSourcesLabel(race))+'</div>'+
+    '<h2>'+esc(race.name)+(selectedSubrace?' — '+esc(selectedSubrace.name):selectedVariant?' — '+esc(selectedVariant.name):'')+'</h2>'+
     '<p>'+esc(race.summary)+'</p>'+
-    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':'')+
+    (selectedSubrace?'<div class="progress-features"><b>Sobre esta sub-raça:</b><p>'+esc(selectedSubrace.summary)+'</p></div>':selectedVariant?'<div class="progress-features"><b>Sobre esta variante:</b><p>'+esc(selectedVariant.summary)+'</p></div>':'')+
     '<div class="summary">'+
       '<div class="stat"><b>Idade adulta</b><span>'+esc((selectedSubrace?.age || race.age)?.maturity || "Não especificada")+'</span></div>'+
       '<div class="stat"><b>Longevidade</b><span>'+esc((selectedSubrace?.age || race.age)?.lifespan || "Não especificada")+'</span></div>'+
       '<div class="stat"><b>Altura típica</b><span>'+esc(height.typical || race.height?.typical || "Variável")+'</span></div>'+
       '<div class="stat"><b>Altura por rolagem</b><span>'+esc(heightFormula || "Não especificada")+(maxHeight?' · '+esc(maxHeight):'')+'</span></div>'+
       '<div class="stat"><b>Tamanho</b><span>'+esc(race.size)+'</span></div>'+
-      '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSubrace?.speed?.meters || race.speed?.meters || "—"))+' m</span></div>'+
-      ((selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters) ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSubrace?.speed?.swimMeters || race.speed?.swimMeters)+' m</span></div>' : '')+
+      '<div class="stat"><b>Deslocamento</b><span>'+esc((selectedSpeed.meters || "—"))+' m</span></div>'+
+      ((selectedSpeed.swimMeters) ? '<div class="stat"><b>Deslocamento de natação</b><span>'+esc(selectedSpeed.swimMeters)+' m</span></div>' : '')+
       '<div class="stat wide-stat"><b>Aumento de atributos</b><span>'+esc(bonuses.join(" · ") || "Sem aumento fixo nesta opção")+'</span></div>'+
       '<div class="stat wide-stat"><b>Idiomas</b><span>'+esc(selectedLanguages.join(", "))+'</span></div>'+
     '</div>'+
@@ -202,14 +226,17 @@ function drawRaceDetails() {
       '<div class="domain-grid">'+subs.map(item=>'<button class="domain-card subrace-card '+(selectedSubraceId===item.id?'active':'')+'" data-subrace="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(raceSourceLabel(item.source || race.source))+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div></section>';
   }
   if (variants.length) {
-    html += '<section class="panel"><h3>Variante opcional</h3><p>Esta opção não é uma sub-raça. Ela substitui as características raciais indicadas e depende da aprovação do Mestre.</p>'+
-      '<div class="domain-grid"><button class="domain-card variant-card '+(selectedRaceVariantId===variants[0].id?'active':'')+'" data-variant="'+esc(variants[0].id)+'"><strong>'+esc(variants[0].name)+'</strong><small>Opcional</small><span>'+esc(variants[0].summary)+'</span></button></div>'+
-      (selectedVariant?'<button class="tab" id="clear-variant" type="button">Usar Humano Padrão</button>':'<p class="muted">Humano Padrão está selecionado.</p>')+'</section>';
+    html += '<section class="panel"><h3>Variantes raciais e Marcas Dracônicas</h3><p>Estas opções não são sub-raças. Selecione uma para aplicar seus aumentos de atributos e características; marcas e variantes de cenário dependem da aprovação do Mestre. Uma variante selecionada substitui somente as características indicadas em sua descrição.</p>'+
+      '<div class="domain-grid">'+variants.map(item=>'<button class="domain-card variant-card '+(selectedRaceVariantId===item.id?'active':'')+'" data-variant="'+esc(item.id)+'"><strong>'+esc(item.name)+'</strong><small>'+esc(raceSourcesLabel(item))+(item.optional?' · Opcional':'')+'</small><span>'+esc(item.summary)+'</span></button>').join('')+'</div>'+
+      (selectedVariant?'<button class="tab" id="clear-variant" type="button">Remover variante selecionada</button>':'<p class="muted">Nenhuma variante selecionada.</p>')+'</section>';
   }
-  if (race.traits?.length) {
-    html += '<section class="panel"><h3>Características raciais</h3>'+race.traits.map(raceTraitCard).join('')+'</section>';
-  } else {
-    html += '<section class="panel"><h3>Características raciais</h3><p class="muted">O Humano padrão não recebe características especiais além dos aumentos de atributos, deslocamento, tamanho e idiomas. Veja a variante opcional acima.</p></section>';
+  const visibleRaceTraits = selectedVariant?.replacesAllTraits
+    ? []
+    : (race.traits || []).filter(feature => !(selectedVariant?.replacesTraitIds || []).includes(feature.id));
+  if (visibleRaceTraits.length) {
+    html += '<section class="panel"><h3>Características raciais</h3>'+visibleRaceTraits.map(raceTraitCard).join('')+'</section>';
+  } else if (!selectedVariant?.replacesAllTraits) {
+    html += '<section class="panel"><h3>Características raciais</h3><p class="muted">Esta família não possui características raciais adicionais além dos aumentos de atributos, tamanho, deslocamento e idiomas. Consulte as variantes disponíveis acima.</p></section>';
   }
   if (selectedSubrace?.traits?.length) {
     html += '<section class="panel"><h3>Características de '+esc(selectedSubrace.name)+'</h3>'+selectedSubrace.traits.map(raceTraitCard).join('')+'</section>';
@@ -223,10 +250,12 @@ function drawRaceDetails() {
   $("#race-details").innerHTML = html;
   document.querySelectorAll(".subrace-card").forEach(button=>button.addEventListener("click",()=>{
     selectedSubraceId=button.dataset.subrace;
+    selectedRaceVariantId=null;
     drawRaceDetails();
   }));
   document.querySelectorAll(".variant-card").forEach(button=>button.addEventListener("click",()=>{
     selectedRaceVariantId=selectedRaceVariantId===button.dataset.variant?null:button.dataset.variant;
+    selectedSubraceId=null;
     drawRaceDetails();
   }));
   $("#clear-variant")?.addEventListener("click",()=>{
