@@ -1142,7 +1142,7 @@
           "choiceReplacesBase": true
         },
         {
-          "id": "mark-of-finding",
+          "id": "mark-of-finding-human",
           "name": "Marca da Busca",
           "summary": "A Marca da Busca permite localizar presas, rastrear criaturas e encontrar objetos escondidos.",
           "source": "Eberron: Rising from the Last War (2019)",
@@ -1160,7 +1160,7 @@
           ],
           "traits": [
             {
-              "id": "mark-finding-darkvision",
+              "id": "mark-finding-human-darkvision",
               "name": "Visão no Escuro",
               "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
               "source": "Eberron: Rising from the Last War (2019)",
@@ -1169,13 +1169,13 @@
               }
             },
             {
-              "id": "mark-finding-hunters-intuition",
+              "id": "mark-finding-human-hunters-intuition",
               "name": "Intuição do Caçador",
               "description": "Quando faz um teste de Sabedoria (Percepção) ou Sabedoria (Sobrevivência), pode adicionar 1d4 ao resultado.",
               "source": "Eberron: Rising from the Last War (2019)"
             },
             {
-              "id": "mark-finding-finders-magic",
+              "id": "mark-finding-human-finders-magic",
               "name": "Magia do Localizador",
               "description": "Pode conjurar Marca do Caçador uma vez por descanso longo, sem gastar espaço de magia. A partir do 3º nível, também pode conjurar Localizar Objeto uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
               "source": "Eberron: Rising from the Last War (2019)",
@@ -1194,7 +1194,7 @@
               ]
             },
             {
-              "id": "mark-finding-spells",
+              "id": "mark-finding-human-spells",
               "name": "Magias da Marca da Busca",
               "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
               "source": "Eberron: Rising from the Last War (2019)",
@@ -2351,7 +2351,7 @@
       ],
       "variants": [
         {
-          "id": "mark-of-finding",
+          "id": "mark-of-finding-half-orc",
           "name": "Marca da Busca",
           "summary": "A Marca da Busca permite localizar presas, rastrear criaturas e encontrar objetos escondidos.",
           "source": "Eberron: Rising from the Last War (2019)",
@@ -2369,7 +2369,7 @@
           ],
           "traits": [
             {
-              "id": "mark-finding-darkvision",
+              "id": "mark-finding-half-orc-darkvision",
               "name": "Visão no Escuro",
               "description": "Enxerga na penumbra como se fosse luz plena e na escuridão como se fosse penumbra, a até 18 m.",
               "source": "Eberron: Rising from the Last War (2019)",
@@ -2378,13 +2378,13 @@
               }
             },
             {
-              "id": "mark-finding-hunters-intuition",
+              "id": "mark-finding-half-orc-hunters-intuition",
               "name": "Intuição do Caçador",
               "description": "Quando faz um teste de Sabedoria (Percepção) ou Sabedoria (Sobrevivência), pode adicionar 1d4 ao resultado.",
               "source": "Eberron: Rising from the Last War (2019)"
             },
             {
-              "id": "mark-finding-finders-magic",
+              "id": "mark-finding-half-orc-finders-magic",
               "name": "Magia do Localizador",
               "description": "Pode conjurar Marca do Caçador uma vez por descanso longo, sem gastar espaço de magia. A partir do 3º nível, também pode conjurar Localizar Objeto uma vez por descanso longo. Sabedoria é seu atributo de conjuração.",
               "source": "Eberron: Rising from the Last War (2019)",
@@ -2403,7 +2403,7 @@
               ]
             },
             {
-              "id": "mark-finding-spells",
+              "id": "mark-finding-half-orc-spells",
               "name": "Magias da Marca da Busca",
               "description": "Se possuir a característica Conjuração ou Magia de Pacto, as magias desta lista são adicionadas à lista de magias da sua classe.",
               "source": "Eberron: Rising from the Last War (2019)",
