@@ -104,3 +104,22 @@ details ul{margin:8px 0;padding-left:23px;color:var(--muted)}
   .catalog-landing{padding:15px;margin:10px 0}
   .catalog-search-launch{padding:7px 8px 7px 12px}
 }
+
+
+/* Seletor único: lista rolável + filtro por pesquisa */
+.catalog-landing .selector-label{margin:14px 0}
+.catalog-landing .selector-label select{
+  min-height:50px;
+  padding:12px 14px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:#151b28;
+  color:var(--text);
+  font-size:1rem;
+}
+.catalog-search-launch{margin-top:12px}
+.search-panel-open .search-field{margin-top:10px}
+.catalog-count{min-height:1.25em}
+@media(max-width:560px){
+  .catalog-landing .selector-label select{min-height:52px;font-size:16px}
+}
